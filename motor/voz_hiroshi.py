@@ -46,7 +46,7 @@ if _mix:
     prompt[0].ref_spk_embedding = _e * (_a.norm() / _e.norm())
     print(f"[voz] timbre misturado: {VOZ} {1 - _w:.0%} + {_outra} {_w:.0%}", flush=True)
 # "[broll: ...]" / "[split: ...]" / "[avatar]" no começo da linha são instruções de edição (motor/montar.py)
-falas = [re.sub(r"^\s*\[[^\]]*\]\s*", "", l).strip()
+falas = [re.sub(r"^\s*(\[[^\]]*\]\s*)+", "", l).strip()
          for l in Path(a.roteiro).read_text(encoding="utf-8").splitlines() if l.strip()]
 
 
@@ -55,13 +55,92 @@ def dizer(texto):
     return wavs[0].astype(np.float32), sr
 
 
-if a.parte is None:
+if a.parte is None or __import__("os").environ.get("CLIPES"):
+    # CLIPES=1 com --parte: um wav por linha, numerado pela posição no roteiro inteiro (vídeo longo em paralelo)
     pasta = Path(a.saida); pasta.mkdir(parents=True, exist_ok=True)
-    for i, fala in enumerate(falas, 1):
-        w, sr = dizer(fala)
+    idx = list(range(1, len(falas) + 1))
+    if a.parte is not None:
+        idx = [int(i) for i in np.array_split(np.array(idx), a.partes)[a.parte]]
+    TAKES = int(__import__("os").environ.get("TAKES", "1"))
+    ALVO_HZ = float(__import__("os").environ.get("ALVO_HZ", "0"))  # tom mediano desejado (antes do pós-processo)
+    if TAKES > 1:
+        import librosa
+        from faster_whisper import WhisperModel
+        asr = WhisperModel("base.en", device="cpu", compute_type="int8")
+        norm = lambda x: re.sub(r"[^a-z0-9 ]", "", re.sub(r"[-/]", " ", x.lower())).split()
+        # SIM_REF=arquivo.wav: mede a semelhança de locutor (ECAPA, speechbrain) de cada take com a voz aprovada
+        # e só aceita take parecida (SIM_MIN). Evita que uma linha saia com "outra pessoa".
+        SIM_REF = __import__("os").environ.get("SIM_REF", "").strip()
+        SIM_MIN = float(__import__("os").environ.get("SIM_MIN", "0.72"))
+        if SIM_REF:
+            from speechbrain.inference.speaker import EncoderClassifier
+            _ecapa = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir="/tmp/ecapa", run_opts={"device": "cpu"})
+            def _emb(y16):
+                with torch.no_grad():
+                    e = _ecapa.encode_batch(torch.tensor(y16, dtype=torch.float32)[None]).squeeze().numpy()
+                return e / np.linalg.norm(e)
+            _R = _emb(librosa.load(str(AQUI / SIM_REF), sr=16000)[0])
+
+        try:
+            from speechmos import dnsmos as _dns
+        except Exception:
+            _dns = None
+
+        def nota(w, sr, texto):
+            """Quanto menor, melhor: palavras erradas, tom fora do alvo, buracos e ritmo estranho."""
+            y = librosa.resample(w, orig_sr=sr, target_sr=16000)
+            segs, _ = asr.transcribe(y, beam_size=1, language="en")
+            ouvido = norm(" ".join(x.text for x in segs)); certo = norm(texto)
+            import difflib
+            erro = 1 - difflib.SequenceMatcher(None, certo, ouvido).ratio()
+            f0 = librosa.yin(y, fmin=60, fmax=300, sr=16000, frame_length=1024, hop_length=320)
+            rms = librosa.feature.rms(y=y, frame_length=1024, hop_length=320)[0]
+            voz = rms > np.percentile(rms, 40)
+            hz = float(np.median(f0[voz])) if voz.sum() > 10 else ALVO_HZ
+            st = 12 * np.log2(hz / ALVO_HZ) if ALVO_HZ else 0.0
+            # buraco: maior silêncio interno (falha comum do TTS)
+            fala_on = rms > 0.1 * rms.max(); on = np.where(fala_on)[0]
+            buraco = 0.0
+            if len(on) > 1:
+                buraco = float(np.diff(on).max() * 320 / 16000)
+            cps = len(texto) / max(len(w) / sr, 0.1)  # letras por segundo (normal ~13-17)
+            ritmo = max(0.0, abs(cps - 15) - 3) / 3
+            sim = float(_emb(y) @ _R) if SIM_REF else 1.0
+            # frases curtas (< 5 palavras) dão medida de locutor instável: exige menos delas
+            smin = SIM_MIN if len(certo) >= 5 else SIM_MIN - 0.2
+            pen_sim = max(0.0, smin - sim) * 30
+            nota.ultima_sim = sim; nota.smin = smin
+            # voz "robótica e grave": quedas de tom no fim das frases (vocal fry) e sinal ruim (DNSMOS)
+            fv = f0[voz]; creak = float(np.mean(fv < 0.72 * hz)) if len(fv) else 0.0
+            pen_creak = max(0.0, creak - 0.04) * 40
+            pen_sig = 0.0
+            if _dns is not None:
+                sig = float(_dns.run(y, sr=16000)["sig_mos"]); pen_sig = max(0.0, 3.55 - sig) * 8
+                nota.ultima_sig = sig
+            nota.ultima_creak = creak
+            return erro * 20 + abs(st) * 1.5 + max(0.0, buraco - 0.7) * 4 + ritmo + pen_sim + pen_creak + pen_sig, st, erro, buraco, cps
+    for i in idx:
+        fala = falas[i - 1]
+        if TAKES > 1:
+            melhor = None
+            for k in range(TAKES):
+                torch.manual_seed(1000 * i + k)
+                w, sr = dizer(fala)
+                n, st, erro, buraco, cps = nota(w, sr, fala)
+                print(f"  fala {i} take {k}: nota {n:.2f} (tom {st:+.1f} st, erro {erro:.2f}, buraco {buraco:.1f}s, {cps:.0f} l/s, locutor {getattr(nota, 'ultima_sim', 1):.3f}, fry {getattr(nota, 'ultima_creak', 0):.2f}, sig {getattr(nota, 'ultima_sig', 0):.2f})", flush=True)
+                if melhor is None or n < melhor[0]:
+                    melhor = (n, w, sr, st)
+                if n < 0.8 and getattr(nota, "ultima_sim", 1) >= getattr(nota, "smin", 0) + 0.04:  # take boa: não gasta mais tempo
+                    break
+            _, w, sr, st = melhor
+            # corrige o resto do tom no pós-processo (rubberband), no máximo 2 semitons
+            (pasta / f"fala-{i:03d}.st").write_text(f"{-max(-1.0, min(1.0, st)):.2f}")  # correção pequena: muito rubberband soa robótico
+            print(f"fala-{i:03d}: escolhida nota {melhor[0]:.2f}", flush=True)
+        else:
+            w, sr = dizer(fala)
         p = np.zeros(int(sr * 0.25), dtype=np.float32)
-        sf.write(pasta / f"fala-{i:02d}.wav", np.concatenate([p, w, p]), sr)
-        print(f"fala-{i:02d}.wav: {(len(w) / sr) + 0.5:.1f}s", flush=True)
+        sf.write(pasta / f"fala-{i:03d}.wav", np.concatenate([p, w, p]), sr)
+        print(f"fala-{i:03d}.wav: {(len(w) / sr) + 0.5:.1f}s", flush=True)
 else:
     minhas = np.array_split(np.array(falas, dtype=object), a.partes)[a.parte]
     partes, sr, tempos = [], 24000, []
