@@ -71,6 +71,21 @@ const TELAS = {
     {rows: [{l:'Sync this iPhone', tog:true}]},
     {rows: [{l:'Optimize iPhone Storage', chk:false}, {l:'Download and Keep Originals', chk:true}], f:'If your iPhone is low on space, full-resolution photos and videos are replaced with smaller versions. Full versions stay in iCloud.'},
   ]},
+  msglist: {titulo: 'Messages', grande: true, busca: true, grupos: [
+    {rows: [{l:'USPS', sub:'usps-notice@mail-delivery.cc · Your package could not be delivered…', v:'7:58 AM', to:'scamtext'}, {l:'Mary (daughter)', sub:'See you Sunday! ❤️', v:'7:31 AM'}, {l:'E-ZPass', sub:'+63 917 555 0142 · Unpaid toll: $4.15. Pay today to avoid…', v:'Yesterday'}, {l:'+1 (415) 555-0199', sub:'Hi, is this Linda? Are we still on for dinner?', v:'Yesterday'}, {l:'28734', sub:'Your code is 551 902. Do not share it with anyone.', v:'Monday'}, {l:'Tom (grandson)', sub:'Thanks Grandpa!', v:'Sunday'}]},
+  ]},
+  scamtext: {titulo: 'usps-notice@mail-delivery.cc', voltar: 'Messages', grupos: [
+    {rows: [{l:'bubble', html:'<div style="width:100%;padding:18px 0 6px"><div style="text-align:center;font:400 13px Inter;color:#8E8E93;margin-bottom:10px">Text Message · Today 7:58 AM</div><div style="background:#E9E9EB;border-radius:20px;padding:12px 16px;font:400 18px Inter;line-height:1.35;max-width:88%">USPS: Your package could not be delivered due to an incomplete address. Please update within 12 hours: <span style="color:#007AFF">usps-redelivery-help.com/track</span></div><div style="font:400 13px Inter;color:#8E8E93;margin:10px 4px 0">The sender is not in your contact list.</div></div>'}], cls:'plain'},
+    {rows: [{l:'Report Junk', blue:true}], f:'Report Junk sends the sender and message to Apple and your carrier, and deletes it from this device.'},
+  ]},
+  weatherloc: {titulo: 'Weather', voltar: 'Location Services', grupos: [
+    {h:'Allow Location Access', rows: [{l:'Never', chk:false}, {l:'Ask Next Time Or When I Share', chk:false}, {l:'While Using the App', chk:false}, {l:'Always', chk:true}], f:'App explanation: "Your location is used to show local weather."'},
+    {rows: [{l:'Precise Location', tog:true}]},
+  ]},
+  sharemyloc: {titulo: 'Share My Location', voltar: 'Location Services', grupos: [
+    {rows: [{l:'Share My Location', tog:true}], f:'Family members and friends you share your location with in Find My can see where you are.'},
+    {h:'Sharing With', rows: [{l:'Mary (daughter)', sub:'Since 2023'}, {l:'Old phone (iPhone 8)', sub:'Since 2019'}]},
+  ]},
   analytics: {titulo: 'Analytics & Improvements', voltar: 'Privacy & Security', grupos: [
     {rows: [{l:'Share iPhone Analytics', tog:true}], f:'Help Apple improve its products and services by automatically sending daily diagnostic and usage data.'},
     {rows: [{l:'Share iCloud Analytics', tog:true}, {l:'Improve Health & Activity', tog:false}, {l:'Improve Siri & Dictation', tog:true}]},
@@ -79,8 +94,8 @@ const TELAS = {
   location: {titulo: 'Location Services', voltar: 'Privacy & Security', grupos: [
     {rows: [{l:'Location Services', tog:true}], f:'Location Services uses GPS, Bluetooth, and Wi-Fi to determine your approximate location.'},
     {rows: [{l:'Location Alerts'}]},
-    {rows: [{l:'Share My Location'}]},
-    {rows: [{l:'Camera', ic:[C.gray,'◎'], v:'While Using'}, {l:'Maps', ic:[C.green,'➤'], v:'While Using'}, {l:'Photos', ic:[C.yellow,'✿'], v:'Never'}, {l:'Siri', ic:[C.dark,'◐'], v:'Ask'}, {l:'Weather', ic:[C.blue,'☁'], v:'Always'}, {l:'Find My', ic:[C.green,'◉'], v:'While Using'}, {l:'System Services', ic:[C.gray,'⚙'], to:'sysservices'}]},
+    {rows: [{l:'Share My Location', to:'sharemyloc'}]},
+    {rows: [{l:'Camera', ic:[C.gray,'◎'], v:'While Using'}, {l:'Maps', ic:[C.green,'➤'], v:'While Using'}, {l:'Photos', ic:[C.yellow,'✿'], v:'Never'}, {l:'Siri', ic:[C.dark,'◐'], v:'Ask'}, {l:'Weather', ic:[C.blue,'☁'], v:'Always', to:'weatherloc'}, {l:'Find My', ic:[C.green,'◉'], v:'While Using'}, {l:'System Services', ic:[C.gray,'⚙'], to:'sysservices'}]},
   ]},
   sysservices: {titulo: 'System Services', voltar: 'Location Services', grupos: [
     {rows: [{l:'Cellular Network Search', tog:true}, {l:'Compass Calibration', tog:true}, {l:'Emergency Calls & SOS', tog:true}, {l:'Find My iPhone', tog:true}, {l:'HomeKit', tog:true}, {l:'Location-Based Alerts', tog:true}, {l:'Networking & Wireless', tog:true}, {l:'Setting Time Zone', tog:true}, {l:'System Customization', tog:true}]},
