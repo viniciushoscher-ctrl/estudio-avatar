@@ -4,7 +4,8 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1920px;height:1080px;overflow:hidden;background:#2a2520 url(fundo-oficina.jpg) center/cover;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
-#stage{position:absolute;inset:0;background:radial-gradient(1100px 800px at 50% 50%,rgba(0,0,0,.05),rgba(0,0,0,.55)),url(fundo-oficina.jpg) center/cover}
+#stage{position:absolute;inset:0;background:radial-gradient(900px 700px at 78% 18%,rgba(214,64,170,.55),transparent 70%),radial-gradient(1000px 900px at 30% 95%,rgba(120,40,200,.6),transparent 70%),linear-gradient(135deg,#1b0f4a 0%,#3a1a8c 38%,#6a24b8 62%,#2a0f6e 100%)}
+#stage:after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.06) 52%,transparent 64%);pointer-events:none}
 #brand{display:none;position:absolute;right:70px;bottom:46px;color:#F6F0E4;font:600 26px Inter;opacity:.75;letter-spacing:.3px}
 #brand b{color:#B8862B;font-weight:700}
 /* telefone */
@@ -52,12 +53,12 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#2a2520 url(fund
 .app .ai{width:78px;height:78px;border-radius:19px;display:flex;align-items:center;justify-content:center;font:600 38px 'DejaVu Sans';color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2)}
 .dock{position:absolute;left:18px;right:18px;bottom:20px;height:112px;border-radius:36px;background:rgba(255,255,255,.3);display:flex;justify-content:space-around;align-items:center}
 /* toque e destaque */
-#tap{position:absolute;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;background:rgba(40,40,40,.42);border:4px solid rgba(255,255,255,.95);box-shadow:0 0 0 3px rgba(0,0,0,.25);z-index:70;opacity:0;pointer-events:none}
+#tap{position:absolute;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(255,255,255,.55);border:2px solid rgba(255,255,255,.9);box-shadow:0 2px 10px rgba(0,0,0,.25);z-index:70;opacity:0;pointer-events:none}
 #dot{position:absolute;top:24px;left:353px;width:12px;height:12px;border-radius:50%;background:#FF9500;z-index:80;opacity:0}
 #dotring{position:absolute;top:2px;left:331px;width:56px;height:56px;border-radius:50%;border:5px solid #F5B82E;box-shadow:0 0 24px rgba(245,184,46,.8);z-index:81;opacity:0}
 #hl{position:absolute;z-index:65;border:5px solid #F5B82E;border-radius:16px;box-shadow:0 0 0 6px rgba(245,184,46,.25),0 0 28px rgba(245,184,46,.7);opacity:0;pointer-events:none}
 /* painel da direita */
-#panel{position:absolute;left:60px;width:520px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+#panel{display:none;position:absolute;left:60px;width:520px;top:0;bottom:0;flex-direction:column;justify-content:center}
 #ptitle{font:800 50px Inter;color:#fff;line-height:1.15;background:rgba(10,14,22,.78);border-radius:26px;padding:30px 34px;box-shadow:0 20px 50px rgba(0,0,0,.45);opacity:0}
 #ptitle .num{display:inline-block;background:#B3171E;color:#fff;border-radius:14px;padding:0 16px 4px;margin:0 14px 10px 0;font-size:46px}
 #ptitle .arrow{color:#F5B82E}
@@ -181,7 +182,7 @@ let camS = 1, camY = 0;
 function rect(el){ const s = $('#screen').getBoundingClientRect(), r = el.getBoundingClientRect(); return {x:(r.left-s.left)/camS, y:(r.top-s.top)/camS, w:r.width/camS, h:r.height/camS}; }
 function aplicarCam(){ $('#cam').style.transform = `translate(${960*(1-camS)}px, ${camY}px) scale(${camS})`; }
 // zoom lento no ponto tocado: a linha vem para perto do centro e cresce
-function zoomEm(t, el, s1=1.32, dur=1.2){ em(t, () => { const r = rect(el); const yEl = 37 + r.y + r.h/2; const s0 = camS, y0 = camY; const y1 = 540 - yEl*s1;
+function zoomEm(t, el, s1=1.18, dur=1.2){ em(t, () => { const r = rect(el); const yEl = 37 + r.y + r.h/2; const s0 = camS, y0 = camY; const y1 = 540 - yEl*s1;
   tween(t, dur, p => { const e = ease(p); camS = s0 + (s1-s0)*e; camY = y0 + (y1-y0)*e; aplicarCam(); }); }); }
 function zoomFora(t, dur=0.7){ em(t, () => { const s0 = camS, y0 = camY; if(s0 === 1 && y0 === 0) return; tween(t, dur, p => { const e = ease(p); camS = s0 + (1-s0)*e; camY = y0*(1-e); aplicarCam(); }); }); }
 function crumb(){
@@ -296,8 +297,8 @@ function executar(it){
     case 'hl': { if(arg === 'back') destacar(t + 0.1, v.querySelector('.back')); else { const el = linha(v, arg); const d = rolarAte(t, el); destacar(t + d, el); zoomEm(t + d + 0.1, el); } break; }
     case 'dot': { tween(t, 0.4, p => { $('#dot').style.opacity = p; }); tween(t + 0.5, 0.5, p => { $('#dotring').style.opacity = p; }); zoomEm(t + 0.3, $('#status'), 1.5, 1.4); break; }
     case 'scroll': { const el = linha(v, arg); rolarAte(t, el, 1.0); break; }
-    case 'off': case 'on': { const el = linha(v, arg); const d = rolarAte(t, el); zoomEm(t + d, el, 1.3, 0.9); trocarToggle(t + d + 0.5, el, cmd === 'on'); break; }
-    case 'check': { const el = linha(v, arg); zoomEm(t, el, 1.3, 0.9); marcar(t + 0.5, el); break; }
+    case 'off': case 'on': { const el = linha(v, arg); const d = rolarAte(t, el); zoomEm(t + d, el, 1.18, 0.9); trocarToggle(t + d + 0.5, el, cmd === 'on'); break; }
+    case 'check': { const el = linha(v, arg); zoomEm(t, el, 1.18, 0.9); marcar(t + 0.5, el); break; }
     case 'tap': { const el = linha(v, arg); toque(t, el);
       if(arg.startsWith('Clear')) { const g = v.querySelector('.records'); const hd = g.previousElementSibling;
         tween(t + 0.5, 0.5, p => { g.style.opacity = 1 - p; if(hd) hd.style.opacity = 1 - p; }); } break; }

@@ -54,8 +54,11 @@ for w in L["walt"]:
         if GANCHO: print(f"gancho: áudio começa em {off:.3f}s do clipe")
         pecas.append(("gancho", ini, fim - ini, off, False))
     else:
-        quadro = w.get("quadro") or any(ini - 0.2 <= x <= fim for x in QUADRO)
-        pecas.append(("walt", ini, fim - ini, str(CLIPES / f"{w['id']}-4k.mp4"), "sub" if w.get("sub") else ("quadro" if quadro and not w.get("qr") else w.get("qr", False))))
+        # formato Spencer: o Walt abre em tela cheia; depois aparece num quadro arredondado embaixo à esquerda,
+        # sobre o celular (ou o cartão) do palco. QR: cartão do QR com o Walt num quadro.
+        abertura = not any(p[0] == "palco" for p in pecas)
+        modo = "qr" if w.get("qr") else (False if abertura else "pip")
+        pecas.append(("walt", ini, fim - ini, str(CLIPES / f"{w['id']}-4k.mp4"), modo))
     t = fim
 if t < total: pecas.append(("palco", t, total - t, None, False))
 
@@ -75,11 +78,18 @@ for k, (tipo, ini, dur, src, qr) in enumerate(pecas):
                f"[0:v]scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,"
                f"unsharp=5:5:0.6:5:5:0.0,setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=2[v];{LOGO_F}",
                "-frames:v", str(n)] + ENC + [str(f)]
-    elif qr == "sub":
+    elif qr == "sub" and False:
         # pedido de inscrição no meio do vídeo: botão vermelho de inscrever no alto, à direita
         cmd = ["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-i", LOGO, "-loop", "1", "-i", SUB,
                "-filter_complex", f"[0:v]{UP},fps={FPS},tpad=stop_mode=clone:stop_duration=2[w];[2:v]format=rgba,fade=in:st=0.6:d=0.3:alpha=1[b];"
                f"[w][b]overlay=W-w-150:150:shortest=1[v];{LOGO_F}", "-frames:v", str(n)] + ENC + [str(f)]
+    elif qr == "pip":
+        cmd = ["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{ini:.4f}", "-i", str(d / "palco.mp4"), "-i", LOGO, "-i", src,
+               "-loop", "1", "-i", str(AQUI / "pip-mascara.png"), "-filter_complex",
+               f"[2:v]crop=1400:1400:1220:0,scale=960:960:flags=lanczos,fps={FPS},tpad=stop_mode=clone:stop_duration=2,format=rgba[w0];"
+               f"[3:v]format=gray,scale=960:960[m];[w0][m]alphamerge,fade=in:st=0:d=0.2:alpha=1[w];"
+               f"[0:v]fps={FPS},setsar=1[bg];[bg][w]overlay=48:1100:shortest=1[v];{LOGO_F}",
+               "-frames:v", str(n)] + ENC + [str(f)]
     elif qr == "quadro":
         # cartão do palco (apostila/resumo) ao fundo e o Walt num quadro com borda creme, embaixo à direita
         cmd = ["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{ini:.4f}", "-i", str(d / "palco.mp4"), "-i", LOGO, "-i", src,
