@@ -3,6 +3,7 @@
 [w: fala-003] Your phone does hear you when it waits for "Hey Siri". And lots of apps ask for your microphone. Some of them don't need it.
 [w: fala-004] Today we close every door I can find. The microphone, Siri, and the ad settings. One at a time.
 [w: fala-005] I'll go slow, I'll repeat every step, and I'll stop so you can write it down.
+[a: home] And stay with me until the end. I'll show you a tiny orange dot at the top of your screen. Once you know it, you'll always know when something is listening.
 [a: home] [p: Is my iPhone listening?] Let's start with what's really going on, because the truth is a little different from the rumor.
 Researchers have tested thousands of apps, looking for phones that secretly record conversations to sell ads. So far, nobody has found good proof of that.
 But here's the part most people miss. Apps don't need to hear you. They already know what you search, what you buy, where you go, and who you spend time with.
@@ -23,14 +24,6 @@ That's why today isn't only about the microphone. We'll close the microphone, an
 [a: off Puzzle Garden] Same for this puzzle game. Off.
 [a: hl Weather Plus] Go down your whole list, slowly, one app at a time.
 [w: fala-010] There. If you don't know why an app needs to hear you, it probably doesn't.
-[a: home] [p: The orange dot] And here's a little trick, so you always know. When an app is using your microphone, a small orange dot lights up at the top of your screen.
-[a: dot] Right there, near the clock. If you see that dot, and you're not on a call or recording something, close the app and check this list again.
-And if you turn off an app you need, don't worry. Nothing breaks. The next time it needs the microphone, it will simply ask you.
-[a: go settings] [p: Bonus  App Privacy Report] Want to see who used your microphone this week? Your iPhone can keep a report for you.
-[a: go privacy] Open Settings, tap Privacy and Security, and scroll all the way to the bottom.
-[a: go privacyreport] Tap App Privacy Report. If it's off, tap Turn On App Privacy Report. It starts counting from today.
-[a: hl Coupons Daily] After a few days, it shows every app that touched your microphone, your camera, your location, or your contacts. And when it happened.
-If you see an app there that you don't remember using, that's your cue. Go back to the microphone list and switch it off.
 [w: fala-011] Now Siri. You don't have to turn Siri off. You just get to choose when it listens.
 [a: root] [p: #2  Siri → listens when you choose] Number two. Open Settings again.
 [a: go siri] Scroll down a little, and tap Apple Intelligence and Siri. On some phones, it just says Siri.
@@ -48,6 +41,14 @@ If you see an app there that you don't remember using, that's your cue. Go back 
 [a: go privacy] Scroll all the way to the bottom.
 [a: go analytics] Tap Analytics and Improvements.
 [a: off Improve Siri & Dictation] If Improve Siri and Dictation is on, turn it off. That means people at Apple won't review recordings of your requests.
+[a: root] [p: Two hidden listeners] Now, Siri isn't the only thing that listens for a sound. There are two quieter switches most people have never seen.
+[a: go accessibility] Go to Settings, scroll down, and tap Accessibility.
+[a: go soundrec] Then tap Sound Recognition. When this is on, your phone listens all day for sounds, like a doorbell or a baby crying.
+[a: off Sound Recognition] If you don't use it, turn it off. Again. Settings. Accessibility. Sound Recognition.
+[a: root] The second one is in Settings, Privacy and Security.
+[a: go privacy] Scroll down a little, and tap Speech Recognition.
+[a: go speechrec] These are the apps that can send your voice away to be turned into text.
+[a: off Coupons Daily] If an app on this list has no reason to understand your voice, turn it off.
 [w: fala-013] These menus are the kind you forget the minute you close them. That's why I wrote them all down.
 [w: fala-014] [a: card guide] The Phone Security Guide is a workbook you print at home. Every step has a little box to tick.
 [w: fala-015] [quadro] So next month, you take it out, grab a pen, and check that nothing switched back on.
@@ -66,7 +67,17 @@ You'll still see ads. They just won't be picked using what Apple knows about you
 [a: off Allow Apps to Request to Track] Turn off Allow Apps to Request to Track. Now every app that asks gets a no, automatically. You'll never see those pop-ups again.
 [a: off Coupons Daily] And if you see an app below with a green switch, turn that one off too.
 [p: Settings › Privacy & Security › Tracking] One more time. Settings. Privacy and Security. Tracking.
-[pausa: 5] [a: card summary] [w: fala-018] Let's go over it. One. Microphone list. Only the apps you trust. Two. Siri. Listen only when you choose.
+[pausa: 5] [a: home] And now, the orange dot I promised you. This one takes ten seconds, and you'll use it for the rest of your life.
+[a: home] [p: The orange dot] Here's how you always know. When an app is using your microphone, a small orange dot lights up at the top of your screen.
+[a: dot] Right there, near the clock. If you see that dot, and you're not on a call or recording something, close the app and check this list again.
+[a: dot] And if you're not sure which app it is, swipe down from the top right corner of the screen. Your phone shows you the name of the app that's using it.
+And if you turn off an app you need, don't worry. Nothing breaks. The next time it needs the microphone, it will simply ask you.
+[a: go settings] [p: Bonus  App Privacy Report] Want to see who used your microphone this week? Your iPhone can keep a report for you.
+[a: go privacy] Open Settings, tap Privacy and Security, and scroll all the way to the bottom.
+[a: go privacyreport] Tap App Privacy Report. If it's off, tap Turn On App Privacy Report. It starts counting from today.
+[a: hl Coupons Daily] After a few days, it shows every app that touched your microphone, your camera, your location, or your contacts. And when it happened.
+If you see an app there that you don't remember using, that's your cue. Go back to the microphone list and switch it off.
+[a: card summary] [w: fala-018] Let's go over it. One. Microphone list. Only the apps you trust. Two. Siri. Listen only when you choose.
 [a: reveal 5] [w: fala-019] Three. Personalized ads. Off. Four. Apps asking to track you. Off. And five. Check again after every update.
 [a: home] Because updates can bring new features, and new apps can ask for your microphone on their very first day.
 [w: fala-020] So, is your phone listening? Now you get to decide what it hears.

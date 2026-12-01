@@ -31,6 +31,9 @@ def tags(l):
 TMP = Path(tempfile.mkdtemp()); MAX_PPM = 999  # sem esticar: rubberband em cima do ritmo 0,88 tira a voz do Walt do lugar (ECAPA 0,72 -> 0,55)
 # numeração dos wavs = posição da linha em narracao.txt (o que foi narrado); o roteiro pode omitir linhas
 NARR = [tags(l.strip())[1] for l in Path(rot).with_name("narracao.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
+EX = Path(rot).with_name("narracao-extra.txt")
+NARR2 = [l.strip() for l in EX.read_text(encoding="utf-8").splitlines() if l.strip()] if EX.exists() else []
+PASTA2 = Path(sys.argv[4]) if len(sys.argv) > 4 else pasta
 itens = []
 for l in [l.strip() for l in Path(rot).read_text(encoding="utf-8").splitlines() if l.strip()]:
     t, txt = tags(l)
@@ -51,7 +54,9 @@ for l in [l.strip() for l in Path(rot).read_text(encoding="utf-8").splitlines() 
     if "g" in t:  # gancho em frases: gancho-NN.wav (cortado da narração do gancho, mesma voz)
         arq = pasta / f"gancho-{t['g']}.wav"
     else:
-        k = NARR.index(txt) + 1; arq = pasta / f"fala-{k:03d}.wav"
+        if txt in NARR: k = NARR.index(txt) + 1; arq = pasta / f"fala-{k:03d}.wav"
+        else:  # linhas novas (narracao-extra.txt), geradas num segundo lote na mesma voz
+            k = NARR2.index(txt) + 1; arq = PASTA2 / f"fala-{k:03d}.wav"
     d0 = sf.info(arq).duration - 0.57
     ppm = len(txt.split()) / max(d0, 0.5) * 60
     if ppm > MAX_PPM:
