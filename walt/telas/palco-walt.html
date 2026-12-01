@@ -182,7 +182,7 @@ let camS = 1, camY = 0;
 function rect(el){ const s = $('#screen').getBoundingClientRect(), r = el.getBoundingClientRect(); return {x:(r.left-s.left)/camS, y:(r.top-s.top)/camS, w:r.width/camS, h:r.height/camS}; }
 function aplicarCam(){ $('#cam').style.transform = `translate(${960*(1-camS)}px, ${camY}px) scale(${camS})`; }
 // zoom lento no ponto tocado: a linha vem para perto do centro e cresce
-function zoomEm(t, el, s1=1.18, dur=1.2){ em(t, () => { const r = rect(el); const yEl = 37 + r.y + r.h/2; const s0 = camS, y0 = camY; const y1 = 540 - yEl*s1;
+function zoomEm(t, el, s1=1.18, dur=1.2){ em(t, () => { const r = rect(el); const yEl = 37 + r.y + r.h/2; const s0 = camS, y0 = camY; const y1 = Math.min(-22*s1 - 4, Math.max(1080 - 1058*s1 + 4, 540 - yEl*s1));  // o celular sempre cobre a altura toda (como no Spencer)
   tween(t, dur, p => { const e = ease(p); camS = s0 + (s1-s0)*e; camY = y0 + (y1-y0)*e; aplicarCam(); }); }); }
 function zoomFora(t, dur=0.7){ em(t, () => { const s0 = camS, y0 = camY; if(s0 === 1 && y0 === 0) return; tween(t, dur, p => { const e = ease(p); camS = s0 + (1-s0)*e; camY = y0*(1-e); aplicarCam(); }); }); }
 function crumb(){
