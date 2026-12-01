@@ -5,7 +5,7 @@ const C = {gray:'#8E8E93', blue:'#007AFF', red:'#FF3B30', green:'#34C759', orang
 const TELAS = {
   settings: {titulo: 'Settings', grande: true, busca: true, perfil: true, grupos: [
     {rows: [{l:'Wi-Fi', ic:[C.blue,'◉'], v:'Home'}, {l:'Bluetooth', ic:[C.blue,'ᛒ'], v:'On'}, {l:'Cellular', ic:[C.green,'▮'],}, {l:'Battery', ic:[C.green,'▭']}]},
-    {rows: [{l:'General', ic:[C.gray,'⚙'], to:'general'}, {l:'Accessibility', ic:[C.blue,'♿']}, {l:'Camera', ic:[C.gray,'◎']}, {l:'Control Center', ic:[C.gray,'☰']}, {l:'Display & Brightness', ic:[C.blue,'☀']}, {l:'Home Screen & App Library', ic:[C.indigo,'▦']}, {l:'Search', ic:[C.gray,'⌕']}, {l:'Apple Intelligence & Siri', ic:[C.dark,'◐'], to:'siri'}, {l:'StandBy', ic:[C.dark,'◑']}, {l:'Wallpaper', ic:[C.teal,'✿']}]},
+    {rows: [{l:'General', ic:[C.gray,'⚙'], to:'general'}, {l:'Accessibility', ic:[C.blue,'♿'], to:'accessibility'}, {l:'Camera', ic:[C.gray,'◎']}, {l:'Control Center', ic:[C.gray,'☰']}, {l:'Display & Brightness', ic:[C.blue,'☀']}, {l:'Home Screen & App Library', ic:[C.indigo,'▦']}, {l:'Search', ic:[C.gray,'⌕']}, {l:'Apple Intelligence & Siri', ic:[C.dark,'◐'], to:'siri'}, {l:'StandBy', ic:[C.dark,'◑']}, {l:'Wallpaper', ic:[C.teal,'✿']}]},
     {rows: [{l:'Notifications', ic:[C.red,'●'], to:'notifications'}, {l:'Sounds & Haptics', ic:[C.pink,'♪']}, {l:'Focus', ic:[C.indigo,'☾']}, {l:'Screen Time', ic:[C.indigo,'⧗']}]},
     {rows: [{l:'Face ID & Passcode', ic:[C.green,'☺']}, {l:'Emergency SOS', ic:[C.red,'SOS']}, {l:'Privacy & Security', ic:[C.blue,'✋'], to:'privacy'}]},
     {rows: [{l:'Game Center', ic:[C.pink,'◈']}, {l:'iCloud', ic:[C.blue,'☁']}, {l:'Wallet & Apple Pay', ic:[C.dark,'▤']}]},
@@ -13,7 +13,7 @@ const TELAS = {
   ]},
   privacy: {titulo: 'Privacy & Security', voltar: 'Settings', grupos: [
     {rows: [{l:'Location Services', ic:[C.blue,'➤'], v:'On', to:'location'}, {l:'Tracking', ic:[C.orange,'⇢'], to:'tracking'}]},
-    {rows: [{l:'Calendars', ic:[C.red,'▦']}, {l:'Contacts', ic:[C.gray,'☺']}, {l:'Files & Folders', ic:[C.blue,'▤']}, {l:'Health', ic:[C.pink,'♥']}, {l:'Microphone', ic:[C.orange,'◖'], to:'microphone'}, {l:'Photos', ic:[C.yellow,'✿']}, {l:'Camera', ic:[C.gray,'◎']}]},
+    {rows: [{l:'Calendars', ic:[C.red,'▦']}, {l:'Contacts', ic:[C.gray,'☺']}, {l:'Files & Folders', ic:[C.blue,'▤']}, {l:'Health', ic:[C.pink,'♥']}, {l:'Microphone', ic:[C.orange,'◖'], to:'microphone'}, {l:'Photos', ic:[C.yellow,'✿']}, {l:'Speech Recognition', ic:[C.gray,'◍'], to:'speechrec'}, {l:'Camera', ic:[C.gray,'◎']}]},
     {rows: [{l:'Safety Check', ic:[C.blue,'☂']}, {l:'Sensitive Content Warning', ic:[C.blue,'◬'], v:'Off'}]},
     {rows: [{l:'Analytics & Improvements', ic:null, to:'analytics'}, {l:'Apple Advertising', ic:null, to:'ads'}], cls:'noicon'},
     {rows: [{l:'App Privacy Report', ic:null, to:'privacyreport'}], cls:'noicon'},
@@ -85,6 +85,18 @@ const TELAS = {
   sharemyloc: {titulo: 'Share My Location', voltar: 'Location Services', grupos: [
     {rows: [{l:'Share My Location', tog:true}], f:'Family members and friends you share your location with in Find My can see where you are.'},
     {h:'Sharing With', rows: [{l:'Mary (daughter)', sub:'Since 2023'}, {l:'Old phone (iPhone 8)', sub:'Since 2019'}]},
+  ]},
+  accessibility: {titulo: 'Accessibility', voltar: 'Settings', grupos: [
+    {h:'Vision', rows: [{l:'VoiceOver', v:'Off'}, {l:'Zoom', v:'Off'}, {l:'Display & Text Size'}, {l:'Spoken Content'}]},
+    {h:'Physical and Motor', rows: [{l:'Touch'}, {l:'Face ID & Attention'}, {l:'Voice Control', v:'Off'}, {l:'Side Button'}]},
+    {h:'Hearing', rows: [{l:'Hearing Devices'}, {l:'Sound Recognition', v:'On', to:'soundrec'}, {l:'Audio & Visual'}, {l:'Subtitles & Captioning'}]},
+  ]},
+  soundrec: {titulo: 'Sound Recognition', voltar: 'Accessibility', grupos: [
+    {rows: [{l:'Sound Recognition', tog:true}], f:'Your iPhone will continuously listen for certain sounds, and using on-device intelligence, will notify you when sounds may be recognized.'},
+    {rows: [{l:'Sounds', v:'Doorbell, Baby Crying'}]},
+  ]},
+  speechrec: {titulo: 'Speech Recognition', voltar: 'Privacy & Security', grupos: [
+    {rows: [{l:'WhatsApp', ic:[C.green,'✆'], tog:true}, {l:'Coupons Daily', ic:[C.orange,'%'], tog:true}, {l:'Notes Pro', ic:[C.yellow,'✎'], tog:true}], f:'Applications that have requested access to speech recognition will appear here.'},
   ]},
   analytics: {titulo: 'Analytics & Improvements', voltar: 'Privacy & Security', grupos: [
     {rows: [{l:'Share iPhone Analytics', tog:true}], f:'Help Apple improve its products and services by automatically sending daily diagnostic and usage data.'},
