@@ -49,7 +49,9 @@ for l in [l.strip() for l in Path(rot).read_text(encoding="utf-8").splitlines() 
         w, sr = sf.read(FALAS / f"{t['w']}.wav", dtype="float32")
         if w.ndim > 1: w = w.mean(1)
         assert sr == SR, sr
-        itens.append(dict(tags=t, txt=txt, audio=w * GANHO_CLIPE, dur=len(w) / SR, walt=dict(id=t["w"], src=0.0)))
+        fala = np.where(np.abs(w) > 0.02)[0]  # onde a fala começa e termina dentro do clipe (o resto é silêncio)
+        itens.append(dict(tags=t, txt=txt, audio=w * GANHO_CLIPE, dur=len(w) / SR, walt=dict(id=t["w"], src=0.0),
+                          lead=fala[0] / SR, tail=(len(w) - fala[-1]) / SR))
         continue
     if "g" in t:  # gancho em frases: gancho-NN.wav (cortado da narração do gancho, mesma voz)
         arq = pasta / f"gancho-{t['g']}.wav"
@@ -73,7 +75,10 @@ for l in [l.strip() for l in Path(rot).read_text(encoding="utf-8").splitlines() 
 def pausa(it, prox):
     if prox and prox["tags"].get("cola"): return 0.0  # emenda sem pausa (a mesma frase cortada em partes)
     if "g" in it["tags"]: return 0.22  # gancho: ritmo corrido
-    if "w" in it["tags"] and prox and "w" in prox["tags"]: return 0.10  # Walt seguido: corte seco, sem buraco
+    if "w" in it["tags"] and prox and "w" in prox["tags"]:
+        # Walt seguido: emenda como uma fala só. O próximo clipe começa por cima do silêncio do fim deste,
+        # ficando só ~0,3 s entre o fim de uma frase e o começo da outra.
+        return -(it["tail"] + prox["lead"] - 0.30)
     p = 0.30
     a = it["tags"].get("a", "")
     if a and not a.startswith(("card", "home", "reveal")): p += 0.55
