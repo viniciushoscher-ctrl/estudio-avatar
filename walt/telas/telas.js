@@ -38,6 +38,39 @@ const TELAS = {
     {h:'App Network Activity', rows: [{l:'Coupons Daily', ic:[C.orange,'%'], sub:'41 domains'}, {l:'Puzzle Garden', ic:[C.green,'✿'], sub:'27 domains'}]},
     {rows: [{l:'Turn Off App Privacy Report', red:true}], cls:'plain'},
   ]},
+  callblocking: {titulo: 'Call Blocking & Identification', voltar: 'Phone', grupos: [
+    {h:'Allow these apps to block calls and provide caller ID', rows: [{l:'Carrier Spam Filter', ic:[C.red,'⛨'], tog:false}], f:'Apps from your phone company or the App Store that filter spam calls appear here after you install them.'},
+    {rows: [{l:'Blocked Contacts'}]},
+  ]},
+  recents: {titulo: 'Recents', grande: true, grupos: [
+    {rows: [{l:'(555) 301-7788', sub:'Unknown · Spam Likely', v:'9:12 AM'}, {l:'Mary (daughter)', sub:'mobile', v:'8:40 AM'}, {l:'(555) 884-1290', sub:'Unknown', v:'Yesterday'}, {l:'Dr. Patel Office', sub:'work', v:'Yesterday'}, {l:'(555) 662-0415', sub:'Unknown', v:'Monday'}, {l:'Tom (grandson)', sub:'mobile', v:'Sunday'}]},
+  ]},
+  info: {titulo: '(555) 301-7788', voltar: 'Recents', grupos: [
+    {rows: [{l:'Today 9:12 AM', sub:'Incoming call · 0 seconds'}]},
+    {rows: [{l:'Send Message', blue:true}, {l:'Create New Contact', blue:true}, {l:'Add to Existing Contact', blue:true}]},
+    {rows: [{l:'Block Caller', red:true}], cls:'plain'},
+  ]},
+  storage: {titulo: 'iPhone Storage', voltar: 'General', grupos: [
+    {rows: [{l:'bar', html:'<div style="width:100%;padding:14px 0"><div style="display:flex;justify-content:space-between;font:600 17px Inter"><span>iPhone</span><span style=\"color:#8E8E93;font-weight:400\">121.4 GB of 128 GB used</span></div><div style="display:flex;height:22px;border-radius:6px;overflow:hidden;margin:10px 0 8px;background:#E5E5EA"><i style="width:38%;background:#FF9500"></i><i style="width:22%;background:#34C759"></i><i style="width:14%;background:#FF3B30"></i><i style="width:10%;background:#007AFF"></i><i style="width:11%;background:#8E8E93"></i></div><div style="font:400 13px Inter;color:#6D6D72">● Photos&nbsp; ● Messages&nbsp; ● Apps&nbsp; ● iOS&nbsp; ● System Data</div></div>'}]},
+    {h:'Recommendations', rows: [{l:'Review Personal Videos', sub:'Save up to 18.6 GB', blue:true}, {l:'Review Large Attachments', sub:'Save up to 9.2 GB', blue:true}, {l:'Offload Unused Apps', sub:'Save up to 4.1 GB', blue:true}]},
+    {rows: [{l:'Photos', ic:[C.yellow,'✿'], v:'46.2 GB'}, {l:'Messages', ic:[C.green,'✉'], v:'26.8 GB'}, {l:'Puzzle Garden', ic:[C.green,'✿'], v:'3.9 GB'}, {l:'Coupons Daily', ic:[C.orange,'%'], v:'1.2 GB'}, {l:'Maps', ic:[C.green,'➤'], v:'640 MB'}]},
+  ]},
+  videos: {titulo: 'Personal Videos', voltar: 'iPhone Storage', grupos: [
+    {rows: [{l:'Pocket (by accident)', sub:'14 min · Jun 3', v:'4.8 GB'}, {l:'Fishing trip', sub:'21 min · Aug 12', v:'3.9 GB'}, {l:'Ceiling (by accident)', sub:'9 min · Mar 9', v:'2.6 GB'}, {l:"Emma's recital", sub:'11 min · May 20', v:'2.4 GB'}, {l:'Backyard birds', sub:'6 min · Apr 2', v:'1.7 GB'}], f:'Deleted videos stay in Recently Deleted for 30 days.'},
+  ]},
+  keepmsg: {titulo: 'Keep Messages', voltar: 'Messages', grupos: [
+    {rows: [{l:'30 Days', chk:false}, {l:'1 Year', chk:false}, {l:'Forever', chk:true}]},
+  ]},
+  appstore: {titulo: 'App Store', voltar: 'Apps', grupos: [
+    {h:'Automatic Downloads', rows: [{l:'Apps', tog:true}, {l:'App Updates', tog:true}]},
+    {h:'Cellular Data', rows: [{l:'Automatic Downloads', tog:false}, {l:'App Downloads', v:'Ask If Over 200 MB'}]},
+    {rows: [{l:'Video Autoplay', v:'On'}, {l:'In-App Ratings & Reviews', tog:true}]},
+    {rows: [{l:'Offload Unused Apps', tog:false}], f:'Automatically remove unused apps, but keep all documents and data. Reinstalling the app will restore your data.'},
+  ]},
+  icloudphotos: {titulo: 'Photos', voltar: 'iCloud', grupos: [
+    {rows: [{l:'Sync this iPhone', tog:true}]},
+    {rows: [{l:'Optimize iPhone Storage', chk:false}, {l:'Download and Keep Originals', chk:true}], f:'If your iPhone is low on space, full-resolution photos and videos are replaced with smaller versions. Full versions stay in iCloud.'},
+  ]},
   analytics: {titulo: 'Analytics & Improvements', voltar: 'Privacy & Security', grupos: [
     {rows: [{l:'Share iPhone Analytics', tog:true}], f:'Help Apple improve its products and services by automatically sending daily diagnostic and usage data.'},
     {rows: [{l:'Share iCloud Analytics', tog:true}, {l:'Improve Health & Activity', tog:false}, {l:'Improve Siri & Dictation', tog:true}]},
@@ -69,12 +102,12 @@ const TELAS = {
   ]},
   apps: {titulo: 'Apps', voltar: 'Settings', grupos: [
     {rows: [{l:'Default Apps', ic:[C.gray,'✓']}, {l:'Hidden Apps', ic:[C.gray,'◌']}]},
-    {rows: [{l:'App Store', ic:[C.blue,'A']}, {l:'Books', ic:[C.orange,'▤']}, {l:'Calendar', ic:[C.red,'26']}, {l:'Camera', ic:[C.gray,'◎']}, {l:'Clock', ic:[C.dark,'◷']}, {l:'Contacts', ic:[C.gray,'☺']}, {l:'FaceTime', ic:[C.green,'▶']}, {l:'Files', ic:[C.blue,'▤']}, {l:'Health', ic:[C.pink,'♥']}, {l:'Mail', ic:[C.blue,'✉']}, {l:'Maps', ic:[C.green,'➤']}, {l:'Messages', ic:[C.green,'✉'], to:'messages'}, {l:'Music', ic:[C.pink,'♪']}, {l:'Notes', ic:[C.yellow,'✎']}, {l:'Phone', ic:[C.green,'✆'], to:'phone'}, {l:'Photos', ic:[C.yellow,'✿']}, {l:'Safari', ic:[C.blue,'◎']}, {l:'Weather', ic:[C.blue,'☁']}]},
+    {rows: [{l:'App Store', ic:[C.blue,'A'], to:'appstore'}, {l:'Books', ic:[C.orange,'▤']}, {l:'Calendar', ic:[C.red,'26']}, {l:'Camera', ic:[C.gray,'◎']}, {l:'Clock', ic:[C.dark,'◷']}, {l:'Contacts', ic:[C.gray,'☺']}, {l:'FaceTime', ic:[C.green,'▶']}, {l:'Files', ic:[C.blue,'▤']}, {l:'Health', ic:[C.pink,'♥']}, {l:'Mail', ic:[C.blue,'✉']}, {l:'Maps', ic:[C.green,'➤']}, {l:'Messages', ic:[C.green,'✉'], to:'messages'}, {l:'Music', ic:[C.pink,'♪']}, {l:'Notes', ic:[C.yellow,'✎']}, {l:'Phone', ic:[C.green,'✆'], to:'phone'}, {l:'Photos', ic:[C.yellow,'✿']}, {l:'Safari', ic:[C.blue,'◎']}, {l:'Weather', ic:[C.blue,'☁']}]},
   ]},
   phone: {titulo: 'Phone', voltar: 'Apps', grupos: [
     {rows: [{l:'My Number', v:'+1 (555) 010-2468'}]},
     {h:'Calls', rows: [{l:'Respond with Text'}, {l:'Call Forwarding'}, {l:'Call Waiting'}, {l:'Show My Caller ID'}]},
-    {h:'Screening', rows: [{l:'Screen Unknown Callers', v:'Never', to:'screencallers'}, {l:'Call Blocking & Identification'}, {l:'Blocked Contacts'}]},
+    {h:'Screening', rows: [{l:'Screen Unknown Callers', v:'Never', to:'screencallers'}, {l:'Call Blocking & Identification', to:'callblocking'}, {l:'Blocked Contacts'}]},
     {rows: [{l:'SMS/Call Reporting'}]},
   ]},
   screencallers: {titulo: 'Screen Unknown Callers', voltar: 'Phone', grupos: [
@@ -91,6 +124,7 @@ const TELAS = {
   ]},
   general: {titulo: 'General', voltar: 'Settings', grupos: [
     {rows: [{l:'About'}, {l:'Software Update'}]},
+    {rows: [{l:'iPhone Storage', to:'storage'}]},
     {rows: [{l:'AirDrop'}, {l:'AirPlay & Continuity'}, {l:'Picture in Picture'}]},
     {rows: [{l:'AutoFill & Passwords'}, {l:'Background App Refresh', to:'bgrefresh'}, {l:'Date & Time'}, {l:'Dictionary'}, {l:'Fonts'}, {l:'Keyboard'}, {l:'Language & Region'}]},
     {rows: [{l:'VPN & Device Management'}]},
@@ -108,6 +142,7 @@ const TELAS = {
     {h:'Allow Messages to Access', rows: [{l:'Siri & Search', ic:[C.dark,'◐']}, {l:'Notifications', ic:[C.red,'●'], sub:'Banners, Sounds, Badges'}]},
     {rows: [{l:'iMessage', tog:true}, {l:'Shared with You', v:'On'}, {l:'Show Contact Photos', tog:true}, {l:'Text Message Forwarding'}]},
     {rows: [{l:'Send Read Receipts', tog:false}, {l:'Send as Text Message', tog:true}, {l:'Show Subject Field', tog:false}]},
+    {h:'Message History', rows: [{l:'Keep Messages', v:'Forever', to:'keepmsg'}]},
     {h:'Message Filtering', rows: [{l:'Screen Unknown Senders', tog:false}, {l:'Filter Spam', tog:true}], f:'Sort messages from people who are not in your contacts into a separate list.'},
   ]},
 };

@@ -11,7 +11,7 @@ That's why today isn't only about the microphone. We'll close the microphone, an
 [w: fala-006] Now, these settings are easy to forget, so I keep them on paper.
 [w: fala-007] [qr] If you'd like that printable guide, point your camera at this code. The link pops right up.
 [w: fala-008] Got it? Good. Let's look at the microphone first.
-[a: tap Settings] [p: #1  Microphone → only apps you trust] Number one. Open Settings. That's the gray icon with the gear.
+[a: go settings] [p: #1  Microphone → only apps you trust] Number one. Open Settings. That's the gray icon with the gear.
 [a: go privacy] Scroll down, and tap Privacy and Security.
 [a: go microphone] Now tap Microphone.
 [a: hl Coupons Daily] [pausa: 0.4] Let me say that again. Settings. Privacy and Security. Microphone.
@@ -26,7 +26,7 @@ That's why today isn't only about the microphone. We'll close the microphone, an
 [a: home] [p: The orange dot] And here's a little trick, so you always know. When an app is using your microphone, a small orange dot lights up at the top of your screen.
 [a: dot] Right there, near the clock. If you see that dot, and you're not on a call or recording something, close the app and check this list again.
 And if you turn off an app you need, don't worry. Nothing breaks. The next time it needs the microphone, it will simply ask you.
-[a: tap Settings] [p: Bonus  App Privacy Report] Want to see who used your microphone this week? Your iPhone can keep a report for you.
+[a: go settings] [p: Bonus  App Privacy Report] Want to see who used your microphone this week? Your iPhone can keep a report for you.
 [a: go privacy] Open Settings, tap Privacy and Security, and scroll all the way to the bottom.
 [a: go privacyreport] Tap App Privacy Report. If it's off, tap Turn On App Privacy Report. It starts counting from today.
 [a: hl Coupons Daily] After a few days, it shows every app that touched your microphone, your camera, your location, or your contacts. And when it happened.

@@ -12,7 +12,7 @@ And here's something worth knowing. Real people leave a message. The doctor's of
 [w: fala-028] Before we start. I put every one of these steps on paper, in a workbook you print at home.
 [w: fala-029] [qr] Point your phone camera at the square code on the screen. Hold still a second, and a link shows up.
 [w: fala-030] No rush. I'll wait. Alright, here we go. Number one.
-[a: tap Settings] [p: #1  Unknown callers → Silence] Number one. Open Settings. That's the gray icon with the gear.
+[a: go settings] [p: #1  Unknown callers → Silence] Number one. Open Settings. That's the gray icon with the gear.
 [a: go apps] Scroll all the way down, and tap Apps.
 [a: go phone] Find Phone in the list, and tap it.
 [a: go screencallers] Now tap Screen Unknown Callers.

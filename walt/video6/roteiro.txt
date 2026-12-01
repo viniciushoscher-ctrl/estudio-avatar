@@ -1,0 +1,62 @@
+[w: fala-047] Your iPhone says the storage is almost full. Before you pay for more space, give me ten minutes.
+[w: fala-048] A lot of that space is old texts, old videos, and apps you haven't opened in a year.
+[w: fala-049] And some new phone features keep extra files tucked away, where you'd never think to look.
+[w: fala-050] Today we clean it up, safely. No lost photos, and no lost messages you care about.
+[w: fala-051] I'll show you each screen before we touch anything, and I'll tell you what's safe to remove.
+[a: home] [p: Storage almost full?] Here's the thing nobody tells you. When that message pops up, the phone often suggests you buy more iCloud storage.
+Sometimes that's the right answer. But most of the time, the phone is just full of things you'll never miss.
+A two-minute video of the grandkids can take more room than a thousand text messages. And every photo someone sends you in a text gets saved again, inside Messages.
+So before you spend a dollar, let's look at where your space actually went.
+[w: fala-052] I keep my own cleanup list on paper, so I don't have to hunt for these menus every time.
+[w: fala-053] [qr] Point your camera here, and the link to my printable guide pops up.
+[w: fala-054] Alright. Let's see what's eating your space.
+[a: go settings] [p: #1  Check the storage bar] Number one. Open Settings. That's the gray icon with the gear.
+[a: go general] Tap General.
+[a: go storage] Then tap iPhone Storage. Give it a few seconds. The phone has to count everything first.
+[a: hl bar] Let me say that again. Settings. General. iPhone Storage.
+[p: Settings › General › iPhone Storage] Pause here, if you want to write it down.
+[w: fala-055] [pausa: 5] See that colored bar? Each color is a different kind of thing. Let's find the biggest one.
+[a: hl Photos] Below the bar, your apps are listed from biggest to smallest. The ones at the top are where the space went.
+[w: fala-056] There. Now we know where to start. Usually, it's photos or messages.
+[a: hl Review Personal Videos] [p: #2  Big videos first] Number two. Big videos first. Look for the suggestions near the top. One says Review Personal Videos.
+[a: go videos] Tap it. Your phone lists every video, biggest first, with its size.
+[a: hl Fishing trip] Most of us have a few long ones we filmed by accident. The inside of a pocket, or the ceiling.
+[w: fala-057] Slow down here with me. This next step deletes things, so we read every screen first.
+[a: hl Pocket] Tap Edit at the top. Then tap the red circle next to a video you don't need, and tap Delete.
+[a: tap Pocket] Here's the safety net. Deleted photos and videos wait thirty days in an album called Recently Deleted, inside the Photos app. So if you change your mind, you can bring it back.
+And if a video is precious, don't delete it. Send it to a family member first, or keep it. We're only after the ones you'd never watch again.
+[w: fala-058] Good. You only removed what you didn't need. Look at that bar now.
+[w: fala-059] Let me pause for a moment. You're doing this better than most people half your age.
+[w: fala-060] [a: card guide] I made The Phone Security Guide for moments like this. It's a workbook you print at home.
+[w: fala-061] [quadro] It has a box for every step, so you always know where you stopped. Even if you come back next week.
+[w: fala-062] [quadro] It works for iPhone and for Android. The link is in the first comment. Okay. Next one.
+[a: go settings] [p: #3  Old message attachments] Number three. Go back to iPhone Storage. Settings. General. iPhone Storage.
+[a: go general] Now look for the suggestion called Review Large Attachments.
+[a: go storage] Every photo, video and voice note anyone ever sent you in a text is saved here, sometimes for years.
+[a: hl Review Large Attachments] Tap it. You'll see the biggest ones first. Tap Edit, pick the ones you don't need, and tap the trash can.
+Your text messages stay. Only that one picture or video is removed. And if it's a photo you love, save it to your Photos first.
+[a: root] [p: #4  Keep messages → 1 Year] Number four. This one stops the problem from coming back. Go back to Settings.
+[a: go apps] Scroll all the way down and tap Apps.
+[a: go messages] Find Messages and tap it.
+[a: go keepmsg] Scroll down to the part called Message History, and tap Keep Messages.
+[a: hl 1 Year] Again. Settings. Apps. Messages. Keep Messages.
+[p: Settings › Apps › Messages › Keep Messages] Pause here.
+[pausa: 5] [a: check 1 Year] Right now it probably says Forever. I like One Year. Your phone quietly removes texts older than a year, and the space stays free.
+A word of caution. When you switch it, the phone will ask to delete the older messages right away. If there's a conversation you want to keep, like a letter from someone you miss, take a screenshot of it first. Or leave this setting on Forever. It's your call.
+[w: fala-063] This next setting is a quiet one. Your phone can remove apps you don't use, but keep your data, just in case.
+[a: root] [p: #5  Offload unused apps] Number five. Go back to Settings, and tap Apps.
+[a: go apps] This time, find App Store and tap it.
+[a: go appstore] Scroll down to the bottom, to Offload Unused Apps.
+[a: hl Offload Unused Apps] Again. Settings. Apps. App Store. Offload Unused Apps.
+[p: Settings › Apps › App Store › Offload Unused Apps] Pause here.
+[pausa: 5] [a: on Offload Unused Apps] Turn it on. When space runs low, the phone removes apps you haven't used in a long time, but keeps your documents and settings.
+The app's icon stays on your screen with a little cloud next to it. Tap it, and it comes right back, just the way you left it.
+[a: root] [p: Bonus  Photos in iCloud] Two quick bonuses. If you already pay for iCloud, there's a switch that can free up a lot of room. Tap your name at the top of Settings, then iCloud, then Photos.
+[a: go icloudphotos] Choose Optimize iPhone Storage. Your full size photos stay safe in iCloud, and the phone keeps smaller copies. You still see every picture.
+[a: root] [p: Bonus  Apple Intelligence] And remember those hidden files I mentioned? On the newest iPhones, Apple Intelligence keeps several gigabytes on your phone. If you never use it, you can turn it off in Settings, under Apple Intelligence and Siri. Some of that space comes back.
+And one last tip. After a big cleanup, restart your phone. The storage bar updates, and everything runs a little smoother.
+[w: fala-064] [a: card summary] Let's go over it. One. Check the storage bar. Two. Big videos first. Three. Old message attachments.
+[w: fala-065] [a: reveal 5] Four. Keep messages for a year, not forever. Five. Let the phone offload apps you never open.
+[w: fala-066] Do this cleanup every few months, and your phone will feel a lot less crowded.
+[w: fala-067] How much space did you free up? Tell me the number below. I read every comment.
+[w: fala-068] [end] That's it for today. Your phone can breathe again. I'm Walt. See you soon.

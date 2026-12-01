@@ -76,7 +76,11 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#2a2520 url(fund
 #card-guide li{list-style:none;font:500 36px Inter;margin:0 0 20px;padding-left:52px;position:relative}
 #card-guide li:before{content:"✓";position:absolute;left:0;color:#F5B82E;font-weight:800}
 #card-guide .link{margin-top:40px;font:700 34px Inter;color:#F5B82E}
-#card-rule,#card-summary,#card-end{background:radial-gradient(1200px 900px at 50% 40%,#173a66,#0B1F3A 60%,#071528)}
+#card-report .box{position:absolute;left:260px;right:260px;top:200px;background:#F6F0E4;border-radius:28px;padding:70px 90px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#card-report h2{font:900 64px Inter;color:#B3171E;margin-bottom:30px}
+#card-report p{font:500 46px Inter;color:#0B1F3A;line-height:1.35}
+#card-report p b{color:#B3171E}
+#card-report,#card-rule,#card-summary,#card-end{background:radial-gradient(1200px 900px at 50% 40%,#173a66,#0B1F3A 60%,#071528)}
 #card-rule .box{position:absolute;left:200px;right:200px;top:210px;background:#F6F0E4;border-radius:28px;padding:70px 90px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 #card-rule h2{font:900 64px 'Playfair Display',serif;color:#B3171E;margin-bottom:30px}
 #card-rule p{font:500 46px Inter;color:#0B1F3A;line-height:1.35}
@@ -105,6 +109,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#2a2520 url(fund
   <div class="card" id="card-guide"><img src="capa.png"><div class="txt"><h2>The Phone Security Guide</h2><ul>
     <li>A workbook you print at home</li><li>38 pages · 45 methods · big print</li><li>A box to check on every step</li><li>Newer &amp; older iPhones, Samsung, Pixel</li><li>6-step plan against spam calls &amp; texts</li><li>"After Every Update" checklist</li></ul>
     <div class="link">Link in the first comment ↓</div></div></div>
+  <div class="card" id="card-report"><div class="box"><h2>Report it</h2><p>📱 Scam <b>text</b>? Forward it to <b>7726</b> (SPAM)<br><br>📞 Scam <b>call</b>? <b>ReportFraud.ftc.gov</b><br><br>🛑 Stop sales calls: <b>DoNotCall.gov</b></p></div></div>
   <div class="card" id="card-rule"><div class="box"><h2>Walt's rule</h2><p>A text asks you to <b>click a link</b> or <b>call a number</b>, and you weren't expecting it?<br><br><b>Don't.</b> Call the company yourself, using the number on your card or your bill.</p></div></div>
   <div class="card" id="card-summary"><h2>What we changed today</h2><ol>
     <li><span>1</span>Analytics — <em>OFF</em></li><li><span>2</span>Significant Locations — <em>OFF + cleared</em></li>
@@ -139,6 +144,7 @@ function montarTela(id){
     if(g.h) h += `<div class="ghdr">${g.h}</div>`;
     h += `<div class="group ${g.cls||''} ${g.cls2||''}">`;
     for(const r of g.rows){
+      if(r.html){ h += `<div class="row" data-l="${r.l}" data-to="">${r.html}</div>`; continue; }
       let dir = '';
       if(r.tog !== undefined) dir = `<div class="tog" data-on="${r.tog?1:0}" style="background:${r.tog?'#34C759':'#E9E9EA'}"><i style="left:${r.tog?24:2}px"></i></div>`;
       else if(r.chk !== undefined) dir = `<span class="ck" style="opacity:${r.chk?1:0}">✓</span>`;
@@ -159,7 +165,7 @@ function montarHome(){
   let h = '<div class="grid">';
   for(const [n,c,g] of HOME_APPS) h += `<div class="app" data-l="${n}" data-to="${n=='Settings'?'settings':''}"><div class="ai" style="background:${c};color:${c=='#fff'?'#FF3B30':'#fff'}">${g}</div>${n}</div>`;
   h += '</div><div class="dock">';
-  for(const [n,c,g] of [['Phone','#34C759','✆'],['Safari','#007AFF','◎'],['Messages','#34C759','✉'],['Music','#FF2D55','♪']]) h += `<div class="app"><div class="ai" style="background:${c}">${g}</div></div>`;
+  for(const [n,c,g,to] of [['Phone','#34C759','✆','recents'],['Safari','#007AFF','◎',''],['Messages','#34C759','✉','msglist'],['Music','#FF2D55','♪','']]) h += `<div class="app" data-l="${n}" data-to="${to}"><div class="ai" style="background:${c}">${g}</div></div>`;
   v.innerHTML = h + '</div>'; v._scroll = 0; return v;
 }
 const atual = () => pilha[pilha.length-1];
