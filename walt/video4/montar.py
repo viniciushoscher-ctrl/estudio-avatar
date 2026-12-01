@@ -57,7 +57,7 @@ for w in L["walt"]:
         # formato Spencer: o Walt abre em tela cheia; depois aparece num quadro arredondado embaixo à esquerda,
         # sobre o celular (ou o cartão) do palco. QR: cartão do QR com o Walt num quadro.
         abertura = not any(p[0] == "palco" for p in pecas)
-        modo = "qr" if w.get("qr") else (False if abertura else "pip")
+        modo = "qr" if w.get("qr") else (("zoom" if sum(1 for p in pecas if p[4] in (False, "zoom") and p[0] == "walt") % 2 else False) if abertura else "pip")
         pecas.append(("walt", ini, fim - ini, str(CLIPES / f"{w['id']}-4k.mp4"), modo))
     t = fim
 if t < total: pecas.append(("palco", t, total - t, None, False))
@@ -95,6 +95,11 @@ for k, (tipo, ini, dur, src, qr) in enumerate(pecas):
         cmd = ["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{ini:.4f}", "-i", str(d / "palco.mp4"), "-i", LOGO, "-i", src,
                "-filter_complex", f"[2:v]scale=1440:810:flags=lanczos,pad=1464:834:12:12:color=0xF6F0E4,fps={FPS},"
                f"tpad=stop_mode=clone:stop_duration=2[w];[0:v]fps={FPS},setsar=1[bg];[bg][w]overlay=2300:1270[v];{LOGO_F}",
+               "-frames:v", str(n)] + ENC + [str(f)]
+    elif qr == "zoom":
+        # abertura: um corte sim, um não, aproxima o rosto (corte de câmera, como nos vídeos de quem fala para a câmera)
+        cmd = ["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-i", LOGO,
+               "-filter_complex", f"[0:v]crop=3200:1800:320:80,scale=3840:2160:flags=lanczos,setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=2[v];{LOGO_F}",
                "-frames:v", str(n)] + ENC + [str(f)]
     elif not qr:
         cmd = ["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-i", LOGO,

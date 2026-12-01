@@ -34,7 +34,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#2a2520 url(fund
 .row{position:relative;display:flex;align-items:center;min-height:54px;padding:0 16px 0 18px;font:400 20px Inter;color:#000}
 .row+.row:before{content:"";position:absolute;top:0;right:0;left:64px;border-top:.6px solid #C6C6C8}
 .group.noicon .row+.row:before,.group.plain .row+.row:before,.row.semic+.row.semic:before{left:18px}
-.ic{width:34px;height:34px;border-radius:8px;margin-right:14px;display:flex;align-items:center;justify-content:center;color:#fff;font:600 18px 'DejaVu Sans',Inter;flex:none}
+.ic{width:36px;height:36px;border-radius:9px;margin-right:15px;display:flex;align-items:center;justify-content:center;color:#fff;font:600 18px 'DejaVu Sans',Inter;flex:none}
 .lbl{flex:1;padding:13px 0;line-height:1.2}
 .lbl small{display:block;font-size:15px;color:#8A8A8E;margin-top:2px}
 .val{color:#8A8A8E;margin-right:8px;white-space:nowrap}
@@ -120,10 +120,19 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#2a2520 url(fund
   <div class="card" id="card-end"><img src="walt-recorte.png"><div class="txt"><h2>Your phone is safer now.</h2><p>Everything I teach is in <b>The Phone Security Guide</b>, a workbook you print at home.<br><br>Link in the first comment.<br>See you in the next one. — Walt</p></div></div>
 </div>
 <script src="telas.js"></script>
+<script src="icones.js"></script>
 <script>
 const CHEV = '<svg class="chev" viewBox="0 0 10 17"><path d="M1.5 1.5l7 7-7 7" stroke="#C4C4C7" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const BACK = '<svg viewBox="0 0 14 23"><path d="M12 2L2.5 11.5 12 21" stroke="#007AFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const $ = s => document.querySelector(s);
+// ícone desenhado (Tabler, MIT) em branco; sem desenho, cai no texto
+function icone(nome, txt, px, cor){
+  const d = ICONES[nome]; cor = cor || '#fff';
+  if(!d) return `<span style="font-size:${Math.round(px*0.7)}px">${txt}</span>`;
+  if(d.startsWith('T:')) return `<span style="font:800 ${Math.round(px*0.42)}px Inter;letter-spacing:-.5px">${d.slice(2)}</span>`;
+  const cheio = d.startsWith('F:');
+  return `<svg width="${px}" height="${px}" viewBox="0 0 24 24" ${cheio ? `fill="${cor}" stroke="none"` : `fill="none" stroke="${cor}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"`}>${d.slice(2)}</svg>`;
+}
 const views = $('#views');
 let pilha = [];          // [{id, el}]
 let tweens = [], eventos = [], sujo = true;
@@ -150,7 +159,7 @@ function montarTela(id){
       if(r.tog !== undefined) dir = `<div class="tog" data-on="${r.tog?1:0}" style="background:${r.tog?'#34C759':'#E9E9EA'}"><i style="left:${r.tog?24:2}px"></i></div>`;
       else if(r.chk !== undefined) dir = `<span class="ck" style="opacity:${r.chk?1:0}">✓</span>`;
       else if(!r.red && !r.blue) dir = (r.v!==undefined?`<span class="val">${r.v}</span>`:'') + CHEV;
-      const ic = r.ic ? `<div class="ic" style="background:${r.ic[0]}">${r.ic[1]}</div>` : '';
+      const ic = r.ic ? `<div class="ic" style="background:${r.ic[0]}">${icone(r.l, r.ic[1], 24)}</div>` : '';
       const cls = r.red ? 'red' : (r.blue ? 'bluet' : '');
       h += `<div class="row ${r.ic?'':'semic'}" data-l="${r.l.replace(/"/g,'&quot;')}" data-to="${r.to||''}">${ic}<div class="lbl ${cls}">${r.l}${r.sub?`<small>${r.sub}</small>`:''}</div>${dir}</div>`;
     }
@@ -164,9 +173,9 @@ function montarTela(id){
 function montarHome(){
   const v = document.createElement('div'); v.className = 'view home'; v.dataset.id = 'home';
   let h = '<div class="grid">';
-  for(const [n,c,g] of HOME_APPS) h += `<div class="app" data-l="${n}" data-to="${n=='Settings'?'settings':''}"><div class="ai" style="background:${c};color:${c=='#fff'?'#FF3B30':'#fff'}">${g}</div>${n}</div>`;
+  for(const [n,c,g] of HOME_APPS) h += `<div class="app" data-l="${n}" data-to="${n=='Settings'?'settings':''}"><div class="ai" style="background:${c};color:${c=='#fff'?'#FF3B30':'#fff'}">${n=='Calendar' ? '<div style="text-align:center;line-height:1"><div style="font:600 13px Inter;color:#FF3B30">TUESDAY</div><div style="font:400 44px Inter;color:#000">1</div></div>' : icone(n, g, 46, c=='#fff' ? (n=='Health'?'#FF2D55':'#FF9500') : '#fff')}</div>${n}</div>`;
   h += '</div><div class="dock">';
-  for(const [n,c,g,to] of [['Phone','#34C759','✆','recents'],['Safari','#007AFF','◎',''],['Messages','#34C759','✉','msglist'],['Music','#FF2D55','♪','']]) h += `<div class="app" data-l="${n}" data-to="${to}"><div class="ai" style="background:${c}">${g}</div></div>`;
+  for(const [n,c,g,to] of [['Phone','#34C759','✆','recents'],['Safari','#007AFF','◎',''],['Messages','#34C759','✉','msglist'],['Music','#FF2D55','♪','']]) h += `<div class="app" data-l="${n}" data-to="${to}"><div class="ai" style="background:${c}">${icone(n, g, 46)}</div></div>`;
   v.innerHTML = h + '</div>'; v._scroll = 0; return v;
 }
 const atual = () => pilha[pilha.length-1];

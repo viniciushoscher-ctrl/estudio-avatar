@@ -73,6 +73,7 @@ for l in [l.strip() for l in Path(rot).read_text(encoding="utf-8").splitlines() 
 def pausa(it, prox):
     if prox and prox["tags"].get("cola"): return 0.0  # emenda sem pausa (a mesma frase cortada em partes)
     if "g" in it["tags"]: return 0.22  # gancho: ritmo corrido
+    if "w" in it["tags"] and prox and "w" in prox["tags"]: return 0.10  # Walt seguido: corte seco, sem buraco
     p = 0.30
     a = it["tags"].get("a", "")
     if a and not a.startswith(("card", "home", "reveal")): p += 0.55

@@ -3,15 +3,6 @@
 [w: fala-003] Your phone does hear you when it waits for "Hey Siri". And lots of apps ask for your microphone. Some of them don't need it.
 [w: fala-004] Today we close every door I can find. The microphone, Siri, and the ad settings. One at a time.
 [w: fala-005] I'll go slow, I'll repeat every step, and I'll stop so you can write it down.
-[a: home] And stay with me until the end. I'll show you a tiny orange dot at the top of your screen. Once you know it, you'll always know when something is listening.
-[a: home] [p: Is my iPhone listening?] Let's start with what's really going on, because the truth is a little different from the rumor.
-Researchers have tested thousands of apps, looking for phones that secretly record conversations to sell ads. So far, nobody has found good proof of that.
-But here's the part most people miss. Apps don't need to hear you. They already know what you search, what you buy, where you go, and who you spend time with.
-So when you talk about a new recliner with your sister, and she searched for one last night, the ad can find you anyway.
-That's why today isn't only about the microphone. We'll close the microphone, and we'll close the other doors too.
-[w: fala-006] Now, these settings are easy to forget, so I keep them on paper.
-[w: fala-007] [qr] If you'd like that printable guide, point your camera at this code. The link pops right up.
-[w: fala-008] Got it? Good. Let's look at the microphone first.
 [a: go settings] [p: #1  Microphone → only apps you trust] Number one. Open Settings. That's the gray icon with the gear.
 [a: go privacy] Scroll down, and tap Privacy and Security.
 [a: go microphone] Now tap Microphone.
@@ -24,6 +15,8 @@ That's why today isn't only about the microphone. We'll close the microphone, an
 [a: off Puzzle Garden] Same for this puzzle game. Off.
 [a: hl Weather Plus] Go down your whole list, slowly, one app at a time.
 [w: fala-010] There. If you don't know why an app needs to hear you, it probably doesn't.
+[w: fala-006] Now, these settings are easy to forget, so I keep them on paper.
+[w: fala-007] [qr] If you'd like that printable guide, point your camera at this code. The link pops right up.
 [w: fala-011] Now Siri. You don't have to turn Siri off. You just get to choose when it listens.
 [a: root] [p: #2  Siri → listens when you choose] Number two. Open Settings again.
 [a: go siri] Scroll down a little, and tap Apple Intelligence and Siri. On some phones, it just says Siri.
@@ -54,6 +47,9 @@ That's why today isn't only about the microphone. We'll close the microphone, an
 [w: fala-015] [quadro] So next month, you take it out, grab a pen, and check that nothing switched back on.
 [w: fala-016] [quadro] The link is in the first comment. Okay. On to the ads.
 [w: fala-017] This one surprises people. Your iPhone can show you ads based on what it knows about you. You can say no.
+[a: home] Researchers have tested thousands of apps, looking for phones that secretly record conversations to sell ads. So far, nobody has found good proof of that.
+But here's the part most people miss. Apps don't need to hear you. They already know what you search, what you buy, where you go, and who you spend time with.
+So when you talk about a new recliner with your sister, and she searched for one last night, the ad can find you anyway.
 [a: root] [p: #3  Personalized Ads → OFF] Number three. In Settings, tap Privacy and Security.
 [a: go privacy] Scroll down to the bottom part.
 [a: go ads] And tap Apple Advertising.
@@ -67,7 +63,6 @@ You'll still see ads. They just won't be picked using what Apple knows about you
 [a: off Allow Apps to Request to Track] Turn off Allow Apps to Request to Track. Now every app that asks gets a no, automatically. You'll never see those pop-ups again.
 [a: off Coupons Daily] And if you see an app below with a green switch, turn that one off too.
 [p: Settings › Privacy & Security › Tracking] One more time. Settings. Privacy and Security. Tracking.
-[pausa: 5] [a: home] And now, the orange dot I promised you. This one takes ten seconds, and you'll use it for the rest of your life.
 [a: home] [p: The orange dot] Here's how you always know. When an app is using your microphone, a small orange dot lights up at the top of your screen.
 [a: dot] Right there, near the clock. If you see that dot, and you're not on a call or recording something, close the app and check this list again.
 [a: dot] And if you're not sure which app it is, swipe down from the top right corner of the screen. Your phone shows you the name of the app that's using it.
