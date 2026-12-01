@@ -5,7 +5,7 @@ const C = {gray:'#8E8E93', blue:'#007AFF', red:'#FF3B30', green:'#34C759', orang
 const TELAS = {
   settings: {titulo: 'Settings', grande: true, busca: true, perfil: true, grupos: [
     {rows: [{l:'Wi-Fi', ic:[C.blue,'◉'], v:'Home'}, {l:'Bluetooth', ic:[C.blue,'ᛒ'], v:'On'}, {l:'Cellular', ic:[C.green,'▮'],}, {l:'Battery', ic:[C.green,'▭']}]},
-    {rows: [{l:'General', ic:[C.gray,'⚙'], to:'general'}, {l:'Accessibility', ic:[C.blue,'♿']}, {l:'Camera', ic:[C.gray,'◎']}, {l:'Control Center', ic:[C.gray,'☰']}, {l:'Display & Brightness', ic:[C.blue,'☀']}, {l:'Home Screen & App Library', ic:[C.indigo,'▦']}, {l:'Search', ic:[C.gray,'⌕']}, {l:'Siri', ic:[C.dark,'◐']}, {l:'StandBy', ic:[C.dark,'◑']}, {l:'Wallpaper', ic:[C.teal,'✿']}]},
+    {rows: [{l:'General', ic:[C.gray,'⚙'], to:'general'}, {l:'Accessibility', ic:[C.blue,'♿']}, {l:'Camera', ic:[C.gray,'◎']}, {l:'Control Center', ic:[C.gray,'☰']}, {l:'Display & Brightness', ic:[C.blue,'☀']}, {l:'Home Screen & App Library', ic:[C.indigo,'▦']}, {l:'Search', ic:[C.gray,'⌕']}, {l:'Apple Intelligence & Siri', ic:[C.dark,'◐'], to:'siri'}, {l:'StandBy', ic:[C.dark,'◑']}, {l:'Wallpaper', ic:[C.teal,'✿']}]},
     {rows: [{l:'Notifications', ic:[C.red,'●'], to:'notifications'}, {l:'Sounds & Haptics', ic:[C.pink,'♪']}, {l:'Focus', ic:[C.indigo,'☾']}, {l:'Screen Time', ic:[C.indigo,'⧗']}]},
     {rows: [{l:'Face ID & Passcode', ic:[C.green,'☺']}, {l:'Emergency SOS', ic:[C.red,'SOS']}, {l:'Privacy & Security', ic:[C.blue,'✋'], to:'privacy'}]},
     {rows: [{l:'Game Center', ic:[C.pink,'◈']}, {l:'iCloud', ic:[C.blue,'☁']}, {l:'Wallet & Apple Pay', ic:[C.dark,'▤']}]},
@@ -13,15 +13,34 @@ const TELAS = {
   ]},
   privacy: {titulo: 'Privacy & Security', voltar: 'Settings', grupos: [
     {rows: [{l:'Location Services', ic:[C.blue,'➤'], v:'On', to:'location'}, {l:'Tracking', ic:[C.orange,'⇢'], to:'tracking'}]},
-    {rows: [{l:'Calendars', ic:[C.red,'▦']}, {l:'Contacts', ic:[C.gray,'☺']}, {l:'Files & Folders', ic:[C.blue,'▤']}, {l:'Health', ic:[C.pink,'♥']}, {l:'Microphone', ic:[C.orange,'◖']}, {l:'Photos', ic:[C.yellow,'✿']}, {l:'Camera', ic:[C.gray,'◎']}]},
+    {rows: [{l:'Calendars', ic:[C.red,'▦']}, {l:'Contacts', ic:[C.gray,'☺']}, {l:'Files & Folders', ic:[C.blue,'▤']}, {l:'Health', ic:[C.pink,'♥']}, {l:'Microphone', ic:[C.orange,'◖'], to:'microphone'}, {l:'Photos', ic:[C.yellow,'✿']}, {l:'Camera', ic:[C.gray,'◎']}]},
     {rows: [{l:'Safety Check', ic:[C.blue,'☂']}, {l:'Sensitive Content Warning', ic:[C.blue,'◬'], v:'Off'}]},
     {rows: [{l:'Analytics & Improvements', ic:null, to:'analytics'}, {l:'Apple Advertising', ic:null, to:'ads'}], cls:'noicon'},
-    {rows: [{l:'Record App Activity', ic:null}], cls:'noicon'},
+    {rows: [{l:'App Privacy Report', ic:null, to:'privacyreport'}], cls:'noicon'},
     {rows: [{l:'Lockdown Mode', ic:null, v:'Off'}], cls:'noicon'},
+  ]},
+  microphone: {titulo: 'Microphone', voltar: 'Privacy & Security', grupos: [
+    {rows: [{l:'WhatsApp', ic:[C.green,'✆'], tog:true}, {l:'Coupons Daily', ic:[C.orange,'%'], tog:true}, {l:'FaceTime', ic:[C.green,'▶'], tog:true}, {l:'Puzzle Garden', ic:[C.green,'✿'], tog:true}, {l:'Voice Memos', ic:[C.dark,'◉'], tog:true}, {l:'Weather Plus', ic:[C.blue,'☁'], tog:true}, {l:'ShopSmart', ic:[C.red,'▤'], tog:false}], f:'Applications that have requested access to the microphone will appear here.'},
+  ]},
+  siri: {titulo: 'Apple Intelligence & Siri', voltar: 'Settings', grupos: [
+    {h:'Siri Requests', rows: [{l:'Talk & Type to Siri', v:'"Siri" or "Hey Siri"', to:'talksiri'}, {l:'Siri Responses'}, {l:'Allow Siri When Locked', tog:true}, {l:'Language', v:'English (US)'}, {l:'Voice', v:'American (Voice 4)'}, {l:'Siri & Dictation History', to:'sirihistory'}, {l:'Messaging with Siri'}]},
+    {h:'Suggestions', rows: [{l:'Suggest Apps Before Searching', tog:true}, {l:'Reset Hidden Suggestions'}, {l:'Allow Notifications', tog:true}]},
+  ]},
+  talksiri: {titulo: 'Talk & Type to Siri', voltar: 'Back', grupos: [
+    {h:'Talk to Siri', rows: [{l:'"Siri" or "Hey Siri"', chk:true}, {l:'"Hey Siri"', chk:false}, {l:'Off', chk:false}], f:'Talk to Siri by saying "Siri" or "Hey Siri". You can also press and hold the side button.'},
+    {rows: [{l:'Press Side Button for Siri', tog:true}]},
+  ]},
+  sirihistory: {titulo: 'Siri & Dictation History', voltar: 'Back', grupos: [
+    {rows: [{l:'Delete Siri & Dictation History', blue:true}], f:'Delete Siri and Dictation interactions currently associated with this iPhone from Apple servers.'},
+  ]},
+  privacyreport: {titulo: 'App Privacy Report', voltar: 'Privacy & Security', grupos: [
+    {h:'Data & Sensor Access', rows: [{l:'Coupons Daily', ic:[C.orange,'%'], sub:'Microphone, Location · 2 hours ago'}, {l:'Puzzle Garden', ic:[C.green,'✿'], sub:'Microphone, Contacts · Yesterday'}, {l:'Weather Plus', ic:[C.blue,'☁'], sub:'Location · 10 minutes ago'}, {l:'WhatsApp', ic:[C.green,'✆'], sub:'Microphone, Camera · Today'}]},
+    {h:'App Network Activity', rows: [{l:'Coupons Daily', ic:[C.orange,'%'], sub:'41 domains'}, {l:'Puzzle Garden', ic:[C.green,'✿'], sub:'27 domains'}]},
+    {rows: [{l:'Turn Off App Privacy Report', red:true}], cls:'plain'},
   ]},
   analytics: {titulo: 'Analytics & Improvements', voltar: 'Privacy & Security', grupos: [
     {rows: [{l:'Share iPhone Analytics', tog:true}], f:'Help Apple improve its products and services by automatically sending daily diagnostic and usage data.'},
-    {rows: [{l:'Share iCloud Analytics', tog:true}, {l:'Improve Health & Activity', tog:false}, {l:'Improve Siri & Dictation', tog:false}]},
+    {rows: [{l:'Share iCloud Analytics', tog:true}, {l:'Improve Health & Activity', tog:false}, {l:'Improve Siri & Dictation', tog:true}]},
     {rows: [{l:'Analytics Data', to:null}]},
   ]},
   location: {titulo: 'Location Services', voltar: 'Privacy & Security', grupos: [

@@ -14,7 +14,7 @@ const fs = require('fs'), path = require('path');
   await pg.goto('file://' + path.resolve(__dirname, process.env.PALCO || 'palco.html'));
   await pg.evaluate(() => document.fonts.ready);
   await pg.waitForTimeout(500);
-  await pg.evaluate(l => window.iniciar(l), tl.acoes);
+  await pg.evaluate(l => window.iniciar(l[0], l[1]), [tl.acoes, tl.resumo]);
   const lista = []; let n = 0, ultimaFoto = null, repet = 0;
   const N = Math.round(fim * fps);
   // avança o relógio até o início sem fotografar

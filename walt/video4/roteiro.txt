@@ -32,7 +32,7 @@ And if you turn off an app you need, don't worry. Nothing breaks. The next time 
 [a: hl Coupons Daily] After a few days, it shows every app that touched your microphone, your camera, your location, or your contacts. And when it happened.
 If you see an app there that you don't remember using, that's your cue. Go back to the microphone list and switch it off.
 [w: fala-011] Now Siri. You don't have to turn Siri off. You just get to choose when it listens.
-[a: tap Settings] [p: #2  Siri → listens when you choose] Number two. Open Settings again.
+[a: root] [p: #2  Siri → listens when you choose] Number two. Open Settings again.
 [a: go siri] Scroll down a little, and tap Apple Intelligence and Siri. On some phones, it just says Siri.
 [a: go talksiri] Then tap Talk and Type to Siri.
 [a: hl Off] Let me say that again. Settings. Apple Intelligence and Siri. Talk and Type to Siri.
@@ -50,8 +50,8 @@ If you see an app there that you don't remember using, that's your cue. Go back 
 [a: off Improve Siri & Dictation] If Improve Siri and Dictation is on, turn it off. That means people at Apple won't review recordings of your requests.
 [w: fala-013] These menus are the kind you forget the minute you close them. That's why I wrote them all down.
 [w: fala-014] [a: card guide] The Phone Security Guide is a workbook you print at home. Every step has a little box to tick.
-[w: fala-015] So next month, you take it out, grab a pen, and check that nothing switched back on.
-[w: fala-016] The link is in the first comment. Okay. On to the ads.
+[w: fala-015] [quadro] So next month, you take it out, grab a pen, and check that nothing switched back on.
+[w: fala-016] [quadro] The link is in the first comment. Okay. On to the ads.
 [w: fala-017] This one surprises people. Your iPhone can show you ads based on what it knows about you. You can say no.
 [a: root] [p: #3  Personalized Ads → OFF] Number three. In Settings, tap Privacy and Security.
 [a: go privacy] Scroll down to the bottom part.
