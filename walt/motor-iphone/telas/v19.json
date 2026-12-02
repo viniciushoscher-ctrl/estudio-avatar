@@ -1,0 +1,651 @@
+{
+ "_doc": "Vídeo 19 — Investigação: quem vê onde você está, suas fotos e seus aparelhos. Telas além de telas/comum.json.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "acct": {
+   "title": "Apple Account",
+   "acct": true,
+   "de": [
+    "settings",
+    "Walt Harper"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Personal Information",
+       "ic": "person"
+      },
+      {
+       "l": "Sign-In & Security",
+       "ic": "key",
+       "go": "signin"
+      },
+      {
+       "l": "Payment & Shipping",
+       "ic": "card",
+       "v": "Visa"
+      },
+      {
+       "l": "Subscriptions",
+       "ic": "subs",
+       "go": "subs"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "v": "50 GB",
+       "go": "icloud"
+      },
+      {
+       "l": "Family",
+       "ic": "family",
+       "v": "Set Up"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "go": "findmy"
+      },
+      {
+       "l": "Media & Purchases",
+       "ic": "media"
+      },
+      {
+       "l": "Sign in with Apple",
+       "ic": "siwa"
+      }
+     ]
+    },
+    {
+     "h": "Devices",
+     "rows": [
+      {
+       "l": "Walt's iPhone",
+       "ic": "iphone",
+       "sub": "This iPhone 17"
+      },
+      {
+       "l": "Walt's iPad",
+       "ic": "L:iPad:#48484A",
+       "sub": "iPad Air"
+      },
+      {
+       "l": "MacBook Air",
+       "ic": "L:Mac:#48484A",
+       "sub": "MacBook Air 13″"
+      },
+      {
+       "l": "Old iPhone",
+       "ic": "iphone",
+       "sub": "iPhone 11",
+       "go": "device"
+      },
+      {
+       "l": "DESKTOP-7K2",
+       "ic": "L:PC:#48484A",
+       "sub": "Windows"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Sign Out",
+       "red": 1,
+       "ctr": 1
+      }
+     ]
+    }
+   ]
+  },
+  "appleacct": {
+   "alias": "acct",
+   "rolar": "Walt's iPad"
+  },
+  "signin": {
+   "title": "Sign-In & Security",
+   "de": [
+    "acct",
+    "Sign-In & Security"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Email & Phone Numbers",
+       "noic": 1,
+       "sub": "walt@example.com"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Change Password",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Account Security",
+     "rows": [
+      {
+       "l": "Two-Factor Authentication",
+       "v": "On"
+      },
+      {
+       "l": "Recovery Contacts",
+       "go": "recovery"
+      },
+      {
+       "l": "Legacy Contact",
+       "go": "legacy"
+      }
+     ],
+     "f": "A recovery contact can help you get back into your account if you forget your password."
+    },
+    {
+     "rows": [
+      {
+       "l": "Sign in with Apple"
+      }
+     ]
+    }
+   ]
+  },
+  "findmypeople": {
+   "app": "Find My",
+   "nonav": true,
+   "cstyle": "padding-top:0",
+   "html": "<div style=\"position:relative;height:1050px;overflow:hidden;background:#1f2630\"><svg width=\"1170\" height=\"1050\" style=\"position:absolute;left:0;top:0\"><g stroke=\"#3b4656\" stroke-width=\"22\" fill=\"none\"><path d=\"M-20 260 C300 230 700 330 1200 280\"/><path d=\"M-20 620 L1200 560\"/><path d=\"M260 -20 L330 1050\"/><path d=\"M820 -20 C760 300 900 600 860 1050\"/></g><g stroke=\"#2f3846\" stroke-width=\"10\" fill=\"none\"><path d=\"M-20 430 L1200 450\"/><path d=\"M560 -20 L600 1050\"/><path d=\"M-20 820 L1200 760\"/></g><path d=\"M640 120 h260 v120 h-260z\" fill=\"#24402f\"/><path d=\"M80 700 h180 v90 h-180z\" fill=\"#24402f\"/></svg><div style=\"position:absolute;left:340px;top:330px;width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9fb6d6,#5c7598);border:6px solid #fff;font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">DM</div><div style=\"position:absolute;left:760px;top:520px;width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);border:6px solid #fff;font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">MH</div></div><div style=\"position:relative;margin-top:-60px;border-radius:70px 70px 0 0;background:#1C1C1E;padding:24px 0 500px\"><div style=\"width:120px;height:14px;border-radius:7px;background:#48484A;margin:0 auto 30px\"></div><div style=\"display:flex;justify-content:space-between;align-items:center;padding:0 50px 20px\"><span style=\"font:700 76px Inter;color:#fff\">People</span><span class=\"glass\" style=\"width:110px;height:110px;border-radius:55px;display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M10 3v14M3 10h14\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span></div><div data-l=\"Mary Harper\" style=\"position:relative;display:flex;align-items:center;gap:36px;padding:30px 50px;border-bottom:2px solid #38383A\"><span style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center;flex:none\">MH</span><div style=\"flex:1\"><div style=\"font:600 50px Inter;color:#fff\">Mary Harper</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:4px\">Columbus, OH · Now</div></div><div style=\"font:400 40px Inter;color:#8E8E93\">2 mi</div></div><div data-l=\"Dave Miller\" data-go=\"findmyperson\" style=\"position:relative;display:flex;align-items:center;gap:36px;padding:30px 50px;border-bottom:2px solid #38383A\"><span style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9fb6d6,#5c7598);font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center;flex:none\">DM</span><div style=\"flex:1\"><div style=\"font:600 50px Inter;color:#fff\">Dave Miller</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:4px\">Tampa, FL · 2 hr ago</div></div><div style=\"font:400 40px Inter;color:#8E8E93\">960 mi</div></div><div data-l=\"Tom Becker\" style=\"position:relative;display:flex;align-items:center;gap:36px;padding:30px 50px;border-bottom:2px solid #38383A\"><span style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9fd6b0,#4f8f6a);font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center;flex:none\">TB</span><div style=\"flex:1\"><div style=\"font:600 50px Inter;color:#fff\">Tom Becker</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:4px\">No location found</div></div><div style=\"font:400 40px Inter;color:#8E8E93\"></div></div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(rgba(0,0,0,0),#000 35%);z-index:8\"></div><div style=\"position:absolute;left:60px;right:60px;bottom:80px;height:190px;border-radius:95px;background:rgba(48,48,52,.95);border:2px solid rgba(255,255,255,.1);z-index:9;display:flex;justify-content:space-around;align-items:center\"><div data-l=\"People\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;background:rgba(255,255,255,.1);\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#0A84FF\"><circle cx=\"9\" cy=\"8\" r=\"3.4\"/><circle cx=\"16.5\" cy=\"9\" r=\"2.8\"/><path d=\"M2.5 19c.6-3.6 3.3-5.6 6.5-5.6s5.9 2 6.5 5.6zM15 13.6c3 0 5.4 1.7 6 5.4h-4\"/></svg><div style=\"font:600 32px Inter;color:#0A84FF;margin-top:4px\">People</div></div><div data-l=\"Devices\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><rect x=\"4\" y=\"3\" width=\"10\" height=\"17\" rx=\"2.4\"/><rect x=\"15.5\" y=\"9\" width=\"5.5\" height=\"11\" rx=\"1.6\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">Devices</div></div><div data-l=\"Items\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">Items</div></div><div data-l=\"Me\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><circle cx=\"12\" cy=\"8.5\" r=\"3.8\"/><path d=\"M4.5 20c.8-4.2 3.8-6.5 7.5-6.5s6.7 2.3 7.5 6.5z\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">Me</div></div></div>"
+  },
+  "findmyperson": {
+   "de": [
+    "findmypeople",
+    "Dave Miller"
+   ],
+   "title": "",
+   "navbg": "linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0))",
+   "cstyle": "padding-top:0;padding-bottom:40px",
+   "html": "<div style=\"position:relative;height:700px;overflow:hidden;background:#1f2630\"><svg width=\"1170\" height=\"700\" style=\"position:absolute;left:0;top:0\"><g stroke=\"#3b4656\" stroke-width=\"22\" fill=\"none\"><path d=\"M-20 260 C300 230 700 330 1200 280\"/><path d=\"M-20 620 L1200 560\"/><path d=\"M260 -20 L330 700\"/><path d=\"M820 -20 C760 300 900 600 860 700\"/></g><g stroke=\"#2f3846\" stroke-width=\"10\" fill=\"none\"><path d=\"M-20 430 L1200 450\"/><path d=\"M560 -20 L600 700\"/><path d=\"M-20 820 L1200 760\"/></g><path d=\"M640 120 h260 v120 h-260z\" fill=\"#24402f\"/><path d=\"M80 700 h180 v90 h-180z\" fill=\"#24402f\"/></svg><div style=\"position:absolute;left:340px;top:330px;width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9fb6d6,#5c7598);border:6px solid #fff;font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">DM</div><div style=\"position:absolute;left:760px;top:520px;width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);border:6px solid #fff;font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">MH</div></div><div style=\"position:relative;margin-top:-60px;border-radius:70px 70px 0 0;background:#000;padding:24px 0 30px\"><div style=\"width:120px;height:14px;border-radius:7px;background:#48484A;margin:0 auto 30px\"></div><div style=\"padding:0 60px\"><div style=\"font:700 76px Inter;color:#fff\">Dave Miller</div><div style=\"font:400 44px Inter;color:#8E8E93;margin-top:8px\">Tampa, FL · 2 hr ago</div></div><div style=\"display:flex;gap:30px;padding:46px 48px 0\"><div style=\"flex:1;height:190px;border-radius:50px;background:#1C1C1E;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px\"><svg width=\"66\" height=\"66\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"8.5\" r=\"3.8\" fill=\"#0A84FF\"/><path d=\"M4.5 20c.8-4.2 3.8-6.5 7.5-6.5s6.7 2.3 7.5 6.5z\" fill=\"#0A84FF\"/></svg><span style=\"font:600 40px Inter;color:#0A84FF\">Contact</span></div><div style=\"flex:1;height:190px;border-radius:50px;background:#1C1C1E;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px\"><svg width=\"66\" height=\"66\" viewBox=\"0 0 24 24\"><path d=\"M12 2l9 9-9 9-9-9z\" fill=\"#0A84FF\"/><path d=\"M9 14v-3h5M12 8.5l2.5 2.5-2.5 2.5\" stroke=\"#fff\" stroke-width=\"1.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><span style=\"font:600 40px Inter;color:#0A84FF\">Directions</span></div></div></div><div class=\"gap\" style=\"height:60px\"></div>",
+   "groups": [
+    {
+     "h": "Notifications",
+     "rows": [
+      {
+       "l": "Add",
+       "blue": 1
+      }
+     ],
+     "f": "Get notified when Dave arrives at or leaves a place."
+    },
+    {
+     "rows": [
+      {
+       "l": "Add Dave to Favorites",
+       "blue": 1
+      },
+      {
+       "l": "Edit Location Name",
+       "blue": 1
+      },
+      {
+       "l": "Hide Location",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Stop Sharing My Location",
+       "red": 1
+      },
+      {
+       "l": "Remove Dave Miller",
+       "red": 1
+      }
+     ]
+    }
+   ]
+  },
+  "findmyme": {
+   "de": [
+    "findmypeople",
+    "Me"
+   ],
+   "nonav": true,
+   "cstyle": "padding-top:0",
+   "html": "<div style=\"position:relative;height:720px;overflow:hidden;background:#1f2630\"><svg width=\"1170\" height=\"720\" style=\"position:absolute;left:0;top:0\"><g stroke=\"#3b4656\" stroke-width=\"22\" fill=\"none\"><path d=\"M-20 260 C300 230 700 330 1200 280\"/><path d=\"M-20 620 L1200 560\"/><path d=\"M260 -20 L330 720\"/><path d=\"M820 -20 C760 300 900 600 860 720\"/></g><g stroke=\"#2f3846\" stroke-width=\"10\" fill=\"none\"><path d=\"M-20 430 L1200 450\"/><path d=\"M560 -20 L600 720\"/><path d=\"M-20 820 L1200 760\"/></g><path d=\"M640 120 h260 v120 h-260z\" fill=\"#24402f\"/><path d=\"M80 700 h180 v90 h-180z\" fill=\"#24402f\"/></svg></div><div style=\"position:relative;margin-top:-60px;border-radius:70px 70px 0 0;background:#000;padding:24px 0 30px\"><div style=\"width:120px;height:14px;border-radius:7px;background:#48484A;margin:0 auto 30px\"></div><div style=\"padding:0 60px\"><div style=\"font:700 76px Inter;color:#fff\">Me</div><div style=\"font:600 44px Inter;color:#fff;margin-top:24px\">My Location</div><div style=\"font:400 44px Inter;color:#8E8E93;margin-top:6px\">Home · Columbus, OH</div></div></div><div class=\"gap\" style=\"height:50px\"></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(rgba(0,0,0,0),#000 35%);z-index:8\"></div><div style=\"position:absolute;left:60px;right:60px;bottom:80px;height:190px;border-radius:95px;background:rgba(48,48,52,.95);border:2px solid rgba(255,255,255,.1);z-index:9;display:flex;justify-content:space-around;align-items:center\"><div data-l=\"People\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><circle cx=\"9\" cy=\"8\" r=\"3.4\"/><circle cx=\"16.5\" cy=\"9\" r=\"2.8\"/><path d=\"M2.5 19c.6-3.6 3.3-5.6 6.5-5.6s5.9 2 6.5 5.6zM15 13.6c3 0 5.4 1.7 6 5.4h-4\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">People</div></div><div data-l=\"Devices\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><rect x=\"4\" y=\"3\" width=\"10\" height=\"17\" rx=\"2.4\"/><rect x=\"15.5\" y=\"9\" width=\"5.5\" height=\"11\" rx=\"1.6\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">Devices</div></div><div data-l=\"Items\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">Items</div></div><div data-l=\"Me\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;background:rgba(255,255,255,.1);\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#0A84FF\"><circle cx=\"12\" cy=\"8.5\" r=\"3.8\"/><path d=\"M4.5 20c.8-4.2 3.8-6.5 7.5-6.5s6.7 2.3 7.5 6.5z\"/></svg><div style=\"font:600 32px Inter;color:#0A84FF;margin-top:4px\">Me</div></div></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Share My Location",
+       "tog": 1
+      },
+      {
+       "l": "From",
+       "v": "This iPhone"
+      },
+      {
+       "l": "Location",
+       "v": "Home"
+      }
+     ],
+     "f": "Family members and friends you share your location with will be able to see it."
+    },
+    {
+     "rows": [
+      {
+       "l": "Allow Friend Requests",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Notifications About You",
+     "l": "Notifications About You",
+     "rows": [
+      {
+       "l": "Dave Miller",
+       "av": "DM",
+       "sub": "Notified when you leave Home"
+      }
+     ],
+     "f": "People who will be notified when you arrive at or leave a place."
+    }
+   ]
+  },
+  "safetycheck": {
+   "title": "",
+   "de": [
+    "privacy",
+    "Safety Check"
+   ],
+   "navR": "Quick Exit",
+   "html": "<div style=\"text-align:center;padding:0 90px\"><img src=\"icones/safetycheck.png\" style=\"width:180px;height:180px;border-radius:40px\"><div style=\"font:700 80px Inter;color:#fff;margin-top:36px\">Safety Check</div><div style=\"font:400 46px Inter;color:#8E8E93;line-height:1.35;margin-top:20px\">If your personal safety is at risk, you can use Safety Check to quickly stop sharing your information, or to review and update sharing with individual people and apps.</div></div><div class=\"gap\"></div><div class=\"grp\" data-l=\"Emergency Reset\" style=\"padding:50px 150px 54px 56px;position:relative\"><div style=\"font:600 54px Inter;color:#fff\">Emergency Reset</div><div style=\"font:400 42px Inter;color:#8E8E93;line-height:1.32;margin-top:14px\">Immediately reset access for all people and apps, and review your account security.</div><svg style=\"position:absolute;right:58px;top:50%;margin-top:-17px\" width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"height:40px\"></div><div class=\"grp\" data-l=\"Manage Sharing & Access\" style=\"padding:50px 150px 54px 56px;position:relative\"><div style=\"font:600 54px Inter;color:#fff\">Manage Sharing & Access</div><div style=\"font:400 42px Inter;color:#8E8E93;line-height:1.32;margin-top:14px\">Customize which people and apps can access your information, and review your account security.</div><svg style=\"position:absolute;right:58px;top:50%;margin-top:-17px\" width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"height:40px\"></div>",
+   "groups": [
+    {
+     "f": "<a>About Safety Check…</a>",
+     "rows": []
+    }
+   ]
+  },
+  "sharingpeople": {
+   "title": "Sharing with People",
+   "de": [
+    "safetycheck",
+    "Manage Sharing & Access"
+   ],
+   "intro": "Select people to review what you share with them.",
+   "over": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:360px;background:linear-gradient(rgba(0,0,0,0),#000 40%)\"></div><div class=\"btnb\" data-l=\"Continue\" style=\"position:absolute;left:84px;right:84px;bottom:100px;text-align:center;height:150px;line-height:150px;border-radius:75px\">Continue</div>",
+   "groups": [
+    {
+     "h": "People",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "av": "MH",
+       "sub": "Location, Shared Album",
+       "ck": 0
+      },
+      {
+       "l": "Dave Miller",
+       "av": "DM",
+       "sub": "Location",
+       "ck": 0
+      },
+      {
+       "l": "Karen (Church Trip)",
+       "av": "KC",
+       "sub": "Shared Album",
+       "ck": 0
+      },
+      {
+       "l": "Tom Becker",
+       "av": "TB",
+       "sub": "Calendar, Notes",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Apps",
+     "l": "Apps",
+     "rows": [
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "sub": "Location"
+      },
+      {
+       "l": "Puzzle Cards",
+       "ic": "L:PC:#FF9F0A",
+       "sub": "Photos, Camera"
+      },
+      {
+       "l": "Chatter",
+       "ic": "L:CH:#5E5CE6",
+       "sub": "Camera, Microphone, Photos"
+      },
+      {
+       "l": "Coupons Plus",
+       "ic": "L:C+:#E5484D",
+       "sub": "Location, Photos"
+      }
+     ],
+     "f": "Apps can access this information only with your permission."
+    }
+   ]
+  },
+  "photosperm": {
+   "title": "Photos",
+   "de": [
+    "privacy",
+    "Photos"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Full Access",
+       "lh": "Puzzle Cards",
+       "ic": "L:PC:#FF9F0B",
+       "v": "Full Access"
+      },
+      {
+       "l": "Chatter",
+       "ic": "L:CH:#5E5CE7",
+       "v": "Limited Access"
+      },
+      {
+       "l": "Coupons Plus",
+       "ic": "L:C+:#E5484E",
+       "v": "Full Access"
+      },
+      {
+       "l": "Recipe Box",
+       "ic": "L:RB:#30B0C7",
+       "v": "None"
+      }
+     ],
+     "f": "Apps that have requested access to your photos will appear here."
+    }
+   ]
+  },
+  "cameraperm": {
+   "title": "Camera",
+   "de": [
+    "privacy",
+    "Camera"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Chatter",
+       "ic": "L:CH:#5E5CE8",
+       "tog": 1
+      },
+      {
+       "l": "Puzzle Cards",
+       "ic": "L:PC:#FF9F0C",
+       "tog": 1
+      },
+      {
+       "l": "Video Call",
+       "ic": "L:VC:#30D158",
+       "tog": 1
+      }
+     ],
+     "f": "Applications that have requested access to the camera will appear here."
+    }
+   ]
+  },
+  "device": {
+   "title": "Old iPhone",
+   "de": [
+    "acct",
+    "Old iPhone"
+   ],
+   "html": "<div style=\"text-align:center;margin:10px 0 70px\"><svg width=\"200\" height=\"360\" viewBox=\"0 0 40 72\"><rect x=\"2\" y=\"2\" width=\"36\" height=\"68\" rx=\"8\" fill=\"#1C1C1E\" stroke=\"#8E8E93\" stroke-width=\"2\"/><rect x=\"14\" y=\"6\" width=\"12\" height=\"3\" rx=\"1.5\" fill=\"#8E8E93\"/></svg><div style=\"font:700 72px Inter;color:#fff;margin-top:30px\">Old iPhone</div><div style=\"font:400 46px Inter;color:#8E8E93;margin-top:8px\">iPhone 11</div></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Model",
+       "v": "iPhone 11",
+       "nochev": 1
+      },
+      {
+       "l": "Version",
+       "v": "iOS 17.6.1",
+       "nochev": 1
+      },
+      {
+       "l": "Serial Number",
+       "v": "F2LXQ0ABN73D",
+       "nochev": 1
+      },
+      {
+       "l": "IMEI",
+       "v": "35 391110 482201 7",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Find My iPhone",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Remove from Account",
+       "red": 1,
+       "ctr": 1
+      }
+     ],
+     "f": "This device is not trusted and can't be used to show Apple Account verification codes."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>3 questions, answered</h3><div class=\"sh\">Who sees where you are? · Who sees your photos? · Which phones are you?</div><ol style=\"top:560px\"><li data-k=\"-1\"><span style=\"font-size:34px\">Q1</span>Find My › People and Me<em>STOP names you forgot</em></li><li data-k=\"5\"><span style=\"font-size:34px\">Q2</span>Safety Check › Manage Sharing & Access<em>REVIEW people and apps</em></li><li data-k=\"5\"><span style=\"font-size:34px\">Q2</span>Privacy & Security › Photos<em>LIMITED or NONE</em></li><li data-k=\"5\"><span style=\"font-size:34px\">Q3</span>Devices on your Apple Account<em>REMOVE old ones</em></li><li data-k=\"5\"><span style=\"font-size:34px\">Q3</span>Phone numbers and password<em>CHECK · change</em></li></ol>"
+  }
+ },
+ "remendos": {
+  "signin": {
+   "Email & Phone Numbers": {
+    "sub": "walt@example.com, +1 (555) 010-0142"
+   }
+  }
+ }
+}

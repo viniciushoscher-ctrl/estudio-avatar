@@ -1,0 +1,471 @@
+{
+ "_doc": "Vídeo 16 — AirDrop, NameDrop e Wi-Fi de viagem. Telas além de telas/comum.json.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "airdrop": {
+   "title": "AirDrop",
+   "de": [
+    "general",
+    "AirDrop"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Receiving Off",
+       "ck": 0
+      },
+      {
+       "l": "Contacts Only",
+       "ck": 0
+      },
+      {
+       "l": "Everyone for 10 Minutes",
+       "ck": 1
+      }
+     ],
+     "f": "AirDrop lets you share instantly with people nearby. You can be discoverable in AirDrop to receive from everyone or only people in your contacts. <a>About AirDrop &amp; Privacy…</a>"
+    },
+    {
+     "h": "Start Sharing By",
+     "rows": [
+      {
+       "l": "Bringing Devices Together",
+       "tog": 1
+      }
+     ],
+     "f": "Easily swap numbers with NameDrop, share photos, and more by holding the top of your iPhone close to another iPhone."
+    },
+    {
+     "h": "Out of Range",
+     "rows": [
+      {
+       "l": "Use Cellular Data",
+       "tog": 1
+      }
+     ],
+     "f": "Continue sharing content over the internet when AirDrop is out of range."
+    }
+   ]
+  },
+  "wifi": {
+   "title": "Wi-Fi",
+   "de": [
+    "settings",
+    "Wi-Fi"
+   ],
+   "navR": "Edit",
+   "hero": {
+    "ic": "wifi",
+    "t": "Wi-Fi",
+    "d": "Connect to Wi-Fi, view available networks, and manage settings for joining networks and nearby hotspots. <a>Learn more…</a>"
+   },
+   "html": "<div class=\"grp\"><div class=\"row noic\"><div class=\"l\">Wi-Fi</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.25)\"></i></div></div><div class=\"row noic\" data-l=\"Harper Home\"><span style=\"position:absolute;left:44px;top:50%;margin-top:-22px;height:44px\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M3 10.5l4.5 4.5L17 4.5\" stroke=\"#0A84FF\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><div class=\"l\" style=\"left:130px;right:300px\">Harper Home</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div></div><div class=\"gap\"></div><div class=\"hd\">Other Networks</div><div class=\"grp\"><div class=\"row noic\" data-l=\"Free Airport WiFi\"><div class=\"l\" style=\"left:51px;right:300px\">Free Airport WiFi</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Free Internet\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Free Internet</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Grand Plaza Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Grand Plaza Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"GrandPlaza-Free\"><div class=\"l\" style=\"left:51px;right:300px\">GrandPlaza-Free</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Plaza Staff\"><div class=\"l\" style=\"left:51px;right:300px\">Plaza Staff</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Neighbor 5G\"><div class=\"l\" style=\"left:51px;right:300px\">Neighbor 5G</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\"><div class=\"l\">Other…</div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Ask to Join Networks",
+       "v": "Notify",
+       "go": "askjoin"
+      }
+     ],
+     "f": "Known networks will be joined automatically. If no known networks are available, you will be notified of available networks."
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Join Hotspot",
+       "v": "Ask to Join"
+      }
+     ],
+     "f": "Allow this device to automatically discover nearby personal hotspots when no Wi-Fi network is available."
+    }
+   ]
+  },
+  "askjoin": {
+   "title": "Ask to Join Networks",
+   "de": [
+    "wifi",
+    "Ask to Join Networks"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Off",
+       "ck": 0
+      },
+      {
+       "l": "Notify",
+       "ck": 1
+      },
+      {
+       "l": "Ask",
+       "ck": 0,
+       "vk_on": {
+        "wifi|Ask to Join Networks": "Ask"
+       }
+      }
+     ],
+     "f": "Known networks will be joined automatically. If no known networks are available, you will be asked before joining a new network."
+    }
+   ]
+  },
+  "knownnet": {
+   "title": "Known Networks",
+   "de": [
+    "wifi",
+    "Edit"
+   ],
+   "navR": "Edit",
+   "html": "<div class=\"intro\" style=\"text-align:left;margin:0 96px 40px\">Networks this iPhone and your other devices using iCloud Keychain have joined.</div><div class=\"grp\"><div class=\"row noic\" data-l=\"Harper Home\"><div class=\"l\" style=\"left:51px;right:300px\">Harper Home</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Mary’s Home\"><div class=\"l\" style=\"left:51px;right:300px\">Mary’s Home</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Free WiFi\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Free WiFi</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Grand Plaza Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Grand Plaza Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Coffee Corner\"><div class=\"l\" style=\"left:51px;right:300px\">Coffee Corner</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"County Hospital Guest\"><div class=\"l\" style=\"left:51px;right:300px\">County Hospital Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Library WiFi\"><div class=\"l\" style=\"left:51px;right:300px\">Library WiFi</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div></div><div class=\"gap\"></div>"
+  },
+  "netinfo": {
+   "title": "Grand Plaza Guest",
+   "de": [
+    "wifi",
+    "Grand Plaza Guest"
+   ],
+   "tapa": {
+    "Forget This Network": {
+     "alert": {
+      "t": "Forget Wi-Fi Network “Grand Plaza Guest”?",
+      "m": "Your iPhone and other devices using iCloud Keychain will no longer join this Wi-Fi network.",
+      "b": [
+       "!Forget",
+       "Cancel"
+      ]
+     }
+    }
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Forget This Network",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Join",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Low Data Mode",
+       "tog": 0
+      }
+     ],
+     "f": "Low Data Mode helps reduce Wi-Fi data usage over specific networks you select. When Low Data Mode is turned on, automatic updates and background tasks, such as Photos syncing, are paused."
+    },
+    {
+     "rows": [
+      {
+       "l": "Private Wi-Fi Address",
+       "v": "Fixed",
+       "go": "privaddr"
+      },
+      {
+       "l": "Wi-Fi Address",
+       "v": "6A:2F:0C:91:D4:3E",
+       "nochev": 1
+      }
+     ],
+     "f": "Using a private address helps reduce tracking of your iPhone across different Wi-Fi networks."
+    },
+    {
+     "rows": [
+      {
+       "l": "Limit IP Address Tracking",
+       "tog": 1
+      }
+     ],
+     "f": "Limit IP address tracking by hiding your IP address from known trackers in Mail and Safari."
+    },
+    {
+     "h": "IPv4 Address",
+     "rows": [
+      {
+       "l": "Configure IP",
+       "v": "Automatic"
+      },
+      {
+       "l": "IP Address",
+       "v": "10.12.4.117",
+       "nochev": 1
+      },
+      {
+       "l": "Subnet Mask",
+       "v": "255.255.252.0",
+       "nochev": 1
+      },
+      {
+       "l": "Router",
+       "v": "10.12.0.1",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "DNS",
+     "rows": [
+      {
+       "l": "Configure DNS",
+       "v": "Automatic"
+      }
+     ]
+    },
+    {
+     "h": "HTTP Proxy",
+     "rows": [
+      {
+       "l": "Configure Proxy",
+       "v": "Off"
+      }
+     ]
+    }
+   ]
+  },
+  "privaddr": {
+   "title": "Private Wi-Fi Address",
+   "de": [
+    "netinfo",
+    "Private Wi-Fi Address"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Off",
+       "ck": 0
+      },
+      {
+       "l": "Fixed",
+       "ck": 1
+      },
+      {
+       "l": "Rotating",
+       "ck": 0,
+       "vk_on": {
+        "netinfo|Private Wi-Fi Address": "Rotating"
+       }
+      }
+     ],
+     "f": "Fixed: iPhone uses the same private address with this network.<br>Rotating: iPhone changes its private address over time, to help reduce tracking of your iPhone across different Wi-Fi networks."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "airport": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:120px;text-align:center\"><span style=\"display:inline-block;background:#FF9F0A;color:#1b1205;font:800 52px Inter;letter-spacing:3px;padding:14px 40px;border-radius:999px\">STOP TWO</span><div style=\"font:900 96px 'Playfair Display',serif;color:#fff;margin-top:34px\">At the airport</div></div><div style=\"position:absolute;left:50%;top:470px;margin-left:-560px;width:1120px;background:rgba(44,44,46,.97);border-radius:80px;padding:70px 70px 56px;text-align:center;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"font:600 58px Inter;color:#fff\">AirDrop</div><div style=\"font:400 48px Inter;color:#EBEBF5;margin-top:16px;line-height:1.3\">“iPhone” would like to share a photo.</div><div style=\"width:520px;height:620px;margin:50px auto 0;border-radius:36px;overflow:hidden;background:linear-gradient(160deg,#c99b6b,#5a6d8f 55%,#2c3550);filter:blur(22px)\"></div><div style=\"display:flex;gap:36px;margin-top:60px\"><div style=\"flex:1;height:150px;border-radius:75px;background:rgba(120,120,128,.32);font:600 54px Inter;line-height:150px;color:#fff;box-shadow:0 0 0 10px #FFD60A,0 0 50px 10px rgba(255,214,10,.5)\">Decline</div><div style=\"flex:1;height:150px;border-radius:75px;background:rgba(120,120,128,.32);font:600 54px Inter;line-height:150px;color:#fff\">Accept</div></div></div><div class=\"rod\">Contacts Only keeps most strangers out. If a box still shows up: <b style=\"color:#FFD60A\">Decline</b>.</div>"
+  },
+  "bank": {
+   "tipo": "compara",
+   "titulo": "Money matters",
+   "esq": {
+    "t": "Skip",
+    "itens": [
+     "Your bank, or anything with a password, on airport Wi-Fi",
+     "Loose charging cables at the gate"
+    ]
+   },
+   "dir": {
+    "t": "Do this",
+    "itens": [
+     "Wi-Fi off. Use your phone’s own cell signal.",
+     "Your own charger, in a regular wall outlet ✓"
+    ]
+   },
+   "rod": "For money matters, cellular is the safer road."
+  },
+  "hotel": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:120px;text-align:center\"><span style=\"display:inline-block;background:#FF9F0A;color:#1b1205;font:800 52px Inter;letter-spacing:3px;padding:14px 40px;border-radius:999px\">STOP THREE</span><div style=\"font:900 96px 'Playfair Display',serif;color:#fff;margin-top:34px\">At the hotel</div></div><div style=\"position:absolute;left:0;right:0;top:520px;text-align:center;font-size:300px;line-height:1\">☎️</div><div class=\"corpo\" style=\"top:950px\">“Front desk here. We need your card number again.”</div><div style=\"position:absolute;left:180px;right:180px;top:1330px;display:flex;flex-direction:column;gap:34px\"><div style=\"background:rgba(255,69,58,.18);border-radius:40px;padding:36px 50px;font:700 60px Inter;color:#FF6B5E;text-align:center\">Hang up.</div><div style=\"background:rgba(48,209,88,.16);border-radius:40px;padding:36px 50px;font:700 60px Inter;color:#7fe09a;text-align:center\">Call the desk yourself, from the room phone.</div></div><div class=\"rod\">Wi-Fi: ask the front desk for the exact network name.</div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>Packing list</h3><div class=\"sh\">Before you leave · At the airport · At the hotel</div><ol style=\"top:560px\"><li data-k=\"-1\"><span>✓</span>AirDrop<em>Contacts Only</em></li><li data-k=\"-1\"><span>✓</span>NameDrop (Bringing Devices Together)<em>Your choice</em></li><li data-k=\"-1\"><span>✓</span>Ask to Join Networks<em>Ask</em></li><li data-k=\"4\"><span>✓</span>Old hotel and airport Wi-Fi<em>Forgotten</em></li><li data-k=\"5\"><span>✓</span>Private Wi-Fi Address on travel Wi-Fi<em>Rotating</em></li></ol>"
+  }
+ }
+}

@@ -33,3 +33,18 @@ Por que o iPhone do vídeo 9 saiu igual ao aparelho, e como repetir nos próximo
 3. Escreva o `gerar_eventos.py` do vídeo: um bloco por frase do roteiro, com os tempos de `linha-do-tempo.json`.
 4. `node render.js eventos.json ini fim 30 painel.mp4`, dividido em 2 ou mais partes.
 5. Montagem 4K: metade esquerda Walt (corte seco nas emendas, alternando enquadramento aberto/fechado para esconder o pulo), metade direita o painel. Abertura e encerramento com o Walt em tela cheia. Veja `montar9.py`.
+
+## Vídeos 10 em diante: motor genérico (`palco.html` + `painel.py` + `telas/`)
+- `palco.html`: o mesmo palco, mas **as telas vêm de dados** (`telas/comum.json` + `telas/vNN.json`, formato em `telas/FORMATO.md`).
+  Ganhou: cartão grande do topo das telas de 1º nível (General, Privacy… como no iOS 26), cabeçalhos de seção no estilo do iOS 26,
+  telas de app em HTML, tela inicial e bloqueada por dados, alerta, menu de toque longo, cartões genéricos (lista, compara, antes/depois,
+  mensagens, texto) e carimbo REAL/FAKE.
+- Ícones novos recortados da mesma gravação real: 48 de General e Privacy & Security (`icones/`), os grandes de General/Privacy
+  (`icones/hero-*.png`) e Mail, Calendar, Settings, Phone da tela inicial (`apps/`, sem os balões de notificação).
+- `painel.py NN`: lê `walt/videoNN/roteiro.txt`, os horários de `walt/videoNN/pecas.json` e as telas, gera `eventos-vNN.json`
+  e avisa o que não casar (rótulo que não existe na tela, chave que já está no estado pedido…). Sem `pecas.json`, usa tempos estimados.
+  - `python painel.py NN --pecas p.json --render` → `painel-vNN.mp4` + `painel-vNN.json` (o painel começa em `ini` s da trilha).
+  - `python painel.py NN --teste 20` → render curto; `node foto.js eventos-vNN.json 40,95 foto` → fotos; `node compara.js eventos-vNN.json privacy x.png` → tela nativa sem moldura, para pôr ao lado de um print real.
+- **GitHub Actions** (`.github/workflows/walt-painel.yml`, grátis, repo público): roda sozinho quando um `walt/videoNN/pecas.json`
+  é enviado por push (ou à mão: Actions → "Walt painel iPhone" → vídeo). 4 partes em paralelo, junta e publica
+  `painel-vNN.mp4` e `painel-vNN.json` na Release `walt-videoNN-painel`. Nunca renderizar o vídeo inteiro no PC (disco C: cheio).

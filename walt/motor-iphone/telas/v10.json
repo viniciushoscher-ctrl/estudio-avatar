@@ -1,0 +1,520 @@
+{
+ "_doc": "Vídeo 10 — Apple left these switches on. Telas além de telas/comum.json.",
+ "telas": {
+  "aisiri": {
+   "title": "Apple Intelligence & Siri",
+   "de": [
+    "settings",
+    "Apple Intelligence & Siri"
+   ],
+   "hero": {
+    "ic": "siri",
+    "t": "Apple Intelligence & Siri",
+    "d": "Get help writing, find what you need, and get things done with Siri. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Apple Intelligence",
+       "tog": 1
+      }
+     ],
+     "f": "Apple Intelligence is built to protect your privacy. <a>About Apple Intelligence &amp; Privacy…</a>"
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Talk & Type to Siri",
+       "v": "“Siri” or “Hey Siri”"
+      },
+      {
+       "l": "Siri Responses"
+      },
+      {
+       "l": "Language",
+       "v": "English (US)"
+      },
+      {
+       "l": "Voice",
+       "v": "American (Voice 4)"
+      },
+      {
+       "l": "My Information",
+       "v": "Walt Harper"
+      },
+      {
+       "l": "Siri & Dictation History"
+      }
+     ]
+    },
+    {
+     "h": "Extensions",
+     "rows": [
+      {
+       "l": "ChatGPT",
+       "ic": "L:✦:#10A37F",
+       "v": "Off",
+       "go": "chatgpt"
+      }
+     ]
+    },
+    {
+     "h": "Suggestions",
+     "l": "Suggestions",
+     "rows": [
+      {
+       "l": "Show in App",
+       "tog": 1
+      },
+      {
+       "l": "Show on Home Screen",
+       "tog": 1
+      },
+      {
+       "l": "Suggest App",
+       "tog": 1
+      },
+      {
+       "l": "Suggestion Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Apple can make suggestions in apps, on Home Screen, and on Lock Screen, or while typing based on how you use your apps."
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "siriapps"
+      }
+     ]
+    }
+   ]
+  },
+  "siri-suggest": {
+   "alias": "aisiri",
+   "rolar": "Suggestion Notifications"
+  },
+  "siriapps": {
+   "title": "Apps",
+   "de": [
+    "aisiri",
+    "Apps"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore"
+      },
+      {
+       "l": "Books",
+       "ic": "books"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "CareRx Pharmacy",
+       "ic": "L:Rx:#E5484D"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts"
+      },
+      {
+       "l": "FaceTime",
+       "ic": "facetime"
+      },
+      {
+       "l": "Harbor Bank",
+       "ic": "L:HB:#1F5FBF"
+      },
+      {
+       "l": "Health",
+       "ic": "health"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "go": "siriapp-messages"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos"
+      },
+      {
+       "l": "Safari",
+       "ic": "safari"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather"
+      }
+     ]
+    }
+   ]
+  },
+  "siriapp-messages": {
+   "title": "Messages",
+   "de": [
+    "siriapps",
+    "Messages"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Learn from this App",
+       "tog": 1
+      }
+     ],
+     "f": "Allow Siri to learn from how you use “Messages” to make suggestions across apps."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Show in App",
+       "tog": 1
+      },
+      {
+       "l": "Show on Home Screen",
+       "tog": 1
+      },
+      {
+       "l": "Suggest App",
+       "tog": 1
+      },
+      {
+       "l": "Suggest Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Allow suggestions and content from “Messages” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
+    }
+   ]
+  },
+  "analytics": {
+   "title": "Analytics & Improvements",
+   "de": [
+    "privacy",
+    "Analytics & Improvements"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Share iPhone Analytics",
+       "tog": 1,
+       "junto": [
+        "Share With App Developers"
+       ]
+      },
+      {
+       "l": "Share With App Developers",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services by automatically sending daily diagnostic and usage data. Data may include location information. <a>About Analytics &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Improve Safety Features",
+       "tog": 0
+      },
+      {
+       "l": "Improve Siri & Dictation",
+       "tog": 0
+      },
+      {
+       "l": "Improve AssistiveTouch",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share iCloud Analytics",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services, including Siri and other intelligent features, by allowing analytics of usage and data from your iCloud account."
+    },
+    {
+     "rows": [
+      {
+       "l": "Analytics Data"
+      }
+     ]
+    }
+   ]
+  },
+  "notifs": {
+   "title": "Notifications",
+   "de": [
+    "settings",
+    "Notifications"
+   ],
+   "hero": {
+    "ic": "notifications",
+    "t": "Notifications",
+    "d": "Choose how notifications appear on iPhone, and turn them on or off for each app."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Display As",
+       "v": "Stack"
+      },
+      {
+       "l": "Scheduled Summary",
+       "v": "Off"
+      },
+      {
+       "l": "Summarize Notifications",
+       "v": "On",
+       "go": "summarize"
+      },
+      {
+       "l": "Show Previews",
+       "v": "Always"
+      },
+      {
+       "l": "Screen Sharing",
+       "v": "Notifications Off"
+      }
+     ]
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Announce Notifications",
+       "v": "Off"
+      },
+      {
+       "l": "Siri Suggestions"
+      }
+     ]
+    },
+    {
+     "h": "Notification Style",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Harbor Bank",
+       "ic": "L:HB:#1F5FBF",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "sub": "Banners, Sounds, Badges"
+      }
+     ]
+    }
+   ]
+  },
+  "summarize": {
+   "title": "Summarize Notifications",
+   "de": [
+    "notifs",
+    "Summarize Notifications"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Summarize Notifications",
+       "tog": 1,
+       "vk_off": {
+        "notifs|Summarize Notifications": "Off"
+       }
+      }
+     ],
+     "f": "Summaries of your notifications are created with Apple Intelligence. Summarization may change the meaning of the original notifications."
+    },
+    {
+     "rows": [
+      {
+       "l": "Choose Notifications to Summarize"
+      }
+     ]
+    },
+    {
+     "h": "Apps",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "tog": 1
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "tog": 1
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "tog": 1
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "chatgpt": {
+   "title": "ChatGPT",
+   "de": [
+    "aisiri",
+    "ChatGPT"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Use ChatGPT",
+       "tog": 1,
+       "vk_off": {
+        "aisiri|ChatGPT": "Off"
+       }
+      }
+     ],
+     "f": "Siri and Writing Tools can send requests to ChatGPT. ChatGPT is provided by OpenAI. <a>About ChatGPT Extension &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Confirm ChatGPT Requests",
+       "tog": 0
+      }
+     ],
+     "f": "Siri will ask you before sending any request to ChatGPT."
+    },
+    {
+     "h": "ChatGPT Account",
+     "rows": [
+      {
+       "l": "Sign In",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summarywrong": {
+   "tipo": "compara",
+   "titulo": "AI summaries can be wrong",
+   "esq": {
+    "t": "Notification summary",
+    "itens": [
+     "<b>EXAMPLE</b>",
+     "“Grandma fell, family rushing to the hospital.”"
+    ]
+   },
+   "dir": {
+    "t": "The real message",
+    "itens": [
+     "Family group chat",
+     "“Grandma’s pie fell on the floor! We’re all going to the diner instead.”"
+    ]
+   },
+   "rod": "Early 2025: Apple paused summaries for news apps after false headlines.<br>Apple: check important information."
+  },
+  "summary": {
+   "tipo": "ba",
+   "titulo": "Before → After",
+   "revelar": 1,
+   "itens": [
+    [
+     "Learn from this App",
+     "private apps",
+     "off"
+    ],
+    [
+     "Siri hints on Lock Screen",
+     "",
+     "off"
+    ],
+    [
+     "Share iPhone Analytics",
+     "",
+     "off"
+    ],
+    [
+     "Notification summaries",
+     "off or limited",
+     "off"
+    ],
+    [
+     "ChatGPT",
+     "stays off, or Confirm ON",
+     "off"
+    ]
+   ]
+  }
+ }
+}

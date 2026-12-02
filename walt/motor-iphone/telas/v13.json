@@ -1,0 +1,467 @@
+{
+ "_doc": "Vídeo 13 — How much your iPhone charges you every month. Telas além de telas/comum.json.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "subs": {
+   "title": "Subscriptions",
+   "de": [
+    "appleacct",
+    "Subscriptions"
+   ],
+   "groups": [
+    {
+     "h": "Active",
+     "l": "Active",
+     "rows": [
+      {
+       "l": "PhotoPro Editor",
+       "ic": "L:PE:#7C3AED",
+       "sub": "$9.99/month · Renews Dec 18"
+      },
+      {
+       "l": "Weather Plus",
+       "ic": "L:WP:#0EA5E9",
+       "sub": "$4.99/month · Renews Jan 3",
+       "go": "subdetail"
+      },
+      {
+       "l": "iCloud+",
+       "ic": "icloud",
+       "sub": "$2.99/month · Renews Dec 22"
+      },
+      {
+       "l": "Free Trial",
+       "lh": "Word Puzzle Deluxe",
+       "ic": "L:WD:#F59E0B",
+       "sub": "Free trial ends Dec 9, then $39.99/yr"
+      }
+     ]
+    },
+    {
+     "h": "Inactive",
+     "rows": [
+      {
+       "l": "Bridge Club Live",
+       "ic": "L:BC:#64748B",
+       "sub": "Expired August 14"
+      },
+      {
+       "l": "Recipe Box",
+       "ic": "L:RB:#65A30D",
+       "sub": "Expired March 2"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Renewal Receipts",
+       "tog": 0
+      }
+     ],
+     "f": "Receive an email each time a subscription renews."
+    }
+   ]
+  },
+  "subdetail": {
+   "title": "Edit Subscription",
+   "de": [
+    "subs",
+    "Weather Plus"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Expires",
+       "k": "v13-renew",
+       "lh": "Weather Plus",
+       "ic": "L:WP:#0EA5E8",
+       "sub": "Weather Plus Premium",
+       "v": "Renews Jan 3",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Options",
+     "rows": [
+      {
+       "l": "1 Month · $4.99",
+       "ck": 1
+      },
+      {
+       "l": "1 Year · $39.99",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Cancel Subscription",
+       "red": 1
+      }
+     ],
+     "f": "If you cancel now, you can still access your subscription until January 3, 2027."
+    },
+    {
+     "rows": [
+      {
+       "l": "About Subscriptions and Privacy",
+       "blue": 1
+      }
+     ]
+    }
+   ],
+   "tapa": {
+    "Cancel Subscription": {
+     "alert": {
+      "t": "Confirm Cancellation",
+      "m": "If you confirm and end your subscription now, you can still access it until January 3, 2027.",
+      "b": [
+       "Not Now",
+       "Confirm"
+      ]
+     },
+     "vk": {
+      "v13-renew": "Expires Jan 3"
+     }
+    }
+   }
+  },
+  "appstore": {
+   "app": "App Store",
+   "nonav": true,
+   "html": "<div style=\"display:flex;justify-content:space-between;align-items:flex-end;margin:-70px 60px 50px\"><div><div style=\"font:600 38px Inter;color:#8E8E93\">WEDNESDAY, DECEMBER 2</div><div style=\"font:700 100px Inter;letter-spacing:-1.5px\">Today</div></div><div data-l=\"Account\" style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 48px Inter;display:flex;align-items:center;justify-content:center;margin-bottom:10px\">WH</div></div><div style=\"margin:0 60px;height:1280px;border-radius:60px;overflow:hidden;position:relative;background:linear-gradient(160deg,#F2C14E,#E76F51 55%,#6D597A)\"><div style=\"position:absolute;left:60px;top:60px;font:700 40px Inter;color:rgba(255,255,255,.8)\">APP OF THE DAY</div><div style=\"position:absolute;left:60px;top:120px;right:60px;font:800 96px Inter;line-height:1.05\">Plan the garden of your dreams</div><div style=\"position:absolute;left:0;right:0;bottom:0;height:220px;background:rgba(0,0,0,.35);backdrop-filter:blur(20px);display:flex;align-items:center;gap:34px;padding:0 50px\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#16A34A;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">GP</div><div style=\"flex:1\"><div style=\"font:600 46px Inter\">Garden Planner</div><div style=\"font:400 38px Inter;color:#ddd\">Grow more, worry less</div></div><div style=\"padding:18px 44px;border-radius:40px;background:rgba(255,255,255,.3);font:700 40px Inter\">Get</div></div></div><div style=\"margin:60px 60px 0;height:600px;border-radius:60px;background:linear-gradient(160deg,#577590,#277DA1)\"></div>",
+   "over": "<div style=\"position:absolute;left:44px;right:44px;bottom:80px;height:170px;border-radius:85px;background:rgba(44,44,46,.92);display:flex;align-items:center;justify-content:space-around;z-index:22\"><span style=\"font:600 34px Inter;color:#0A84FF\">Today</span><span style=\"font:600 34px Inter;color:#C7C7CC\">Games</span><span style=\"font:600 34px Inter;color:#C7C7CC\">Apps</span><span style=\"font:600 34px Inter;color:#C7C7CC\">Arcade</span><span style=\"font:600 34px Inter;color:#C7C7CC\">Search</span></div>"
+  },
+  "account": {
+   "title": "Account",
+   "navR": "Done",
+   "root": true,
+   "de": [
+    "appstore",
+    "Account"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt Harper",
+       "av": "WH",
+       "sub": "walt@example.com"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Purchase History",
+       "go": "history"
+      },
+      {
+       "l": "Notifications"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Redeem Gift Card or Code",
+       "blue": 1
+      },
+      {
+       "l": "Send Gift Card by Email",
+       "blue": 1
+      },
+      {
+       "l": "Add Money to Account",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Personalized Recommendations"
+      },
+      {
+       "l": "Subscriptions"
+      }
+     ]
+    }
+   ]
+  },
+  "history": {
+   "title": "Purchase History",
+   "de": [
+    "account",
+    "Purchase History"
+   ],
+   "html": "<div style=\"display:flex;gap:24px;margin:0 48px\"><div data-l=\"Search\" style=\"flex:1;height:120px;border-radius:60px;background:#1C1C1E;display:flex;align-items:center;padding-left:44px;gap:24px\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#8E8E93\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#8E8E93\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg><span style=\"font:400 48px Inter;color:#8E8E93\">Search</span></div></div><div style=\"margin:36px 60px 0\"><span data-l=\"Last 90 Days\" style=\"display:inline-flex;align-items:center;gap:16px;padding:20px 40px;border-radius:50px;background:#1C1C1E;font:600 44px Inter;color:#0A84FF\">Last 90 Days<svg width=\"30\" height=\"20\" viewBox=\"0 0 15 10\"><path d=\"M2 2l5.5 5.5L13 2\" stroke=\"#0A84FF\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></span></div><div><div class=\"hd\" style=\"margin-top:50px\">November 22, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><img src=\"icones/icloud.png\" style=\"width:120px;height:120px;border-radius:28px\"><div style=\"flex:1\"><div style=\"font:500 46px Inter\">iCloud+</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">50 GB · Monthly</div></div><div style=\"font:500 44px Inter\">$2.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">November 18, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#7C3AED;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">PE</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">PhotoPro Editor</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">Pro · Monthly</div></div><div style=\"font:500 44px Inter\">$9.99</div></div></div></div><div data-l=\"Coins\"><div class=\"hd\" style=\"margin-top:50px\">November 5 – 12, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Card Castle</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">100 Coins · Nov 12</div></div><div style=\"font:500 44px Inter\">$0.99</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Card Castle</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">100 Coins · Nov 10</div></div><div style=\"font:500 44px Inter\">$0.99</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Card Castle</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">100 Coins · Nov 7</div></div><div style=\"font:500 44px Inter\">$0.99</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Card Castle</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">100 Coins · Nov 5</div></div><div style=\"font:500 44px Inter\">$0.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">November 3, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#0EA5E9;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">WP</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Weather Plus</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">Premium · Monthly</div></div><div style=\"font:500 44px Inter\">$4.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">October 22, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><img src=\"icones/icloud.png\" style=\"width:120px;height:120px;border-radius:28px\"><div style=\"flex:1\"><div style=\"font:500 46px Inter\">iCloud+</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">50 GB · Monthly</div></div><div style=\"font:500 44px Inter\">$2.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">October 18, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#7C3AED;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">PE</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">PhotoPro Editor</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">Pro · Monthly</div></div><div style=\"font:500 44px Inter\">$9.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">October 3, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#0EA5E9;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">WP</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Weather Plus</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">Premium · Monthly</div></div><div style=\"font:500 44px Inter\">$4.99</div></div></div></div>"
+  },
+  "mediapurch": {
+   "title": "Password Settings",
+   "de": [
+    "appleacct",
+    "Media & Purchases"
+   ],
+   "groups": [
+    {
+     "h": "Purchases and In-App Purchases",
+     "rows": [
+      {
+       "l": "Always Require",
+       "ck": 1
+      },
+      {
+       "l": "Require After 15 Minutes",
+       "ck": 0
+      }
+     ],
+     "f": "Require a password for additional purchases on this device after making a purchase with “walt@example.com.”"
+    },
+    {
+     "h": "Free Downloads",
+     "rows": [
+      {
+       "l": "Require Password",
+       "tog": 1
+      }
+     ],
+     "f": "Require a password for free items on this device."
+    }
+   ]
+  },
+  "safari": {
+   "app": "Safari",
+   "nonav": true,
+   "html": "<div style=\"margin:-40px 60px 0\"><div style=\"font:700 64px Inter;margin-bottom:40px\">Favorites</div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);row-gap:50px\"><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#1C1C1E;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">AP</div><div style=\"font:400 36px Inter;margin-top:16px\">Apple</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#2563EB;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">LB</div><div style=\"font:400 36px Inter;margin-top:16px\">Library</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#0EA5E9;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">WX</div><div style=\"font:400 36px Inter;margin-top:16px\">Weather</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">NW</div><div style=\"font:400 36px Inter;margin-top:16px\">News</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#16A34A;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">GC</div><div style=\"font:400 36px Inter;margin-top:16px\">Garden Club</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#F59E0B;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">RC</div><div style=\"font:400 36px Inter;margin-top:16px\">Recipes</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#7C3AED;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">MP</div><div style=\"font:400 36px Inter;margin-top:16px\">Maps</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#64748B;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">CH</div><div style=\"font:400 36px Inter;margin-top:16px\">Church</div></div></div><div style=\"font:700 64px Inter;margin:80px 0 30px\">Suggestions</div><div style=\"display:flex;gap:30px;align-items:center;margin-bottom:30px\"><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">RA</div><div style=\"font:400 44px Inter;color:#C7C7CC\">reportaproblem.apple.com</div></div><div style=\"display:flex;gap:30px;align-items:center;margin-bottom:30px\"><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#2563EB;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">SL</div><div style=\"font:400 44px Inter;color:#C7C7CC\">springfieldlibrary.example</div></div></div>",
+   "over": "<div style=\"position:absolute;left:44px;right:44px;bottom:910px;height:140px;border-radius:70px;background:rgba(60,60,64,.98);display:flex;align-items:center;padding:0 50px;z-index:23;box-shadow:0 10px 40px rgba(0,0,0,.5)\"><span style=\"font:400 50px Inter\">reportaproblem.apple.com</span><span style=\"width:5px;height:64px;background:#0A84FF;margin-left:6px\"></span></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:880px;background:rgba(40,40,44,.97);padding-top:30px;z-index:22\"><div style=\"display:flex;justify-content:center;gap:14px;margin:0 0 26px\"><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">q</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">w</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">e</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">r</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">t</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">y</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">u</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">i</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">o</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">p</div></div><div style=\"display:flex;justify-content:center;gap:14px;margin:0 0 26px\"><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">a</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">s</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">d</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">f</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">g</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">h</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">j</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">k</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">l</div></div><div style=\"display:flex;justify-content:center;gap:14px;margin:0 0 26px\"><div style=\"width:130px;height:130px;border-radius:22px;background:#3A3A3C;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">⇧</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">z</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">x</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">c</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">v</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">b</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">n</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">m</div><div style=\"width:130px;height:130px;border-radius:22px;background:#3A3A3C;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">⌫</div></div><div style=\"display:flex;justify-content:center;gap:14px\"><div style=\"width:200px;height:130px;border-radius:22px;background:#3A3A3C;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">123</div><div style=\"width:110px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">.</div><div style=\"width:110px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">/</div><div style=\"width:200px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">.com</div><div data-l=\"go\" style=\"width:240px;height:130px;border-radius:22px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:500 48px Inter\">go</div></div></div>"
+  },
+  "reportproblem": {
+   "de": [
+    "safari",
+    "go"
+   ],
+   "nonav": true,
+   "bg": "#F5F5F7",
+   "html": "<div style=\"margin:-330px 0 0;background:#1D1D1F;padding:220px 60px 50px\"><div style=\"font:700 70px Inter;color:#fff\">Report a Problem</div><div style=\"font:400 40px Inter;color:#AEAEB2;margin-top:10px\">Signed in as walt@example.com</div></div><div style=\"padding:50px 60px\"><div style=\"font:600 52px Inter;color:#1D1D1F;margin-bottom:30px\">What can we help you with?</div><div style=\"border:3px solid #C7C7CC;border-radius:24px;padding:30px 40px;font:400 46px Inter;color:#1D1D1F;display:flex;justify-content:space-between;align-items:center;background:#fff\">I’d like to…<svg width=\"34\" height=\"22\" viewBox=\"0 0 15 10\"><path d=\"M2 2l5.5 5.5L13 2\" stroke=\"#6E6E73\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"border:3px solid #C7C7CC;border-top:0;border-radius:0 0 24px 24px;margin-top:-12px;padding:10px 0;background:#fff\"><div data-l=\"Request a refund\" style=\"padding:24px 40px;font:400 44px Inter;color:#fff;background:#0071E3\">Request a refund</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">Report a quality issue</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">Report a scam or fraud</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">Find an item I purchased</div></div><div style=\"font:600 52px Inter;color:#1D1D1F;margin:60px 0 30px\">Tell us more…</div><div data-l=\"Choose reason\" style=\"border:3px solid #C7C7CC;border-radius:24px;padding:30px 40px;font:400 46px Inter;color:#1D1D1F;display:flex;justify-content:space-between;align-items:center;background:#fff\">Choose reason<svg width=\"34\" height=\"22\" viewBox=\"0 0 15 10\"><path d=\"M2 2l5.5 5.5L13 2\" stroke=\"#6E6E73\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"border:3px solid #C7C7CC;border-top:0;border-radius:0 0 24px 24px;margin-top:-12px;padding:10px 0;background:#fff\"><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">My child/family member made this purchase without permission</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">I didn’t intend to purchase this item</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">Purchase doesn’t work as expected</div></div><div style=\"margin-top:40px;display:inline-block;padding:26px 70px;border-radius:50px;background:#0071E3;font:600 46px Inter;color:#fff\">Next</div><div style=\"font:600 52px Inter;color:#1D1D1F;margin:70px 0 10px\">Select the items you’d like a refund for</div><div style=\"display:flex;gap:30px;align-items:center;padding:30px 0;border-bottom:2px solid #E5E5EA\"><div style=\"flex:none;width:64px;height:64px;border-radius:14px;border:3px solid #0071E3;background:#0071E3;display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"32\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:600 44px Inter;color:#1D1D1F\">Card Castle</div><div style=\"font:400 38px Inter;color:#6E6E73\">100 Coins · Nov 12</div></div><div style=\"font:500 44px Inter;color:#1D1D1F\">$0.99</div></div><div style=\"display:flex;gap:30px;align-items:center;padding:30px 0;border-bottom:2px solid #E5E5EA\"><div style=\"flex:none;width:64px;height:64px;border-radius:14px;border:3px solid #0071E3;background:#0071E3;display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"32\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:600 44px Inter;color:#1D1D1F\">Card Castle</div><div style=\"font:400 38px Inter;color:#6E6E73\">100 Coins · Nov 10</div></div><div style=\"font:500 44px Inter;color:#1D1D1F\">$0.99</div></div><div style=\"display:flex;gap:30px;align-items:center;padding:30px 0;border-bottom:2px solid #E5E5EA\"><div style=\"flex:none;width:64px;height:64px;border-radius:14px;border:3px solid #C7C7CC;background:#fff;display:flex;align-items:center;justify-content:center\"></div><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#7C3AED;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">PE</div><div style=\"flex:1\"><div style=\"font:600 44px Inter;color:#1D1D1F\">PhotoPro Editor</div><div style=\"font:400 38px Inter;color:#6E6E73\">Pro · Monthly · Nov 18</div></div><div style=\"font:500 44px Inter;color:#1D1D1F\">$9.99</div></div><div data-l=\"Submit\" style=\"margin-top:50px;display:inline-block;padding:26px 70px;border-radius:50px;background:#0071E3;font:600 46px Inter;color:#fff\">Submit</div></div>",
+   "over": "<div style=\"position:absolute;left:44px;right:44px;bottom:80px;height:140px;border-radius:70px;background:rgba(60,60,64,.95);display:flex;align-items:center;justify-content:center;z-index:22;font:500 46px Inter\">reportaproblem.apple.com</div><div style=\"position:absolute;left:0;right:0;top:0;height:170px;background:#1D1D1F;z-index:21\"></div>"
+  },
+  "mail": {
+   "app": "Mail",
+   "title": "",
+   "html": "<div style=\"margin:0 60px\"><div style=\"display:flex;gap:34px;align-items:center\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#8E8E93;font:600 54px Inter;display:flex;align-items:center;justify-content:center\">AB</div><div style=\"flex:1;min-width:0\"><div style=\"font:600 48px Inter\">App Store Billing</div><div style=\"font:400 38px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">noreply@renewal-notice-center.net</div></div><div style=\"font:400 38px Inter;color:#8E8E93\">9:12 AM</div></div><div style=\"font:700 60px Inter;line-height:1.2;margin:50px 0 40px\">Your subscription renewed — $399.99</div><div style=\"background:#fff;color:#1D1D1F;border-radius:30px;padding:60px 54px;font:400 44px Inter;line-height:1.45\"><div style=\"font:700 52px Inter;margin-bottom:30px\">Payment Receipt</div>Dear Customer,<br><br>Your annual subscription has been renewed and <b>$399.99</b> was charged to your card on file.<br><br>If you did not authorize this charge, call us within 24 hours to cancel and get a full refund:<br><br><b style=\"font-size:54px\">+1 (888) 555-0142</b><br><br><div style=\"text-align:center;margin-top:20px\"><span style=\"display:inline-block;padding:30px 80px;border-radius:50px;background:#D92D20;color:#fff;font:700 48px Inter\">Call to cancel</span></div><div style=\"font:400 34px Inter;color:#6E6E73;margin-top:50px\">Order ID: MX8820K4LQ · Billing Support Team</div></div></div>"
+  }
+ },
+ "remendos": {
+  "facepass": {
+   "iTunes & App Store": {
+    "tog": 0
+   }
+  }
+ },
+ "cartoes": {
+  "refund": {
+   "tipo": "lista",
+   "titulo": "Place 3: money back",
+   "itens": [
+    [
+     "reportaproblem.apple.com",
+     "Sign in with your Apple Account"
+    ],
+    [
+     "I’d like to… › Request a refund",
+     "Tap the box, pick the option"
+    ],
+    [
+     "Choose reason › Submit",
+     "Tick the purchase, then Submit"
+    ]
+   ],
+   "rod": "Check back in a day or two"
+  },
+  "receipt": {
+   "tipo": "html",
+   "html": "<h3>Our example: before and after</h3><div style=\"position:absolute;left:50%;margin-left:-560px;top:400px;width:1120px;background:#FBF8F1;color:#222;padding:70px 80px 90px;box-shadow:0 30px 90px rgba(0,0,0,.55);clip-path:polygon(0 0,100% 0,100% 97%,95% 100%,90% 97%,85% 100%,80% 97%,75% 100%,70% 97%,65% 100%,60% 97%,55% 100%,50% 97%,45% 100%,40% 97%,35% 100%,30% 97%,25% 100%,20% 97%,15% 100%,10% 97%,5% 100%,0 97%)\"><div style=\"text-align:center;font:700 56px 'Courier New',monospace;letter-spacing:4px\">MONTHLY CHARGES</div><div style=\"border-top:4px dashed #999;margin:30px 0\"></div><div style=\"display:flex;justify-content:space-between;font:500 54px 'Courier New',monospace;padding:14px 0;text-decoration:line-through;text-decoration-color:#D62828;text-decoration-thickness:7px;color:#777\"><span>PhotoPro Editor</span><span>9.99</span></div><div style=\"display:flex;justify-content:space-between;font:500 54px 'Courier New',monospace;padding:14px 0;text-decoration:line-through;text-decoration-color:#D62828;text-decoration-thickness:7px;color:#777\"><span>Weather Plus</span><span>4.99</span></div><div style=\"display:flex;justify-content:space-between;font:500 54px 'Courier New',monospace;padding:14px 0;\"><span>iCloud+</span><span>2.99</span></div><div style=\"display:flex;justify-content:space-between;font:500 54px 'Courier New',monospace;padding:14px 0;text-decoration:line-through;text-decoration-color:#D62828;text-decoration-thickness:7px;color:#777\"><span>Word Puzzle (yearly)</span><span>≈3.33</span></div><div style=\"border-top:4px dashed #999;margin:30px 0\"></div><div style=\"display:flex;justify-content:space-between;font:700 56px 'Courier New',monospace;color:#777;text-decoration:line-through;text-decoration-color:#D62828;text-decoration-thickness:7px\"><span>BEFORE</span><span>≈ $21.30</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;font:800 70px 'Courier New',monospace;margin-top:40px\"><span>NOW</span><span data-l=\"Total\" style=\"border:8px solid #D62828;border-radius:50%;padding:14px 40px\">$2.99</span></div><div style=\"text-align:center;font:500 44px Inter;color:#444;margin-top:60px\">Saved: about $18 a month, $200+ a year (example)</div></div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>Pop quiz</h3><div style=\"position:absolute;left:110px;right:110px;top:400px\"><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">1</span><div style=\"font:600 56px Inter;line-height:1.2\">Where are all your subscriptions?</div><li data-k=\"1\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">Settings › your name › Subscriptions</li></div><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">2</span><div style=\"font:600 56px Inter;line-height:1.2\">Every charge, even game coins?</div><li data-k=\"2\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">App Store › your picture › Purchase History</li></div><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">3</span><div style=\"font:600 56px Inter;line-height:1.2\">When do you cancel a free trial?</div><li data-k=\"3\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">2 days before it ends</li></div><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">4</span><div style=\"font:600 56px Inter;line-height:1.2\">Where do you ask for money back?</div><li data-k=\"4\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">reportaproblem.apple.com</li></div><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">5</span><div style=\"font:600 56px Inter;line-height:1.2\">What stops anyone buying on your phone?</div><li data-k=\"5\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">Face ID for purchases ON</li></div></div>"
+  }
+ }
+}

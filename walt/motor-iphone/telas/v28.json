@@ -1,0 +1,866 @@
+{
+ "_doc": "Vídeo 28 — before the grandkids borrow your iPhone. Telas além de telas/comum.json.",
+ "telas": {
+  "home": {
+   "title": "",
+   "nonav": true,
+   "bg": "radial-gradient(100% 70% at 50% 30%,#2d3a66,#121629 60%,#06070d)",
+   "html": "<style>#s-home .rfid,#s-home .notesov{transition:none}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 77\"]) #s-home .rfid{visibility:visible!important}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 65\"]) #s-home .notesov{visibility:visible!important}#screen:has(#tap[style*=\"display: block\"][style*=\"left: 79\"]) #s-home .notesov{visibility:visible!important}</style>",
+   "over": "<div class=\"home\" style=\"position:absolute;inset:0\"><div class=\"gr\"><div class=\"ap\" data-l=\"Mail\"><img src=\"apps/mail.png\"><span>Mail</span></div><div class=\"ap\" data-l=\"Calendar\"><img src=\"apps/calendar.png\"><span>Calendar</span></div><div class=\"ap\" data-l=\"Photos\"><img src=\"apps/photos.png\"><span>Photos</span></div><div class=\"ap\" data-l=\"Camera\"><img src=\"apps/camera.png\"><span>Camera</span></div><div class=\"ap\" data-l=\"Clock\"><img src=\"apps/clock.png\"><span>Clock</span></div><div class=\"ap\" data-l=\"Weather\"><img src=\"apps/weather.png\"><span>Weather</span></div><div class=\"ap\" data-l=\"Notes\"><img src=\"apps/notes.png\"><span>Notes</span></div><div class=\"ap\" data-l=\"Books\"><img src=\"apps/books.png\"><span>Books</span></div><div class=\"ap\" data-l=\"App Store\"><img src=\"apps/appstore.png\"><span>App Store</span></div><div class=\"ap\" data-l=\"Translate\"><img src=\"apps/translate.png\"><span>Translate</span></div><div class=\"ap\" data-l=\"Settings\"><img src=\"apps/settings.png\"><span>Settings</span></div><div class=\"ap\" data-l=\"Health\"><svg viewBox=\"0 0 87 87\"><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"#fff\"/><path d=\"M66 13c-5 0-7.5 3.5-8.5 5-1-1.5-3.5-5-8.5-5-5 0-8.5 4-8.5 8.5 0 8.5 17 18.5 17 18.5s17-10 17-18.5c0-4.5-3.5-8.5-8.5-8.5z\" fill=\"#FF2D55\"/></svg><span>Health</span></div><div class=\"ap\" data-l=\"App\"><svg viewBox=\"0 0 87 87\"><defs><linearGradient id=\"hHB\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1F5FBF\" stop-opacity=\".8\"/><stop offset=\"1\" stop-color=\"#1F5FBF\"/></linearGradient></defs><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"#1F5FBF\"/><text x=\"43.5\" y=\"58\" font-family=\"Inter\" font-weight=\"800\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">HB</text></svg><span>Harbor Bank</span></div><div class=\"ap\" data-l=\"Puzzle Pals\"><svg viewBox=\"0 0 87 87\"><defs><linearGradient id=\"hPP\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#AF52DE\" stop-opacity=\".8\"/><stop offset=\"1\" stop-color=\"#AF52DE\"/></linearGradient></defs><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"#AF52DE\"/><text x=\"43.5\" y=\"58\" font-family=\"Inter\" font-weight=\"800\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">PP</text></svg><span>Puzzle Pals</span></div></div><div class=\"dock\"><div class=\"ap\" data-l=\"Phone\"><img src=\"apps/phone.png\"><span>Phone</span></div><div class=\"ap\" data-l=\"Safari\"><img src=\"apps/safari.png\"><span>Safari</span></div><div class=\"ap\" data-l=\"Messages\"><img src=\"apps/messages.png\"><span>Messages</span></div><div class=\"ap\" data-l=\"Music\"><img src=\"apps/music.png\"><span>Music</span></div></div><div style=\"position:absolute;left:50%;bottom:400px;transform:translateX(-50%);display:flex;gap:18px\"><i style=\"width:18px;height:18px;border-radius:9px;background:#fff\"></i><i style=\"width:18px;height:18px;border-radius:9px;background:rgba(255,255,255,.35)\"></i></div><div data-l=\"App Library\" style=\"position:absolute;left:1090px;top:900px;width:60px;height:400px\"></div></div><div class=\"rfid\" style=\"position:absolute;inset:0;visibility:hidden\"><div style=\"position:absolute;inset:0;background:rgba(0,0,0,.35);backdrop-filter:blur(18px)\"></div><div style=\"position:absolute;left:200px;top:640px;width:760px;background:rgba(44,44,46,.96);border-radius:56px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div style=\"width:760px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">New Message</div><div style=\"width:760px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Share App</div><div style=\"width:760px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Edit Home Screen</div><div data-l=\"Require Face ID\" style=\"width:760px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;\">Require Face ID</div></div></div><div class=\"notesov\" style=\"position:absolute;inset:0;visibility:hidden;background:#000;z-index:5\"><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32)\"><svg style=\"position:absolute;left:42px;top:38px\" width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#FFD60A\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);font:700 60px Inter;color:#FFD60A;text-align:center;line-height:110px\">···</div><div style=\"position:absolute;left:70px;right:70px;top:340px;font:700 84px Inter\">Bills</div><div style=\"position:absolute;left:70px;right:70px;top:480px;font:400 52px Inter;line-height:1.7\">Electric — due the 15th<br>Dr. Miller — Tuesday 10 am<br>Pills — morning, with breakfast<br>Water bill — paid</div><div style=\"position:absolute;inset:0;background:rgba(0,0,0,.35)\"></div><div style=\"position:absolute;left:470px;top:310px;width:640px;background:rgba(44,44,46,.96);border-radius:56px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div style=\"width:640px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Find in Note</div><div style=\"width:640px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Move Note</div><div style=\"width:640px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Lines & Grids</div><div style=\"width:640px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Attachment View</div><div data-l=\"Lock\" style=\"width:640px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Lock</div><div style=\"width:640px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#FF453A;\">Delete</div></div></div>",
+   "menus": {
+    "Messages": [
+     "New Message",
+     "Share App",
+     "Edit Home Screen",
+     "Require Face ID"
+    ],
+    "App": [
+     "Require Face ID",
+     "Hide and Require Face ID",
+     "Edit Home Screen",
+     "Share App",
+     "!Remove App"
+    ]
+   },
+   "tapa": {
+    "Lock": {
+     "pass": "Enter iPhone Passcode",
+     "go": "notelocked"
+    }
+   }
+  },
+  "lockdemo": {
+   "title": "",
+   "nonav": true,
+   "bg": "radial-gradient(100% 70% at 50% 30%,#2d3a66,#121629 60%,#06070d)",
+   "app": "Messages",
+   "over": "<div class=\"home\" style=\"position:absolute;inset:0\"><div class=\"gr\"><div class=\"ap\" data-l=\"Mail\"><img src=\"apps/mail.png\"><span>Mail</span></div><div class=\"ap\" data-l=\"Calendar\"><img src=\"apps/calendar.png\"><span>Calendar</span></div><div class=\"ap\" data-l=\"Photos\"><img src=\"apps/photos.png\"><span>Photos</span></div><div class=\"ap\" data-l=\"Camera\"><img src=\"apps/camera.png\"><span>Camera</span></div><div class=\"ap\" data-l=\"Clock\"><img src=\"apps/clock.png\"><span>Clock</span></div><div class=\"ap\" data-l=\"Weather\"><img src=\"apps/weather.png\"><span>Weather</span></div><div class=\"ap\" data-l=\"Notes\"><img src=\"apps/notes.png\"><span>Notes</span></div><div class=\"ap\" data-l=\"Books\"><img src=\"apps/books.png\"><span>Books</span></div><div class=\"ap\" data-l=\"App Store\"><img src=\"apps/appstore.png\"><span>App Store</span></div><div class=\"ap\" data-l=\"Translate\"><img src=\"apps/translate.png\"><span>Translate</span></div><div class=\"ap\" data-l=\"Settings\"><img src=\"apps/settings.png\"><span>Settings</span></div><div class=\"ap\" data-l=\"Health\"><svg viewBox=\"0 0 87 87\"><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"#fff\"/><path d=\"M66 13c-5 0-7.5 3.5-8.5 5-1-1.5-3.5-5-8.5-5-5 0-8.5 4-8.5 8.5 0 8.5 17 18.5 17 18.5s17-10 17-18.5c0-4.5-3.5-8.5-8.5-8.5z\" fill=\"#FF2D55\"/></svg><span>Health</span></div><div class=\"ap\" data-l=\"App\"><svg viewBox=\"0 0 87 87\"><defs><linearGradient id=\"hHB\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1F5FBF\" stop-opacity=\".8\"/><stop offset=\"1\" stop-color=\"#1F5FBF\"/></linearGradient></defs><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"#1F5FBF\"/><text x=\"43.5\" y=\"58\" font-family=\"Inter\" font-weight=\"800\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">HB</text></svg><span>Harbor Bank</span></div><div class=\"ap\" data-l=\"Puzzle Pals\"><svg viewBox=\"0 0 87 87\"><defs><linearGradient id=\"hPP\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#AF52DE\" stop-opacity=\".8\"/><stop offset=\"1\" stop-color=\"#AF52DE\"/></linearGradient></defs><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"#AF52DE\"/><text x=\"43.5\" y=\"58\" font-family=\"Inter\" font-weight=\"800\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">PP</text></svg><span>Puzzle Pals</span></div></div><div class=\"dock\"><div class=\"ap\" data-l=\"Phone\"><img src=\"apps/phone.png\"><span>Phone</span></div><div class=\"ap\" data-l=\"Safari\"><img src=\"apps/safari.png\"><span>Safari</span></div><div class=\"ap\" data-l=\"Messages\"><img src=\"apps/messages.png\"><span>Messages</span></div><div class=\"ap\" data-l=\"Music\"><img src=\"apps/music.png\"><span>Music</span></div></div><div style=\"position:absolute;left:50%;bottom:400px;transform:translateX(-50%);display:flex;gap:18px\"><i style=\"width:18px;height:18px;border-radius:9px;background:#fff\"></i><i style=\"width:18px;height:18px;border-radius:9px;background:rgba(255,255,255,.35)\"></i></div><div data-l=\"App Library\" style=\"position:absolute;left:1090px;top:900px;width:60px;height:400px\"></div></div>",
+   "menus": {
+    "App": [
+     "Require Face ID",
+     "Hide and Require Face ID",
+     "Edit Home Screen",
+     "Share App",
+     "!Remove App"
+    ],
+    "Messages": [
+     "New Message",
+     "Share App",
+     "Edit Home Screen",
+     "Require Face ID"
+    ]
+   },
+   "eventos": [
+    {
+     "dt": 0.9,
+     "op": "show",
+     "s": "msglocked"
+    },
+    {
+     "dt": 9.0,
+     "op": "show",
+     "s": "lockdemo"
+    }
+   ]
+  },
+  "msglocked": {
+   "title": "",
+   "nonav": true,
+   "bg": "#000",
+   "html": "<div style=\"text-align:center;padding-top:620px\"><svg width=\"220\" height=\"220\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M8 30V18a10 10 0 0 1 10-10h12M70 8h12a10 10 0 0 1 10 10v12M92 70v12a10 10 0 0 1-10 10H70M30 92H18A10 10 0 0 1 8 82V70\"/><path d=\"M34 36v6M66 36v6M50 36v18h-5M37 68c8 7 18 7 26 0\"/></svg><div style=\"font:700 72px Inter;margin-top:80px\">Messages is Locked</div><div style=\"font:400 46px Inter;color:#8E8E93;margin-top:24px\">Use Face ID to view Messages.</div><div class=\"glass\" style=\"display:inline-block;margin-top:80px;padding:0 70px;height:140px;line-height:140px;font:600 50px Inter;color:#0A84FF\">Use Face ID</div></div>"
+  },
+  "applibrary": {
+   "title": "",
+   "nonav": true,
+   "bg": "radial-gradient(100% 70% at 50% 30%,#2d3a66,#121629 60%,#06070d)",
+   "app": "App Library",
+   "html": "<div style=\"margin:0 60px 60px\" class=\"glass\"><div style=\"height:130px;line-height:130px;padding-left:120px;font:400 50px Inter;color:#8E8E93;position:relative\"><svg style=\"position:absolute;left:44px;top:38px\" width=\"54\" height=\"54\" viewBox=\"0 0 20 20\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#8E8E93\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#8E8E93\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>App Library</div></div><div style=\"display:grid;grid-template-columns:470px 470px;gap:70px 70px;justify-content:center\"><div><div style=\"width:470px;height:470px;border-radius:90px;background:rgba(255,255,255,.14)\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:34px\"><img src=\"apps/messages.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/photos.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/notes.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/camera.png\" style=\"width:100%;border-radius:36px\"></div></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Suggestions</div></div><div><div style=\"width:470px;height:470px;border-radius:90px;background:rgba(255,255,255,.14)\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:34px\"><div style=\"width:100%;aspect-ratio:1\"><svg viewBox=\"0 0 87 87\"><defs><linearGradient id=\"hPP\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#AF52DE\" stop-opacity=\".8\"/><stop offset=\"1\" stop-color=\"#AF52DE\"/></linearGradient></defs><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"#AF52DE\"/><text x=\"43.5\" y=\"58\" font-family=\"Inter\" font-weight=\"800\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">PP</text></svg></div><img src=\"apps/translate.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/books.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/weather.png\" style=\"width:100%;border-radius:36px\"></div></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Recently Added</div></div><div><div style=\"width:470px;height:470px;border-radius:90px;background:rgba(255,255,255,.14)\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:34px\"><img src=\"apps/settings.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/clock.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/appstore.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/calendar.png\" style=\"width:100%;border-radius:36px\"></div></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Utilities</div></div><div><div style=\"width:470px;height:470px;border-radius:90px;background:rgba(255,255,255,.14)\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:34px\"><img src=\"apps/mail.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/notes.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/calendar.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/clock.png\" style=\"width:100%;border-radius:36px\"></div></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Productivity &amp; Finance</div></div><div><div style=\"width:470px;height:470px;border-radius:90px;background:rgba(255,255,255,.14)\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:34px\"><img src=\"apps/messages.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/phone.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/mail.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/camera.png\" style=\"width:100%;border-radius:36px\"></div></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Social</div></div><div><div style=\"width:470px;height:470px;border-radius:90px;background:rgba(255,255,255,.14)\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:34px\"><img src=\"apps/music.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/books.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/photos.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/appstore.png\" style=\"width:100%;border-radius:36px\"></div></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Entertainment</div></div><div><div style=\"width:470px;height:470px;border-radius:90px;background:rgba(255,255,255,.14)\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:34px\"><img src=\"apps/books.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/weather.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/safari.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/translate.png\" style=\"width:100%;border-radius:36px\"></div></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Information &amp; Reading</div></div><div><div style=\"width:470px;height:470px;border-radius:90px;background:rgba(255,255,255,.14)\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:34px\"><div style=\"width:100%;aspect-ratio:1\"><svg viewBox=\"0 0 87 87\"><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"#fff\"/><path d=\"M66 13c-5 0-7.5 3.5-8.5 5-1-1.5-3.5-5-8.5-5-5 0-8.5 4-8.5 8.5 0 8.5 17 18.5 17 18.5s17-10 17-18.5c0-4.5-3.5-8.5-8.5-8.5z\" fill=\"#FF2D55\"/></svg></div><img src=\"apps/clock.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/weather.png\" style=\"width:100%;border-radius:36px\"><img src=\"apps/calendar.png\" style=\"width:100%;border-radius:36px\"></div></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Health &amp; Fitness</div></div><div data-l=\"Hidden\" style=\"padding:14px\"><div style=\"width:442px;height:442px;border-radius:84px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center\"><svg width=\"150\" height=\"190\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#fff\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\"/></svg></div><div style=\"text-align:center;font:500 40px Inter;margin-top:18px\">Hidden</div></div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:230px;background:linear-gradient(#232c52 50%,rgba(35,44,82,0));z-index:4\"></div>"
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "apps": {
+   "title": "Apps",
+   "de": [
+    "settings",
+    "Apps"
+   ],
+   "idx": true,
+   "search": "Search Apps",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Default Apps",
+       "ic": "L:✓:#8E8E93",
+       "sub": "Manage default apps on iPhone"
+      },
+      {
+       "l": "Hidden Apps",
+       "ic": "L:⊘:#8E8E93",
+       "sub": "1 app"
+      }
+     ]
+    },
+    {
+     "h": "A",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore"
+      }
+     ]
+    },
+    {
+     "h": "B",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Books",
+       "ic": "books"
+      }
+     ]
+    },
+    {
+     "h": "C",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts"
+      }
+     ]
+    },
+    {
+     "h": "F",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "FaceTime",
+       "ic": "facetime"
+      },
+      {
+       "l": "Files",
+       "ic": "files"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy"
+      }
+     ]
+    },
+    {
+     "h": "H",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Health",
+       "ic": "health"
+      }
+     ]
+    },
+    {
+     "h": "M",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Mail",
+       "ic": "mail"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages"
+      },
+      {
+       "l": "Music",
+       "ic": "music"
+      }
+     ]
+    },
+    {
+     "h": "N",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Notes",
+       "ic": "notes"
+      }
+     ]
+    },
+    {
+     "h": "P",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Passwords",
+       "ic": "passwords"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos"
+      }
+     ]
+    },
+    {
+     "h": "R",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Reminders",
+       "ic": "reminders"
+      }
+     ]
+    },
+    {
+     "h": "S",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Safari",
+       "ic": "safari"
+      },
+      {
+       "l": "Shortcuts",
+       "ic": "shortcuts"
+      }
+     ]
+    },
+    {
+     "h": "T",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Translate",
+       "ic": "translate"
+      }
+     ]
+    },
+    {
+     "h": "W",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Wallet",
+       "ic": "walletapp"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather"
+      }
+     ]
+    }
+   ]
+  },
+  "photossettings": {
+   "title": "Photos",
+   "de": [
+    "apps",
+    "Photos"
+   ],
+   "groups": [
+    {
+     "h": "Allow Photos to Access",
+     "rows": [
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "Cellular Data",
+       "ic": "cellular",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud Photos",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Albums",
+     "rows": [
+      {
+       "l": "Shared Albums",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Use Face ID",
+       "tog": 0
+      }
+     ],
+     "f": "Face ID is required to view the Hidden and Recently Deleted albums."
+    },
+    {
+     "rows": [
+      {
+       "l": "Show Hidden Album",
+       "tog": 1
+      }
+     ],
+     "f": "The Hidden album will appear in Utilities. Hidden photos and videos won’t show in your library."
+    },
+    {
+     "h": "Memories &amp; Featured Content",
+     "rows": [
+      {
+       "l": "Show Featured Content",
+       "tog": 1
+      },
+      {
+       "l": "Show Holiday Events",
+       "tog": 1
+      },
+      {
+       "l": "Reset Suggested Memories",
+       "blue": 1
+      },
+      {
+       "l": "Reset People &amp; Pets Suggestions",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Transfer to Mac or PC",
+     "rows": [
+      {
+       "l": "Automatic",
+       "ck": 1
+      },
+      {
+       "l": "Keep Originals",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "accessibility": {
+   "title": "Accessibility",
+   "de": [
+    "settings",
+    "Accessibility"
+   ],
+   "hero": {
+    "ic": "accessibility",
+    "t": "Accessibility",
+    "d": "Personalize iPhone in ways that work best for you, with features for vision, hearing, mobility, speech, and more."
+   },
+   "groups": [
+    {
+     "h": "Vision",
+     "rows": [
+      {
+       "l": "VoiceOver",
+       "v": "Off",
+       "ic": "voiceover"
+      },
+      {
+       "l": "Zoom",
+       "v": "Off",
+       "ic": "zoom"
+      },
+      {
+       "l": "Display &amp; Text Size",
+       "ic": "textsize"
+      },
+      {
+       "l": "Motion",
+       "ic": "motion_a"
+      },
+      {
+       "l": "Spoken Content",
+       "ic": "readspeak"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off",
+       "ic": "audiodesc"
+      }
+     ]
+    },
+    {
+     "h": "Physical and Motor",
+     "rows": [
+      {
+       "l": "Touch",
+       "ic": "touch"
+      },
+      {
+       "l": "Face ID &amp; Attention",
+       "ic": "faceid"
+      },
+      {
+       "l": "Switch Control",
+       "v": "Off",
+       "ic": "switchctl"
+      },
+      {
+       "l": "Voice Control",
+       "v": "Off",
+       "ic": "voicectl"
+      },
+      {
+       "l": "Eye Tracking",
+       "v": "Off",
+       "ic": "L:◎:#0A84FF"
+      },
+      {
+       "l": "Side Button",
+       "ic": "sidebutton"
+      },
+      {
+       "l": "Control Nearby Devices",
+       "ic": "nearbydev"
+      },
+      {
+       "l": "Apple TV Remote",
+       "ic": "L:▮:#8E8E93"
+      },
+      {
+       "l": "Keyboards &amp; Typing",
+       "ic": "keyboards_a"
+      }
+     ]
+    },
+    {
+     "h": "Hearing",
+     "rows": [
+      {
+       "l": "Hearing Devices",
+       "ic": "hearing"
+      },
+      {
+       "l": "Hearing Control Center",
+       "ic": "hearingcc"
+      },
+      {
+       "l": "Sound Recognition",
+       "v": "Off",
+       "ic": "soundrec"
+      },
+      {
+       "l": "Audio &amp; Visual",
+       "ic": "audiovisual"
+      },
+      {
+       "l": "Subtitles &amp; Captioning",
+       "ic": "subtitles"
+      },
+      {
+       "l": "Live Captions",
+       "ic": "captions"
+      }
+     ]
+    },
+    {
+     "h": "Speech",
+     "rows": [
+      {
+       "l": "Live Speech",
+       "v": "Off",
+       "ic": "L:💬:#0A84FF"
+      },
+      {
+       "l": "Vocal Shortcuts",
+       "v": "Off",
+       "ic": "L:⌁:#0A84FF"
+      },
+      {
+       "l": "Personal Voice",
+       "ic": "L:◉:#0A84FF"
+      }
+     ]
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "Guided Access",
+       "v": "Off",
+       "go": "guidedaccess",
+       "ic": "guidedaccess"
+      },
+      {
+       "l": "Assistive Access",
+       "ic": "L:☺:#0A84FF"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off",
+       "ic": "a11yshortcut"
+      },
+      {
+       "l": "Per-App Settings",
+       "ic": "L:⚙:#0A84FF"
+      }
+     ]
+    }
+   ]
+  },
+  "guidedaccess": {
+   "title": "Guided Access",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Guided Access",
+       "tog": 0,
+       "vk_on": {
+        "accessibility|Guided Access": "On"
+       }
+      }
+     ],
+     "f": "Guided Access keeps the iPhone in a single app, and allows you to control which features are available. To start Guided Access, triple-click the side button in the app you want to use."
+    },
+    {
+     "rows": [
+      {
+       "l": "Passcode Settings"
+      },
+      {
+       "l": "Time Limits"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off"
+      },
+      {
+       "l": "Display Auto-Lock",
+       "v": "Auto-Lock"
+      }
+     ]
+    }
+   ]
+  },
+  "photosapp": {
+   "title": "",
+   "nonav": true,
+   "app": "Photos",
+   "html": "<style>#screen:has(.tog[data-k=\"guidedaccess|Guided Access\"][style*=\"52, 199, 89\"]):has([data-vk=\"ga|o\"]:empty):has([data-vk=\"ga|e\"]:empty) #s-photosapp .gaset{visibility:visible!important}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 25\"]) #s-photosapp .gaset{visibility:visible!important}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 31\"]) #s-photosapp .gaset{visibility:visible!important}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 87\"]) #s-photosapp .gaset{visibility:visible!important}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 87\"]) #s-photosapp .gaopt{visibility:visible!important}#screen:has(#tap[style*=\"display: block\"][style*=\"left: 22\"]) #s-photosapp .gaset{visibility:visible!important}#screen:has([data-vk=\"ga|o\"]:not(:empty)):has([data-vk=\"ga|e\"]:not(:empty)) #s-photosapp .gaset,#screen:has([data-vk=\"ga|o\"]:not(:empty)):has([data-vk=\"ga|e\"]:not(:empty)) #s-photosapp .gaopt{visibility:visible!important}#screen:has([data-vk=\"ga|o\"]:not(:empty)):has([data-vk=\"ga|e\"]:not(:empty)) #s-photosapp .tch{background:#39393D!important}#screen:has([data-vk=\"ga|o\"]:not(:empty)):has([data-vk=\"ga|e\"]:not(:empty)) #s-photosapp .tch i{left:4px!important}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 20\"]) #s-photosapp .garun{visibility:visible!important}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 71\"]) #s-photosapp .gaban{visibility:visible!important}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 57\"]) #s-photosapp .hidem{visibility:visible!important}</style><span data-vk=\"ga|o\" style=\"display:none\"></span><span data-vk=\"ga|e\" style=\"display:none\"></span><div style=\"padding:0 0 0\"><div style=\"display:flex;justify-content:space-between;align-items:flex-end;margin:-60px 60px 30px\"><div><div style=\"font:700 96px Inter\">Photos</div><div style=\"font:400 42px Inter;color:#8E8E93\">1,284 Items</div></div><div class=\"glass\" style=\"height:120px;padding:0 44px;line-height:120px;font:500 46px Inter\">Select</div></div><div style=\"display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#c96f53,#f2b880)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#3f6e8c,#9cc5d8)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#e0b04a,#f6e3a1)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#5b4a8a,#a99ad6)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#7a5230,#d8a56b)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#2c5f6f,#7fc1c9)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#8c2f39,#e3a6a1)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#455a64,#b0bec5)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#6d8b3a,#cfe08a)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#9c6644,#e6ccb2)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#3d405b,#81b29a)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#bc6c25,#fefae0)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#264653,#2a9d8f)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#e76f51,#f4a261)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#6a4c93,#c77dff)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#1d3557,#a8dadc)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#588157,#dad7cd)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#9d0208,#f48c06)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#003049,#669bbc)\"></div></div><div style=\"font:700 60px Inter;margin:70px 60px 30px\">Albums</div><div style=\"display:flex;gap:40px;margin:0 60px\"><div style=\"width:500px;height:500px;border-radius:44px;background:linear-gradient(135deg,#c96f53,#f2b880)\"></div><div style=\"width:500px;height:500px;border-radius:44px;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div></div><div style=\"display:flex;gap:40px;margin:20px 60px 0;font:500 42px Inter\"><div style=\"width:500px\">Christmas<br><span style=\"color:#8E8E93\">86</span></div><div style=\"width:500px\">Grandkids<br><span style=\"color:#8E8E93\">312</span></div></div><div style=\"font:700 60px Inter;margin:70px 60px 30px\">Utilities</div><div style=\"display:grid;grid-template-columns:500px 500px;gap:40px;margin:0 60px\"><div data-l=\"Hidden\" style=\"width:500px;height:300px;border-radius:44px;background:#1C1C1E;padding:40px;position:relative\"><div style=\"font:600 48px Inter\">Hidden</div><div style=\"position:absolute;left:40px;bottom:40px\"><svg width=\"34\" height=\"44\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#8E8E93\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\"/></svg></div></div><div data-l=\"Recently Deleted\" style=\"width:500px;height:300px;border-radius:44px;background:#1C1C1E;padding:40px;position:relative\"><div style=\"font:600 48px Inter\">Recently Deleted</div><div style=\"position:absolute;left:40px;bottom:40px\"><svg width=\"34\" height=\"44\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#8E8E93\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\"/></svg></div></div><div data-l=\"Duplicates\" style=\"width:500px;height:300px;border-radius:44px;background:#1C1C1E;padding:40px;position:relative\"><div style=\"font:600 48px Inter\">Duplicates</div><div style=\"position:absolute;left:40px;bottom:40px\"><span style=\"font:400 40px Inter;color:#8E8E93\">12</span></div></div><div data-l=\"Imports\" style=\"width:500px;height:300px;border-radius:44px;background:#1C1C1E;padding:40px;position:relative\"><div style=\"font:600 48px Inter\">Imports</div><div style=\"position:absolute;left:40px;bottom:40px\"><span style=\"font:400 40px Inter;color:#8E8E93\">40</span></div></div></div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:230px;background:linear-gradient(#000 55%,rgba(0,0,0,0));z-index:4\"></div><div class=\"gaset\" style=\"position:absolute;inset:0;visibility:hidden;z-index:6\"><div style=\"position:absolute;inset:0;background:rgba(0,0,0,.62)\"></div><div style=\"position:absolute;left:0;right:0;top:0;height:450px;background:#0b0b0c\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:330px;background:#0b0b0c\"></div><div style=\"position:absolute;left:0;right:0;top:175px;text-align:center;font:600 52px Inter\">Guided Access</div><div style=\"position:absolute;height:120px;border-radius:60px;background:rgba(120,120,128,.45);font:600 48px Inter;line-height:120px;text-align:center;left:50px;top:150px;width:230px\">Cancel</div><div data-l=\"Start\" style=\"position:absolute;height:120px;border-radius:60px;background:rgba(120,120,128,.45);font:600 48px Inter;line-height:120px;text-align:center;left:884px;top:150px;width:236px;background:#0A84FF\">Start</div><div style=\"position:absolute;left:120px;right:120px;top:330px;text-align:center;font:400 44px Inter;color:#EBEBF5;line-height:1.35\">Circle areas on the screen you would like to disable.</div><div data-l=\"Options\" style=\"position:absolute;height:120px;border-radius:60px;background:rgba(120,120,128,.45);font:600 48px Inter;line-height:120px;text-align:center;left:70px;top:2290px;width:300px\">Options</div></div><div class=\"gaopt\" style=\"position:absolute;left:70px;top:1140px;width:860px;visibility:hidden;z-index:7;background:rgba(44,44,46,.97);border-radius:56px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div style=\"height:120px;padding:0 44px;font:600 44px Inter;line-height:120px;color:#8E8E93;border-bottom:2px solid #48484A\">Options</div><div style=\"position:relative;width:860px;height:130px;padding:0 44px;font:400 48px Inter;line-height:130px;border-bottom:2px solid #48484A\">Side Button<div class=\"\" style=\"position:absolute;right:40px;top:23px;width:150px;height:84px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:62px;width:84px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div style=\"position:relative;width:860px;height:130px;padding:0 44px;font:400 48px Inter;line-height:130px;border-bottom:2px solid #48484A\">Volume Buttons<div class=\"\" style=\"position:absolute;right:40px;top:23px;width:150px;height:84px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:84px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div style=\"position:relative;width:860px;height:130px;padding:0 44px;font:400 48px Inter;line-height:130px;border-bottom:2px solid #48484A\">Motion<div class=\"\" style=\"position:absolute;right:40px;top:23px;width:150px;height:84px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:62px;width:84px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div style=\"position:relative;width:860px;height:130px;padding:0 44px;font:400 48px Inter;line-height:130px;border-bottom:2px solid #48484A\">Keyboards<div class=\"\" style=\"position:absolute;right:40px;top:23px;width:150px;height:84px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:62px;width:84px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div style=\"position:relative;width:860px;height:130px;padding:0 44px;font:400 48px Inter;line-height:130px;border-bottom:2px solid #48484A\">Touch<div class=\"tch\" style=\"position:absolute;right:40px;top:23px;width:150px;height:84px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:62px;width:84px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div data-l=\"Time Limit\" style=\"position:relative;width:860px;height:130px;padding:0 44px;font:400 48px Inter;line-height:130px;border-bottom:2px solid #48484A\">Time Limit<div class=\"\" style=\"position:absolute;right:40px;top:23px;width:150px;height:84px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:62px;width:84px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div style=\"height:140px;padding:0 44px;font:400 46px Inter;line-height:140px;color:#8E8E93\">0 hours <b style=\"color:#fff\">20 min</b></div></div><div class=\"garun\" style=\"position:absolute;inset:0;visibility:hidden;z-index:6\"><div style=\"position:absolute;inset:0;background:rgba(0,0,0,.62)\"></div><div style=\"position:absolute;left:0;right:0;top:0;height:450px;background:#0b0b0c\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:330px;background:#0b0b0c\"></div><div style=\"position:absolute;left:0;right:0;top:175px;text-align:center;font:600 52px Inter\">Guided Access</div><div data-l=\"End\" style=\"position:absolute;height:120px;border-radius:60px;background:rgba(120,120,128,.45);font:600 48px Inter;line-height:120px;text-align:center;left:50px;top:150px;width:190px\">End</div><div style=\"position:absolute;height:120px;border-radius:60px;background:rgba(120,120,128,.45);font:600 48px Inter;line-height:120px;text-align:center;left:854px;top:150px;width:266px;background:#0A84FF\">Resume</div><div style=\"position:absolute;height:120px;border-radius:60px;background:rgba(120,120,128,.45);font:600 48px Inter;line-height:120px;text-align:center;left:70px;top:2290px;width:300px\">Options</div></div><div data-l=\"Guided Access started\" class=\"gaban\" style=\"position:absolute;left:235px;top:170px;width:700px;height:150px;visibility:hidden;z-index:8;border-radius:75px;background:rgba(60,60,66,.95);display:flex;align-items:center;justify-content:center;gap:24px;font:600 46px Inter;box-shadow:0 20px 50px rgba(0,0,0,.5)\"><svg width=\"34\" height=\"44\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#fff\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\"/></svg>Guided Access Started</div><div class=\"hidem\" style=\"position:absolute;inset:0;visibility:hidden;z-index:6\"><div style=\"position:absolute;inset:0;background:rgba(0,0,0,.4);backdrop-filter:blur(22px)\"></div><div style=\"position:absolute;left:185px;top:330px;width:800px;height:800px;border-radius:40px;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"position:absolute;left:305px;top:1170px;width:560px;background:rgba(44,44,46,.96);border-radius:56px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div style=\"width:560px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Copy</div><div style=\"width:560px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Share</div><div style=\"width:560px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Favorite</div><div data-l=\"Hide\" style=\"width:560px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#fff;border-bottom:2px solid #48484A;\">Hide</div><div style=\"width:560px;height:140px;padding:0 50px;font:400 50px Inter;line-height:140px;color:#FF453A;\">Delete</div></div></div>",
+   "tapa": {
+    "Options": {
+     "vk": {
+      "ga|o": "1"
+     }
+    },
+    "End": {
+     "vk": {
+      "ga|e": "1",
+      "ga|o": ""
+     }
+    }
+   }
+  },
+  "notelocked": {
+   "title": "",
+   "abre": "show",
+   "html": "<div style=\"padding:0 70px\"><div style=\"font:700 84px Inter;margin-top:-20px\">Bills</div><div data-l=\"Locked\" style=\"margin:380px auto 0;width:760px;text-align:center;padding:40px 0\"><svg width=\"120\" height=\"160\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#FFD60A\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#FFD60A\" stroke-width=\"2.6\" fill=\"none\"/></svg><div style=\"font:600 60px Inter;margin-top:40px\">This note is locked.</div><div style=\"font:500 50px Inter;color:#FFD60A;margin-top:34px\">View Note</div></div></div>"
+  },
+  "screentime": {
+   "title": "Screen Time",
+   "de": [
+    "settings",
+    "Screen Time"
+   ],
+   "hero": {
+    "ic": "screentime",
+    "t": "Screen Time",
+    "d": "Get insights about your screen time and set limits for what you want to manage."
+   },
+   "html": "<style>#screen:has(#hl[style*=\"display: block\"][style*=\"width: 101\"]) #s-screentime .lim{visibility:visible!important}</style><div class=\"grp\" data-l=\"Daily Average\" style=\"padding:44px 52px 40px\"><div style=\"font:400 42px Inter;color:#8E8E93\">Daily Average</div><div style=\"font:700 84px Inter;margin-top:6px\">3h 12m</div><div style=\"display:flex;align-items:flex-end;gap:26px;height:280px;margin-top:30px;border-bottom:2px solid #38383A\"><div style=\"flex:1;text-align:center\"><div style=\"height:135.20000000000002px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:182.0px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:166.4px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:228.8px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:150.8px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:192.4px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:239.20000000000002px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div></div><div style=\"display:flex;gap:26px;font:400 34px Inter;color:#8E8E93;margin-top:12px\"><span style=\"flex:1;text-align:center\">S</span><span style=\"flex:1;text-align:center\">M</span><span style=\"flex:1;text-align:center\">T</span><span style=\"flex:1;text-align:center\">W</span><span style=\"flex:1;text-align:center\">T</span><span style=\"flex:1;text-align:center\">F</span><span style=\"flex:1;text-align:center\">S</span></div><div style=\"display:flex;gap:40px;font:400 38px Inter;color:#8E8E93;margin-top:30px\"><span><b style=\"color:#0A84FF\">●</b> Games 48m</span><span><b style=\"color:#30B0C7\">●</b> Social 32m</span><span><b style=\"color:#FF9F0A\">●</b> Photos 21m</span></div><div style=\"border-top:2px solid #38383A;margin-top:34px;padding-top:30px;font:400 46px Inter;color:#0A84FF\">See All App &amp; Website Activity</div></div><div class=\"gap\"></div>",
+   "over": "<div class=\"lim\" style=\"position:absolute;inset:0;visibility:hidden;z-index:30;background:rgba(0,0,0,.5)\"><div style=\"position:absolute;left:0;right:0;top:420px;bottom:0;background:#000;border-radius:70px 70px 0 0;border-top:2px solid #2C2C2E\"><div style=\"position:absolute;left:0;right:0;top:70px;text-align:center;font:600 52px Inter\">Games</div><div style=\"position:absolute;left:48px;right:48px;top:220px;background:#1C1C1E;border-radius:63px;padding:0 51px\"><div style=\"height:156px;line-height:156px;font:400 51px Inter;border-bottom:2px solid #38383A\">Time<span style=\"float:right;color:#0A84FF\">30 min</span></div><div style=\"height:330px;display:flex;align-items:center;justify-content:center;gap:120px;font:400 60px Inter;color:#8E8E93\"><span>0 hours</span><span style=\"color:#fff\">30 min</span></div><div style=\"height:156px;line-height:156px;font:400 51px Inter;border-top:2px solid #38383A\">Customize Days<span style=\"float:right;color:#5B5B5F\">›</span></div></div><div data-l=\"Block at End of Limit\" style=\"position:absolute;left:83px;top:1000px;width:1000px;height:156px;background:#1C1C1E;border-radius:63px;padding:0 51px;font:400 51px Inter;line-height:156px\">Block at End of Limit<div style=\"position:absolute;right:41px;top:36px;width:186px;height:84px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div style=\"position:absolute;left:96px;right:96px;top:1190px;font:400 39px Inter;color:#8E8E93;line-height:1.32\">When the limit is reached, games will be blocked until the Screen Time passcode is entered.</div></div></div>",
+   "tapa": {
+    "Lock Screen Time Settings": {
+     "pass": "Screen Time Passcode"
+    }
+   },
+   "groups": [
+    {
+     "h": "Limit Usage",
+     "rows": [
+      {
+       "l": "Downtime",
+       "v": "Off"
+      },
+      {
+       "l": "App Limits",
+       "v": "Games"
+      },
+      {
+       "l": "Always Allowed"
+      },
+      {
+       "l": "Screen Distance"
+      }
+     ]
+    },
+    {
+     "h": "Communication",
+     "rows": [
+      {
+       "l": "Communication Limits"
+      },
+      {
+       "l": "Communication Safety"
+      }
+     ]
+    },
+    {
+     "h": "Restrictions",
+     "rows": [
+      {
+       "l": "Content &amp; Privacy Restrictions"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Lock Screen Time Settings",
+       "blue": 1
+      }
+     ],
+     "f": "Use a passcode to secure Screen Time settings."
+    },
+    {
+     "rows": [
+      {
+       "l": "Share Across Devices",
+       "tog": 1
+      }
+     ],
+     "f": "You can enable this on any device signed in to iCloud to report your combined screen time."
+    },
+    {
+     "rows": [
+      {
+       "l": "Turn Off App &amp; Website Activity",
+       "red": 1
+      }
+     ]
+    }
+   ]
+  },
+  "applimits": {
+   "alias": "screentime",
+   "rolar": "App Limits"
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#1f4a36,#0a1d14)",
+   "html": "<h3 style=\"top:150px\">Before the doorbell rings</h3><style>#card-summary .pp{position:absolute;left:200px;right:200px;top:420px;bottom:200px;background:#F3EAD7;border-radius:20px;transform:rotate(-1.2deg);box-shadow:0 40px 90px rgba(0,0,0,.5);padding:90px 100px}#card-summary .it{position:relative;height:300px;border-bottom:3px dashed #d6c7a6;padding-left:200px;color:#1d3557}#card-summary .it .bx{position:absolute;left:0;top:70px;width:140px;height:140px;border:8px solid #1d3557;border-radius:20px}#card-summary .it b{display:block;font:800 66px Inter;padding-top:70px}#card-summary .it span{display:block;font:500 50px Inter;color:#2f7d4f;margin-top:14px}#card-summary .it li{position:absolute;left:-10px;top:30px;margin:0;padding:0;background:none;list-style:none;width:200px;height:200px}</style><div class=\"pp\"><div class=\"it\"><div class=\"bx\"></div><li data-k=\"1\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M18 52l22 22 46-56\" stroke=\"#2f7d4f\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></li><b>Private apps</b><span>Face ID · hidden</span></div><div class=\"it\"><div class=\"bx\"></div><li data-k=\"2\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M18 52l22 22 46-56\" stroke=\"#2f7d4f\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></li><b>Photo albums</b><span>Use Face ID ON</span></div><div class=\"it\"><div class=\"bx\"></div><li data-k=\"3\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M18 52l22 22 46-56\" stroke=\"#2f7d4f\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></li><b>Guided Access</b><span>ON · triple-click</span></div><div class=\"it\"><div class=\"bx\"></div><li data-k=\"4\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M18 52l22 22 46-56\" stroke=\"#2f7d4f\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></li><b>Games</b><span>App Limit · your code</span></div></div>"
+  }
+ }
+}

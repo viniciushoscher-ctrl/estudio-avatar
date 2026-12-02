@@ -1,0 +1,580 @@
+{
+ "_doc": "Vídeo 17 — Real or fake: Safari. Telas além de telas/comum.json.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "safaribar": {
+   "app": "Safari",
+   "nonav": true,
+   "html": "<div style=\"padding:190px 70px 0;color:#fff\"><div style=\"font:800 76px 'Playfair Display',serif;text-align:center;letter-spacing:.5px\">The Willow Creek Gazette</div><div style=\"font:500 34px Inter;color:#8E8E93;text-align:center;margin-top:12px;border-bottom:2px solid #38383A;padding-bottom:30px\">WEDNESDAY, DECEMBER 2 · LOCAL NEWS · WEATHER</div><div style=\"height:620px;border-radius:36px;margin-top:50px;background:linear-gradient(170deg,#6d8fb8,#c4a77d 60%,#7a6a52)\"></div><div style=\"font:700 66px Inter;line-height:1.2;margin-top:44px\">Library opens new reading room for winter</div><div style=\"font:400 44px Inter;color:#C7C7CC;line-height:1.4;margin-top:24px\">The reading room on Main Street will stay open until 8 p.m. on weekdays, with large-print books and free coffee on Fridays.</div><div style=\"font:700 56px Inter;line-height:1.2;margin-top:60px\">Weekend forecast: sunny and cold</div><div style=\"font:400 44px Inter;color:#C7C7CC;line-height:1.4;margin-top:20px\">Highs near 41°F on Saturday. Bring a warm coat to the farmers market.</div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(rgba(0,0,0,0),#000 45%)\"></div><div class=\"glass\" style=\"position:absolute;left:44px;bottom:96px;width:150px;height:150px;border-radius:75px;display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"64\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div class=\"glass\" data-l=\"address\" style=\"position:absolute;left:220px;right:220px;bottom:96px;height:150px;border-radius:75px;display:flex;align-items:center;justify-content:center;gap:18px;font:500 46px Inter;color:#fff\"><svg width=\"26\" height=\"36\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><span>willowcreekgazette.com</span></div><div class=\"glass\" style=\"position:absolute;right:44px;bottom:96px;width:150px;height:150px;border-radius:75px;display:flex;align-items:center;justify-content:center;gap:12px\"><i style=\"width:16px;height:16px;border-radius:8px;background:#fff\"></i><i style=\"width:16px;height:16px;border-radius:8px;background:#fff\"></i><i style=\"width:16px;height:16px;border-radius:8px;background:#fff\"></i></div>"
+  },
+  "appswitch": {
+   "nonav": true,
+   "over": "<div style=\"position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#3a4a7a,#141a33 60%,#06070d);filter:saturate(.9)\"></div><div style=\"position:absolute;left:-560px;top:520px;width:760px;height:1640px;border-radius:120px;background:#000;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div style=\"position:absolute;left:60px;right:60px;top:200px;height:260px;border-radius:50px;background:#1C1C1E\"></div><div style=\"position:absolute;left:60px;right:60px;top:520px;height:700px;border-radius:50px;background:#1C1C1E\"></div></div><div style=\"position:absolute;left:260px;top:400px;display:flex;align-items:center;gap:22px\"><img src=\"apps/safari.png\" style=\"width:90px;height:90px;border-radius:22px\"><span style=\"font:600 46px Inter;color:#fff\">Safari</span></div><div data-l=\"Safari card\" style=\"position:absolute;left:205px;top:520px;width:760px;height:1640px;border-radius:120px;overflow:hidden;background:#B3261E;box-shadow:0 30px 90px rgba(0,0,0,.7)\"><div style=\"position:absolute;left:60px;right:60px;top:300px;text-align:center;color:#fff\"><div style=\"font-size:150px\">⚠️</div><div style=\"font:800 64px Inter;margin-top:30px;line-height:1.15\">WARNING!<br>Your iPhone has a virus!</div><div style=\"font:600 44px Inter;margin-top:40px;line-height:1.3\">Call Apple Support now:<br>1-800-000-0000</div></div></div><svg style=\"position:absolute;left:520px;top:300px\" width=\"130\" height=\"90\" viewBox=\"0 0 26 18\"><path d=\"M3 15L13 4l10 11\" stroke=\"#FFD60A\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "safari": {
+   "title": "Safari",
+   "de": [
+    "apps",
+    "Safari"
+   ],
+   "groups": [
+    {
+     "h": "Allow Safari to Access",
+     "rows": [
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      }
+     ]
+    },
+    {
+     "h": "Search",
+     "rows": [
+      {
+       "l": "Search Engine"
+      },
+      {
+       "l": "Search Engine Suggestions",
+       "tog": 1
+      },
+      {
+       "l": "Safari Suggestions",
+       "tog": 1
+      },
+      {
+       "l": "Quick Website Search",
+       "v": "On"
+      },
+      {
+       "l": "Preload Top Hit",
+       "tog": 1
+      }
+     ],
+     "f": "<a>About Safari Search &amp; Privacy…</a>"
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "AutoFill"
+      },
+      {
+       "l": "Favorites",
+       "v": "Favorites"
+      },
+      {
+       "l": "Block Pop-ups",
+       "tog": 0
+      },
+      {
+       "l": "Extensions"
+      },
+      {
+       "l": "Downloads",
+       "v": "iCloud Drive"
+      }
+     ]
+    },
+    {
+     "h": "Tabs",
+     "rows": [
+      {
+       "l": "Landscape Tab Bar",
+       "tog": 1
+      },
+      {
+       "l": "Allow Website Tinting",
+       "tog": 0
+      },
+      {
+       "l": "Open Links",
+       "v": "In New Tab"
+      },
+      {
+       "l": "Close Tabs",
+       "v": "Manually"
+      }
+     ],
+     "f": "Allow Safari to automatically close tabs that haven’t recently been viewed."
+    },
+    {
+     "h": "Profiles",
+     "rows": [
+      {
+       "l": "New Profile",
+       "blue": 1
+      }
+     ],
+     "f": "Profiles allow you to keep your browsing separated. You may want to set up a profile for work or school."
+    },
+    {
+     "h": "Privacy & Security",
+     "l": "Privacy & Security",
+     "rows": [
+      {
+       "l": "Prevent Cross-Site Tracking",
+       "tog": 1
+      },
+      {
+       "l": "Hide IP Address",
+       "v": "From Trackers",
+       "go": "hideip"
+      },
+      {
+       "l": "Require Face ID to Unlock Private Browsing",
+       "lh": "<span style=\"display:block;white-space:normal;font-size:51px;line-height:1.16\">Require Face ID to Unlock<br>Private Browsing</span>",
+       "tog": 1
+      },
+      {
+       "l": "Fraudulent Website Warning",
+       "tog": 0
+      },
+      {
+       "l": "Not Secure Connection Warning",
+       "tog": 1
+      }
+     ],
+     "f": "<a>About Safari &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Clear History and Website Data",
+       "blue": 1,
+       "go": "clearhist"
+      }
+     ]
+    },
+    {
+     "h": "Settings for Websites",
+     "rows": [
+      {
+       "l": "Share Across Devices",
+       "tog": 1
+      },
+      {
+       "l": "Page Zoom"
+      },
+      {
+       "l": "Request Desktop Website"
+      },
+      {
+       "l": "Reader"
+      },
+      {
+       "l": "Camera"
+      },
+      {
+       "l": "Microphone"
+      },
+      {
+       "l": "Location"
+      }
+     ]
+    },
+    {
+     "h": "Accessibility",
+     "rows": [
+      {
+       "l": "Show Color in Compact Tab Bar",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Reading List",
+     "rows": [
+      {
+       "l": "Automatically Save Offline",
+       "tog": 0
+      }
+     ],
+     "f": "Automatically save all Reading List items from iCloud for offline reading."
+    },
+    {
+     "rows": [
+      {
+       "l": "Advanced",
+       "go": "safariadv"
+      }
+     ]
+    }
+   ]
+  },
+  "hideip": {
+   "title": "Hide IP Address",
+   "de": [
+    "safari",
+    "Hide IP Address"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Trackers and Websites",
+       "ck": 0
+      },
+      {
+       "l": "From Trackers",
+       "ck": 1
+      },
+      {
+       "l": "Off",
+       "ck": 0
+      }
+     ],
+     "f": "Hide your IP address from known trackers. With iCloud+, you can also hide it from websites, using iCloud Private Relay."
+    }
+   ]
+  },
+  "safariadv": {
+   "title": "Advanced",
+   "de": [
+    "safari",
+    "Advanced"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Website Data"
+      }
+     ]
+    },
+    {
+     "h": "Privacy",
+     "rows": [
+      {
+       "l": "Advanced Tracking and Fingerprinting Protection",
+       "lh": "<span style=\"display:block;white-space:normal;font-size:45px;line-height:1.06\">Advanced Tracking<br>and Fingerprinting<br>Protection</span>",
+       "v": "Private Browsing",
+       "go": "fingerprint"
+      },
+      {
+       "l": "Block All Cookies",
+       "tog": 0
+      },
+      {
+       "l": "Privacy Preserving Ad Measurement",
+       "lh": "<span style=\"display:block;white-space:normal;font-size:51px;line-height:1.16\">Privacy Preserving<br>Ad Measurement</span>",
+       "tog": 1
+      },
+      {
+       "l": "Check for Apple Pay",
+       "tog": 1
+      }
+     ],
+     "f": "Allow websites to check if Apple Pay is enabled and if you have an Apple Card account. <a>About Safari &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "JavaScript",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Developer",
+     "rows": [
+      {
+       "l": "Web Inspector",
+       "tog": 0
+      },
+      {
+       "l": "Remote Automation",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Feature Flags"
+      }
+     ]
+    }
+   ]
+  },
+  "fingerprint": {
+   "title": "Advanced Tracking and Fingerprinting Protection",
+   "de": [
+    "safariadv",
+    "Advanced Tracking and Fingerprinting Protection"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Off",
+       "ck": 0
+      },
+      {
+       "l": "Private Browsing",
+       "ck": 1
+      },
+      {
+       "l": "All Browsing",
+       "ck": 0,
+       "vk_on": {
+        "safariadv|Advanced Tracking and Fingerprinting Protection": "All Browsing"
+       }
+      }
+     ],
+     "f": "Safari will protect against advanced tracking and fingerprinting techniques, and remove tracking information from links you share and visit. Some websites may not work as expected."
+    }
+   ]
+  },
+  "clearhist": {
+   "title": "Clear History",
+   "de": [
+    "safari",
+    "Clear History and Website Data"
+   ],
+   "groups": [
+    {
+     "h": "Timeframe",
+     "rows": [
+      {
+       "l": "Last Hour",
+       "ck": 0
+      },
+      {
+       "l": "Today",
+       "ck": 0
+      },
+      {
+       "l": "Today and Yesterday",
+       "ck": 0
+      },
+      {
+       "l": "All History",
+       "ck": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Close All Tabs",
+       "tog": 0
+      }
+     ],
+     "f": "Clearing will remove related cookies and website data. History will be cleared from devices signed into your iCloud account."
+    },
+    {
+     "rows": [
+      {
+       "l": "Clear History",
+       "red": 1,
+       "ctr": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "round1": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:110px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff\">Round 1</div><div style=\"position:absolute;left:0;right:0;top:250px;text-align:center;font:800 64px Inter\"><span style=\"color:#30D158\">REAL?</span> <span style=\"color:#cfd8e6\">or</span> <span style=\"color:#FF453A\">FAKE?</span></div><div style=\"position:absolute;left:50%;top:420px;margin-left:-560px;width:1120px;height:1360px;border-radius:70px;overflow:hidden;background:#f4f6f3;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"height:230px;background:#1f7a4a;display:flex;align-items:center;gap:30px;padding:0 70px\"><svg width=\"110\" height=\"110\" viewBox=\"0 0 40 40\"><circle cx=\"20\" cy=\"20\" r=\"19\" fill=\"#fff\"/><path d=\"M20 8c8 4 10 14 0 24C10 22 12 12 20 8z\" fill=\"#1f7a4a\"/><path d=\"M20 12v18\" stroke=\"#fff\" stroke-width=\"2\"/></svg><span style=\"font:800 66px Inter;color:#fff\">Willow Creek Bank</span></div><div style=\"padding:70px 80px;color:#1c1c1e\"><div style=\"font:700 64px Inter\">Sign In</div><div style=\"font:500 38px Inter;color:#6b6b70;margin-top:44px\">Username</div><div style=\"height:120px;border:3px solid #c8cbc6;border-radius:24px;margin-top:12px;background:#fff\"></div><div style=\"font:500 38px Inter;color:#6b6b70;margin-top:36px\">Password</div><div style=\"height:120px;border:3px solid #c8cbc6;border-radius:24px;margin-top:12px;background:#fff\"></div><div style=\"height:130px;border-radius:65px;margin-top:60px;background:#1f7a4a;color:#fff;font:700 50px Inter;line-height:130px;text-align:center\">Sign In</div><div style=\"font:500 36px Inter;color:#1f7a4a;margin-top:40px;text-align:center\">Forgot username or password?</div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:200px;background:#e6e8e4\"></div><div style=\"position:absolute;left:90px;right:90px;bottom:40px;height:120px;border-radius:60px;background:rgba(120,120,128,.25);display:flex;align-items:center;justify-content:center;gap:18px;font:500 44px Inter;color:#1c1c1e\"><svg width=\"26\" height=\"36\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#1c1c1e\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#1c1c1e\" stroke-width=\"2\" fill=\"none\"/></svg><span>willowcreekbank.com</span></div></div>"
+  },
+  "round2": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:110px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff\">Round 2</div><div style=\"position:absolute;left:0;right:0;top:250px;text-align:center;font:800 64px Inter\"><span style=\"color:#30D158\">REAL?</span> <span style=\"color:#cfd8e6\">or</span> <span style=\"color:#FF453A\">FAKE?</span></div><div style=\"position:absolute;left:50%;top:400px;margin-left:-830px;width:620px;z-index:2\"><div style=\"font:600 34px Inter;color:#AEAEB2;margin-bottom:12px\">Text Message · now</div><div style=\"background:#26252A;border-radius:50px;padding:36px 44px;font:400 44px Inter;line-height:1.32;color:#fff\">Willow Creek Bank: Your account is locked. Tap here to verify now: willowcreekbank-secure-login.co</div></div><div style=\"position:absolute;left:50%;top:420px;margin-left:-150px;width:990px;height:1360px;border-radius:70px;overflow:hidden;background:#f4f6f3;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"height:230px;background:#1f7a4a;display:flex;align-items:center;gap:30px;padding:0 70px\"><svg width=\"110\" height=\"110\" viewBox=\"0 0 40 40\"><circle cx=\"20\" cy=\"20\" r=\"19\" fill=\"#fff\"/><path d=\"M20 8c8 4 10 14 0 24C10 22 12 12 20 8z\" fill=\"#1f7a4a\"/><path d=\"M20 12v18\" stroke=\"#fff\" stroke-width=\"2\"/></svg><span style=\"font:800 66px Inter;color:#fff\">Willow Creek Bank</span></div><div style=\"padding:70px 80px;color:#1c1c1e\"><div style=\"font:700 64px Inter\">Sign In</div><div style=\"font:500 38px Inter;color:#6b6b70;margin-top:44px\">Username</div><div style=\"height:120px;border:3px solid #c8cbc6;border-radius:24px;margin-top:12px;background:#fff\"></div><div style=\"font:500 38px Inter;color:#6b6b70;margin-top:36px\">Password</div><div style=\"height:120px;border:3px solid #c8cbc6;border-radius:24px;margin-top:12px;background:#fff\"></div><div style=\"height:130px;border-radius:65px;margin-top:60px;background:#1f7a4a;color:#fff;font:700 50px Inter;line-height:130px;text-align:center\">Sign In</div><div style=\"font:500 36px Inter;color:#1f7a4a;margin-top:40px;text-align:center\">Forgot username or password?</div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:200px;background:#e6e8e4\"></div><div style=\"position:absolute;left:90px;right:90px;bottom:40px;height:120px;border-radius:60px;background:rgba(120,120,128,.25);display:flex;align-items:center;justify-content:center;gap:18px;font:500 44px Inter;color:#1c1c1e\"><svg width=\"26\" height=\"36\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#1c1c1e\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#1c1c1e\" stroke-width=\"2\" fill=\"none\"/></svg><span>willowcreekbank-secure-login.co</span></div></div>"
+  },
+  "round3": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:110px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff\">Round 3</div><div style=\"position:absolute;left:0;right:0;top:250px;text-align:center;font:800 64px Inter\"><span style=\"color:#30D158\">REAL?</span> <span style=\"color:#cfd8e6\">or</span> <span style=\"color:#FF453A\">FAKE?</span></div><div style=\"position:absolute;left:50%;top:420px;margin-left:-560px;width:1120px;height:1360px;border-radius:70px;overflow:hidden;background:#C62828;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"position:absolute;left:70px;right:70px;top:160px;text-align:center;color:#fff\"><div style=\"font-size:200px;line-height:1\">⚠️</div><div style=\"font:900 92px Inter;margin-top:50px;line-height:1.1\">WARNING!</div><div style=\"font:700 66px Inter;margin-top:26px;line-height:1.2\">Your iPhone has a virus!</div><div style=\"font:500 46px Inter;margin-top:50px;line-height:1.35\">Your personal data is at risk. Do not close this page.</div><div style=\"background:#fff;color:#C62828;border-radius:40px;padding:40px;margin-top:60px;font:800 52px Inter;line-height:1.3\">Call Apple Support now:<br>1-800-000-0000</div></div></div>"
+  },
+  "round4": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:110px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff\">Round 4</div><div style=\"position:absolute;left:0;right:0;top:250px;text-align:center;font:800 64px Inter\"><span style=\"color:#30D158\">REAL?</span> <span style=\"color:#cfd8e6\">or</span> <span style=\"color:#FF453A\">FAKE?</span></div><div style=\"position:absolute;left:50%;top:420px;margin-left:-560px;width:1120px;height:1360px;border-radius:70px;overflow:hidden;background:#C9302C;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"position:absolute;left:90px;right:90px;top:170px;color:#fff\"><svg width=\"170\" height=\"150\" viewBox=\"0 0 34 30\"><path d=\"M17 2L32 28H2z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M17 11v8\" stroke=\"#fff\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"17\" cy=\"23.2\" r=\"1.6\" fill=\"#fff\"/></svg><div style=\"font:700 72px Inter;margin-top:50px;line-height:1.15\">Deceptive Website Warning</div><div style=\"font:400 46px Inter;margin-top:36px;line-height:1.38\">This website may try to trick you into doing something dangerous, like installing software or disclosing personal or financial information, like passwords, phone numbers or credit cards.</div><div style=\"display:flex;gap:30px;margin-top:70px\"><div style=\"flex:1;height:130px;border-radius:65px;background:#fff;color:#C9302C;font:700 48px Inter;line-height:130px;text-align:center\">Go Back</div><div style=\"flex:1;height:130px;border-radius:65px;border:4px solid rgba(255,255,255,.8);font:600 48px Inter;line-height:122px;text-align:center\">Show Details</div></div></div></div>"
+  },
+  "bankcall": {
+   "tipo": "html",
+   "html": "<h3>Call the number on your card</h3><div style=\"position:absolute;left:50%;top:430px;margin-left:-640px;width:1280px;height:800px;border-radius:60px;background:linear-gradient(150deg,#2c3e50,#1b2631);box-shadow:0 40px 100px rgba(0,0,0,.55);overflow:hidden\"><div style=\"position:absolute;left:0;right:0;top:90px;height:160px;background:#111\"></div><div style=\"position:absolute;left:80px;top:330px;width:700px;height:110px;background:repeating-linear-gradient(90deg,#f1ede2 0 22px,#e2dccd 22px 44px);border-radius:10px\"></div><div style=\"position:absolute;left:800px;top:340px;font:600 48px Inter;color:#cfd8e6\">123</div><div style=\"position:absolute;left:80px;right:80px;top:520px;font:500 42px Inter;color:#cfd8e6\">Questions about your account? Call us:</div><div style=\"position:absolute;left:66px;top:590px;padding:16px 30px;border-radius:24px;background:rgba(255,214,10,.16);box-shadow:0 0 0 6px #FFD60A inset;font:800 72px Inter;color:#FFD60A\">1-800-555-0100</div></div><div class=\"corpo\" style=\"top:1360px\">Not from a text. <b>Not from a pop-up.</b></div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>Pop quiz</h3><div style=\"position:absolute;left:110px;right:110px;top:420px;display:flex;flex-direction:column;gap:30px\"><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">1</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">Which switch shows the red warning page?</div><li data-k=\"1\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Fraudulent Website Warning: ON</li></div><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">2</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">Which one stops the fake virus windows?</div><li data-k=\"2\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Block Pop-ups: ON</li></div><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">3</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">What keeps strangers from following you?</div><li data-k=\"3\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Prevent Cross-Site Tracking + Hide IP Address</li></div><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">4</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">And the nosy fingerprinters?</div><li data-k=\"4\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Fingerprinting Protection: All Browsing</li></div><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">5</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">And now and then?</div><li data-k=\"5\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Clear History and Website Data</li></div></div>"
+  }
+ }
+}

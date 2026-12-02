@@ -1,0 +1,841 @@
+{
+ "_doc": "Vídeo 14 — What a stranger sees on your locked iPhone. Telas além de telas/comum.json. lockdemo-* = demos; lk-* = telas desenhadas mostradas pelos eventos das demos; _v14-estado guarda as marcas/chaves das figuras em html.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "lockdemo-before1": {
+   "tipo": "lock",
+   "notifs": [
+    {
+     "ic": "messages",
+     "t": "Mike",
+     "m": "Grandma, call me when you get this. Love you!",
+     "q": "now",
+     "l": "Messages"
+    },
+    {
+     "ic": "L:HB:#1F5FBF",
+     "t": "Hometown Bank",
+     "m": "Your verification code is 4726. Don’t share it with anyone.",
+     "q": "now"
+    }
+   ]
+  },
+  "lockdemo-after1": {
+   "alias": "previews",
+   "eventos": [
+    {
+     "dt": -0.1,
+     "op": "show",
+     "s": "lk-after1",
+     "top": 1
+    }
+   ]
+  },
+  "lk-after1": {
+   "tipo": "lock",
+   "notifs": [
+    {
+     "ic": "messages",
+     "t": "Messages",
+     "m": "Notification",
+     "q": "now"
+    },
+    {
+     "ic": "L:HB:#1F5FC0",
+     "t": "Hometown Bank",
+     "m": "Notification",
+     "q": "now"
+    }
+   ]
+  },
+  "lockdemo-count": {
+   "tipo": "lock",
+   "notifs": [],
+   "eventos": [
+    {
+     "dt": -0.19,
+     "op": "show",
+     "s": "lk-count",
+     "top": 1
+    }
+   ]
+  },
+  "lk-count": {
+   "nonav": true,
+   "over": "<div class=\"lk lockbg\" style=\"position:absolute;inset:0\"><svg class=\"pad\" width=\"40\" height=\"54\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#fff\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\"/></svg><div class=\"d\">Wednesday, December 2</div><div class=\"h\">9:41</div><div class=\"bt\" style=\"left:110px\"><svg width=\"56\" height=\"70\" viewBox=\"0 0 14 18\"><path d=\"M5 0h4v6l2 3v9H3V9l2-3z\" fill=\"#fff\"/></svg></div><div class=\"bt\" style=\"right:110px\"><svg width=\"70\" height=\"56\" viewBox=\"0 0 20 16\"><rect x=\"1\" y=\"3\" width=\"18\" height=\"12\" rx=\"3\" fill=\"#fff\"/><circle cx=\"10\" cy=\"9\" r=\"3.5\" fill=\"#333\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:400px;text-align:center\"><span style=\"display:inline-block;padding:22px 50px;border-radius:50px;background:rgba(60,60,70,.55);backdrop-filter:blur(20px);font:600 42px Inter\">3 Notifications</span></div></div>"
+  },
+  "lockdemo-before2": {
+   "tipo": "lock",
+   "notifs": [
+    {
+     "ic": "L:HB:#1F5FC1",
+     "t": "Hometown Bank",
+     "m": "Notification",
+     "q": "8m ago"
+    },
+    {
+     "ic": "L:Rx:#E5484D",
+     "t": "Main Street Pharmacy",
+     "m": "Notification",
+     "q": "21m ago",
+     "l": "Pharmacy"
+    },
+    {
+     "ic": "L:VF:#0F9D8A",
+     "t": "Valley Family Practice",
+     "m": "Notification",
+     "q": "9:02 AM"
+    }
+   ]
+  },
+  "lockdemo-after2": {
+   "tipo": "lock",
+   "notifs": []
+  },
+  "lockdemo-before3": {
+   "tipo": "lock",
+   "notifs": [],
+   "html": "<span data-l=\"Calendar\"></span>",
+   "eventos": [
+    {
+     "dt": 0.9,
+     "op": "tap",
+     "x": 70,
+     "y": 1300,
+     "d": 0.6
+    },
+    {
+     "dt": 1.3,
+     "op": "pop",
+     "s": "lk-widgets",
+     "d": 0.5
+    }
+   ]
+  },
+  "lk-widgets": {
+   "nonav": true,
+   "over": "<div class=\"lockbg\" style=\"position:absolute;inset:0;filter:brightness(.7)\"></div><div style=\"position:absolute;left:60px;right:60px;top:200px;height:120px;border-radius:60px;background:rgba(60,60,70,.6);display:flex;align-items:center;padding-left:44px;gap:24px\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#C7C7CC\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#C7C7CC\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg><span style=\"font:400 48px Inter;color:#C7C7CC\">Search</span></div><div style=\"position:absolute;left:60px;right:60px;top:380px;display:flex;flex-direction:column;gap:40px\"><div data-l=\"Calendar\" style=\"background:rgba(40,40,52,.72);backdrop-filter:blur(30px);border-radius:60px;padding:40px 48px;height:520px;box-sizing:border-box\"><div style=\"font:700 36px Inter;color:#FF453A;letter-spacing:1px\">TUESDAY, DECEMBER 8</div><div style=\"font:700 60px Inter;margin-top:24px\">Dr. Miller</div><div style=\"font:500 46px Inter;color:#C7C7CC;margin-top:6px\">10:30 AM – 11:15 AM</div><div style=\"font:400 40px Inter;color:#AEAEB2;margin-top:6px\">Valley Family Practice</div><div style=\"border-left:8px solid #FF453A;padding-left:24px;margin-top:30px;font:500 40px Inter\">Blood pressure check</div></div><div style=\"background:rgba(40,40,52,.72);backdrop-filter:blur(30px);border-radius:60px;padding:40px 48px;height:400px;box-sizing:border-box\"><div style=\"font:700 36px Inter;color:#FF9F0A;letter-spacing:1px\">REMINDERS</div><div style=\"font:500 50px Inter;margin-top:26px\">○&nbsp; Pick up prescription</div><div style=\"font:500 50px Inter;margin-top:20px\">○&nbsp; Call Mary about Sunday</div><div style=\"font:500 50px Inter;margin-top:20px\">○&nbsp; Water the tomatoes</div></div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:40px\"><div style=\"background:rgba(40,40,52,.72);backdrop-filter:blur(30px);border-radius:60px;padding:40px 48px;height:420px;box-sizing:border-box\"><div style=\"font:700 36px Inter;color:#fff;letter-spacing:1px\">PHOTOS</div><div style=\"margin-top:24px;height:250px;border-radius:36px;background:linear-gradient(135deg,#90BE6D,#43AA8B)\"></div></div><div style=\"background:rgba(40,40,52,.72);backdrop-filter:blur(30px);border-radius:60px;padding:40px 48px;height:420px;box-sizing:border-box\"><div style=\"font:700 36px Inter;color:#64D2FF;letter-spacing:1px\">WEATHER</div><div style=\"font:300 120px Inter;margin-top:10px\">54°</div><div style=\"font:500 40px Inter;color:#C7C7CC\">Springfield · Sunny</div></div></div></div>"
+  },
+  "lockdemo-after3": {
+   "tipo": "lock",
+   "notifs": [],
+   "eventos": [
+    {
+     "dt": 0.9,
+     "op": "tap",
+     "x": 70,
+     "y": 1300,
+     "d": 0.6
+    },
+    {
+     "dt": 1.4,
+     "op": "pass",
+     "v": {
+      "prompt": "Enter Passcode",
+      "n": 6,
+      "f": 0
+     }
+    }
+   ]
+  },
+  "lockdemo-before4": {
+   "tipo": "lock",
+   "notifs": [],
+   "eventos": [
+    {
+     "dt": -0.25,
+     "op": "pass",
+     "v": null
+    },
+    {
+     "dt": -0.19,
+     "op": "show",
+     "s": "lk-open",
+     "top": 1
+    }
+   ]
+  },
+  "lk-open": {
+   "nonav": true,
+   "over": "<div class=\"lk lockbg\" style=\"position:absolute;inset:0\"><svg class=\"pad\" width=\"54\" height=\"54\" viewBox=\"0 0 27 27\" style=\"margin-left:-8px\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#fff\"/><path d=\"M15 11V7a5 5 0 0 1 10 0v2\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\"/></svg><div class=\"d\">Wednesday, December 2</div><div class=\"h\">9:41</div><div class=\"bt\" style=\"left:110px\"><svg width=\"56\" height=\"70\" viewBox=\"0 0 14 18\"><path d=\"M5 0h4v6l2 3v9H3V9l2-3z\" fill=\"#fff\"/></svg></div><div class=\"bt\" style=\"right:110px\"><svg width=\"70\" height=\"56\" viewBox=\"0 0 20 16\"><rect x=\"1\" y=\"3\" width=\"18\" height=\"12\" rx=\"3\" fill=\"#fff\"/><circle cx=\"10\" cy=\"9\" r=\"3.5\" fill=\"#333\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:90px;text-align:center;font:500 40px Inter;color:rgba(255,255,255,.85)\">Swipe up to open</div></div>"
+  },
+  "lockdemo-after4": {
+   "tipo": "lock",
+   "notifs": []
+  },
+  "notifications": {
+   "title": "Notifications",
+   "de": [
+    "settings",
+    "Notifications"
+   ],
+   "hero": {
+    "ic": "notifications",
+    "t": "Notifications",
+    "d": "Choose how notifications appear on iPhone, and turn them on or off for each app."
+   },
+   "html": "<div class=\"hd\">Display As</div><div class=\"grp\" style=\"padding:44px 20px 40px;display:flex;justify-content:space-around\"><div data-l=\"Count\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><text x=\"80\" y=\"262\" font-family=\"Inter\" font-size=\"17\" fill=\"#C7C7CC\" text-anchor=\"middle\">3 Notifications</text></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">Count</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|Count\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"Stack\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"30\" y=\"236\" width=\"100\" height=\"10\" rx=\"5\" fill=\"#5A5A5E\"/><rect x=\"22\" y=\"196\" width=\"116\" height=\"36\" rx=\"10\" fill=\"#8E8E93\"/></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">Stack</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|Stack\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"List\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"18\" y=\"140\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"178\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"216\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"254\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">List</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|List\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div></div><div class=\"ft\">Choose how notifications appear on the Lock Screen.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Scheduled Summary",
+       "v": "Off"
+      },
+      {
+       "l": "Summarize Notifications",
+       "v": "On"
+      },
+      {
+       "l": "Show Previews",
+       "v": "Always",
+       "go": "previews"
+      },
+      {
+       "l": "Screen Sharing",
+       "v": "Notifications Off"
+      }
+     ]
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Announce Notifications",
+       "v": "On",
+       "go": "announce"
+      },
+      {
+       "l": "Siri Suggestions"
+      }
+     ]
+    },
+    {
+     "h": "Notification Style",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Hometown Bank",
+       "ic": "L:HB:#1F5FC2",
+       "sub": "Banners, Sounds",
+       "go": "appnotif"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Main Street Pharmacy",
+       "ic": "L:Rx:#E5484E",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Valley Family Practice",
+       "ic": "L:VF:#0F9D8B",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "sub": "Banners"
+      }
+     ]
+    }
+   ]
+  },
+  "previews": {
+   "title": "Show Previews",
+   "de": [
+    "notifications",
+    "Show Previews"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Always",
+       "ck": 1
+      },
+      {
+       "l": "When Unlocked",
+       "ck": 0,
+       "vk_on": {
+        "notifications|Show Previews": "When Unlocked"
+       }
+      },
+      {
+       "l": "Never",
+       "ck": 0
+      }
+     ],
+     "f": "Notification previews will be shown whether iPhone is locked or unlocked."
+    }
+   ]
+  },
+  "appnotif": {
+   "title": "Hometown Bank",
+   "de": [
+    "notifications",
+    "Hometown Bank"
+   ],
+   "html": "<div class=\"grp\"><div class=\"row noic nochev\"><div class=\"l \">Allow Notifications</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div><div class=\"grp\"><div class=\"row noic nochev\"><div class=\"l \">Time Sensitive Notifications</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"ft\">Time Sensitive notifications are always delivered immediately and remain on the Lock Screen for an hour.</div><div class=\"gap\"></div><div class=\"hd\">Alerts</div><div class=\"grp\"><div style=\"display:flex;justify-content:space-around;padding:40px 10px 36px\"><div data-l=\"Lock Screen\" style=\"text-align:center;width:300px;padding:10px 0\"><svg width=\"130\" height=\"230\" viewBox=\"0 0 130 230\"><rect x=\"4\" y=\"4\" width=\"122\" height=\"222\" rx=\"22\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><path d=\"M58 48v-6a7 7 0 0 1 14 0v6\" stroke=\"#C7C7CC\" stroke-width=\"4\" fill=\"none\"/><rect x=\"54\" y=\"47\" width=\"22\" height=\"16\" rx=\"3\" fill=\"#C7C7CC\"/><text x=\"65\" y=\"104\" font-family=\"Inter\" font-weight=\"700\" font-size=\"28\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"16\" y=\"150\" width=\"98\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/></svg><div style=\"font:400 40px Inter;margin:16px 0 18px;white-space:nowrap\">Lock Screen</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"tog\" data-k=\"appnotif|Lock Screen\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;filter:hue-rotate(76deg) saturate(1.6);display:flex;align-items:center;justify-content:center\"><i style=\"display:none\"></i><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#39393D\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"Notification Center\" style=\"text-align:center;width:300px;padding:10px 0\"><svg width=\"130\" height=\"230\" viewBox=\"0 0 130 230\"><rect x=\"4\" y=\"4\" width=\"122\" height=\"222\" rx=\"22\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"16\" y=\"40\" width=\"98\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"16\" y=\"78\" width=\"98\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"16\" y=\"116\" width=\"98\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"16\" y=\"154\" width=\"98\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/></svg><div style=\"font:400 40px Inter;margin:16px 0 18px;white-space:nowrap\">Notification Center</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div style=\"position:absolute;inset:0;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"Banners\" style=\"text-align:center;width:300px;padding:10px 0\"><svg width=\"130\" height=\"230\" viewBox=\"0 0 130 230\"><rect x=\"4\" y=\"4\" width=\"122\" height=\"222\" rx=\"22\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"16\" y=\"26\" width=\"98\" height=\"34\" rx=\"10\" fill=\"#8E8E93\"/><rect x=\"22\" y=\"90\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/><rect x=\"22\" y=\"130\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/><rect x=\"22\" y=\"170\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/><rect x=\"56\" y=\"90\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/><rect x=\"56\" y=\"130\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/><rect x=\"56\" y=\"170\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/><rect x=\"90\" y=\"90\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/><rect x=\"90\" y=\"130\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/><rect x=\"90\" y=\"170\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#48484A\"/></svg><div style=\"font:400 40px Inter;margin:16px 0 18px;white-space:nowrap\">Banners</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div style=\"position:absolute;inset:0;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div></div><div class=\"row noic temv\"><div class=\"l \">Banner Style</div><div class=\"v\">Temporary</div><svg class=\"ch\" width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div><div class=\"gap\"></div><div class=\"grp\"><div class=\"row noic nochev\"><div class=\"l \">Sounds</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div class=\"row noic nochev\"><div class=\"l \">Badges</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "h": "Show Previews",
+     "rows": [
+      {
+       "l": "Always (Default)",
+       "ck": 1
+      },
+      {
+       "l": "When Unlocked",
+       "ck": 0
+      },
+      {
+       "l": "Never",
+       "ck": 0,
+       "go": "notifications"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notification Grouping",
+       "v": "Automatic"
+      }
+     ]
+    }
+   ]
+  },
+  "accessibility": {
+   "title": "Accessibility",
+   "de": [
+    "settings",
+    "Accessibility"
+   ],
+   "hero": {
+    "ic": "accessibility",
+    "t": "Accessibility",
+    "d": "Personalize iPhone in ways that work best for you with features for vision, hearing, physical and motor, speech, and more. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "h": "Vision",
+     "rows": [
+      {
+       "l": "VoiceOver",
+       "v": "Off",
+       "ic": "voiceover"
+      },
+      {
+       "l": "Zoom",
+       "v": "Off",
+       "ic": "zoom"
+      },
+      {
+       "l": "Display & Text Size",
+       "ic": "textsize"
+      },
+      {
+       "l": "Motion",
+       "ic": "motion_a"
+      },
+      {
+       "l": "Read & Speak",
+       "ic": "readspeak"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off",
+       "ic": "audiodesc"
+      }
+     ]
+    },
+    {
+     "h": "Physical and Motor",
+     "rows": [
+      {
+       "l": "Touch",
+       "ic": "touch"
+      },
+      {
+       "l": "Face ID & Attention",
+       "ic": "faceid"
+      },
+      {
+       "l": "Switch Control",
+       "v": "Off",
+       "ic": "switchctl"
+      },
+      {
+       "l": "Voice Control",
+       "v": "Off",
+       "ic": "voicectl"
+      },
+      {
+       "l": "Eye Tracking",
+       "v": "Off",
+       "ic": "L:◎:#0A84FF"
+      },
+      {
+       "l": "Side Button",
+       "ic": "sidebutton"
+      },
+      {
+       "l": "Control Nearby Devices",
+       "ic": "nearbydev"
+      },
+      {
+       "l": "Apple TV Remote",
+       "ic": "L:▮:#8E8E93"
+      },
+      {
+       "l": "Keyboards & Typing",
+       "ic": "keyboards_a"
+      }
+     ]
+    },
+    {
+     "h": "Hearing",
+     "rows": [
+      {
+       "l": "Hearing Devices",
+       "ic": "hearing"
+      },
+      {
+       "l": "Hearing Control Center",
+       "ic": "hearingcc"
+      },
+      {
+       "l": "Sound Recognition",
+       "v": "Off",
+       "ic": "soundrec"
+      },
+      {
+       "l": "Audio & Visual",
+       "ic": "audiovisual"
+      },
+      {
+       "l": "Subtitles & Captioning",
+       "ic": "subtitles"
+      },
+      {
+       "l": "Live Captions",
+       "ic": "captions"
+      },
+      {
+       "l": "Music Haptics",
+       "v": "Off",
+       "ic": "L:♫:#FF2D55"
+      }
+     ]
+    },
+    {
+     "h": "Speech",
+     "rows": [
+      {
+       "l": "Live Speech",
+       "v": "Off",
+       "ic": "L:💬:#0A84FF"
+      },
+      {
+       "l": "Vocal Shortcuts",
+       "v": "Off",
+       "ic": "L:⌁:#0A84FF"
+      },
+      {
+       "l": "Personal Voice",
+       "ic": "L:◉:#0A84FF"
+      }
+     ]
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "Guided Access",
+       "v": "Off",
+       "ic": "guidedaccess"
+      },
+      {
+       "l": "Assistive Access",
+       "ic": "L:☺:#0A84FF"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off",
+       "ic": "a11yshortcut"
+      },
+      {
+       "l": "Per-App Settings",
+       "ic": "L:⚙:#0A84FF"
+      }
+     ]
+    }
+   ]
+  },
+  "attention": {
+   "title": "Face ID & Attention",
+   "de": [
+    "accessibility",
+    "Face ID & Attention"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Require Attention for Face ID",
+       "tog": 0
+      }
+     ],
+     "f": "TrueDepth camera will provide an additional level of security by verifying that you are looking at iPhone before unlocking. Some sunglasses may block attention detection."
+    },
+    {
+     "rows": [
+      {
+       "l": "Attention Aware Features",
+       "tog": 0
+      }
+     ],
+     "f": "iPhone will check for attention before dimming the display, expanding a notification when locked, or lowering the volume of some alerts."
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptic on Successful Authentication",
+       "lh": "<span style=\"display:block;white-space:normal;line-height:1.15\">Haptic on Successful Authentication</span>",
+       "tog": 0
+      }
+     ],
+     "f": "Play a haptic when Face ID successfully authenticates."
+    }
+   ]
+  },
+  "announce": {
+   "title": "Announce Notifications",
+   "de": [
+    "notifications",
+    "Announce Notifications"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Announce Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Siri will read out new notifications from apps when you’re wearing connected headphones or are in CarPlay."
+    },
+    {
+     "h": "Announce When Connected To",
+     "rows": [
+      {
+       "l": "Headphones",
+       "tog": 1
+      },
+      {
+       "l": "CarPlay",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Reply Without Confirmation",
+       "tog": 0
+      }
+     ],
+     "f": "Siri will send your reply without confirming what you said."
+    },
+    {
+     "h": "Announce Notifications From",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "On"
+      },
+      {
+       "l": "Hometown Bank",
+       "ic": "L:HB:#1F5FC3",
+       "v": "On"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "v": "Off"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "On"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "v": "On"
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "v": "On"
+      }
+     ]
+    }
+   ]
+  },
+  "_v14-estado": {
+   "title": "",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Count",
+       "ck": 0,
+       "k": "notifications|Count"
+      },
+      {
+       "l": "Stack",
+       "ck": 1,
+       "k": "notifications|Stack"
+      },
+      {
+       "l": "List",
+       "ck": 0,
+       "k": "notifications|List"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Lock Screen",
+       "tog": 1,
+       "k": "appnotif|Lock Screen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>Before and after</h3><div style=\"position:absolute;left:90px;right:90px;top:380px\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-bottom:26px;font:800 48px Inter;letter-spacing:3px;text-align:center\"><span style=\"color:#FF6B5E\">BEFORE</span><span style=\"color:#7fe09a\">AFTER</span></div><li data-k=\"1\" style=\"list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:30px;background:none;padding:0;margin:0 0 40px;position:relative\"><div style=\"background:rgba(255,80,70,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2\">Every word of your texts</div><div style=\"background:rgba(127,224,154,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2;color:#C9F5D4\">Only “Notification”</div></li><li data-k=\"2\" style=\"list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:30px;background:none;padding:0;margin:0 0 40px;position:relative\"><div style=\"background:rgba(255,80,70,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2\">A long pile of messages</div><div style=\"background:rgba(127,224,154,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2;color:#C9F5D4\">A small number (Count)</div></li><li data-k=\"3\" style=\"list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:30px;background:none;padding:0;margin:0 0 40px;position:relative\"><div style=\"background:rgba(255,80,70,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2\">Bank and pharmacy names</div><div style=\"background:rgba(127,224,154,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2;color:#C9F5D4\">Off the Lock Screen</div></li><li data-k=\"4\" style=\"list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:30px;background:none;padding:0;margin:0 0 40px;position:relative\"><div style=\"background:rgba(255,80,70,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2\">Calendar with one swipe</div><div style=\"background:rgba(127,224,154,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2;color:#C9F5D4\">Face ID first</div></li><li data-k=\"5\" style=\"list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:30px;background:none;padding:0;margin:0 0 40px;position:relative\"><div style=\"background:rgba(255,80,70,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2\">A sleeping face unlocks it</div><div style=\"background:rgba(127,224,154,.14);border-radius:36px;padding:60px 44px;font:600 58px Inter;line-height:1.2;color:#C9F5D4\">Eyes must be open</div></li></div>"
+  }
+ }
+}

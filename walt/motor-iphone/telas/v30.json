@@ -1,0 +1,502 @@
+{
+ "_doc": "Vídeo 30 — Legacy Contact. Telas além de telas/comum.json.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "legacy": {
+   "title": "Legacy Contact",
+   "de": [
+    "signin",
+    "Legacy Contact"
+   ],
+   "abre": "show",
+   "hero": {
+    "ic": "legacy",
+    "t": "Legacy Contact",
+    "d": "A Legacy Contact is someone you trust to have access to the data in your account after your death. <a>Learn more…</a>"
+   },
+   "html": "<style>#s-legacy .added{display:none}#views:has(#s-legacyshare .content[style*=\"translateY\"]) #s-legacy .added{display:block}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 90\"]) #s-legacy .theirs{visibility:visible!important}</style>",
+   "over": "<div class=\"theirs\" style=\"position:absolute;left:90px;right:90px;top:1180px;height:1060px;visibility:hidden;z-index:30;background:#000;border-radius:60px;box-shadow:0 0 0 6px #3A3A3C,0 40px 90px rgba(0,0,0,.7);padding:50px 50px\"><div style=\"font:400 38px Inter;color:#8E8E93\">On your Legacy Contact’s iPhone</div><div style=\"font:700 60px Inter;margin-top:20px\">Legacy Contact</div><div style=\"font:600 40px Inter;color:#98989F;margin:44px 0 18px 40px\">Legacy Contact For</div><div style=\"background:#1C1C1E;border-radius:50px;padding:36px 40px;display:flex;align-items:center;gap:30px\"><div style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 44px Inter;display:flex;align-items:center;justify-content:center\">WH</div><div style=\"font:500 50px Inter\">Walt Harper</div></div><div data-l=\"Request Access\" style=\"margin-top:60px;width:890px;height:150px;border-radius:75px;background:#0A84FF;font:600 52px Inter;line-height:150px;text-align:center\">Request Access</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:30px;line-height:1.35\">You’ll need the access key and a death certificate.</div></div>",
+   "tapa": {
+    "Add Legacy Contact": {
+     "pass": "Enter Passcode"
+    }
+   },
+   "groups": [
+    {
+     "cls": "added",
+     "h": "Legacy Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "av": "MH",
+       "sub": "Access key shared"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Add Legacy Contact",
+       "blue": 1
+      }
+     ],
+     "f": "Your Legacy Contact will need your access key and a death certificate to request access to your data."
+    }
+   ]
+  },
+  "legacypick": {
+   "title": "",
+   "de": [
+    "legacy",
+    "Add Legacy Contact"
+   ],
+   "hero": {
+    "ic": "legacy",
+    "t": "Choose a Legacy Contact",
+    "d": "Choose a family member, or someone from your contacts. They don’t need an Apple device, but they must be at least 13 years old."
+   },
+   "groups": [
+    {
+     "h": "Family Members",
+     "l": "Legacy Contact",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "av": "MH",
+       "sub": "Daughter",
+       "go": "legacyshare"
+      },
+      {
+       "l": "Tom Harper",
+       "av": "TH",
+       "sub": "Son"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Choose Someone Else",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "legacyshare": {
+   "title": "",
+   "html": "<div style=\"text-align:center;padding:0 70px\"><div style=\"width:180px;height:180px;border-radius:90px;margin:0 auto;background:#8E8E93;display:flex;align-items:center;justify-content:center\"><svg width=\"110\" height=\"110\" viewBox=\"0 0 87 87\"><circle cx=\"34\" cy=\"43.5\" r=\"13\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/><path d=\"M46 43.5h24M60 43.5v10M68 43.5v7\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg></div><div style=\"font:700 72px Inter;margin-top:40px\">Share Access Key</div><div style=\"font:400 46px Inter;color:#8E8E93;line-height:1.35;margin-top:24px\">Mary will need this access key and a death certificate to request access. How would you like to share it?</div></div><div style=\"margin:70px auto 0;width:820px;height:760px;background:#F3EAD7;border-radius:16px;padding:60px 60px;color:#2b2a33;box-shadow:0 20px 50px rgba(0,0,0,.5)\"><div style=\"font:700 46px Inter\">Legacy Contact Access Key</div><div style=\"font:400 32px Inter;color:#555;margin-top:12px\">Walt Harper · for Mary Harper</div><div style=\"margin-top:60px;font:600 44px Inter;letter-spacing:4px;line-height:1.6;filter:blur(7px)\">4FQ7-K2ZP-9MXD-TR3W-8HNB-LC6V-Q1YE-5JSA</div><div style=\"margin:70px auto 0;width:200px;height:200px;background:repeating-conic-gradient(#2b2a33 0 25%,#F3EAD7 0 50%) 0 0/40px 40px;filter:blur(5px)\"></div></div><div style=\"padding:80px 60px 0\"><div data-l=\"Send an iMessage\" style=\"height:150px;border-radius:75px;background:#0A84FF;font:600 52px Inter;line-height:150px;text-align:center\">Send an iMessage</div><div data-l=\"Print a Copy\" style=\"margin-top:30px;height:150px;border-radius:75px;background:rgba(120,120,128,.32);font:600 52px Inter;line-height:150px;text-align:center;color:#0A84FF\">Print a Copy</div></div>"
+  },
+  "icloud": {
+   "title": "iCloud",
+   "de": [
+    "appleacct",
+    "iCloud"
+   ],
+   "html": "<div class=\"grp\" style=\"padding:44px 52px 46px\"><div style=\"display:flex;justify-content:space-between;align-items:baseline\"><span style=\"font:600 51px Inter\">iCloud+</span><span style=\"font:400 44px Inter;color:#8E8E93\">21.4 GB of 50 GB used</span></div><div style=\"display:flex;height:34px;border-radius:10px;overflow:hidden;background:#38383A;margin-top:30px\"><i style=\"width:24%;background:#FFD60A\"></i><i style=\"width:12%;background:#BF5AF2\"></i><i style=\"width:5%;background:#FF9F0A\"></i><i style=\"width:2%;background:#0A84FF\"></i></div><div style=\"display:flex;gap:34px;font:400 36px Inter;color:#8E8E93;margin-top:22px\"><span><b style=\"color:#FFD60A\">●</b> Photos</span><span><b style=\"color:#BF5AF2\">●</b> Backups</span><span><b style=\"color:#FF9F0A\">●</b> Documents</span><span><b style=\"color:#0A84FF\">●</b> Mail</span></div></div><div class=\"gap\" style=\"height:40px\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Manage Storage",
+       "noic": 1
+      }
+     ]
+    },
+    {
+     "h": "Saved to iCloud",
+     "rows": [
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "Off",
+       "go": "icloudphotos"
+      },
+      {
+       "l": "iCloud Drive",
+       "ic": "icloud",
+       "v": "On"
+      },
+      {
+       "l": "iCloud Mail",
+       "ic": "mail",
+       "v": "On"
+      },
+      {
+       "l": "Passwords",
+       "ic": "passwords",
+       "v": "On"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes",
+       "v": "On"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "On"
+      },
+      {
+       "l": "See All"
+      }
+     ]
+    },
+    {
+     "h": "Device Backups",
+     "rows": [
+      {
+       "l": "iCloud Backup",
+       "ic": "icloud",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "iCloud+",
+     "rows": [
+      {
+       "l": "Private Relay",
+       "v": "On"
+      },
+      {
+       "l": "Hide My Email"
+      },
+      {
+       "l": "Custom Email Domain"
+      }
+     ]
+    }
+   ]
+  },
+  "icloudphotos": {
+   "title": "Photos",
+   "de": [
+    "icloud",
+    "Photos"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Sync this iPhone",
+       "tog": 0,
+       "vk_on": {
+        "icloud|Photos": "On"
+       }
+      }
+     ],
+     "f": "Automatically upload and safely store all your photos and videos in iCloud so you can browse, search, and share from any of your devices."
+    },
+    {
+     "rows": [
+      {
+       "l": "Optimize iPhone Storage",
+       "ck": 1
+      },
+      {
+       "l": "Download and Keep Originals",
+       "ck": 0
+      }
+     ],
+     "f": "If your iPhone is low on space, full-resolution photos and videos are automatically replaced with smaller, device-sized versions. Full-resolution versions can be downloaded from iCloud anytime."
+    },
+    {
+     "h": "Albums",
+     "rows": [
+      {
+       "l": "Shared Albums",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "passwords": {
+   "title": "",
+   "app": "Passwords",
+   "html": "<style>#s-passwords .fam{visibility:hidden}#s-passwords:has([data-vk=\"pw|fam\"]:not(:empty)) .fam{visibility:visible}#screen:has(#hl[style*=\"display: block\"][style*=\"width: 23\"]) #s-passwords .newsg{visibility:visible!important}#screen:has(#tap[style*=\"display: block\"][style*=\"left: 101\"]) #s-passwords .newsg{visibility:visible!important}</style><span data-vk=\"pw|fam\" style=\"display:none\"></span><div style=\"margin:-60px 60px 40px;font:700 96px Inter\">Passwords</div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:0 48px\"><div style=\"height:250px;border-radius:44px;background:#1C1C1E;padding:30px 36px;position:relative\"><div style=\"width:90px;height:90px;border-radius:45px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 87 87\"><circle cx=\"34\" cy=\"43.5\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M47 43.5h26M62 43.5v12\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;right:40px;top:34px;font:700 60px Inter\">86</div><div style=\"font:600 46px Inter;margin-top:30px\">All</div></div><div style=\"height:250px;border-radius:44px;background:#1C1C1E;padding:30px 36px;position:relative\"><div style=\"width:90px;height:90px;border-radius:45px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 87 87\"><circle cx=\"34\" cy=\"43.5\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M47 43.5h26M62 43.5v12\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;right:40px;top:34px;font:700 60px Inter\">4</div><div style=\"font:600 46px Inter;margin-top:30px\">Passkeys</div></div><div style=\"height:250px;border-radius:44px;background:#1C1C1E;padding:30px 36px;position:relative\"><div style=\"width:90px;height:90px;border-radius:45px;background:#FFD60A;display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 87 87\"><circle cx=\"34\" cy=\"43.5\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M47 43.5h26M62 43.5v12\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;right:40px;top:34px;font:700 60px Inter\">3</div><div style=\"font:600 46px Inter;margin-top:30px\">Codes</div></div><div style=\"height:250px;border-radius:44px;background:#1C1C1E;padding:30px 36px;position:relative\"><div style=\"width:90px;height:90px;border-radius:45px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 87 87\"><circle cx=\"34\" cy=\"43.5\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M47 43.5h26M62 43.5v12\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;right:40px;top:34px;font:700 60px Inter\">6</div><div style=\"font:600 46px Inter;margin-top:30px\">Wi-Fi</div></div><div style=\"height:250px;border-radius:44px;background:#1C1C1E;padding:30px 36px;position:relative\"><div style=\"width:90px;height:90px;border-radius:45px;background:#FF453A;display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 87 87\"><circle cx=\"34\" cy=\"43.5\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M47 43.5h26M62 43.5v12\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;right:40px;top:34px;font:700 60px Inter\">2</div><div style=\"font:600 46px Inter;margin-top:30px\">Security</div></div><div style=\"height:250px;border-radius:44px;background:#1C1C1E;padding:30px 36px;position:relative\"><div style=\"width:90px;height:90px;border-radius:45px;background:#FF9F0A;display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 87 87\"><circle cx=\"34\" cy=\"43.5\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M47 43.5h26M62 43.5v12\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;right:40px;top:34px;font:700 60px Inter\">0</div><div style=\"font:600 46px Inter;margin-top:30px\">Deleted</div></div></div><div style=\"font:700 58px Inter;margin:80px 60px 26px\">Shared Groups</div><div data-l=\"New Shared Group\" class=\"grp\" style=\"height:156px;display:flex;align-items:center;padding:0 51px;font:400 51px Inter;color:#0A84FF;gap:26px\"><span style=\"font:400 64px Inter\">＋</span>New Shared Group</div><div class=\"gap\" style=\"height:30px\"></div><div data-l=\"Family\" class=\"grp fam\" style=\"height:196px;display:flex;align-items:center;padding:0 51px;gap:34px\"><div style=\"width:110px;height:110px;border-radius:55px;background:#5E5CE6;display:flex;align-items:center;justify-content:center\"><svg width=\"70\" height=\"60\" viewBox=\"0 0 87 70\"><circle cx=\"30\" cy=\"22\" r=\"12\" fill=\"#fff\"/><circle cx=\"58\" cy=\"22\" r=\"12\" fill=\"#fff\"/><path d=\"M8 62c2-14 11-20 22-20s20 6 22 20zM36 62c2-14 11-20 22-20s20 6 22 20z\" fill=\"#fff\"/></svg></div><div><div style=\"font:500 51px Inter\">Family</div><div style=\"font:400 39px Inter;color:#8E8E93;margin-top:4px\">2 members · 3 passwords</div></div></div>",
+   "over": "<div class=\"newsg\" style=\"position:absolute;inset:0;visibility:hidden;z-index:30;background:rgba(0,0,0,.5)\"><div style=\"position:absolute;left:0;right:0;top:330px;bottom:0;background:#1C1C1E;border-radius:70px 70px 0 0\"><div class=\"glass\" style=\"position:absolute;left:44px;top:50px;height:120px;padding:0 40px;font:500 48px Inter;line-height:120px\">Cancel</div><div style=\"position:absolute;left:0;right:0;top:80px;text-align:center;font:600 50px Inter\">New Shared Group</div><div data-l=\"Create\" style=\"position:absolute;left:900px;top:50px;width:220px;height:120px;border-radius:60px;background:#0A84FF;font:600 48px Inter;line-height:120px;text-align:center\">Create</div><div style=\"position:absolute;left:48px;right:48px;top:260px;background:#2C2C2E;border-radius:50px;padding:0 50px\"><div style=\"height:156px;line-height:156px;font:400 51px Inter;border-bottom:2px solid #3A3A3C\"><span style=\"color:#8E8E93\">Group Name</span><span style=\"float:right\">Family</span></div><div style=\"height:156px;line-height:156px;font:400 51px Inter;color:#0A84FF\">Add People</div></div><div style=\"position:absolute;left:96px;top:610px;font:600 44px Inter;color:#98989F\">People</div><div style=\"position:absolute;left:48px;right:48px;top:700px;background:#2C2C2E;border-radius:50px;padding:0 50px\"><div style=\"height:156px;line-height:156px;font:400 51px Inter;border-bottom:2px solid #3A3A3C\">Walt Harper <span style=\"color:#8E8E93\">(Me)</span><span style=\"float:right;color:#8E8E93\">Owner</span></div><div style=\"height:156px;line-height:156px;font:400 51px Inter\">Mary Harper</div></div></div></div>",
+   "tapa": {
+    "Create": {
+     "vk": {
+      "pw|fam": "1"
+     }
+    }
+   }
+  },
+  "photossettings": {
+   "title": "Photos",
+   "de": [
+    "apps",
+    "Photos"
+   ],
+   "html": "<style>#screen:has(#hl[style*=\"display: block\"][style*=\"width: 61\"]) #s-photossettings .cam{visibility:visible!important}</style>",
+   "over": "<div class=\"cam\" style=\"position:absolute;left:120px;right:120px;top:1100px;height:1150px;visibility:hidden;z-index:30;background:#000;border-radius:60px;box-shadow:0 0 0 6px #3A3A3C,0 40px 90px rgba(0,0,0,.7);overflow:hidden\"><div style=\"position:absolute;left:0;right:0;top:0;height:200px;display:flex;align-items:center;justify-content:center;gap:40px\"><div data-l=\"Sharing from Camera\" style=\"width:600px;height:110px;border-radius:55px;background:#FFD60A;color:#000;display:flex;align-items:center;justify-content:center;gap:20px;font:600 42px Inter\"><svg width=\"70\" height=\"56\" viewBox=\"0 0 87 70\"><circle cx=\"30\" cy=\"22\" r=\"12\" fill=\"#000\"/><circle cx=\"58\" cy=\"22\" r=\"12\" fill=\"#000\"/><path d=\"M8 62c2-14 11-20 22-20s20 6 22 20zM36 62c2-14 11-20 22-20s20 6 22 20z\" fill=\"#000\"/></svg>Shared Library</div></div><div style=\"position:absolute;left:0;right:0;top:200px;bottom:240px;background:linear-gradient(160deg,#6a9a5b,#c8d89a 45%,#e9c46a)\"></div><div style=\"position:absolute;left:0;right:0;bottom:50px;display:flex;justify-content:center\"><div style=\"width:150px;height:150px;border-radius:75px;border:8px solid #fff;padding:8px\"><div style=\"width:100%;height:100%;border-radius:60px;background:#fff\"></div></div></div><div style=\"position:absolute;left:40px;bottom:200px;font:400 34px Inter;color:#fff;background:rgba(0,0,0,.4);padding:8px 20px;border-radius:20px\">Camera</div></div>",
+   "groups": [
+    {
+     "h": "Allow Photos to Access",
+     "rows": [
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "Cellular Data",
+       "ic": "cellular",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "iCloud",
+     "rows": [
+      {
+       "l": "iCloud Photos",
+       "v": "On"
+      },
+      {
+       "l": "Shared Library",
+       "v": "Set Up"
+      }
+     ],
+     "f": "Share photos and videos with up to five other people in a Shared Library. Everyone can add, edit, and delete."
+    },
+    {
+     "h": "Albums",
+     "rows": [
+      {
+       "l": "Shared Albums",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Use Face ID",
+       "tog": 1
+      }
+     ],
+     "f": "Face ID is required to view the Hidden and Recently Deleted albums."
+    },
+    {
+     "rows": [
+      {
+       "l": "Show Hidden Album",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "accesskey": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a4330,#22180f)",
+   "html": "<h3 style=\"top:150px\">Keep the key with your will</h3><div style=\"position:absolute;left:300px;top:560px;width:1320px;height:1080px;border-radius:30px;background:linear-gradient(160deg,#2f5d8a,#1f3f63);box-shadow:0 40px 90px rgba(0,0,0,.55)\"></div><div style=\"position:absolute;left:380px;top:500px;width:760px;height:1000px;background:#F3EAD7;border-radius:10px;transform:rotate(-4deg);box-shadow:0 20px 50px rgba(0,0,0,.4);padding:70px 60px;color:#3b2f25\"><div style=\"font:700 50px Inter\">Legacy Contact Access Key</div><div style=\"font:400 34px Inter;color:#6b5d4f;margin-top:12px\">Walt Harper · for Mary Harper</div><div style=\"margin-top:70px;font:600 46px Inter;letter-spacing:4px;line-height:1.6;filter:blur(8px)\">4FQ7-K2ZP-9MXD-TR3W-8HNB-LC6V-Q1YE-5JSA</div><div style=\"margin:80px 0 0;width:220px;height:220px;background:repeating-conic-gradient(#3b2f25 0 25%,#F3EAD7 0 50%) 0 0/44px 44px;filter:blur(6px)\"></div></div><div style=\"position:absolute;left:1080px;top:620px;width:600px;height:880px;background:#efe6cf;border-radius:10px;transform:rotate(5deg);box-shadow:0 20px 50px rgba(0,0,0,.4);padding:70px 56px;color:#3b2f25\"><div style=\"font:900 72px 'Playfair Display',serif\">Last Will</div><div style=\"margin-top:50px;height:14px;background:#d8ccb0;border-radius:7px\"></div><div style=\"margin-top:30px;height:14px;width:80%;background:#d8ccb0;border-radius:7px\"></div><div style=\"margin-top:30px;height:14px;background:#d8ccb0;border-radius:7px\"></div><div style=\"margin-top:30px;height:14px;width:60%;background:#d8ccb0;border-radius:7px\"></div></div><div class=\"rod\" style=\"bottom:110px\">Apple can’t look up or replace a lost key.<br>The blue folder, in the desk drawer.</div>"
+  },
+  "paper": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a4330,#22180f)",
+   "html": "<h3 style=\"top:150px\">A few words on paper</h3><div style=\"position:absolute;left:170px;top:470px;width:900px;height:1250px;background:#F3EAD7;border-radius:10px;transform:rotate(-3deg);box-shadow:0 30px 70px rgba(0,0,0,.45);padding:90px 80px;color:#3b2f25\"><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:800;font-size:76px\">About our photos</div><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:56px;line-height:1.9;margin-top:50px\">The lake, 1988 — Uncle Joe<br>Albums in the hall closet<br>Wedding photos: blue box<br>Mom’s recipes: kitchen drawer</div></div><div style=\"position:absolute;left:1020px;top:640px;width:760px;height:1000px;background:#efe6cf;border-radius:10px;transform:rotate(4deg);box-shadow:0 30px 70px rgba(0,0,0,.45);padding:80px 64px;color:#3b2f25\"><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:800;font-size:64px\">Important accounts</div><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:50px;line-height:1.9;margin-top:40px\">Electric company<br>The bank<br>My email<br>Phone company</div><div style=\"font:600 34px Inter;color:#6b5d4f;margin-top:50px\">Kept with the will</div></div><div class=\"rod\" style=\"bottom:110px\">Keep it with your will · not in your wallet · not next to the phone</div>"
+  },
+  "cansee": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a4330,#22180f)",
+   "html": "<h3 style=\"top:130px\">What your legacy contact can see</h3><div style=\"position:absolute;left:130px;right:130px;top:430px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px\"><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><img src=\"apps/photos.png\" style=\"width:130px;height:130px;border-radius:30px\"><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">Photos</div></div><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><img src=\"apps/notes.png\" style=\"width:130px;height:130px;border-radius:30px\"><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">Notes</div></div><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><img src=\"apps/mail.png\" style=\"width:130px;height:130px;border-radius:30px\"><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">Mail</div></div><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><img src=\"icones/contacts.png\" style=\"width:130px;height:130px;border-radius:30px\"><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">Contacts</div></div><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><img src=\"apps/calendar.png\" style=\"width:130px;height:130px;border-radius:30px\"><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">Calendars</div></div><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><img src=\"icones/reminders.png\" style=\"width:130px;height:130px;border-radius:30px\"><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">Reminders</div></div><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><img src=\"apps/messages.png\" style=\"width:130px;height:130px;border-radius:30px\"><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">Messages in iCloud</div></div><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><img src=\"icones/icloud.png\" style=\"width:130px;height:130px;border-radius:30px\"><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">iCloud Drive files</div></div><div style=\"height:280px;border-radius:44px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px\"><div style=\"width:130px;height:130px;border-radius:30px;background:#1C1C1E;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"80\" viewBox=\"0 0 12 16\"><rect x=\"3\" y=\"0\" width=\"6\" height=\"10\" rx=\"3\" fill=\"#fff\"/><path d=\"M1 7a5 5 0 0 0 10 0M6 12v4\" stroke=\"#fff\" stroke-width=\"1.5\" fill=\"none\"/></svg></div><div style=\"font:600 46px Inter;color:#F6F0E4;text-align:center;line-height:1.2\">Voice Memos</div></div></div><div class=\"rod\" style=\"bottom:110px\">…and what’s in your iCloud Backup. It comes all together.</div>"
+  },
+  "cantsee": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a4330,#22180f)",
+   "html": "<h3 style=\"top:150px\">What stays locked</h3><div style=\"position:absolute;left:200px;right:200px;top:450px\"><div style=\"display:flex;align-items:center;gap:50px;height:240px;margin-bottom:30px;border-radius:44px;background:rgba(255,255,255,.08);padding:0 60px\"><svg width=\"70\" height=\"90\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#F6F0E4\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#F6F0E4\" stroke-width=\"2.6\" fill=\"none\"/></svg><div style=\"font:600 58px Inter;color:#F6F0E4\">Movies, music, and books you bought</div></div><div style=\"display:flex;align-items:center;gap:50px;height:240px;margin-bottom:30px;border-radius:44px;background:rgba(255,255,255,.08);padding:0 60px\"><svg width=\"70\" height=\"90\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#F6F0E4\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#F6F0E4\" stroke-width=\"2.6\" fill=\"none\"/></svg><div style=\"font:600 58px Inter;color:#F6F0E4\">Subscriptions</div></div><div style=\"display:flex;align-items:center;gap:50px;height:240px;margin-bottom:30px;border-radius:44px;background:rgba(255,255,255,.08);padding:0 60px\"><svg width=\"70\" height=\"90\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#F6F0E4\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#F6F0E4\" stroke-width=\"2.6\" fill=\"none\"/></svg><div style=\"font:600 58px Inter;color:#F6F0E4\">Payment cards</div></div><div style=\"display:flex;align-items:center;gap:50px;height:240px;margin-bottom:30px;border-radius:44px;background:rgba(255,255,255,.08);padding:0 60px\"><svg width=\"70\" height=\"90\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#F6F0E4\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#F6F0E4\" stroke-width=\"2.6\" fill=\"none\"/></svg><div style=\"font:600 58px Inter;color:#F6F0E4\">Saved passwords</div></div><div style=\"display:flex;align-items:center;gap:50px;height:240px;margin-bottom:30px;border-radius:44px;background:rgba(255,255,255,.08);padding:0 60px\"><svg width=\"70\" height=\"90\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#F6F0E4\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#F6F0E4\" stroke-width=\"2.6\" fill=\"none\"/></svg><div style=\"font:600 58px Inter;color:#F6F0E4\">Other companies’ accounts</div></div></div><div class=\"rod\" style=\"bottom:110px\">Your bank and other companies have their own rules.</div>"
+  },
+  "digitallegacy": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a4330,#22180f)",
+   "html": "<h3 style=\"top:150px\">For your family</h3><div style=\"position:absolute;left:130px;right:130px;top:420px;height:900px;border-radius:30px;background:#f4efe4;box-shadow:0 40px 90px rgba(0,0,0,.5);overflow:hidden;color:#2b2a33\"><div style=\"height:110px;background:#e3dccb;display:flex;align-items:center;padding:0 30px;gap:16px\"><i style=\"width:26px;height:26px;border-radius:13px;background:#d9b38c\"></i><i style=\"width:26px;height:26px;border-radius:13px;background:#c9b48a\"></i><i style=\"width:26px;height:26px;border-radius:13px;background:#a9b98a\"></i><div style=\"flex:1;margin-left:30px;height:66px;border-radius:33px;background:#fff;font:500 38px Inter;line-height:66px;padding-left:36px\">digital-legacy.apple.com</div></div><div style=\"padding:90px 100px\"><div style=\"font:700 70px Inter\">Request access to an account</div><div style=\"font:400 44px Inter;color:#5a4f45;margin-top:24px;line-height:1.4\">You’ll need the access key and a death certificate.</div><div style=\"display:inline-block;margin-top:60px;padding:0 70px;height:130px;border-radius:65px;background:#0A84FF;color:#fff;font:600 48px Inter;line-height:130px\">Request access</div></div></div><div style=\"position:absolute;left:130px;top:1420px;width:520px;height:380px;border-radius:44px;background:rgba(255,255,255,.08);text-align:center;padding-top:50px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 87 87\"><circle cx=\"34\" cy=\"43.5\" r=\"14\" fill=\"none\" stroke=\"#F5B82E\" stroke-width=\"7\"/><path d=\"M47 43.5h26M62 43.5v12M70 43.5v8\" stroke=\"#F5B82E\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg><div style=\"font:600 44px Inter;color:#F6F0E4;margin-top:26px;line-height:1.25\">access key</div></div><div style=\"position:absolute;left:700px;top:1420px;width:520px;height:380px;border-radius:44px;background:rgba(255,255,255,.08);text-align:center;padding-top:50px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 87 87\"><path d=\"M22 10h30l14 14v53H22z\" fill=\"none\" stroke=\"#F5B82E\" stroke-width=\"6\"/><path d=\"M32 40h24M32 52h24M32 64h16\" stroke=\"#F5B82E\" stroke-width=\"5\"/></svg><div style=\"font:600 44px Inter;color:#F6F0E4;margin-top:26px;line-height:1.25\">death certificate</div></div><div style=\"position:absolute;left:1270px;top:1420px;width:520px;height:380px;border-radius:44px;background:rgba(255,255,255,.08);text-align:center;padding-top:50px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 87 87\"><rect x=\"10\" y=\"22\" width=\"67\" height=\"45\" rx=\"7\" fill=\"none\" stroke=\"#F5B82E\" stroke-width=\"6\"/><path d=\"M12 25l31.5 22L75 25\" stroke=\"#F5B82E\" stroke-width=\"6\" fill=\"none\"/></svg><div style=\"font:600 44px Inter;color:#F6F0E4;margin-top:26px;line-height:1.25\">email updates</div></div><div class=\"rod\" style=\"bottom:110px\">Access lasts <b style='color:#F5B82E'>3 years</b>. Save the photos you love early.</div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a4330,#22180f)",
+   "html": "<h3 style=\"top:150px\">One thing tonight</h3><style>#card-summary li{position:relative;margin:0 0 50px;padding:0;background:none;list-style:none}</style><div style=\"position:absolute;left:220px;right:220px;top:400px;bottom:220px;background:#F3EAD7;border-radius:12px;transform:rotate(-1.5deg);box-shadow:0 40px 90px rgba(0,0,0,.5);padding:110px 110px;color:#3b2f25;background-image:repeating-linear-gradient(transparent 0 118px,#e0d2b4 118px 121px)\"><li data-k=\"1\"><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:800;font-size:72px;color:#3b2f25\">Tonight —</div><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:66px;margin-top:10px;color:#5b4a3a\">add one Legacy Contact</div></li><li data-k=\"2\"><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:800;font-size:72px;color:#3b2f25\">Then —</div><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:66px;margin-top:10px;color:#5b4a3a\">print the key, into the folder</div></li><li data-k=\"3\"><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:800;font-size:72px;color:#3b2f25\">Tomorrow —</div><div style=\"font-family:'Playfair Display',serif;font-style:italic;font-weight:600;font-size:66px;margin-top:10px;color:#5b4a3a\">tell your person where it is</div></li></div>"
+  }
+ }
+}

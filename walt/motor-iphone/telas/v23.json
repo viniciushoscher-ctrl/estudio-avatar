@@ -1,0 +1,813 @@
+{
+ "_doc": "Vídeo 23 — The hidden button on the back. Telas além de telas/comum.json.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "magnifier": {
+   "title": "",
+   "nonav": true,
+   "app": "Magnifier",
+   "cstyle": "padding:0;height:2532px",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:1900px;overflow:hidden;background:radial-gradient(120% 80% at 50% 40%,#f3ead2,#cdbf98)\"><div style=\"position:absolute;left:-80px;top:380px;width:1400px;transform:rotate(-3deg);color:#1d1d1d\"><div style=\"font:800 150px Inter;letter-spacing:-2px\">TAKE 1 TABLET</div><div style=\"font:700 130px Inter;letter-spacing:-1px;margin-top:20px\">BY MOUTH TWICE</div><div style=\"font:700 130px Inter;letter-spacing:-1px;margin-top:20px\">DAILY WITH FOOD</div><div style=\"height:10px;background:#1d1d1d;margin:60px 0 50px;width:1100px\"></div><div style=\"font:600 96px Inter\">Qty: 60 · Refills: 2</div><div style=\"font:600 96px Inter;margin-top:30px\">Dr. A. Bennett</div></div></div><div style=\"position:absolute;left:0;right:0;top:1900px;bottom:0;background:#0b0b0c\"></div><div style=\"position:absolute;left:120px;right:120px;top:1990px;height:10px;border-radius:5px;background:#48484A\"><div style=\"position:absolute;left:0;top:0;width:62%;height:10px;border-radius:5px;background:#FFD60A\"></div><div style=\"position:absolute;left:62%;top:-30px;width:70px;height:70px;margin-left:-35px;border-radius:35px;background:#fff\"></div></div><div style=\"position:absolute;left:0;right:0;top:2050px;text-align:center;font:600 40px Inter;color:#FFD60A\">6.2×</div><div data-l=\"Flashlight\" style=\"position:absolute;left:130px;top:2160px;width:160px;height:160px;border-radius:80.0px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"80\" viewBox=\"0 0 14 24\"><path d=\"M2 1h10v5l-2 3v14H4V9L2 6z\" fill=\"#fff\"/><rect x=\"6\" y=\"11\" width=\"2\" height=\"5\" rx=\"1\" fill=\"#000\"/></svg></div><div  style=\"position:absolute;left:490px;top:2140px;width:190px;height:190px;border-radius:95.0px;background:transparent;border:8px solid #fff;display:flex;align-items:center;justify-content:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#fff\"></div></div><div  style=\"position:absolute;left:880px;top:2160px;width:160px;height:160px;border-radius:80.0px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M12 3a9 9 0 0 1 0 18z\" fill=\"#fff\"/></svg></div>",
+   "over": "<div data-l=\"Double Tap\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>"
+  },
+  "accessibility": {
+   "title": "Accessibility",
+   "de": [
+    "settings",
+    "Accessibility"
+   ],
+   "hero": {
+    "ic": "accessibility",
+    "t": "Accessibility",
+    "d": "Personalize iPhone in ways that work best for you, with features for vision, hearing, mobility, speech, and cognition."
+   },
+   "groups": [
+    {
+     "h": "Vision",
+     "rows": [
+      {
+       "l": "VoiceOver",
+       "v": "Off",
+       "ic": "voiceover"
+      },
+      {
+       "l": "Zoom",
+       "v": "Off",
+       "ic": "zoom"
+      },
+      {
+       "l": "Display & Text Size",
+       "ic": "textsize"
+      },
+      {
+       "l": "Motion",
+       "ic": "motion_a"
+      },
+      {
+       "l": "Read & Speak",
+       "ic": "readspeak"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off",
+       "ic": "audiodesc"
+      }
+     ]
+    },
+    {
+     "h": "Physical and Motor",
+     "rows": [
+      {
+       "l": "Touch",
+       "go": "touch",
+       "ic": "touch"
+      },
+      {
+       "l": "Face ID & Attention",
+       "ic": "faceid"
+      },
+      {
+       "l": "Switch Control",
+       "v": "Off",
+       "ic": "switchctl"
+      },
+      {
+       "l": "Voice Control",
+       "v": "Off",
+       "ic": "voicectl"
+      },
+      {
+       "l": "Eye Tracking",
+       "v": "Off",
+       "ic": "L:◎:#0A84FF"
+      },
+      {
+       "l": "Side Button",
+       "ic": "sidebutton"
+      },
+      {
+       "l": "Apple Watch Mirroring",
+       "ic": "watchmirror"
+      },
+      {
+       "l": "Control Nearby Devices",
+       "ic": "nearbydev"
+      },
+      {
+       "l": "Apple TV Remote",
+       "ic": "L:▮:#8E8E93"
+      },
+      {
+       "l": "Keyboards & Typing",
+       "ic": "keyboards_a"
+      }
+     ]
+    },
+    {
+     "h": "Hearing",
+     "rows": [
+      {
+       "l": "Hearing Devices",
+       "ic": "hearing"
+      },
+      {
+       "l": "Hearing Control Center",
+       "ic": "hearingcc"
+      },
+      {
+       "l": "Sound Recognition",
+       "v": "Off",
+       "ic": "soundrec"
+      },
+      {
+       "l": "Audio & Visual",
+       "ic": "audiovisual"
+      },
+      {
+       "l": "Subtitles & Captioning",
+       "ic": "subtitles"
+      },
+      {
+       "l": "Live Captions",
+       "ic": "captions"
+      },
+      {
+       "l": "Music Haptics",
+       "v": "Off",
+       "ic": "L:♫:#FF2D55"
+      }
+     ]
+    },
+    {
+     "h": "Speech",
+     "rows": [
+      {
+       "l": "Live Speech",
+       "v": "Off",
+       "ic": "L:💬:#0A84FF"
+      },
+      {
+       "l": "Vocal Shortcuts",
+       "v": "Off",
+       "ic": "L:⌁:#0A84FF"
+      },
+      {
+       "l": "Personal Voice",
+       "ic": "L:◉:#0A84FF"
+      }
+     ]
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "Guided Access",
+       "v": "Off",
+       "ic": "guidedaccess"
+      },
+      {
+       "l": "Assistive Access",
+       "ic": "L:☺:#0A84FF"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off",
+       "ic": "a11yshortcut"
+      },
+      {
+       "l": "Per-App Settings",
+       "ic": "L:⚙:#0A84FF"
+      }
+     ]
+    }
+   ]
+  },
+  "touch": {
+   "title": "Touch",
+   "de": [
+    "accessibility",
+    "Touch"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "v": "Off",
+       "go": "assistivetouch"
+      }
+     ],
+     "f": "AssistiveTouch allows you to use your iPhone if you have difficulty touching the screen or if you require an adaptive accessory."
+    },
+    {
+     "rows": [
+      {
+       "l": "Reachability",
+       "tog": 1
+      }
+     ],
+     "f": "Swipe down on the bottom edge of the screen to bring the top into reach."
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptic Touch"
+      },
+      {
+       "l": "Touch Accommodations",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Tap or Swipe to Wake",
+       "tog": 1
+      }
+     ],
+     "f": "Wake the screen when you tap on the display or swipe up from the bottom."
+    },
+    {
+     "rows": [
+      {
+       "l": "Shake to Undo",
+       "tog": 1
+      }
+     ],
+     "f": "If you tend to shake your iPhone by accident, you can disable Shake to Undo to prevent the Undo alert from appearing."
+    },
+    {
+     "rows": [
+      {
+       "l": "Vibration",
+       "tog": 1
+      }
+     ],
+     "f": "When this switch is off, all vibration on your iPhone will be disabled, including those for earthquake, tsunami, and other emergency alerts."
+    },
+    {
+     "rows": [
+      {
+       "l": "Prevent Lock to End Call",
+       "tog": 0
+      }
+     ],
+     "f": "Prevent the side button from ending the current call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Audio Routing",
+       "v": "Automatic"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Tap",
+       "v": "Off",
+       "go": "backtap"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ]
+  },
+  "backtap": {
+   "title": "Back Tap",
+   "de": [
+    "touch",
+    "Back Tap"
+   ],
+   "html": "<style>#s-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Screenshot\"}</style>",
+   "over": "<div data-l=\"Choose Action\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>",
+   "groups": [
+    {
+     "l": "Back Tap",
+     "rows": [
+      {
+       "l": "Double Tap",
+       "v": "None",
+       "go": "backtaplist"
+      },
+      {
+       "l": "Triple Tap",
+       "v": "None"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ]
+  },
+  "backtaplist": {
+   "title": "<span class=\"t1\">Double Tap</span><span class=\"t2\">Triple Tap</span>",
+   "de": [
+    "backtap",
+    "Choose Action"
+   ],
+   "html": "<style>#s-backtaplist .t2{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t1{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t2{display:inline}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) .chk[data-c=\"backtaplist|None\"]{visibility:hidden!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])):not(:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"])) .chk[data-c=\"backtaplist|None\"]{visibility:visible!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .chk[data-c=\"backtaplist|Magnifier\"]{visibility:hidden!important}</style>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "None",
+       "ck": 1
+      }
+     ]
+    },
+    {
+     "h": "System",
+     "rows": [
+      {
+       "l": "App Switcher",
+       "ck": 0
+      },
+      {
+       "l": "Camera",
+       "ck": 0
+      },
+      {
+       "l": "Control Center",
+       "ck": 0
+      },
+      {
+       "l": "Home",
+       "ck": 0
+      },
+      {
+       "l": "Lock Rotation",
+       "ck": 0
+      },
+      {
+       "l": "Lock Screen",
+       "ck": 0
+      },
+      {
+       "l": "Mute",
+       "ck": 0
+      },
+      {
+       "l": "Notification Center",
+       "ck": 0
+      },
+      {
+       "l": "Reachability",
+       "ck": 0
+      },
+      {
+       "l": "Screenshot",
+       "ck": 0
+      },
+      {
+       "l": "Shake",
+       "ck": 0
+      },
+      {
+       "l": "Siri",
+       "ck": 0
+      },
+      {
+       "l": "Spotlight",
+       "ck": 0
+      },
+      {
+       "l": "Volume Down",
+       "ck": 0
+      },
+      {
+       "l": "Volume Up",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Accessibility",
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "ck": 0
+      },
+      {
+       "l": "Background Sounds",
+       "ck": 0
+      },
+      {
+       "l": "Classic Invert",
+       "ck": 0
+      },
+      {
+       "l": "Color Filters",
+       "ck": 0
+      },
+      {
+       "l": "Magnifier",
+       "ck": 0
+      },
+      {
+       "l": "Reduce White Point",
+       "ck": 0
+      },
+      {
+       "l": "Smart Invert",
+       "ck": 0
+      },
+      {
+       "l": "Speak Screen",
+       "ck": 0
+      },
+      {
+       "l": "VoiceOver",
+       "ck": 0
+      },
+      {
+       "l": "Zoom",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Scroll Gestures",
+     "rows": [
+      {
+       "l": "Scroll Down",
+       "ck": 0
+      },
+      {
+       "l": "Scroll Up",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "actionbutton": {
+   "title": "Action Button",
+   "de": [
+    "settings",
+    "Action Button"
+   ],
+   "cstyle": "padding-top:300px;height:2532px",
+   "html": "<div style=\"position:relative;height:1300px\"><div style=\"position:absolute;left:390px;top:80px;width:520px;height:1100px;border-radius:110px;border:16px solid #3a3a3e;background:linear-gradient(160deg,#1a1a1d,#0c0c0e)\"><div style=\"position:absolute;left:150px;top:420px\"><svg width=\"190\" height=\"320\" viewBox=\"0 0 14 24\"><path d=\"M2 1h10v5l-2 3v14H4V9L2 6z\" fill=\"#fff\"/><rect x=\"6\" y=\"11\" width=\"2\" height=\"5\" rx=\"1\" fill=\"#1a1a1d\"/></svg></div></div><div style=\"position:absolute;left:356px;top:330px;width:26px;height:120px;border-radius:13px;background:#FFD60A;box-shadow:0 0 40px 10px rgba(255,214,10,.6)\"></div><div style=\"position:absolute;left:350px;top:500px;width:20px;height:150px;border-radius:10px;background:#3a3a3e\"></div><div style=\"position:absolute;left:350px;top:680px;width:20px;height:150px;border-radius:10px;background:#3a3a3e\"></div></div><div style=\"text-align:center\"><div data-l=\"Flashlight\" style=\"display:inline-block;font:700 80px Inter;letter-spacing:-.5px;padding:0 30px\">Flashlight</div><div style=\"font:400 46px Inter;color:#98989F;margin:22px 120px 0;line-height:1.35\">Turn on extra light when you need it.</div></div><div style=\"display:flex;justify-content:center;align-items:center;gap:0;margin-top:70px\"><div data-l=\"Silent Mode\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Focus\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Camera\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Visual Intelligence\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Flashlight\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:34px;height:22px;border-radius:11px;background:#fff\"></div></div><div data-l=\"Voice Memo\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Recognize Music\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Translate\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Magnifier\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Controls\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Shortcut\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Accessibility\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"No Action\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div></div>"
+  },
+  "controlcenter": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "bg": "linear-gradient(#2b3150,#12142a)",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(0,0,0,.25)\"></div><div data-l=\"Brightness\" style=\"position:absolute;left:385px;top:520px;width:400px;height:1150px;border-radius:120px;background:rgba(90,90,100,.55);overflow:hidden\"><div style=\"position:absolute;left:0;right:0;bottom:0;height:68%;background:#fff\"></div><div style=\"position:absolute;left:0;right:0;bottom:90px;display:flex;justify-content:center\"><svg width=\"80\" height=\"130\" viewBox=\"0 0 14 24\"><path d=\"M2 1h10v5l-2 3v14H4V9L2 6z\" fill=\"#1c1c1e\"/><rect x=\"6\" y=\"11\" width=\"2\" height=\"5\" rx=\"1\" fill=\"#fff\"/></svg></div></div><div style=\"position:absolute;left:0;right:0;top:1760px;text-align:center;font:600 50px Inter\">Flashlight</div><div style=\"position:absolute;left:0;right:0;top:1830px;text-align:center;font:400 42px Inter;color:#cfcfd4\">On</div>"
+  },
+  "messages": {
+   "title": "",
+   "nonav": true,
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:330px;background:#000\"></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:140px;display:flex;flex-direction:column;align-items:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 60px Inter;display:flex;align-items:center;justify-content:center\">M</div><div style=\"font:500 38px Inter;margin-top:12px\">Mary ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">Are we still on for lunch this week?</div><div class=\"bub out\">Yes! Which day works for you?</div><div class=\"bub in\">Thursday is perfect 😊</div></div><div style=\"position:absolute;left:150px;right:40px;top:1530px;min-height:130px;border-radius:65px;border:3px solid #3A3A3C;padding:30px 44px;font:400 50px Inter;line-height:1.3\">See you on Tursday at the diner<span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;vertical-align:-10px;margin-left:2px\"></span></div><div style=\"position:absolute;left:36px;top:1540px;width:100px;height:100px;border-radius:50px;background:#2C2C2E;font:300 76px Inter;line-height:92px;text-align:center;color:#ccc\">+</div><div style=\"position:absolute;left:0;right:0;top:1710px;height:822px;background:#1E1E20\"><div style=\"position:absolute;left:22.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">q</div><div style=\"position:absolute;left:136.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">w</div><div style=\"position:absolute;left:250.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">e</div><div style=\"position:absolute;left:364.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">r</div><div style=\"position:absolute;left:478.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">t</div><div style=\"position:absolute;left:592.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">y</div><div style=\"position:absolute;left:706.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">u</div><div style=\"position:absolute;left:820.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">i</div><div style=\"position:absolute;left:934.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">o</div><div style=\"position:absolute;left:1048.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">p</div><div style=\"position:absolute;left:79.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">a</div><div style=\"position:absolute;left:193.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">s</div><div style=\"position:absolute;left:307.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">d</div><div style=\"position:absolute;left:421.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">f</div><div style=\"position:absolute;left:535.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">g</div><div style=\"position:absolute;left:649.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">h</div><div style=\"position:absolute;left:763.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">j</div><div style=\"position:absolute;left:877.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">k</div><div style=\"position:absolute;left:991.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">l</div><div style=\"position:absolute;left:193.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">z</div><div style=\"position:absolute;left:307.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">x</div><div style=\"position:absolute;left:421.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">c</div><div style=\"position:absolute;left:535.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">v</div><div style=\"position:absolute;left:649.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">b</div><div style=\"position:absolute;left:763.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">n</div><div style=\"position:absolute;left:877.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">m</div><div style=\"position:absolute;left:12px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\">⇧</div><div style=\"position:absolute;left:1023px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\">⌫</div><div style=\"position:absolute;left:12px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">123</div><div data-l=\"Space\" style=\"position:absolute;left:280px;top:498px;width:610px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">space</div><div style=\"position:absolute;left:908px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">return</div><svg style=\"position:absolute;left:80px;top:674px\" width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg><svg style=\"position:absolute;right:80px;top:670px\" width=\"56\" height=\"80\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div>"
+  },
+  "trackpad": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:330px;background:#000\"></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:140px;display:flex;flex-direction:column;align-items:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 60px Inter;display:flex;align-items:center;justify-content:center\">M</div><div style=\"font:500 38px Inter;margin-top:12px\">Mary ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">Are we still on for lunch this week?</div><div class=\"bub out\">Yes! Which day works for you?</div><div class=\"bub in\">Thursday is perfect 😊</div></div><div style=\"position:absolute;left:150px;right:40px;top:1530px;min-height:130px;border-radius:65px;border:3px solid #3A3A3C;padding:30px 44px;font:400 50px Inter;line-height:1.3\">See you on <span data-l=\"Cursor\" style=\"position:relative\">Tursday<span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;vertical-align:-10px;margin-left:2px\"></span></span> at the diner</div><div style=\"position:absolute;left:36px;top:1540px;width:100px;height:100px;border-radius:50px;background:#2C2C2E;font:300 76px Inter;line-height:92px;text-align:center;color:#ccc\">+</div><div style=\"position:absolute;left:0;right:0;top:1710px;height:822px;background:#1E1E20\"><div style=\"position:absolute;left:22.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:136.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:250.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:364.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:478.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:592.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:706.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:820.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:934.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:1048.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:79.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:193.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:307.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:421.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:535.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:649.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:763.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:877.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:991.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:193.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:307.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:421.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:535.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:649.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:763.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:877.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:12px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:1023px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:12px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><div data-l=\"Space\" style=\"position:absolute;left:280px;top:498px;width:610px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:908px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><svg style=\"position:absolute;left:80px;top:674px\" width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg><svg style=\"position:absolute;right:80px;top:670px\" width=\"56\" height=\"80\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div>"
+  },
+  "assistivetouch": {
+   "title": "AssistiveTouch",
+   "de": [
+    "touch",
+    "AssistiveTouch"
+   ],
+   "over": "<div class=\"atbtn\" style=\"position:absolute;right:30px;top:1500px;width:180px;height:180px;border-radius:44px;background:rgba(40,40,44,.75);display:flex;align-items:center;justify-content:center;z-index:25\"><div style=\"width:120px;height:120px;border-radius:60px;background:rgba(255,255,255,.35)\"><div style=\"margin:18px;width:84px;height:84px;border-radius:42px;background:rgba(255,255,255,.6)\"></div></div></div><style>#s-assistivetouch .atbtn{display:none!important}#s-assistivetouch:has(.tog[data-k=\"assistivetouch|AssistiveTouch\"][style*=\"52, 199, 89\"]) .atbtn{display:flex!important}</style>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "tog": 0,
+       "vk_on": {
+        "touch|AssistiveTouch": "On"
+       },
+       "vk_off": {
+        "touch|AssistiveTouch": "Off"
+       }
+      }
+     ],
+     "f": "AssistiveTouch allows you to use your iPhone if you have difficulty touching the screen or if you require an adaptive accessory."
+    },
+    {
+     "rows": [
+      {
+       "l": "Customize Top Level Menu"
+      }
+     ]
+    },
+    {
+     "h": "Custom Actions",
+     "rows": [
+      {
+       "l": "Single-Tap",
+       "v": "Open Menu"
+      },
+      {
+       "l": "Double-Tap",
+       "v": "None"
+      },
+      {
+       "l": "Long Press",
+       "v": "None"
+      }
+     ],
+     "f": "Custom actions allow you to interact directly with the AssistiveTouch icon without opening the menu."
+    },
+    {
+     "h": "Custom Gestures",
+     "rows": [
+      {
+       "l": "Create New Gesture…"
+      }
+     ],
+     "f": "Custom gestures allow you to record gestures that can be activated from Custom in the Menu."
+    },
+    {
+     "rows": [
+      {
+       "l": "Idle Opacity",
+       "v": "40%"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<style>\n#card-summary .tt{position:absolute;left:90px;right:90px;top:140px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff;line-height:1.08}\n#card-summary .st{position:absolute;left:120px;right:120px;top:270px;text-align:center;font:500 50px Inter;color:#cfd8e6;line-height:1.3}\n#card-summary li{all:unset;display:block}\n#card-summary .q{position:relative;display:grid;grid-template-columns:90px 1fr 520px;align-items:center;background:rgba(255,255,255,.08);border-radius:40px;padding:50px 40px;margin-bottom:44px;min-height:220px}#card-summary .q .n{width:76px;height:76px;border-radius:38px;background:#F5B82E;color:#14213d;font:800 46px Inter;display:flex;align-items:center;justify-content:center}#card-summary .q .t{font:600 58px Inter;line-height:1.2;padding-right:20px}#card-summary .q .a{position:relative;height:96px}#card-summary .q .cv{position:absolute;inset:0;border-radius:24px;background:repeating-linear-gradient(135deg,#3b4a66 0 22px,#33415a 22px 44px)}#card-summary .q li{position:absolute;inset:0;border-radius:24px;background:#30D158;color:#06210f;font:800 50px Inter;letter-spacing:2px;display:flex;align-items:center;justify-content:center}</style><div class=\"tt\">Pop quiz</div><div class=\"st\">No peeking</div><div style=\"position:absolute;left:100px;right:100px;top:460px\"><div class=\"q\"><div class=\"n\">1</div><div class=\"t\">Knock twice on the back?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"1\">MAGNIFIER</li></div></div><div class=\"q\"><div class=\"n\">2</div><div class=\"t\">Knock three times?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"2\">SCREENSHOT</li></div></div><div class=\"q\"><div class=\"n\">3</div><div class=\"t\">Hold the Action Button?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"3\">FLASHLIGHT</li></div></div><div class=\"q\"><div class=\"n\">4</div><div class=\"t\">Hold the flashlight in Control Center?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"4\">DIMMER</li></div></div><div class=\"q\"><div class=\"n\">5</div><div class=\"t\">Hold the space bar?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"5\">MOUSE PAD</li></div></div></div>"
+  }
+ }
+}

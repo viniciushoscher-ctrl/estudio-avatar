@@ -1,0 +1,605 @@
+{
+ "_doc": "Vídeo 24 — iPhone vs. hearing aid, five rounds. Telas além de telas/comum.json.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt's AirPods Pro",
+       "ic": "L:◖◗:#636366",
+       "go": "airpods"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "accessibility": {
+   "title": "Accessibility",
+   "de": [
+    "settings",
+    "Accessibility"
+   ],
+   "hero": {
+    "ic": "accessibility",
+    "t": "Accessibility",
+    "d": "Personalize iPhone in ways that work best for you, with features for vision, hearing, mobility, speech, and cognition."
+   },
+   "groups": [
+    {
+     "h": "Vision",
+     "rows": [
+      {
+       "l": "VoiceOver",
+       "v": "Off",
+       "ic": "voiceover"
+      },
+      {
+       "l": "Zoom",
+       "v": "Off",
+       "ic": "zoom"
+      },
+      {
+       "l": "Display & Text Size",
+       "ic": "textsize"
+      },
+      {
+       "l": "Motion",
+       "ic": "motion_a"
+      },
+      {
+       "l": "Read & Speak",
+       "ic": "readspeak"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off",
+       "ic": "audiodesc"
+      }
+     ]
+    },
+    {
+     "h": "Physical and Motor",
+     "rows": [
+      {
+       "l": "Touch",
+       "ic": "touch"
+      },
+      {
+       "l": "Face ID & Attention",
+       "ic": "faceid"
+      },
+      {
+       "l": "Switch Control",
+       "v": "Off",
+       "ic": "switchctl"
+      },
+      {
+       "l": "Voice Control",
+       "v": "Off",
+       "ic": "voicectl"
+      },
+      {
+       "l": "Eye Tracking",
+       "v": "Off",
+       "ic": "L:◎:#0A84FF"
+      },
+      {
+       "l": "Side Button",
+       "ic": "sidebutton"
+      },
+      {
+       "l": "Apple Watch Mirroring",
+       "ic": "watchmirror"
+      },
+      {
+       "l": "Control Nearby Devices",
+       "ic": "nearbydev"
+      },
+      {
+       "l": "Apple TV Remote",
+       "ic": "L:▮:#8E8E93"
+      },
+      {
+       "l": "Keyboards & Typing",
+       "ic": "keyboards_a"
+      }
+     ]
+    },
+    {
+     "h": "Hearing",
+     "rows": [
+      {
+       "l": "Hearing Devices",
+       "ic": "hearing"
+      },
+      {
+       "l": "Hearing Control Center",
+       "ic": "hearingcc"
+      },
+      {
+       "l": "Sound Recognition",
+       "v": "Off",
+       "ic": "soundrec"
+      },
+      {
+       "l": "Audio & Visual",
+       "go": "audiovisual",
+       "ic": "audiovisual"
+      },
+      {
+       "l": "Subtitles & Captioning",
+       "ic": "subtitles"
+      },
+      {
+       "l": "Live Captions",
+       "go": "livecaptions",
+       "ic": "captions"
+      },
+      {
+       "l": "Music Haptics",
+       "v": "Off",
+       "ic": "L:♫:#FF2D55"
+      }
+     ]
+    },
+    {
+     "h": "Speech",
+     "rows": [
+      {
+       "l": "Live Speech",
+       "v": "Off",
+       "ic": "L:💬:#0A84FF"
+      },
+      {
+       "l": "Vocal Shortcuts",
+       "v": "Off",
+       "ic": "L:⌁:#0A84FF"
+      },
+      {
+       "l": "Personal Voice",
+       "ic": "L:◉:#0A84FF"
+      }
+     ]
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "Guided Access",
+       "v": "Off",
+       "ic": "guidedaccess"
+      },
+      {
+       "l": "Assistive Access",
+       "ic": "L:☺:#0A84FF"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off",
+       "ic": "a11yshortcut"
+      },
+      {
+       "l": "Per-App Settings",
+       "ic": "L:⚙:#0A84FF"
+      }
+     ]
+    }
+   ]
+  },
+  "livecaptions": {
+   "title": "Live Captions",
+   "de": [
+    "accessibility",
+    "Live Captions"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Live Captions",
+       "tog": 0
+      }
+     ],
+     "f": "Live Captions are generated on iPhone and may not be accurate. Don't rely on them in high-risk or emergency situations."
+    },
+    {
+     "rows": [
+      {
+       "l": "Appearance"
+      }
+     ]
+    },
+    {
+     "h": "In-App Live Captions",
+     "rows": [
+      {
+       "l": "FaceTime",
+       "ic": "facetime",
+       "tog": 1
+      },
+      {
+       "l": "RTT",
+       "ic": "phone",
+       "tog": 1
+      }
+     ],
+     "f": "Show Live Captions automatically during FaceTime and RTT calls."
+    }
+   ]
+  },
+  "captionsbox": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "bg": "radial-gradient(100% 70% at 50% 30%,#2d3a66,#121629 60%,#06070d)",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:84px;right:84px;top:250px;display:grid;grid-template-columns:repeat(4,196px);justify-content:space-between;row-gap:96px\"><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/mail.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Mail</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/calendar.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Calendar</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/photos.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Photos</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/camera.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Camera</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/clock.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Clock</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/weather.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Weather</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/notes.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Notes</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/appstore.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">App Store</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/settings.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Settings</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/books.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Books</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/translate.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Translate</div></div><div style=\"position:relative;width:196px;height:196px\"><img src=\"apps/safari.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"><div style=\"position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;text-align:center;white-space:nowrap\">Safari</div></div></div><div style=\"position:absolute;left:36px;right:36px;bottom:60px;height:290px;border-radius:110px;background:rgba(255,255,255,.18);display:flex;justify-content:space-around;align-items:center;padding:0 30px\"><div style=\"width:196px;height:196px\"><img src=\"apps/phone.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"></div><div style=\"width:196px;height:196px\"><img src=\"apps/safari.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"></div><div style=\"width:196px;height:196px\"><img src=\"apps/messages.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"></div><div style=\"width:196px;height:196px\"><img src=\"apps/music.png\" style=\"width:196px;height:196px;border-radius:46px;display:block\"></div></div><div data-l=\"Live Captions\" style=\"position:absolute;left:60px;right:60px;top:1150px;height:560px;border-radius:60px;background:rgba(30,30,34,.88);backdrop-filter:blur(30px);box-shadow:0 30px 80px rgba(0,0,0,.55);padding:50px 56px\"><div style=\"display:flex;align-items:center;gap:22px;font:600 40px Inter;color:#98989F\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><rect x=\"1\" y=\"5\" width=\"18\" height=\"12\" rx=\"3\" fill=\"none\" stroke=\"#98989F\" stroke-width=\"1.8\"/><path d=\"M5 10h4M11 10h4M5 13h6\" stroke=\"#98989F\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>Phone</div><div style=\"font:500 56px Inter;line-height:1.36;margin-top:30px;color:#fff\">…so your appointment is <u style=\"text-decoration-color:#FF9F0A\">Choose day</u> at ten thirty, and please bring your insurance card</div><div style=\"position:absolute;right:50px;bottom:40px;display:flex;gap:30px\"><div style=\"width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"54\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div><div style=\"width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"44\" viewBox=\"0 0 16 18\"><rect x=\"2\" y=\"1\" width=\"4\" height=\"16\" rx=\"1\" fill=\"#fff\"/><rect x=\"10\" y=\"1\" width=\"4\" height=\"16\" rx=\"1\" fill=\"#fff\"/></svg></div><div style=\"width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M3 12l7 6 7-6M3 3l7 6 7-6\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div>"
+  },
+  "controlcenter": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "bg": "linear-gradient(#2b3150,#12142a)",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div class=\"r2\" style=\"position:absolute;inset:0\"><div style=\"position:absolute;inset:0;opacity:0.35\"><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:96px;top:420px;width:470px;height:470px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:604px;top:420px;width:470px;height:470px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:96px;top:930px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:350px;top:930px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:604px;top:930px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:858px;top:930px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:96px;top:1185px;width:470px;height:215px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:604px;top:1185px;width:215px;height:470px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:859px;top:1185px;width:215px;height:470px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:96px;top:1440px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:350px;top:1440px;width:215px;height:215px;border-radius:108px\"></div></div><div style=\"position:absolute;left:0;right:0;top:470px;bottom:0;background:#1C1C1E;border-radius:70px 70px 0 0;padding:60px 56px\"><div style=\"text-align:center;font:700 56px Inter\">Controls Gallery</div><div style=\"margin-top:46px;height:120px;border-radius:60px;background:rgba(120,120,128,.32);display:flex;align-items:center;padding:0 40px;font:400 50px Inter\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\" style=\"margin-right:24px\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#98989F\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#98989F\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Hearing<span style=\"display:inline-block;width:4px;height:58px;background:#0A84FF;margin-left:4px\"></span></div><div style=\"font:600 44px Inter;color:#98989F;margin:60px 0 40px 20px\">Accessibility</div><div style=\"display:flex;justify-content:space-between\"><div data-l=\"Hearing\" style=\"width:300px;display:flex;flex-direction:column;align-items:center;gap:20px\"><div style=\"width:190px;height:190px;border-radius:95px;background:rgba(120,120,128,.45);display:flex;align-items:center;justify-content:center\"><svg width=\"100\" height=\"100\" viewBox=\"0 0 24 24\"><path d=\"M8 20c0 2 3 3 4 0 .8-2.5 4-3.5 4-8a6 6 0 0 0-12 0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M8.5 12a3.5 3.5 0 0 1 7 0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"font:500 38px Inter;text-align:center\">Hearing</div></div><div  style=\"width:300px;display:flex;flex-direction:column;align-items:center;gap:20px\"><div style=\"width:190px;height:190px;border-radius:95px;background:rgba(120,120,128,.45);display:flex;align-items:center;justify-content:center\"><svg width=\"90\" height=\"90\" viewBox=\"0 0 24 24\"><path d=\"M3 15c3 0 3-6 6-6s3 6 6 6 3-6 6-6\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg></div><div style=\"font:500 38px Inter;text-align:center\">Background Sounds</div></div><div  style=\"width:300px;display:flex;flex-direction:column;align-items:center;gap:20px\"><div style=\"width:190px;height:190px;border-radius:95px;background:rgba(120,120,128,.45);display:flex;align-items:center;justify-content:center\"><svg width=\"90\" height=\"90\" viewBox=\"0 0 24 24\"><path d=\"M4 12h2M8 8v8M12 5v14M16 8v8M20 11v2\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg></div><div style=\"font:500 38px Inter;text-align:center\">Sound Recognition</div></div></div></div></div><div class=\"bn\" style=\"position:absolute;inset:0\"><div style=\"position:absolute;inset:0;opacity:0.25\"><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:96px;top:420px;width:470px;height:470px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:604px;top:420px;width:470px;height:470px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:96px;top:930px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:350px;top:930px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:604px;top:930px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:858px;top:930px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:96px;top:1185px;width:470px;height:215px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:604px;top:1185px;width:215px;height:470px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:859px;top:1185px;width:215px;height:470px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:96px;top:1440px;width:215px;height:215px;border-radius:108px\"></div><div style=\"border-radius:60px;background:rgba(255,255,255,.16);position:absolute;left:350px;top:1440px;width:215px;height:215px;border-radius:108px\"></div></div><div style=\"position:absolute;left:96px;right:96px;top:420px;border-radius:70px;background:rgba(70,70,80,.92);overflow:hidden\"><div data-l=\"Mic Mode\" style=\"padding:50px 56px 40px;display:flex;align-items:center;gap:30px\"><div style=\"width:110px;height:110px;border-radius:55px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"46\" height=\"64\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div><div><div style=\"font:700 56px Inter\">Mic Mode</div><div style=\"font:400 42px Inter;color:#cfcfd4;margin-top:4px\">Phone · Voice Isolation</div></div></div><div data-l=\"Automatic\" style=\"position:relative;height:150px;display:flex;align-items:center;padding-left:56px;font:400 52px Inter;border-top:2px solid rgba(255,255,255,.12)\">Automatic</div><div  style=\"position:relative;height:150px;display:flex;align-items:center;padding-left:56px;font:400 52px Inter;border-top:2px solid rgba(255,255,255,.12)\">Standard</div><div  style=\"position:relative;height:150px;display:flex;align-items:center;padding-left:56px;font:400 52px Inter;border-top:2px solid rgba(255,255,255,.12)\">Voice Isolation<div style=\"position:absolute;right:56px;top:53px\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M3 10.5l4.5 4.5L17 4.5\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div><div  style=\"position:relative;height:150px;display:flex;align-items:center;padding-left:56px;font:400 52px Inter;border-top:2px solid rgba(255,255,255,.12)\">Wide Spectrum</div></div></div><style>#s-controlcenter .bn{visibility:hidden}#views:has(.tog[data-k=\"hearingcontrol|Live Listen\"][style*=\"52, 199, 89\"]) #s-controlcenter .bn{visibility:visible}#views:has(.tog[data-k=\"hearingcontrol|Live Listen\"][style*=\"52, 199, 89\"]) #s-controlcenter .r2{visibility:hidden}</style>"
+  },
+  "hearingcontrol": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "bg": "linear-gradient(#2b3150,#12142a)",
+   "cstyle": "padding-top:300px",
+   "html": "<div style=\"margin:0 48px 60px;background:rgba(60,60,70,.7);border-radius:70px;padding:56px;display:flex;align-items:center;gap:40px\"><div style=\"width:170px;height:170px;border-radius:85px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"110\" height=\"110\" viewBox=\"0 0 24 24\"><path d=\"M8 20c0 2 3 3 4 0 .8-2.5 4-3.5 4-8a6 6 0 0 0-12 0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M8.5 12a3.5 3.5 0 0 1 7 0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div><div style=\"font:700 66px Inter\">Hearing</div><div style=\"font:400 46px Inter;color:#cfcfd4;margin-top:6px\">Walt's AirPods Pro</div></div></div><style>#s-hearingcontrol .grp{background:rgba(60,60,70,.7)}#s-hearingcontrol .ft{color:#cfcfd4}</style>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Live Listen",
+       "tog": 0
+      }
+     ],
+     "f": "Use iPhone as a microphone, and hear what it picks up in your AirPods.<div style=\"margin:30px -48px 0;background:rgba(60,60,70,.7);border-radius:63px;padding:46px 56px\"><div style=\"font:500 44px Inter;color:#fff\">Live Listen Level</div><div style=\"display:flex;gap:12px;margin-top:30px;align-items:flex-end;height:110px\"><div style=\"flex:1;height:40px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:55px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:70px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:90px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:60px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:100px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:80px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:95px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:70px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:85px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:60px;border-radius:8px;background:#30D158\"></div><div style=\"flex:1;height:50px;border-radius:8px;background:rgba(255,255,255,.25)\"></div><div style=\"flex:1;height:40px;border-radius:8px;background:rgba(255,255,255,.25)\"></div><div style=\"flex:1;height:30px;border-radius:8px;background:rgba(255,255,255,.25)\"></div><div style=\"flex:1;height:30px;border-radius:8px;background:rgba(255,255,255,.25)\"></div><div style=\"flex:1;height:30px;border-radius:8px;background:rgba(255,255,255,.25)\"></div><div style=\"flex:1;height:30px;border-radius:8px;background:rgba(255,255,255,.25)\"></div><div style=\"flex:1;height:30px;border-radius:8px;background:rgba(255,255,255,.25)\"></div></div></div>"
+    }
+   ]
+  },
+  "audiovisual": {
+   "title": "Audio & Visual",
+   "de": [
+    "accessibility",
+    "Audio & Visual"
+   ],
+   "groups": [
+    {
+     "h": "Audio",
+     "rows": [
+      {
+       "l": "Headphone Accommodations",
+       "tog": 1
+      },
+      {
+       "l": "Custom Audio Setup",
+       "blue": 1
+      },
+      {
+       "l": "Tune Audio For",
+       "v": "Balanced Tone"
+      }
+     ],
+     "f": "Customize audio for your hearing with AirPods and supported Apple and Beats headphones."
+    },
+    {
+     "rows": [
+      {
+       "l": "Background Sounds",
+       "v": "Off"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Mono Audio",
+       "tog": 0
+      }
+     ],
+     "f": "Play the same audio in both ears, instead of separate left and right channels."
+    },
+    {
+     "rows": [
+      {
+       "l": "Phone Noise Cancellation",
+       "tog": 1
+      }
+     ],
+     "f": "Noise cancellation reduces ambient noise on phone calls when you are holding the receiver to your ear."
+    },
+    {
+     "h": "Balance",
+     "l": "Balance",
+     "rows": [],
+     "f": "<div style=\"margin:-10px -48px 0;background:#1C1C1E;border-radius:63px;height:190px;position:relative\"><div style=\"position:absolute;left:60px;top:62px;font:500 52px Inter;color:#fff\">L</div><div style=\"position:absolute;right:60px;top:62px;font:500 52px Inter;color:#fff\">R</div><div style=\"position:absolute;left:150px;right:150px;top:92px;height:8px;border-radius:4px;background:#48484A\"></div><div style=\"position:absolute;left:50%;top:70px;width:4px;height:52px;margin-left:-2px;background:#8E8E93\"></div><div style=\"position:absolute;left:50%;top:56px;width:80px;height:80px;margin-left:-40px;border-radius:40px;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.4)\"></div></div><div style=\"margin-top:22px\">Adjust the audio volume balance between left and right channels.</div>"
+    },
+    {
+     "h": "Visual",
+     "rows": [
+      {
+       "l": "LED Flash for Alerts",
+       "v": "Off"
+      }
+     ]
+    }
+   ]
+  },
+  "airpods": {
+   "title": "Walt's AirPods Pro",
+   "de": [
+    "settings",
+    "Walt's AirPods Pro"
+   ],
+   "html": "<div style=\"display:flex;justify-content:center;gap:40px;margin:10px 0 30px\"><div style=\"width:120px;height:220px;border-radius:60px;background:linear-gradient(160deg,#ffffff,#d6d6db);box-shadow:0 10px 30px rgba(0,0,0,.5)\"></div><div style=\"width:300px;height:230px;border-radius:80px;background:linear-gradient(160deg,#ffffff,#d6d6db);box-shadow:0 10px 30px rgba(0,0,0,.5)\"></div><div style=\"width:120px;height:220px;border-radius:60px;background:linear-gradient(160deg,#ffffff,#d6d6db);box-shadow:0 10px 30px rgba(0,0,0,.5)\"></div></div><div style=\"display:flex;justify-content:center;gap:70px;font:500 40px Inter;color:#98989F;margin-bottom:60px\"><span>L 100%</span><span>Case 85%</span><span>R 100%</span></div><div class=\"hd\">Noise Control</div><div style=\"margin:0 48px;background:#1C1C1E;border-radius:63px;padding:40px 30px;display:flex;justify-content:space-around\"><div style=\"display:flex;flex-direction:column;align-items:center;gap:16px;width:240px\"><div style=\"width:150px;height:150px;border-radius:75px;background:rgba(120,120,128,.32)\"></div><div style=\"font:500 36px Inter;text-align:center\">Noise Cancellation</div></div><div style=\"display:flex;flex-direction:column;align-items:center;gap:16px;width:240px\"><div style=\"width:150px;height:150px;border-radius:75px;background:rgba(120,120,128,.32)\"></div><div style=\"font:500 36px Inter;text-align:center\">Off</div></div><div style=\"display:flex;flex-direction:column;align-items:center;gap:16px;width:240px\"><div style=\"width:150px;height:150px;border-radius:75px;background:#0A84FF\"></div><div style=\"font:500 36px Inter;text-align:center\">Transparency</div></div><div style=\"display:flex;flex-direction:column;align-items:center;gap:16px;width:240px\"><div style=\"width:150px;height:150px;border-radius:75px;background:rgba(120,120,128,.32)\"></div><div style=\"font:500 36px Inter;text-align:center\">Adaptive</div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Conversation Awareness",
+       "tog": 1
+      },
+      {
+       "l": "Personalized Volume",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Hearing Health",
+     "rows": [
+      {
+       "l": "Hearing Assistance",
+       "go": "hearingtest"
+      },
+      {
+       "l": "Hearing Protection",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Find My Network",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "hearingtest": {
+   "title": "Hearing Assistance",
+   "de": [
+    "airpods",
+    "Hearing Assistance"
+   ],
+   "html": "<div style=\"margin:0 48px;background:#1C1C1E;border-radius:63px;padding:50px 56px\"><div style=\"font:600 44px Inter;color:#98989F\">Hearing Test · Today</div><div style=\"font:700 62px Inter;margin-top:10px\">Mild hearing loss</div><svg width=\"960\" height=\"300\" viewBox=\"0 0 960 300\" style=\"margin-top:30px\"><path d=\"M0 40H960\" stroke=\"#38383A\" stroke-width=\"2\"/><path d=\"M0 110H960\" stroke=\"#38383A\" stroke-width=\"2\"/><path d=\"M0 180H960\" stroke=\"#38383A\" stroke-width=\"2\"/><path d=\"M0 250H960\" stroke=\"#38383A\" stroke-width=\"2\"/><polyline points=\"40,70 200,80 360,100 520,140 680,175 860,200\" stroke=\"#0A84FF\" stroke-width=\"7\" fill=\"none\"/><polyline points=\"40,60 200,75 360,95 520,150 680,190 860,215\" stroke=\"#FF453A\" stroke-width=\"7\" fill=\"none\" stroke-dasharray=\"14 10\"/></svg><div style=\"display:flex;justify-content:space-between;font:500 34px Inter;color:#98989F\"><span>Low</span><span>Pitch</span><span>High</span></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Turn On Hearing Aid",
+       "blue": 1
+      }
+     ],
+     "f": "Your results show mild to moderate hearing loss. Hearing Aid makes voices and sounds around you clearer, tuned to your test."
+    },
+    {
+     "rows": [
+      {
+       "l": "Hearing Aid",
+       "v": "Off"
+      },
+      {
+       "l": "Media Assist",
+       "v": "Off"
+      }
+     ],
+     "f": "Hearing Aid works in Transparency mode. For people 18 and older with perceived mild to moderate hearing loss."
+    },
+    {
+     "rows": [
+      {
+       "l": "Take a Hearing Test",
+       "blue": 1
+      },
+      {
+       "l": "Use an Existing Hearing Test",
+       "blue": 1
+      }
+     ],
+     "f": "Your results are saved in the Health app."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<style>\n#card-summary .tt{position:absolute;left:90px;right:90px;top:140px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff;line-height:1.08}\n#card-summary .st{position:absolute;left:120px;right:120px;top:270px;text-align:center;font:500 50px Inter;color:#cfd8e6;line-height:1.3}\n#card-summary li{all:unset;display:block}\n#card-summary .sr{display:grid;grid-template-columns:1fr 280px 280px;align-items:center;background:rgba(255,255,255,.08);border-radius:40px;padding:30px 40px;margin-bottom:28px}#card-summary .sr b{display:block;font:700 52px Inter}#card-summary .sr i{display:block;font:500 40px Inter;font-style:normal;color:#cfd8e6;margin-top:6px}#card-summary .sr em{display:block;font:800 34px Inter;font-style:normal;letter-spacing:2px;color:#F5B82E;margin-top:8px}</style><div class=\"tt\">Final score</div><div style=\"position:absolute;left:100px;right:100px;top:330px\"><div style=\"display:grid;grid-template-columns:1fr 280px 280px;padding:0 40px;margin-bottom:24px;font:800 40px Inter;letter-spacing:2px;color:#cfd8e6;text-align:center\"><span></span><span>YOUR iPHONE</span><span>HEARING AID</span></div><li><div class=\"sr\"><div><b>1. Phone calls</b><i>Live Captions</i><em>PHONE</em></div><div style=\"justify-self:center;font:800 70px Inter;color:#7fe09a\">✓</div><div style=\"justify-self:center;font:800 70px Inter;color:rgba(255,255,255,.15)\">—</div></div></li><li data-k=\"2\"><div class=\"sr\"><div><b>2. Noisy room</b><i>Live Listen</i><em>TIE</em></div><div style=\"justify-self:center;font:800 70px Inter;color:#7fe09a\">✓</div><div style=\"justify-self:center;font:800 70px Inter;color:#7fe09a\">✓</div></div></li><li><div class=\"sr\"><div><b>3. Tuned to you</b><i>Headphone Accommodations</i><em>HEARING AID</em></div><div style=\"justify-self:center;font:800 70px Inter;color:rgba(255,255,255,.15)\">—</div><div style=\"justify-self:center;font:800 70px Inter;color:#7fe09a\">✓</div></div></li><li><div class=\"sr\"><div><b>4. One weaker ear</b><i>Mono Audio + Balance</i><em>PHONE</em></div><div style=\"justify-self:center;font:800 70px Inter;color:#7fe09a\">✓</div><div style=\"justify-self:center;font:800 70px Inter;color:rgba(255,255,255,.15)\">—</div></div></li><li data-k=\"5\"><div class=\"sr\"><div><b>5. AirPods Pro</b><i>Hearing Assistance</i><em>TAKE THE TEST</em></div><div style=\"justify-self:center;font:800 70px Inter;color:#7fe09a\">✓</div><div style=\"justify-self:center;font:800 70px Inter;color:#7fe09a\">✓</div></div></li></div><div style=\"position:absolute;left:110px;right:110px;bottom:110px;text-align:center;font:500 40px Inter;color:#cfd8e6\">Not medical advice. See a hearing professional if your hearing has changed.</div>"
+  }
+ }
+}

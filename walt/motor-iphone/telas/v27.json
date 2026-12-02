@@ -1,0 +1,178 @@
+{
+ "_doc": "Vídeo 27 — charging habits. Telas além de telas/comum.json.",
+ "telas": {
+  "battery": {
+   "title": "Battery",
+   "de": [
+    "settings",
+    "Battery"
+   ],
+   "hero": {
+    "ic": "battery",
+    "t": "Battery",
+    "d": "View battery level and usage, and manage charging, battery health, and power settings."
+   },
+   "html": "<div class=\"grp\" style=\"padding:46px 56px 52px\"><div style=\"display:flex;align-items:baseline;justify-content:space-between\"><span style=\"font:700 104px Inter;letter-spacing:-2px\">76%</span><span style=\"font:400 44px Inter;color:#8E8E93\">About 14 hr left</span></div><div style=\"height:30px;border-radius:15px;background:#38383A;margin-top:26px;overflow:hidden\"><div style=\"width:76%;height:100%;border-radius:15px;background:#30D158\"></div></div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:30px\">Last charged to 100% · 6:12 AM</div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Battery Health",
+       "v": "Normal",
+       "go": "batthealth"
+      },
+      {
+       "l": "Charging",
+       "v": "100%",
+       "go": "charging"
+      }
+     ]
+    },
+    {
+     "h": "Power Mode",
+     "rows": [
+      {
+       "l": "Low Power Mode",
+       "tog": 0
+      },
+      {
+       "l": "Adaptive Power",
+       "tog": 1
+      }
+     ],
+     "f": "Adaptive Power makes small performance adjustments to extend battery life when your usage is higher than usual."
+    },
+    {
+     "h": "Last 24 Hours",
+     "f": "<div style=\"margin:30px -96px 0;background:#1C1C1E;border-radius:63px;padding:44px 50px 34px\"><div style=\"font:600 40px Inter;color:#fff;margin-bottom:24px\">Battery Level</div><div style=\"display:flex;align-items:flex-end;gap:12px;height:300px;border-bottom:2px solid #38383A\"><i style=\"flex:1;height:22%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:30%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:18%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:12%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:8%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:6%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:5%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:5%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:6%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:40%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:70%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:88%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:92%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:86%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:80%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:74%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:68%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:60%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:55%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:50%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:46%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:40%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:34%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:28%;background:#30D158;border-radius:6px 6px 0 0\"></i></div><div style=\"display:flex;justify-content:space-between;font:400 32px Inter;color:#8E8E93;margin-top:14px\"><span>12 PM</span><span>6 PM</span><span>12 AM</span><span>6 AM</span></div></div>"
+    }
+   ]
+  },
+  "charging": {
+   "title": "Charging",
+   "de": [
+    "battery",
+    "Charging"
+   ],
+   "html": "<style>#s-charging .ckhid{display:none}#s-charging .slc{margin:0 48px;background:#1C1C1E;border-radius:63px;padding:46px 64px 40px}#s-charging .slc .tt{display:flex;justify-content:space-between;font:400 51px Inter}#s-charging .slc .cur{color:#98989F}#s-charging .trk{position:relative;height:84px;margin:44px 38px 0}#s-charging .trk .bg{position:absolute;left:0;right:0;top:36px;height:12px;border-radius:6px;background:#48484A}#s-charging .trk .fill{position:absolute;left:0;top:36px;height:12px;border-radius:6px;background:#30D158;width:100%}#s-charging .trk .th{position:absolute;top:0;width:84px;height:84px;margin-left:-42px;border-radius:42px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.35);left:100%}#s-charging .tks{position:relative;height:70px;margin:26px 38px 0}#s-charging .tks span{position:absolute;top:0;transform:translateX(-50%);font:400 40px Inter;color:#98989F;padding:6px 10px}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .trk .th{left:0%}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .trk .fill{width:0%}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .slc .cur::after{content:'80%'}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .trk .th{left:25%}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .trk .fill{width:25%}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .slc .cur::after{content:'85%'}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .trk .th{left:50%}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .trk .fill{width:50%}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .slc .cur::after{content:'90%'}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .trk .th{left:75%}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .trk .fill{width:75%}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .slc .cur::after{content:'95%'}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .trk .th{left:100%}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .trk .fill{width:100%}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .slc .cur::after{content:'100%'}#s-charging:has([data-c=\"charging|100%\"][style*=\"hidden\"]) .optg{display:none}</style><div class=\"slc\" data-l=\"Charge Limit\"><div class=\"tt\"><span>Charge Limit</span><span class=\"cur\"></span></div><div class=\"trk\"><div class=\"bg\"></div><div class=\"fill\"></div><div class=\"th\"></div></div><div class=\"tks\"><span style=\"left:0%\" data-l=\"80%\">80%</span><span style=\"left:25%\" data-l=\"85%\">85%</span><span style=\"left:50%\" data-l=\"90%\">90%</span><span style=\"left:75%\" data-l=\"95%\">95%</span><span style=\"left:100%\" data-l=\"100%\">100%</span></div></div><div class=\"ft\">iPhone will only charge up to the limit you set. Occasionally, iPhone may charge to 100% to maintain accurate battery estimates.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "cls": "optg",
+     "rows": [
+      {
+       "l": "Optimized Battery Charging",
+       "tog": 0
+      }
+     ],
+     "f": "To reduce battery aging, iPhone learns from your daily charging routine so it can wait to finish charging past 80% until you need to use it."
+    },
+    {
+     "cls": "ckhid",
+     "rows": [
+      {
+       "l": "80%",
+       "ck": 0
+      },
+      {
+       "l": "85%",
+       "ck": 0
+      },
+      {
+       "l": "90%",
+       "ck": 0
+      },
+      {
+       "l": "95%",
+       "ck": 0
+      },
+      {
+       "l": "100%",
+       "ck": 1
+      }
+     ]
+    }
+   ]
+  },
+  "batthealth": {
+   "title": "Battery Health",
+   "de": [
+    "battery",
+    "Battery Health"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Battery Health",
+       "v": "Normal",
+       "nochev": 1
+      }
+     ],
+     "f": "Your battery is performing as expected. <a>Learn more…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Maximum Capacity",
+       "v": "94%",
+       "nochev": 1
+      }
+     ],
+     "f": "This is a measure of battery capacity relative to when it was new. Lower capacity may result in fewer hours of usage between charges."
+    },
+    {
+     "rows": [
+      {
+       "l": "Cycle Count",
+       "v": "287",
+       "nochev": 1
+      },
+      {
+       "l": "Manufacture Date",
+       "v": "August 2025",
+       "nochev": 1
+      },
+      {
+       "l": "First Use",
+       "v": "September 2025",
+       "nochev": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "lockcharge": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a1c1c,#1f0909)",
+   "html": "<h3 style=\"top:150px\">Charging will finish at 6:30</h3><div class=\"sh\" style=\"top:380px\">On the Lock Screen · touch and hold the note</div><div style=\"position:absolute;left:610px;top:560px;width:700px;height:1360px;border-radius:112px;background:linear-gradient(145deg,#4a4a4f,#1c1c1f 40%,#2b2b2e 60%,#58585d);padding:16px;box-shadow:0 40px 90px rgba(0,0,0,.55);\"><div style=\"position:relative;width:100%;height:100%;border-radius:98px;overflow:hidden;background:radial-gradient(90% 60% at 30% 20%,#7a3b2a,#3a1712 55%,#120605);font-family:Inter;color:#fff\"><div style=\"position:absolute;left:50%;top:20px;width:210px;height:63px;margin-left:-105px;background:#000;border-radius:40px\"></div><div style=\"position:absolute;left:0;right:0;top:150px;text-align:center;font:600 40px Inter;opacity:.9\">Tuesday, December 1</div><div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;font:700 210px Inter;letter-spacing:-8px\">11:48</div><div style=\"position:absolute;left:30px;right:30px;top:700px;background:rgba(60,60,70,.7);border-radius:44px;padding:30px 30px 32px 140px;min-height:150px;\"><div style=\"position:absolute;left:28px;top:30px;width:90px;height:90px;border-radius:22px;overflow:hidden\"><svg viewBox=\"0 0 90 90\" width=\"90\" height=\"90\"><rect width=\"90\" height=\"90\" fill=\"#30D158\"/><rect x=\"16\" y=\"30\" width=\"52\" height=\"30\" rx=\"7\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"70\" y=\"39\" width=\"5\" height=\"12\" rx=\"2\" fill=\"#fff\"/><path d=\"M45 33l-10 14h9l-3 11 11-15h-9z\" fill=\"#fff\"/></svg></div><b style=\"display:block;font:600 38px Inter\">Charging Optimized</b><span style=\"display:block;font:400 36px Inter;line-height:1.3;margin-top:4px\">Charging will finish at 6:30 AM.</span><em style=\"position:absolute;right:30px;top:32px;font:400 30px Inter;font-style:normal;color:rgba(255,255,255,.6)\">now</em></div><div style=\"position:absolute;left:110px;right:110px;top:1000px;background:rgba(44,44,46,.96);border-radius:40px;overflow:hidden;font:400 40px Inter\"><div style=\"padding:36px 40px;border-bottom:2px solid #48484A;box-shadow:inset 0 0 0 6px #FFD60A;border-radius:40px 40px 0 0\">Charge Now</div><div style=\"padding:36px 40px\">Clear</div></div></div></div><div class=\"rod\" style=\"bottom:90px\">In a hurry? Touch and hold the note, then tap <b style='color:#FFD60A'>Charge Now</b>.</div>"
+  },
+  "heat": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a1c1c,#1f0909)",
+   "html": "<h3 style=\"top:150px\">Beside the bed, not in it.</h3><div style=\"position:absolute;left:150px;top:470px;width:780px;height:1060px;background:rgba(255,255,255,.07);border-radius:50px;text-align:center\"><div style=\"position:absolute;right:30px;top:30px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 150 150\"><circle cx=\"75\" cy=\"75\" r=\"70\" fill=\"#30D158\"/><path d=\"M42 78l22 22 44-48\" stroke=\"#fff\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"margin-top:120px\"><svg width=\"560\" height=\"560\" viewBox=\"0 0 280 280\"><rect x=\"40\" y=\"150\" width=\"200\" height=\"110\" rx=\"10\" fill=\"#8a5a36\"/><rect x=\"40\" y=\"140\" width=\"200\" height=\"22\" rx=\"6\" fill=\"#a8703f\"/><rect x=\"62\" y=\"185\" width=\"156\" height=\"22\" rx=\"5\" fill=\"#6d4426\"/><rect x=\"62\" y=\"222\" width=\"156\" height=\"22\" rx=\"5\" fill=\"#6d4426\"/><rect x=\"110\" y=\"96\" width=\"44\" height=\"44\" rx=\"9\" fill=\"#1c1c1e\" stroke=\"#ccc\" stroke-width=\"3\"/><path d=\"M132 140c0 20-30 10-30 40\" stroke=\"#eee\" stroke-width=\"4\" fill=\"none\"/><path d=\"M175 60c6 8-6 14 0 22M195 54c6 8-6 14 0 22\" stroke=\"#cfd8e6\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" opacity=\".7\"/></svg></div><div style=\"font:700 54px Inter;color:#F6F0E4;margin-top:40px;line-height:1.25;padding:0 40px\">On the nightstand<br><span style='font-weight:500;font-size:44px;color:#cfd8e6'>open air, hard surface</span></div></div><div style=\"position:absolute;left:990px;top:470px;width:780px;height:1060px;background:rgba(255,255,255,.07);border-radius:50px;text-align:center\"><div style=\"position:absolute;right:30px;top:30px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 150 150\"><circle cx=\"75\" cy=\"75\" r=\"70\" fill=\"#E5484D\"/><path d=\"M48 48l54 54M102 48l-54 54\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg></div><div style=\"margin-top:120px\"><svg width=\"560\" height=\"560\" viewBox=\"0 0 280 280\"><rect x=\"20\" y=\"170\" width=\"240\" height=\"70\" rx=\"14\" fill=\"#e8e2d4\"/><path d=\"M40 150c0-26 20-36 100-36s100 10 100 36v26c0 18-20 22-100 22s-100-4-100-22z\" fill=\"#f6f0e4\"/><rect x=\"112\" y=\"168\" width=\"56\" height=\"20\" rx=\"6\" fill=\"#1c1c1e\"/><path d=\"M90 100c8-12-8-18 0-30M140 92c8-12-8-18 0-30M190 100c8-12-8-18 0-30\" stroke=\"#FF6B3D\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"font:700 54px Inter;color:#F6F0E4;margin-top:40px;line-height:1.25;padding:0 40px\">Under the pillow<br><span style='font-weight:500;font-size:44px;color:#cfd8e6'>the heat has nowhere to go</span></div></div><div class=\"rod\" style=\"bottom:110px\">High heat can permanently reduce battery capacity.<br>Hot while charging? Take it out of the case.</div>"
+  },
+  "lockhold": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a1c1c,#1f0909)",
+   "html": "<h3 style=\"top:150px\">Charging On Hold</h3><div class=\"sh\" style=\"top:380px\">iPhone protects itself when it gets too warm</div><div style=\"position:absolute;left:610px;top:560px;width:700px;height:1360px;border-radius:112px;background:linear-gradient(145deg,#4a4a4f,#1c1c1f 40%,#2b2b2e 60%,#58585d);padding:16px;box-shadow:0 40px 90px rgba(0,0,0,.55);\"><div style=\"position:relative;width:100%;height:100%;border-radius:98px;overflow:hidden;background:radial-gradient(90% 60% at 30% 20%,#7a3b2a,#3a1712 55%,#120605);font-family:Inter;color:#fff\"><div style=\"position:absolute;left:50%;top:20px;width:210px;height:63px;margin-left:-105px;background:#000;border-radius:40px\"></div><div style=\"position:absolute;left:0;right:0;top:150px;text-align:center;font:600 40px Inter;opacity:.9\">Tuesday, December 1</div><div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;font:700 210px Inter;letter-spacing:-8px\">11:52</div><div style=\"position:absolute;left:30px;right:30px;top:700px;background:rgba(60,60,70,.7);border-radius:44px;padding:30px 30px 32px 140px;min-height:150px;\"><div style=\"position:absolute;left:28px;top:30px;width:90px;height:90px;border-radius:22px;overflow:hidden\"><svg viewBox=\"0 0 90 90\" width=\"90\" height=\"90\"><rect width=\"90\" height=\"90\" fill=\"#FF9F0A\"/><rect x=\"16\" y=\"30\" width=\"52\" height=\"30\" rx=\"7\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><rect x=\"70\" y=\"39\" width=\"5\" height=\"12\" rx=\"2\" fill=\"#fff\"/><path d=\"M45 33l-10 14h9l-3 11 11-15h-9z\" fill=\"#fff\"/></svg></div><b style=\"display:block;font:600 38px Inter\">Charging On Hold</b><span style=\"display:block;font:400 36px Inter;line-height:1.3;margin-top:4px\">Charging will resume when iPhone returns to normal temperature.</span><em style=\"position:absolute;right:30px;top:32px;font:400 30px Inter;font-style:normal;color:rgba(255,255,255,.6)\">now</em></div></div></div><div class=\"rod\" style=\"bottom:90px\">Let it cool somewhere shady, at room temperature.<br>Not the fridge, not the freezer.</div>"
+  },
+  "charger": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a1c1c,#1f0909)",
+   "html": "<h3 style=\"top:110px\">A charger you trust</h3><div style=\"position:absolute;left:130px;top:330px;width:800px;height:760px;background:rgba(255,255,255,.07);border-radius:50px;text-align:center\"><div style=\"position:absolute;right:30px;top:30px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 150 150\"><circle cx=\"75\" cy=\"75\" r=\"70\" fill=\"#30D158\"/><path d=\"M42 78l22 22 44-48\" stroke=\"#fff\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"margin-top:90px\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 220 150\"><path d=\"M20 75h90\" stroke=\"#eee\" stroke-width=\"10\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"52\" width=\"70\" height=\"46\" rx=\"10\" fill=\"#f6f0e4\"/><rect x=\"170\" y=\"62\" width=\"34\" height=\"26\" rx=\"13\" fill=\"#b9b9be\"/><rect x=\"178\" y=\"70\" width=\"18\" height=\"10\" rx=\"5\" fill=\"#555\"/></svg></div><div style=\"font:700 54px Inter;color:#F6F0E4;margin-top:40px;line-height:1.25;padding:0 40px\">USB-C<br><span style='font-weight:500;font-size:40px;color:#cfd8e6'>iPhone 15 and newer, incl. iPhone 17 · wide, rounded</span></div></div><div style=\"position:absolute;left:990px;top:330px;width:800px;height:760px;background:rgba(255,255,255,.07);border-radius:50px;text-align:center\"><div style=\"position:absolute;right:30px;top:30px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 150 150\"><circle cx=\"75\" cy=\"75\" r=\"70\" fill=\"#30D158\"/><path d=\"M42 78l22 22 44-48\" stroke=\"#fff\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"margin-top:90px\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 220 150\"><path d=\"M20 75h90\" stroke=\"#eee\" stroke-width=\"10\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"52\" width=\"70\" height=\"46\" rx=\"10\" fill=\"#f6f0e4\"/><rect x=\"170\" y=\"66\" width=\"40\" height=\"18\" rx=\"4\" fill=\"#d9c27a\"/></svg></div><div style=\"font:700 54px Inter;color:#F6F0E4;margin-top:40px;line-height:1.25;padding:0 40px\">Lightning<br><span style='font-weight:500;font-size:40px;color:#cfd8e6'>older iPhones · look for “Made for iPhone”</span></div></div><div style=\"position:absolute;left:130px;top:1170px;width:800px;height:760px;background:rgba(255,255,255,.07);border-radius:50px;text-align:center\"><div style=\"position:absolute;right:30px;top:30px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 150 150\"><circle cx=\"75\" cy=\"75\" r=\"70\" fill=\"#E5484D\"/><path d=\"M48 48l54 54M102 48l-54 54\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg></div><div style=\"margin-top:90px\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 220 150\"><rect x=\"60\" y=\"30\" width=\"90\" height=\"90\" rx=\"14\" fill=\"#cfcfcf\"/><rect x=\"80\" y=\"10\" width=\"10\" height=\"24\" fill=\"#999\"/><rect x=\"120\" y=\"10\" width=\"10\" height=\"24\" fill=\"#999\"/><text x=\"105\" y=\"88\" font-family=\"Inter\" font-size=\"26\" font-weight=\"800\" fill=\"#666\" text-anchor=\"middle\">$3</text></svg></div><div style=\"font:700 54px Inter;color:#F6F0E4;margin-top:40px;line-height:1.25;padding:0 40px\">Gas-station charger<br><span style='font-weight:500;font-size:40px;color:#cfd8e6'>no safety standards</span></div></div><div style=\"position:absolute;left:990px;top:1170px;width:800px;height:760px;background:rgba(255,255,255,.07);border-radius:50px;text-align:center\"><div style=\"position:absolute;right:30px;top:30px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 150 150\"><circle cx=\"75\" cy=\"75\" r=\"70\" fill=\"#E5484D\"/><path d=\"M48 48l54 54M102 48l-54 54\" stroke=\"#fff\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg></div><div style=\"margin-top:90px\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 220 150\"><path d=\"M10 80c40 0 40-30 80-30\" stroke=\"#eee\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"88\" y=\"36\" width=\"44\" height=\"28\" rx=\"4\" fill=\"#222\" transform=\"rotate(-8 110 50)\"/><path d=\"M132 48l14-8M132 52l16 2M130 56l12 12\" stroke=\"#d98a3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"30\" width=\"56\" height=\"40\" rx=\"10\" fill=\"#f6f0e4\"/></svg></div><div style=\"font:700 54px Inter;color:#F6F0E4;margin-top:40px;line-height:1.25;padding:0 40px\">Frayed or taped cable<br><span style='font-weight:500;font-size:40px;color:#cfd8e6'>into the trash, not the drawer</span></div></div><div class=\"rod\" style=\"bottom:60px\">Apple, or a brand you know, bought at a real store.</div>"
+  },
+  "trust": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a1c1c,#1f0909)",
+   "html": "<h3 style=\"top:150px\">Power only. Tap Don’t Trust.</h3><div style=\"position:absolute;left:420px;top:440px;width:700px;height:1360px;border-radius:112px;background:linear-gradient(145deg,#4a4a4f,#1c1c1f 40%,#2b2b2e 60%,#58585d);padding:16px;box-shadow:0 40px 90px rgba(0,0,0,.55);\"><div style=\"position:relative;width:100%;height:100%;border-radius:98px;overflow:hidden;background:linear-gradient(#2b2b30,#121214);font-family:Inter;color:#fff\"><div style=\"position:absolute;left:50%;top:20px;width:210px;height:63px;margin-left:-105px;background:#000;border-radius:40px\"></div><div style=\"position:absolute;left:36px;right:36px;top:480px;background:rgba(44,44,46,.97);border-radius:56px;padding:56px 30px 30px;text-align:center\"><div style=\"font:600 46px Inter\">Trust This Computer?</div><div style=\"font:400 36px Inter;line-height:1.35;margin-top:16px;color:#EBEBF5\">Your settings and data will be accessible from this computer when connected.</div><div style=\"display:flex;flex-direction:column;gap:20px;margin-top:40px\"><div style=\"flex:1;height:120px;border-radius:60px;background:rgba(120,120,128,.32);font:600 42px Inter;line-height:120px;white-space:nowrap\">Trust</div><div style=\"flex:1;height:120px;border-radius:60px;background:#0A84FF;font:600 42px Inter;line-height:120px;box-shadow:0 0 0 8px #FFD60A\">Don’t Trust</div></div></div></div></div><div style=\"position:absolute;left:1380px;top:820px;width:400px;height:560px;border-radius:30px;background:linear-gradient(#d9d4c8,#b8b2a5);box-shadow:0 30px 60px rgba(0,0,0,.4)\"><div style=\"position:absolute;left:90px;top:120px;width:220px;height:320px;border-radius:20px;background:#efe9dd;border:4px solid #a39d90\"></div><div style=\"position:absolute;left:150px;top:190px;width:100px;height:36px;border-radius:8px;background:#333\"></div><div style=\"position:absolute;left:150px;top:300px;width:100px;height:36px;border-radius:8px;background:#333\"></div><div style=\"position:absolute;left:0;right:0;bottom:-90px;text-align:center;font:600 40px Inter;color:#cfd8e6\">Airport USB port</div></div><div class=\"rod\" style=\"bottom:90px\">A charging port never needs your photos or files.<br>Best of all: your own wall plug.</div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#5a1c1c,#1f0909)",
+   "html": "<h3 style=\"top:150px\">Four habits</h3><style>#card-summary .h4{position:absolute;width:780px;height:760px;border-radius:50px;background:rgba(255,255,255,.05);text-align:center;color:rgba(246,240,228,.28)}#card-summary .h4 li{position:absolute;inset:0;margin:0;padding:80px 40px 0;border-radius:50px;background:#3a1612;box-shadow:0 0 0 6px #F5B82E inset;list-style:none;color:#F6F0E4;font:700 58px Inter}#card-summary .h4 li em{display:block;font:500 44px Inter;color:#7fe09a;margin-top:24px;line-height:1.3}#card-summary .h4 .nm{font:700 58px Inter;margin-top:30px}</style><div class=\"h4\" style=\"left:130px;top:420px\"><div style=\"margin-top:110px\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"14\" y=\"30\" width=\"64\" height=\"40\" rx=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\"/><rect x=\"80\" y=\"42\" width=\"6\" height=\"16\" rx=\"3\" fill=\"currentColor\"/><rect x=\"20\" y=\"36\" width=\"42\" height=\"28\" rx=\"4\" fill=\"currentColor\"/></svg></div><div class=\"nm\">Charge Limit</div><li data-k=\"1\"><div style=\"color:#F5B82E\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"14\" y=\"30\" width=\"64\" height=\"40\" rx=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\"/><rect x=\"80\" y=\"42\" width=\"6\" height=\"16\" rx=\"3\" fill=\"currentColor\"/><rect x=\"20\" y=\"36\" width=\"42\" height=\"28\" rx=\"4\" fill=\"currentColor\"/></svg></div>Charge Limit<em>80 to 90% if your day allows, or Optimized Charging at 100%</em></li></div><div class=\"h4\" style=\"left:1010px;top:420px\"><div style=\"margin-top:110px\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"18\" y=\"58\" width=\"64\" height=\"32\" rx=\"5\" fill=\"currentColor\"/><rect x=\"40\" y=\"38\" width=\"20\" height=\"20\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"/><path d=\"M38 24c3-4-3-7 0-11M50 22c3-4-3-7 0-11M62 24c3-4-3-7 0-11\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/></svg></div><div class=\"nm\">Where it charges</div><li data-k=\"2\"><div style=\"color:#F5B82E\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"18\" y=\"58\" width=\"64\" height=\"32\" rx=\"5\" fill=\"currentColor\"/><rect x=\"40\" y=\"38\" width=\"20\" height=\"20\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"/><path d=\"M38 24c3-4-3-7 0-11M50 22c3-4-3-7 0-11M62 24c3-4-3-7 0-11\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/></svg></div>Where it charges<em>open air, never under the pillow</em></li></div><div class=\"h4\" style=\"left:130px;top:1260px\"><div style=\"margin-top:110px\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M10 50h40\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"48\" y=\"36\" width=\"30\" height=\"28\" rx=\"6\" fill=\"currentColor\"/><rect x=\"78\" y=\"44\" width=\"14\" height=\"12\" rx=\"5\" fill=\"currentColor\"/></svg></div><div class=\"nm\">Cable and plug</div><li data-k=\"3\"><div style=\"color:#F5B82E\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M10 50h40\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"48\" y=\"36\" width=\"30\" height=\"28\" rx=\"6\" fill=\"currentColor\"/><rect x=\"78\" y=\"44\" width=\"14\" height=\"12\" rx=\"5\" fill=\"currentColor\"/></svg></div>Cable and plug<em>a brand you trust, not frayed</em></li></div><div class=\"h4\" style=\"left:1010px;top:1260px\"><div style=\"margin-top:110px\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 86S14 64 14 38c0-12 9-20 19-20 8 0 14 5 17 11 3-6 9-11 17-11 10 0 19 8 19 20 0 26-36 48-36 48z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\"/><path d=\"M26 50h12l6-10 8 20 6-10h16\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"/></svg></div><div class=\"nm\">Battery Health</div><li data-k=\"4\"><div style=\"color:#F5B82E\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 86S14 64 14 38c0-12 9-20 19-20 8 0 14 5 17 11 3-6 9-11 17-11 10 0 19 8 19 20 0 26-36 48-36 48z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\"/><path d=\"M26 50h12l6-10 8 20 6-10h16\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"/></svg></div>Battery Health<em>check twice a year, 80% is the line</em></li></div>"
+  }
+ }
+}

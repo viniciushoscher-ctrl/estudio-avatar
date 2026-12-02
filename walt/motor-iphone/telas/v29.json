@@ -1,0 +1,340 @@
+{
+ "_doc": "Vídeo 29 — check your backup date. Telas além de telas/comum.json.",
+ "telas": {
+  "icloud": {
+   "title": "iCloud",
+   "de": [
+    "appleacct",
+    "iCloud"
+   ],
+   "html": "<div class=\"grp\" data-l=\"iCloud storage\" style=\"padding:44px 52px 46px\"><div style=\"display:flex;justify-content:space-between;align-items:baseline\"><span style=\"font:600 51px Inter\">iCloud</span><span style=\"font:400 44px Inter;color:#8E8E93\">4.9 GB of 5 GB used</span></div><div style=\"display:flex;height:34px;border-radius:10px;overflow:hidden;background:#38383A;margin-top:30px\"><i style=\"width:61%;background:#FFD60A\"></i><i style=\"width:27%;background:#BF5AF2\"></i><i style=\"width:7%;background:#FF9F0A\"></i><i style=\"width:3%;background:#0A84FF\"></i></div><div style=\"display:flex;gap:34px;font:400 36px Inter;color:#8E8E93;margin-top:22px\"><span><b style=\"color:#FFD60A\">●</b> Photos</span><span><b style=\"color:#BF5AF2\">●</b> Backups</span><span><b style=\"color:#FF9F0A\">●</b> Documents</span><span><b style=\"color:#0A84FF\">●</b> Mail</span></div><div style=\"border-top:2px solid #38383A;margin-top:34px;padding-top:30px;display:flex;gap:26px;align-items:flex-start\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\" style=\"flex:none;margin-top:4px\"><path d=\"M10 1L19 18H1z\" fill=\"#FF9F0A\"/><path d=\"M10 7v5\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"10\" cy=\"15\" r=\"1.2\" fill=\"#000\"/></svg><div><div style=\"font:600 46px Inter\">Not Enough Storage</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:6px;line-height:1.3\">This iPhone cannot be backed up because there is not enough iCloud storage available.</div></div></div></div><div class=\"gap\" style=\"height:40px\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Manage Storage",
+       "noic": 1
+      }
+     ]
+    },
+    {
+     "h": "Saved to iCloud",
+     "rows": [
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "Off",
+       "go": "icloudphotos"
+      },
+      {
+       "l": "iCloud Drive",
+       "ic": "icloud",
+       "v": "On"
+      },
+      {
+       "l": "iCloud Mail",
+       "ic": "mail",
+       "v": "On"
+      },
+      {
+       "l": "Passwords",
+       "ic": "passwords",
+       "v": "On"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes",
+       "v": "On"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "Off"
+      },
+      {
+       "l": "See All",
+       "go": "icloudall"
+      }
+     ]
+    },
+    {
+     "h": "Device Backups",
+     "rows": [
+      {
+       "l": "iCloud Backup",
+       "ic": "icloud",
+       "v": "Off",
+       "go": "icloudbackup"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Upgrade to iCloud+",
+       "blue": 1
+      }
+     ],
+     "f": "Get more storage, plus features like Private Relay and Hide My Email."
+    },
+    {
+     "rows": [
+      {
+       "l": "Advanced Data Protection",
+       "v": "Off"
+      },
+      {
+       "l": "Access iCloud Data on the Web",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "icloudbackup": {
+   "title": "iCloud Backup",
+   "de": [
+    "icloud",
+    "iCloud Backup"
+   ],
+   "hero": {
+    "t": "iCloud Backup",
+    "d": "Automatically back up your iPhone so you can restore your data if this iPhone is lost, damaged, or replaced. <a>Learn more…</a>"
+   },
+   "html": "<style>#s-icloudbackup .pull{margin-top:-86px}#s-icloudbackup .bar{display:none}#s-icloudbackup:has([data-vk=\"bk|prog\"]:not(:empty)) .last{display:none}#s-icloudbackup:has([data-vk=\"bk|prog\"]:not(:empty)) .bar{display:block}</style>",
+   "tapa": {
+    "Back Up Now": {
+     "vk": {
+      "bk|prog": "Backing Up… About 10 minutes remaining"
+     }
+    }
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Back Up This iPhone",
+       "tog": 0,
+       "vk_on": {
+        "icloud|iCloud Backup": "On"
+       }
+      }
+     ],
+     "f": "Automatically back up your iPhone, such as accounts, documents, Health data, Home configuration, and settings, when this iPhone is connected to power, locked, and on Wi-Fi."
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Up Over Cellular",
+       "tog": 0
+      }
+     ],
+     "f": "Back up when Wi-Fi isn’t available. Cellular data charges may apply."
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Up Now",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "cls": "pull",
+     "l": "Last successful backup",
+     "f": "<span class=\"last\">Last successful backup: March 14, 2024 at 2:14 AM</span><span class=\"bar\"><span style=\"display:block;height:16px;border-radius:8px;background:#38383A;margin:6px 0 16px;overflow:hidden\"><i style=\"display:block;width:12%;height:100%;background:#0A84FF\"></i></span><span data-vk=\"bk|prog\"></span></span>"
+    },
+    {
+     "h": "All Device Backups",
+     "rows": [
+      {
+       "l": "Walt’s iPhone",
+       "ic": "iphone",
+       "sub": "This iPhone · 4.2 GB"
+      }
+     ]
+    }
+   ]
+  },
+  "icloudphotos": {
+   "title": "Photos",
+   "de": [
+    "icloud",
+    "Photos"
+   ],
+   "html": "<style>#screen:has(#hl[style*=\"display: block\"][style*=\"width: 45\"]) #s-icloudphotos .rdins{visibility:visible!important}</style>",
+   "over": "<div class=\"rdins\" style=\"position:absolute;left:120px;right:120px;top:1150px;height:1000px;visibility:hidden;z-index:30;background:#000;border-radius:60px;box-shadow:0 0 0 6px #3A3A3C,0 40px 90px rgba(0,0,0,.7);overflow:hidden\"><div style=\"padding:50px 60px 0;font:700 60px Inter\">Utilities</div><div style=\"padding:10px 60px 0;font:400 36px Inter;color:#8E8E93\">Photos app</div><div style=\"display:flex;gap:36px;padding:40px 60px 0\"><div style=\"flex:none;width:330px;height:300px;border-radius:40px;background:#1C1C1E;padding:36px;font:600 44px Inter\">Hidden<div style=\"margin-top:110px\"><svg width=\"34\" height=\"44\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#8E8E93\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\"/></svg></div></div><div data-l=\"Recently Deleted\" style=\"flex:none;width:440px;height:300px;border-radius:40px;background:#1C1C1E;padding:36px;font:600 44px Inter\">Recently Deleted<div style=\"margin-top:110px\"><svg width=\"34\" height=\"44\" viewBox=\"0 0 20 27\"><rect x=\"1\" y=\"11\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#8E8E93\"/><path d=\"M5 11V7a5 5 0 0 1 10 0v4\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\"/></svg></div></div></div><div style=\"padding:40px 60px 0;font:400 40px Inter;color:#8E8E93;line-height:1.35\">Items show the days remaining before deletion. After that time, items will be permanently deleted.</div><div style=\"display:flex;gap:8px;padding:30px 60px 0\"><div style=\"width:200px;height:200px;background:linear-gradient(135deg,#c96f53,#f2b880);position:relative\"><span style=\"position:absolute;left:10px;bottom:8px;font:600 30px Inter\">29 days</span></div><div style=\"width:200px;height:200px;background:linear-gradient(135deg,#3f6e8c,#9cc5d8);position:relative\"><span style=\"position:absolute;left:10px;bottom:8px;font:600 30px Inter\">22 days</span></div><div style=\"width:200px;height:200px;background:linear-gradient(135deg,#2f5d3a,#8fbf6a);position:relative\"><span style=\"position:absolute;left:10px;bottom:8px;font:600 30px Inter\">14 days</span></div><div style=\"width:200px;height:200px;background:linear-gradient(135deg,#b23a48,#f28f7b);position:relative\"><span style=\"position:absolute;left:10px;bottom:8px;font:600 30px Inter\">3 days</span></div></div></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Sync this iPhone",
+       "tog": 0,
+       "vk_on": {
+        "icloud|Photos": "On"
+       }
+      }
+     ],
+     "f": "Automatically upload and safely store all your photos and videos in iCloud so you can browse, search, and share from any of your devices."
+    },
+    {
+     "rows": [
+      {
+       "l": "Optimize iPhone Storage",
+       "ck": 0
+      },
+      {
+       "l": "Download and Keep Originals",
+       "ck": 1
+      }
+     ],
+     "f": "If your iPhone is low on space, full-resolution photos and videos are automatically replaced with smaller, device-sized versions. Full-resolution versions can be downloaded from iCloud anytime."
+    },
+    {
+     "h": "Library",
+     "rows": [
+      {
+       "l": "Shared Library",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Albums",
+     "rows": [
+      {
+       "l": "Shared Albums",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "icloudall": {
+   "title": "Apps Using iCloud",
+   "de": [
+    "icloud",
+    "See All"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "On"
+      },
+      {
+       "l": "iCloud Drive",
+       "ic": "icloud",
+       "v": "On"
+      },
+      {
+       "l": "iCloud Mail",
+       "ic": "mail",
+       "v": "On"
+      },
+      {
+       "l": "Passwords",
+       "ic": "passwords",
+       "v": "On"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes",
+       "v": "On"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "tog": 0,
+       "vk_on": {
+        "icloud|Messages": "On"
+       }
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts",
+       "tog": 0
+      },
+      {
+       "l": "Calendars",
+       "ic": "calendar",
+       "tog": 0
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "tog": 1
+      },
+      {
+       "l": "Safari",
+       "ic": "safari",
+       "tog": 1
+      },
+      {
+       "l": "Health",
+       "ic": "health",
+       "tog": 1
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp",
+       "tog": 1
+      },
+      {
+       "l": "Home",
+       "ic": "homeapp",
+       "tog": 1
+      },
+      {
+       "l": "Game Center",
+       "ic": "gamecenter",
+       "tog": 1
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "remendos": {
+  "appleacct": {
+   "iCloud": {
+    "v": "5 GB"
+   }
+  }
+ },
+ "cartoes": {
+  "results": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#4a3d12,#1a1405)",
+   "html": "<h3 style=\"top:150px\">What your date means</h3><div style=\"position:absolute;left:140px;right:140px;top:470px;height:380px;border-radius:50px;background:#7fe09a;padding:60px 70px;color:#1b1b1b\"><div style=\"font:800 72px Inter\">Today or yesterday</div><div style=\"font:600 52px Inter;margin-top:18px;opacity:.85\">You pass. Your phone is doing its job.</div></div><div style=\"position:absolute;left:140px;right:140px;top:920px;height:380px;border-radius:50px;background:#FFD60A;padding:60px 70px;color:#1b1b1b\"><div style=\"font:800 72px Inter\">Weeks or months ago</div><div style=\"font:600 52px Inter;margin-top:18px;opacity:.85\">The switch is on, but something stopped it.</div></div><div style=\"position:absolute;left:140px;right:140px;top:1370px;height:380px;border-radius:50px;background:#ff9e8f;padding:60px 70px;color:#1b1b1b\"><div style=\"font:800 72px Inter\">No date, or switch off</div><div style=\"font:600 52px Inter;margin-top:18px;opacity:.85\">There is no iCloud copy of this phone.</div></div><div class=\"rod\" style=\"bottom:160px\">Settings › your name › iCloud › iCloud Backup</div>"
+  },
+  "computer": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#4a3d12,#1a1405)",
+   "html": "<h3 style=\"top:150px\">A copy on your computer</h3><div style=\"position:absolute;left:90px;right:90px;top:330px;display:flex;justify-content:space-between;font:600 44px Inter;color:#F6F0E4\"><span><b style=\"color:#F5B82E\">Mac:</b> Finder › your iPhone <span style=\"color:#cfd8e6;font-weight:500\">(older Macs: iTunes)</span></span></span></div><div style=\"position:absolute;left:90px;right:90px;top:410px;font:600 44px Inter;color:#F6F0E4\"><b style=\"color:#F5B82E\">Windows:</b> free Apple Devices app <span style=\"color:#cfd8e6;font-weight:500\">(Microsoft Store)</span></div><div style=\"position:absolute;left:90px;top:520px;width:1120px;height:820px;border-radius:30px;background:#2a2a2d;box-shadow:0 40px 90px rgba(0,0,0,.6);overflow:hidden;font-family:Inter;color:#fff\"><div style=\"height:70px;background:#38383b;display:flex;align-items:center;gap:16px;padding-left:28px\"><i style=\"width:24px;height:24px;border-radius:12px;background:#ff5f57\"></i><i style=\"width:24px;height:24px;border-radius:12px;background:#febc2e\"></i><i style=\"width:24px;height:24px;border-radius:12px;background:#28c840\"></i><span style=\"margin-left:30px;font:600 32px Inter;color:#ccc\">Finder</span></div><div style=\"position:absolute;left:0;top:70px;bottom:0;width:300px;background:#232326;padding:30px 26px;font:500 30px Inter;color:#aaa\">Locations<div style=\"margin-top:20px;padding:14px 18px;border-radius:12px;background:#0A84FF;color:#fff\">Walt’s iPhone</div></div><div style=\"position:absolute;left:340px;top:110px;right:40px\"><div style=\"font:700 44px Inter\">Walt’s iPhone</div><div style=\"font:400 28px Inter;color:#aaa;margin-top:6px\">iPhone 17 · 256 GB</div><div style=\"font:600 30px Inter;margin-top:40px\">General</div><div style=\"font:400 30px Inter;margin-top:30px;line-height:1.5\">◉ Back up all of the data on your iPhone to this Mac</div><div style=\"display:inline-block;font:500 32px Inter;margin-top:24px;padding:10px 18px;border-radius:12px;box-shadow:0 0 0 5px #FFD60A\">☑ Encrypt local backup</div><div style=\"font:400 28px Inter;color:#aaa;margin-top:30px\">Last backup to this Mac: Today at 10:05 AM</div><div style=\"display:inline-block;margin-top:34px;padding:16px 34px;border-radius:14px;background:#4a4a4f;font:600 32px Inter;box-shadow:0 0 0 5px #FFD60A\">Back Up Now</div></div></div><div style=\"position:absolute;left:1320px;top:560px;width:480px;height:1000px;border-radius:76px;background:linear-gradient(145deg,#4a4a4f,#1c1c1f 40%,#2b2b2e 60%,#58585d);padding:16px;box-shadow:0 40px 90px rgba(0,0,0,.55);\"><div style=\"position:relative;width:100%;height:100%;border-radius:62px;overflow:hidden;background:linear-gradient(#2b2b30,#121214);font-family:Inter;color:#fff\"><div style=\"position:absolute;left:50%;top:20px;width:144px;height:43px;margin-left:-72px;background:#000;border-radius:40px\"></div><div style=\"position:absolute;left:24px;right:24px;top:340px;background:rgba(44,44,46,.97);border-radius:40px;padding:40px 24px 24px;text-align:center\"><div style=\"font:600 36px Inter\">Trust This Computer?</div><div style=\"font:400 28px Inter;color:#EBEBF5;margin-top:12px;line-height:1.35\">Your settings and data will be accessible from this computer when connected.</div><div style=\"margin-top:28px;height:90px;border-radius:45px;background:#0A84FF;font:600 34px Inter;line-height:90px;box-shadow:0 0 0 6px #FFD60A\">Trust</div><div style=\"margin-top:14px;height:90px;border-radius:45px;background:rgba(120,120,128,.32);font:600 34px Inter;line-height:90px\">Don’t Trust</div></div></div></div><svg style=\"position:absolute;left:1180px;top:1360px\" width=\"200\" height=\"200\"><path d=\"M10 40C80 40 120 120 170 180\" stroke=\"#eee\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg><div class=\"rod\" style=\"bottom:120px\">Tap <b style='color:#FFD60A'>Trust</b> only on your own computer, or family’s.<br>Encrypt? Write the password on paper.</div>"
+  },
+  "scam": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#4a3d12,#1a1405)",
+   "html": "<h3 style=\"top:150px\">That’s a scam</h3><div style=\"position:absolute;left:560px;top:480px;width:800px;height:1400px;border-radius:128px;background:linear-gradient(145deg,#4a4a4f,#1c1c1f 40%,#2b2b2e 60%,#58585d);padding:16px;box-shadow:0 40px 90px rgba(0,0,0,.55);\"><div style=\"position:relative;width:100%;height:100%;border-radius:114px;overflow:hidden;background:#000;font-family:Inter;color:#fff\"><div style=\"position:absolute;left:50%;top:20px;width:240px;height:72px;margin-left:-120px;background:#000;border-radius:40px\"></div><div style=\"position:absolute;left:30px;right:30px;top:420px;background:#26252A;border-radius:44px;padding:36px 40px;font:400 40px Inter;line-height:1.35\"><div style=\"font:600 30px Inter;color:#AEAEB2;margin-bottom:10px\">Unknown · Text Message</div>Your photos will be deleted today. Pay now to keep them: icloud-photo-save.help</div></div></div><div style=\"position:absolute;left:560px;top:1250px;transform:rotate(-14deg);font:900 210px Inter;letter-spacing:12px;color:#FF453A;border:20px solid #FF453A;border-radius:40px;padding:10px 60px\">SCAM</div><div class=\"rod\" style=\"bottom:120px\">Hang up. Don’t pay. Checking your backup is free.</div>"
+  },
+  "icloudweb": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#4a3d12,#1a1405)",
+   "html": "<h3 style=\"top:150px\">Peek at icloud.com</h3><div style=\"position:absolute;left:130px;right:130px;top:420px;height:1300px;border-radius:30px;background:#1e1e20;box-shadow:0 40px 90px rgba(0,0,0,.6);overflow:hidden\"><div style=\"height:110px;background:#2c2c2f;display:flex;align-items:center;padding:0 30px;gap:16px\"><i style=\"width:26px;height:26px;border-radius:13px;background:#ff5f57\"></i><i style=\"width:26px;height:26px;border-radius:13px;background:#febc2e\"></i><i style=\"width:26px;height:26px;border-radius:13px;background:#28c840\"></i><div style=\"flex:1;margin-left:30px;height:66px;border-radius:33px;background:#3a3a3d;font:500 36px Inter;line-height:66px;padding-left:36px;color:#ddd\">icloud.com</div></div><div style=\"display:flex;gap:50px;padding:50px 60px 0;font:600 40px Inter;color:#F6F0E4\"><div style=\"padding:16px 30px;border-radius:20px;background:#0A84FF\">Photos</div><div style=\"padding:16px 30px\">Contacts</div><div style=\"padding:16px 30px\">Calendar</div><div style=\"padding:16px 30px\">Notes</div></div><div style=\"display:grid;grid-template-columns:repeat(6,1fr);gap:14px;padding:50px 60px\"><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#c96f53,#f2b880)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#3f6e8c,#9cc5d8)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#e0b04a,#f6e3a1)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#5b4a8a,#a99ad6)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#7a5230,#d8a56b)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#2c5f6f,#7fc1c9)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#8c2f39,#e3a6a1)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#6d8b3a,#cfe08a)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#9c6644,#e6ccb2)\"></div><div style=\"aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#264653,#2a9d8f)\"></div></div></div><div class=\"rod\" style=\"bottom:160px\">From any computer: sign in with your Apple Account, click Photos.</div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#4a3d12,#1a1405)",
+   "html": "<h3 style=\"top:150px\">Score your phone</h3><style>#card-summary .sc{position:absolute;left:140px;right:140px;height:300px;border-radius:50px;background:rgba(255,255,255,.07);padding:56px 70px;color:#F6F0E4}#card-summary .sc b{display:block;font:800 62px Inter}#card-summary .sc span{display:block;font:500 48px Inter;color:#cfd8e6;margin-top:14px}#card-summary .sc li{position:absolute;right:60px;top:70px;margin:0;padding:0;background:none;list-style:none;width:220px;height:160px;border-radius:80px;background:#30D158;color:#08260f;font:900 96px Inter;line-height:160px;text-align:center}</style><div class=\"sc\" style=\"top:430px\"><b>Backup date</b><span>last night</span><li data-k=\"1\" style=\"\">+1</li></div><div class=\"sc\" style=\"top:810px\"><b>Photos (Sync this iPhone)</b><span>ON</span><li data-k=\"2\" style=\"\">+1</li></div><div class=\"sc\" style=\"top:1190px\"><b>Contacts in iCloud</b><span>ON</span><li data-k=\"3\" style=\"\">+1</li></div><div class=\"sc\" style=\"top:1570px\"><b>Copy on your computer</b><span>bonus point</span><li data-k=\"4\" style=\"background:#F5B82E\">+1</li></div>"
+  }
+ }
+}

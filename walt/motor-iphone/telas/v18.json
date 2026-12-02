@@ -1,0 +1,476 @@
+{
+ "_doc": "Vídeo 18 — Emergency SOS: a manhã da queda. Telas além de telas/comum.json.",
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "sos": {
+   "title": "Emergency SOS",
+   "de": [
+    "settings",
+    "Emergency SOS"
+   ],
+   "hero": {
+    "ic": "sos",
+    "t": "Emergency SOS",
+    "d": "Quickly call emergency services, alert your emergency contacts, and share your location when you need help. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call with Hold and Release",
+       "tog": 0
+      }
+     ],
+     "f": "Hold the side and either volume button to start a countdown to call emergency services. When the countdown ends, release the buttons to call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call with 5 Button Presses",
+       "tog": 0
+      }
+     ],
+     "f": "Rapidly press the side button 5 times to start a countdown to call emergency services."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Quietly",
+       "tog": 0
+      }
+     ],
+     "f": "Warning alarms, flashes, and VoiceOver audio will be silenced when you start a call with Hold and Release or 5 Button Presses."
+    },
+    {
+     "h": "Emergency Contacts",
+     "l": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Set Up Emergency Contacts in Health",
+       "lh": "<span style=\"font-size:47px\">Set Up Emergency Contacts in Health</span>",
+       "blue": 1,
+       "go": "medicalid"
+      }
+     ],
+     "f": "When an emergency call ends, iPhone will alert your emergency contacts with a text message, unless you choose to cancel. iPhone will send your current location and, for a period of time after you enter SOS mode, send updates to your emergency contacts when your location changes. <a>About Emergency SOS &amp; Privacy…</a>"
+    },
+    {
+     "h": "Crash Detection",
+     "rows": [
+      {
+       "l": "Call After Severe Crash",
+       "tog": 1
+      }
+     ],
+     "f": "iPhone will automatically contact emergency services if you are in a severe car crash and do not respond to an alert after 20 seconds."
+    },
+    {
+     "h": "Emergency SOS via Satellite",
+     "l": "satellite",
+     "rows": [
+      {
+       "l": "Try Demo",
+       "blue": 1
+      }
+     ],
+     "f": "When you don’t have cellular or Wi-Fi coverage, you can text emergency services using satellite. Try a demo to see how it works, without contacting emergency services."
+    }
+   ]
+  },
+  "medicalid": {
+   "title": "Medical ID",
+   "de": [
+    "sos",
+    "Set Up Emergency Contacts in Health"
+   ],
+   "navL": "Cancel",
+   "navR": "Done",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt Harper",
+       "av": "WH",
+       "sub": "Age 74",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Date of Birth",
+       "v": "March 14, 1951",
+       "nochev": 1
+      },
+      {
+       "l": "Medical Conditions",
+       "sub": "High blood pressure",
+       "nochev": 1
+      },
+      {
+       "l": "Medications",
+       "sub": "Lisinopril 10 mg, once a day",
+       "nochev": 1
+      },
+      {
+       "l": "Allergies & Reactions",
+       "sub": "Penicillin",
+       "nochev": 1
+      },
+      {
+       "l": "Blood Type",
+       "v": "O+",
+       "nochev": 1
+      },
+      {
+       "l": "Organ Donor",
+       "v": "Yes",
+       "nochev": 1
+      },
+      {
+       "l": "Weight",
+       "v": "172 lb",
+       "nochev": 1
+      },
+      {
+       "l": "Height",
+       "v": "5′ 10″",
+       "nochev": 1
+      },
+      {
+       "l": "Primary Language",
+       "v": "English",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#FF3B30\"/><path d=\"M6.5 12h11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Mary Harper",
+       "v": "daughter",
+       "nochev": 1
+      },
+      {
+       "l": "add emergency contact",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#30D158\"/><path d=\"M6.5 12h11M12 6.5v11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>add emergency contact",
+       "nochev": 1
+      }
+     ],
+     "f": "Your emergency contacts will receive a message saying you have called emergency services when you use Emergency SOS."
+    },
+    {
+     "h": "Emergency Access",
+     "rows": [
+      {
+       "l": "Show When Locked",
+       "tog": 1
+      },
+      {
+       "l": "Share During Emergency Call",
+       "tog": 1
+      }
+     ],
+     "f": "Your Medical ID can be viewed when iPhone is locked by tapping Emergency, then Medical ID."
+    }
+   ]
+  },
+  "msgthread": {
+   "app": "Messages",
+   "nonav": true,
+   "html": "<div class=\"chat\" style=\"padding-top:150px\"><div class=\"when\">Sunday 5:12 PM</div><div class=\"bub in\">Dinner Sunday at my place?</div><div class=\"bub out\">Yes! I’ll bring the pie.</div><div class=\"bub in\">Love you, Dad ❤️</div><div class=\"when\">Today 6:40 PM</div><div class=\"bub out\">Going for my walk around the lake.</div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#000 75%,rgba(0,0,0,0));z-index:5\"></div><div class=\"glass\" style=\"position:absolute;left:44px;top:170px;width:132px;height:132px;border-radius:66px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:160px;z-index:6;text-align:center\"><div style=\"width:150px;height:150px;border-radius:75px;margin:0 auto;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);font:600 66px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">M</div><div class=\"glass\" style=\"display:inline-block;margin-top:14px;padding:10px 34px;font:600 40px Inter;color:#fff\">Mary ›</div></div><div class=\"glass\" style=\"position:absolute;right:44px;top:170px;width:132px;height:132px;border-radius:66px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"66\" height=\"44\" viewBox=\"0 0 30 20\"><rect x=\"1\" y=\"3\" width=\"19\" height=\"14\" rx=\"4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\"/><path d=\"M21 8.5l7-4v11l-7-4z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(0,0,0,0),#000 40%);z-index:5\"></div><div class=\"glass\" style=\"position:absolute;left:44px;bottom:96px;width:140px;height:140px;border-radius:70px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\"><path d=\"M10 3v14M3 10h14\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:210px;right:44px;bottom:96px;height:140px;border-radius:70px;border:3px solid #3A3A3C;z-index:6;display:flex;align-items:center;padding-left:50px;font:400 48px Inter;color:#8E8E93\">iMessage</div><div style=\"position:absolute;left:44px;bottom:270px;width:720px;padding:30px 0;border-radius:70px;background:rgba(50,50,54,.97);box-shadow:0 30px 80px rgba(0,0,0,.6);z-index:7\"><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#8E8E93;display:flex;align-items:center;justify-content:center\"><svg width=\"52\" height=\"44\" viewBox=\"0 0 26 22\"><rect x=\"1\" y=\"5\" width=\"24\" height=\"16\" rx=\"4\" fill=\"#fff\"/><circle cx=\"13\" cy=\"13\" r=\"4.6\" fill=\"#8E8E93\"/><path d=\"M8 5l2-3h6l2 3z\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Camera</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:linear-gradient(135deg,#FFCC00,#FF9500,#FF2D55,#AF52DE,#007AFF);display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"4\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Photos</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#5AC8FA;display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><path d=\"M3 3h10l4 4v10H3z\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Stickers</span></div><div data-l=\"Check In\" style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M8 12.2l3 3 5.2-6\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Check In</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#FF453A;display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"50\" viewBox=\"0 0 16 20\"><rect x=\"4.5\" y=\"1\" width=\"7\" height=\"12\" rx=\"3.5\" fill=\"#fff\"/><path d=\"M1.5 9a6.5 6.5 0 0 0 13 0M8 15.5V19\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Audio</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"48\" height=\"48\" viewBox=\"0 0 20 20\"><path d=\"M2 9.5L18 2l-7.5 16-1.8-6.7z\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Location</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#636366;display:flex;align-items:center;justify-content:center\"><svg width=\"52\" height=\"16\" viewBox=\"0 0 26 8\"><circle cx=\"4\" cy=\"4\" r=\"3.2\" fill=\"#fff\"/><circle cx=\"13\" cy=\"4\" r=\"3.2\" fill=\"#fff\"/><circle cx=\"22\" cy=\"4\" r=\"3.2\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">More</span></div></div><div style=\"position:absolute;inset:0;background:rgba(0,0,0,.35);z-index:4\"></div>"
+  },
+  "checkin": {
+   "de": [
+    "msgthread",
+    "Check In"
+   ],
+   "nonav": true,
+   "html": "<div class=\"chat\" style=\"padding-top:150px\"><div class=\"when\">Sunday 5:12 PM</div><div class=\"bub in\">Dinner Sunday at my place?</div><div class=\"bub out\">Yes! I’ll bring the pie.</div><div class=\"bub in\">Love you, Dad ❤️</div><div class=\"when\">Today 6:40 PM</div><div class=\"bub out\">Going for my walk around the lake.</div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#000 75%,rgba(0,0,0,0));z-index:5\"></div><div class=\"glass\" style=\"position:absolute;left:44px;top:170px;width:132px;height:132px;border-radius:66px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:160px;z-index:6;text-align:center\"><div style=\"width:150px;height:150px;border-radius:75px;margin:0 auto;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);font:600 66px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">M</div><div class=\"glass\" style=\"display:inline-block;margin-top:14px;padding:10px 34px;font:600 40px Inter;color:#fff\">Mary ›</div></div><div class=\"glass\" style=\"position:absolute;right:44px;top:170px;width:132px;height:132px;border-radius:66px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"66\" height=\"44\" viewBox=\"0 0 30 20\"><rect x=\"1\" y=\"3\" width=\"19\" height=\"14\" rx=\"4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\"/><path d=\"M21 8.5l7-4v11l-7-4z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(0,0,0,0),#000 40%);z-index:5\"></div><div class=\"glass\" style=\"position:absolute;left:44px;bottom:96px;width:140px;height:140px;border-radius:70px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\"><path d=\"M10 3v14M3 10h14\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:210px;right:44px;bottom:96px;height:140px;border-radius:70px;border:3px solid #3A3A3C;z-index:6;display:flex;align-items:center;padding-left:50px;font:400 48px Inter;color:#8E8E93\">iMessage</div><div data-l=\"Check In\" style=\"position:absolute;left:44px;right:44px;bottom:270px;border-radius:56px;background:#1C1C1E;border:3px solid #3A3A3C;padding:44px 50px;z-index:7\"><div style=\"display:flex;align-items:center;gap:30px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M8 12.2l3 3 5.2-6\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><div style=\"flex:1\"><div style=\"font:700 54px Inter;color:#fff\">Check In</div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:6px\">When I arrive at Home · Walking</div></div><div class=\"glass\" style=\"padding:18px 40px;font:600 44px Inter;color:#fff\">Edit</div></div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:30px;line-height:1.35\">Mary will be notified when you arrive. If you don’t make progress toward Home, your iPhone will check in with you first.</div></div><div style=\"position:absolute;right:62px;bottom:116px;width:100px;height:100px;border-radius:50px;background:#0A84FF;z-index:8;display:flex;align-items:center;justify-content:center\"><svg width=\"48\" height=\"48\" viewBox=\"0 0 20 20\"><path d=\"M10 16V4M4.5 9.5L10 4l5.5 5.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div>"
+  }
+ },
+ "cartoes": {
+  "call": {
+   "tipo": "msgs",
+   "titulo": "1:00 · The call connects",
+   "msgs": [
+    {
+     "de": "Emergency call · 1:02",
+     "txt": "Where you are. What happened. Is the front door locked?<br><b>Can’t talk? Stay on the line.</b>",
+     "lado": "ntf"
+    },
+    {
+     "de": "To: Mary Harper, Ruth Miller · sent by your iPhone",
+     "txt": "Emergency SOS: Walt Harper called emergency services. You are receiving this message because Walt listed you as an emergency contact.",
+     "lado": "out"
+    },
+    {
+     "txt": "📍 Walt’s current location · updates if it changes",
+     "lado": "out"
+    }
+   ],
+   "rod": "Sent by itself when the call ends, only if emergency contacts are set up."
+  },
+  "medicalid": {
+   "tipo": "html",
+   "html": "<h3>10:00 · Help arrives</h3><div style=\"position:absolute;left:50%;top:380px;margin-left:-560px;width:1120px;border-radius:70px;background:#000;padding:60px 70px;box-shadow:0 40px 100px rgba(0,0,0,.55);color:#fff\"><div style=\"display:flex;align-items:center;gap:20px;font:700 64px Inter\"><span style=\"color:#FF3B30\">✱</span> Medical ID</div><div style=\"display:flex;align-items:center;gap:36px;margin-top:40px\"><div style=\"width:170px;height:170px;border-radius:85px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 70px Inter;display:flex;align-items:center;justify-content:center\">WH</div><div><div style=\"font:700 60px Inter\">Walt Harper</div><div style=\"font:400 42px Inter;color:#8E8E93\">Age 74</div></div></div><div style=\"margin-top:34px\"><div style=\"font:600 36px Inter;color:#FF453A\">Medical Conditions</div><div style=\"font:400 48px Inter;margin-top:4px\">High blood pressure</div></div><div style=\"margin-top:34px\"><div style=\"font:600 36px Inter;color:#FF453A\">Medications</div><div style=\"font:400 48px Inter;margin-top:4px\">Lisinopril 10 mg, once a day</div></div><div style=\"margin-top:34px\"><div style=\"font:600 36px Inter;color:#FF453A\">Allergies & Reactions</div><div style=\"font:400 48px Inter;margin-top:4px\">Penicillin</div></div><div style=\"margin-top:34px\"><div style=\"font:600 36px Inter;color:#FF453A\">Emergency Contacts</div><div style=\"font:400 48px Inter;margin-top:4px\">Mary Harper (daughter)<br>Ruth Miller (neighbor)</div></div></div><div style=\"position:absolute;left:0;right:0;top:1680px;text-align:center\"><span style=\"display:inline-block;padding:24px 50px;border-radius:999px;background:rgba(48,209,88,.16);box-shadow:0 0 0 6px #30D158 inset;font:700 56px Inter;color:#7fe09a\">Show When Locked: ON</span></div><div class=\"rod\">Paramedics can see it from your locked iPhone.</div>"
+  },
+  "checkin": {
+   "tipo": "lista",
+   "titulo": "Check In",
+   "sub": "Messages › your person › + › Check In",
+   "num": false,
+   "itens": [
+    [
+     "When I Arrive",
+     "pick Home"
+    ],
+    [
+     "or After a Timer",
+     "for example, 1 hour"
+    ],
+    [
+     "You get home",
+     "she’s told by itself"
+    ],
+    [
+     "You don’t, and don’t answer",
+     "she gets an alert, and sees where you are"
+    ]
+   ]
+  },
+  "crash": {
+   "tipo": "lista",
+   "titulo": "Crash Detection",
+   "sub": "iPhone 14 and newer · Call After Severe Crash",
+   "itens": [
+    [
+     "Severe crash",
+     "alarm and a message on screen"
+    ],
+    [
+     "No answer?",
+     "a countdown starts"
+    ],
+    [
+     "It calls emergency services",
+     ""
+    ],
+    [
+     "It texts your emergency contacts",
+     "with your location"
+    ]
+   ],
+   "rod": "Fine? Tap Cancel. A false alarm beats a silent phone."
+  },
+  "satellite": {
+   "tipo": "lista",
+   "titulo": "Emergency SOS via satellite",
+   "sub": "iPhone 14 and newer · US and some other countries",
+   "itens": [
+    [
+     "No bars, no Wi-Fi",
+     "call 911, and your phone offers satellite"
+    ],
+    [
+     "Go outside, open sky",
+     "trees and tall buildings get in the way"
+    ],
+    [
+     "Answer a few quick questions",
+     ""
+    ],
+    [
+     "Point the phone where it shows you",
+     ""
+    ]
+   ],
+   "rod": "911 always comes first. Practice demo: link in the description."
+  },
+  "practice": {
+   "tipo": "html",
+   "html": "<h3>Practice the squeeze</h3><div style=\"position:absolute;left:50%;top:360px;margin-left:-520px;width:1040px;height:1260px;border-radius:70px;background:linear-gradient(#2a2d3a,#15161d);box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"position:absolute;left:70px;right:70px;top:90px;height:150px;border-radius:75px;background:rgba(255,255,255,.16);display:flex;align-items:center\"><span style=\"width:134px;height:134px;margin-left:8px;border-radius:67px;background:#fff;display:flex;align-items:center;justify-content:center;font:800 40px Inter;color:#FF3B30\">⏻</span><span style=\"flex:1;text-align:center;font:500 48px Inter;color:#fff;margin-right:60px\">slide to power off</span></div><div style=\"position:absolute;left:70px;right:70px;top:330px;height:150px;border-radius:75px;background:rgba(255,255,255,.16);display:flex;align-items:center\"><span style=\"width:134px;height:134px;margin-left:8px;border-radius:67px;background:#fff;display:flex;align-items:center;justify-content:center;font:800 40px Inter;color:#FF3B30\">✱</span><span style=\"flex:1;text-align:center;font:500 48px Inter;color:#fff;margin-right:60px\">Medical ID</span></div><div style=\"position:absolute;left:70px;right:70px;top:570px;height:150px;border-radius:75px;background:rgba(255,255,255,.16);display:flex;align-items:center\"><span style=\"width:134px;height:134px;margin-left:8px;border-radius:67px;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:800 40px Inter;color:#fff\">SOS</span><span style=\"flex:1;text-align:center;font:500 48px Inter;color:#fff;margin-right:60px\">Emergency Call</span></div><div style=\"position:absolute;left:50%;top:960px;margin-left:-90px;width:180px;height:180px;border-radius:90px;background:rgba(255,255,255,.2);box-shadow:0 0 0 12px #FFD60A,0 0 60px 14px rgba(255,214,10,.5);display:flex;align-items:center;justify-content:center\"><svg width=\"70\" height=\"70\" viewBox=\"0 0 20 20\"><path d=\"M4 4l12 12M16 4L4 16\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div><div class=\"corpo\" style=\"top:1700px;font-size:52px\">Hold only until the screen changes, then let go.<br><b>Don’t slide anything.</b> Tap the X.</div><div class=\"rod\" style=\"bottom:90px\">Called by accident? Don’t hang up. Tell them you’re okay. · Practice on the 1st of the month.</div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>That Tuesday</h3><div class=\"sh\"><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Squeeze</span><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Countdown</span><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Call</span><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Texts to family</span><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Help at the door</span></div><ol style=\"top:560px\"><li data-k=\"1\"><span>1</span>Call with Hold and Release<em>ON</em></li><li data-k=\"2\"><span>2</span>Call with 5 Button Presses<em>ON</em></li><li data-k=\"3\"><span>3</span>Emergency Contacts (in Medical ID)<em>Added</em></li><li data-k=\"4\"><span>4</span>Crash Detection (Call After Severe Crash)<em>ON</em></li><li data-k=\"5\"><span>5</span>Check In in Messages<em>Use it</em></li></ol>"
+  }
+ }
+}

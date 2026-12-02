@@ -1,0 +1,549 @@
+{
+ "_doc": "Vídeo 11 — One backyard photo, four open doors. Telas além de telas/comum.json.",
+ "telas": {
+  "photo": {
+   "app": "Photos",
+   "nonav": true,
+   "bg": "#000",
+   "over": "<div style=\"position:absolute;left:0;top:486px\"><svg width=\"1170\" height=\"1560\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"fsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"fgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"ffe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#fsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#ffe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#fgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"34\" height=\"56\" viewBox=\"0 0 17 28\"><path d=\"M14 2L3 14l11 12\" stroke=\"#fff\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:158px;text-align:center;z-index:22\"><div style=\"font:600 50px Inter\">Sunday</div><div style=\"font:400 38px Inter;color:#C7C7CC;margin-top:4px\">November 30, 2025 · 3:42 PM</div></div><div data-l=\"More\" style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"70\" height=\"16\" viewBox=\"0 0 70 16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"35\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"62\" cy=\"8\" r=\"7\" fill=\"#fff\"/></svg></div><div data-l=\"Share\" style=\"position:absolute;left:60px;top:2250px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"56\" height=\"70\" viewBox=\"0 0 28 35\"><path d=\"M14 2v20M7 9l7-7 7 7\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M9 14H5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V16a2 2 0 0 0-2-2h-4\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:300px;width:570px;top:2250px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:space-around;z-index:22\"><span style=\"display:flex\"><svg width=\"66\" height=\"58\" viewBox=\"0 0 33 29\"><path d=\"M16.5 27S2 18.5 2 9.5A7 7 0 0 1 16.5 6a7 7 0 0 1 14.5 3.5C31 18.5 16.5 27 16.5 27z\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\"/></svg></span><span data-l=\"Info\" style=\"display:flex;padding:20px\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 32 32\"><circle cx=\"16\" cy=\"16\" r=\"14\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\"/><circle cx=\"16\" cy=\"9.5\" r=\"2\" fill=\"#fff\"/><path d=\"M16 14v10\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><span style=\"display:flex\"><svg width=\"64\" height=\"60\" viewBox=\"0 0 32 30\"><path d=\"M3 7h26M3 15h26M3 23h26\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"7\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/><circle cx=\"10\" cy=\"15\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/><circle cx=\"22\" cy=\"23\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/></svg></span></div><div style=\"position:absolute;right:60px;top:2250px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"56\" height=\"64\" viewBox=\"0 0 28 32\"><path d=\"M3 7h22M10 7V3h8v4M6 7l1.6 22h12.8L22 7\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div>"
+  },
+  "photoinfo": {
+   "de": [
+    "photo",
+    "Info"
+   ],
+   "nonav": true,
+   "html": "<div style=\"margin-top:-30px;height:900px;overflow:hidden\"><svg width=\"1170\" height=\"900\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"gsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"ggr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"gfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#gsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#gfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#ggr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"padding:44px 60px 0\"><div style=\"font:400 48px Inter;color:#8E8E93\">Add a Caption</div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:50px\"><div style=\"font:600 46px Inter\">Sunday · November 30, 2025 · 3:42 PM</div><div style=\"font:500 44px Inter;color:#0A84FF\">Adjust</div></div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:12px\">IMG_4127</div></div><div class=\"grp\" style=\"margin-top:44px;padding:38px 48px 0\"><div style=\"display:flex;justify-content:space-between\"><div style=\"font:600 46px Inter\">Apple iPhone 17</div><div style=\"font:600 32px Inter;color:#8E8E93;border:2px solid #8E8E93;border-radius:12px;padding:4px 14px\">HEIF</div></div><div style=\"font:400 42px Inter;color:#C7C7CC;margin-top:18px\">Main Camera — 26 mm ƒ1.6</div><div style=\"font:400 42px Inter;color:#C7C7CC;margin-top:8px\">24 MP · 4284 × 5712 · 3.1 MB</div><div style=\"display:flex;justify-content:space-around;border-top:2px solid #38383A;margin-top:36px;padding:28px 0;font:400 38px Inter;color:#C7C7CC\"><span>ISO 50</span><span>26 mm</span><span>0 ev</span><span>ƒ1.6</span><span>1/1250 s</span></div></div><div class=\"grp\" data-l=\"Map\" style=\"margin-top:44px\"><div style=\"height:470px\"><svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1074 470\" preserveAspectRatio=\"xMidYMid slice\"><rect width=\"1074\" height=\"470\" fill=\"#2B3A2E\"/>\n<rect x=\"640\" y=\"40\" width=\"300\" height=\"190\" rx=\"20\" fill=\"#355E3B\"/><path d=\"M0 150h1074M0 330h1074M220 0v470M520 0v470M860 0v470\" stroke=\"#5C6670\" stroke-width=\"22\"/>\n<path d=\"M0 150h1074M0 330h1074M220 0v470M520 0v470M860 0v470\" stroke=\"#7D8791\" stroke-width=\"3\" stroke-dasharray=\"14 12\"/>\n<rect x=\"250\" y=\"180\" width=\"70\" height=\"60\" fill=\"#3A403A\"/><rect x=\"340\" y=\"180\" width=\"70\" height=\"60\" fill=\"#3A403A\"/><rect x=\"430\" y=\"180\" width=\"70\" height=\"60\" fill=\"#3A403A\"/><rect x=\"250\" y=\"260\" width=\"70\" height=\"55\" fill=\"#3A403A\"/><rect x=\"340\" y=\"260\" width=\"70\" height=\"55\" fill=\"#4A4F45\"/><rect x=\"430\" y=\"260\" width=\"70\" height=\"55\" fill=\"#3A403A\"/>\n<text x=\"40\" y=\"135\" font-family=\"Inter\" font-size=\"26\" fill=\"#AEB4BA\">Maple St</text><text x=\"560\" y=\"315\" font-family=\"Inter\" font-size=\"26\" fill=\"#AEB4BA\">Elm Ave</text>\n<circle cx=\"375\" cy=\"270\" r=\"54\" fill=\"#fff\"/><circle cx=\"375\" cy=\"270\" r=\"46\" fill=\"#4C8B3E\"/><circle cx=\"375\" cy=\"262\" r=\"16\" fill=\"#E7B48D\"/><path d=\"M350 300q25-26 50 0z\" fill=\"#2E9E57\"/>\n<path d=\"M360 318l15 22 15-22z\" fill=\"#fff\"/></svg></div><div style=\"display:flex;justify-content:space-between;align-items:center;padding:34px 48px\"><div><div style=\"font:600 46px Inter\">Maple Street</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:4px\">Springfield</div></div><div style=\"font:500 44px Inter;color:#0A84FF\">Adjust</div></div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:linear-gradient(#000 60%,rgba(0,0,0,0));z-index:21\"></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"34\" height=\"56\" viewBox=\"0 0 17 28\"><path d=\"M14 2L3 14l11 12\" stroke=\"#fff\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div data-l=\"More\" style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"70\" height=\"16\" viewBox=\"0 0 70 16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"35\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"62\" cy=\"8\" r=\"7\" fill=\"#fff\"/></svg></div>",
+   "tapa": {
+    "More": {
+     "menu": [
+      "Copy",
+      "Duplicate",
+      "Hide",
+      "Add to Album",
+      "Adjust Date & Time",
+      "Adjust Location",
+      "Use as Wallpaper",
+      "Save to Files"
+     ],
+     "x": 370,
+     "y": 300
+    }
+   }
+  },
+  "adjustloc": {
+   "title": "Adjust Location",
+   "navL": "Cancel",
+   "navR": "Done",
+   "html": "<div style=\"margin:0 48px 50px;height:120px;border-radius:60px;background:#1C1C1E;display:flex;align-items:center;padding-left:44px;gap:24px\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#8E8E93\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#8E8E93\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg><span style=\"font:400 50px Inter;color:#8E8E93\">Search</span></div><div class=\"grp\"><div class=\"row\" data-l=\"No Location\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"60\" height=\"60\" viewBox=\"0 0 30 30\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"/><circle cx=\"15\" cy=\"11\" r=\"3\" fill=\"#fff\"/><path d=\"M4 4l22 22\" stroke=\"#FF453A\" stroke-width=\"2.6\"/></svg></div><div class=\"l\" style=\"left:150px;\">No Location</div></div></div><div class=\"gap\"></div><div class=\"hd\">Suggestions</div><div class=\"grp\"><div class=\"row sub\" data-l=\"Springfield\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 30 30\" style=\"flex:none\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"#8E8E93\"/><circle cx=\"15\" cy=\"11\" r=\"3.4\" fill=\"#1C1C1E\"/></svg></div><div class=\"l\" style=\"left:150px;\">Springfield<small>City</small></div></div><div class=\"row sub\" data-l=\"Maple Street Park\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 30 30\" style=\"flex:none\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"#8E8E93\"/><circle cx=\"15\" cy=\"11\" r=\"3.4\" fill=\"#1C1C1E\"/></svg></div><div class=\"l\" style=\"left:150px;\">Maple Street Park<small>Park · Springfield</small></div></div><div class=\"row sub\" data-l=\"Riverside Library\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 30 30\" style=\"flex:none\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"#8E8E93\"/><circle cx=\"15\" cy=\"11\" r=\"3.4\" fill=\"#1C1C1E\"/></svg></div><div class=\"l\" style=\"left:150px;\">Riverside Library<small>Library · Springfield</small></div></div><div class=\"row sub\" data-l=\"Springfield Community Church\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 30 30\" style=\"flex:none\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"#8E8E93\"/><circle cx=\"15\" cy=\"11\" r=\"3.4\" fill=\"#1C1C1E\"/></svg></div><div class=\"l\" style=\"left:150px;\">Springfield Community Church<small>Church · Springfield</small></div></div></div>"
+  },
+  "collections": {
+   "app": "Photos",
+   "nonav": true,
+   "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;margin:-60px 60px 50px\"><div style=\"font:700 100px Inter;letter-spacing:-1.5px\">Collections</div><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 48px Inter;display:flex;align-items:center;justify-content:center\">WH</div></div><div style=\"margin:0 0 70px\"><div style=\"display:flex;align-items:center;gap:14px;margin:0 60px 26px;font:700 56px Inter\">Pinned<svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"display:flex;gap:30px;padding:0 60px;overflow:hidden\"><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:linear-gradient(135deg,#F8961E,#F3722C);overflow:hidden;position:relative\"><svg width=\"120\" height=\"104\" viewBox=\"0 0 33 29\" style=\"position:absolute;left:105px;top:113px\"><path d=\"M16.5 27S2 18.5 2 9.5A7 7 0 0 1 16.5 6a7 7 0 0 1 14.5 3.5C31 18.5 16.5 27 16.5 27z\" fill=\"#fff\"/></svg></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Favorites</div><div style=\"font:400 38px Inter;color:#8E8E93\">128</div></div><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:linear-gradient(135deg,#B5838D,#6D597A);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Recently Saved</div><div style=\"font:400 38px Inter;color:#8E8E93\">46</div></div><div data-l=\"Map\" data-go=\"photomap\" style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:#2B3A2E;overflow:hidden;position:relative\"><svg width=\"330\" height=\"330\" viewBox=\"0 0 330 330\"><rect width=\"330\" height=\"330\" fill=\"#2B3A2E\"/><path d=\"M0 110h330M0 230h330M90 0v330M230 0v330\" stroke=\"#6A747E\" stroke-width=\"12\"/><rect x=\"120\" y=\"140\" width=\"80\" height=\"60\" rx=\"12\" fill=\"#fff\"/><rect x=\"126\" y=\"146\" width=\"68\" height=\"48\" rx=\"8\" fill=\"#6DB547\"/><rect x=\"30\" y=\"30\" width=\"60\" height=\"50\" rx=\"10\" fill=\"#fff\"/><rect x=\"35\" y=\"35\" width=\"50\" height=\"40\" rx=\"7\" fill=\"#F2C14E\"/><rect x=\"240\" y=\"250\" width=\"60\" height=\"50\" rx=\"10\" fill=\"#fff\"/><rect x=\"245\" y=\"255\" width=\"50\" height=\"40\" rx=\"7\" fill=\"#7DB9EC\"/></svg></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Map</div><div style=\"font:400 38px Inter;color:#8E8E93\">2,317</div></div></div></div><div style=\"margin:0 0 70px\"><div style=\"display:flex;align-items:center;gap:14px;margin:0 60px 26px;font:700 56px Inter\">Albums<svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"display:flex;gap:30px;padding:0 60px;overflow:hidden\"><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:linear-gradient(135deg,#7DB9EC,#4C8B3E);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Recents</div><div style=\"font:400 38px Inter;color:#8E8E93\">2,481</div></div><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:linear-gradient(135deg,#F2C14E,#E76F51);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Family</div><div style=\"font:400 38px Inter;color:#8E8E93\">312</div></div><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:linear-gradient(135deg,#90BE6D,#43AA8B);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Garden</div><div style=\"font:400 38px Inter;color:#8E8E93\">87</div></div></div></div><div style=\"margin:0 0 70px\"><div style=\"display:flex;align-items:center;gap:14px;margin:0 60px 26px;font:700 56px Inter\">People &amp; Pets<svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"display:flex;gap:30px;padding:0 60px;overflow:hidden\"><div style=\"flex:none;width:220px;text-align:center\"><div style=\"width:220px;height:220px;border-radius:110px;background:linear-gradient(160deg,#c9a27e,#8a6a4f)\"></div><div style=\"font:500 38px Inter;margin-top:14px\">&nbsp;</div></div><div style=\"flex:none;width:220px;text-align:center\"><div style=\"width:220px;height:220px;border-radius:110px;background:linear-gradient(160deg,#a3b18a,#588157)\"></div><div style=\"font:500 38px Inter;margin-top:14px\">&nbsp;</div></div><div style=\"flex:none;width:220px;text-align:center\"><div style=\"width:220px;height:220px;border-radius:110px;background:linear-gradient(160deg,#9aa3b5,#5b6478)\"></div><div style=\"font:500 38px Inter;margin-top:14px\">&nbsp;</div></div><div style=\"flex:none;width:220px;text-align:center\"><div style=\"width:220px;height:220px;border-radius:110px;background:linear-gradient(160deg,#e9c46a,#bc6c25)\"></div><div style=\"font:500 38px Inter;margin-top:14px\">&nbsp;</div></div></div></div><div style=\"margin:0 0 70px\"><div style=\"display:flex;align-items:center;gap:14px;margin:0 60px 26px;font:700 56px Inter\">Memories<svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"display:flex;gap:30px;padding:0 60px;overflow:hidden\"><div style=\"flex:none;width:520px\"><div style=\"width:520px;height:330px;border-radius:36px;background:linear-gradient(135deg,#90BE6D,#43AA8B);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Summer in the Garden</div><div style=\"font:400 38px Inter;color:#8E8E93\">2025</div></div><div style=\"flex:none;width:520px\"><div style=\"width:520px;height:330px;border-radius:36px;background:linear-gradient(135deg,#577590,#277DA1);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Holidays</div><div style=\"font:400 38px Inter;color:#8E8E93\">2024</div></div></div></div><div style=\"margin:0 0 70px\"><div style=\"display:flex;align-items:center;gap:14px;margin:0 60px 26px;font:700 56px Inter\">Trips<svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"display:flex;gap:30px;padding:0 60px;overflow:hidden\"><div style=\"flex:none;width:520px\"><div style=\"width:520px;height:330px;border-radius:36px;background:linear-gradient(135deg,#577590,#277DA1);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Lake Weekend</div><div style=\"font:400 38px Inter;color:#8E8E93\">Aug 2025</div></div><div style=\"flex:none;width:520px\"><div style=\"width:520px;height:330px;border-radius:36px;background:linear-gradient(135deg,#7DB9EC,#4C8B3E);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Coast Drive</div><div style=\"font:400 38px Inter;color:#8E8E93\">May 2025</div></div></div></div><div data-l=\"Shared Albums\" style=\"margin:0 0 70px\"><div style=\"display:flex;align-items:center;gap:14px;margin:0 60px 26px;font:700 56px Inter\">Shared Albums<svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"display:flex;gap:30px;padding:0 60px;overflow:hidden\"><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:linear-gradient(135deg,#F2C14E,#E76F51);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Family Pictures</div><div style=\"font:400 38px Inter;color:#8E8E93\">4 people</div></div><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:linear-gradient(135deg,#90BE6D,#43AA8B);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Grandkids</div><div style=\"font:400 38px Inter;color:#8E8E93\">3 people</div></div><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:linear-gradient(135deg,#B5838D,#6D597A);overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Church Picnic</div><div style=\"font:400 38px Inter;color:#8E8E93\">12 people</div></div></div></div><div style=\"margin:0 0 70px\"><div style=\"display:flex;align-items:center;gap:14px;margin:0 60px 26px;font:700 56px Inter\">Utilities<svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#8E8E93\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"display:flex;gap:30px;padding:0 60px;overflow:hidden\"><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:#2C2C2E;overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Imports</div><div style=\"font:400 38px Inter;color:#8E8E93\">0</div></div><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:#2C2C2E;overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Duplicates</div><div style=\"font:400 38px Inter;color:#8E8E93\">14</div></div><div style=\"flex:none;width:330px\"><div style=\"width:330px;height:330px;border-radius:36px;background:#2C2C2E;overflow:hidden;position:relative\"></div><div style=\"font:600 42px Inter;margin-top:18px;white-space:nowrap\">Hidden</div><div style=\"font:400 38px Inter;color:#8E8E93\"></div></div></div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:linear-gradient(#000 60%,rgba(0,0,0,0));z-index:21\"></div><div style=\"position:absolute;left:60px;bottom:90px;width:760px;height:150px;border-radius:75px;background:rgba(44,44,46,.92);display:flex;align-items:center;justify-content:space-around;z-index:22;backdrop-filter:blur(20px)\"><span style=\"font:600 40px Inter;color:#fff\">Library</span><span style=\"font:600 40px Inter;color:#0A84FF;background:rgba(255,255,255,.12);padding:24px 44px;border-radius:60px\">Collections</span></div><div style=\"position:absolute;right:60px;top:2292px;width:150px;height:150px;border-radius:75px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"58\" height=\"58\" viewBox=\"0 0 20 20\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#fff\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div>"
+  },
+  "photomap": {
+   "title": "Map",
+   "de": [
+    "collections",
+    "Map"
+   ],
+   "nonav": false,
+   "cstyle": "padding:0",
+   "html": "<div style=\"position:relative;height:2532px;background:#26332A;overflow:hidden\"><svg width=\"1170\" height=\"2532\" viewBox=\"0 0 1170 2532\" style=\"position:absolute;left:0;top:0\"><rect width=\"1170\" height=\"2532\" fill=\"#26332A\"/><path d=\"M0 700C300 640 700 800 1170 720\" stroke=\"#2E5C78\" stroke-width=\"70\" fill=\"none\"/><path d=\"M0 420h1170M0 1100h1170M0 1600h1170M0 2100h1170M180 0v2532M560 0v2532M930 0v2532M0 1900L1170 1300\" stroke=\"#55606A\" stroke-width=\"26\"/><path d=\"M0 1100h1170M560 0v2532M0 1900L1170 1300\" stroke=\"#C9A646\" stroke-width=\"12\" opacity=\".6\"/><rect x=\"620\" y=\"1150\" width=\"260\" height=\"380\" rx=\"30\" fill=\"#2F5233\"/><rect x=\"220\" y=\"1650\" width=\"300\" height=\"200\" rx=\"24\" fill=\"#2F5233\"/><text x=\"200\" y=\"400\" font-family=\"Inter\" font-size=\"40\" fill=\"#9AA3AB\">Maple St</text><text x=\"590\" y=\"1080\" font-family=\"Inter\" font-size=\"40\" fill=\"#9AA3AB\">Church Rd</text><text x=\"960\" y=\"1580\" font-family=\"Inter\" font-size=\"40\" fill=\"#9AA3AB\">Elm Ave</text><text x=\"640\" y=\"760\" font-family=\"Inter\" font-size=\"40\" fill=\"#7FA9C4\">Mill River</text><text x=\"660\" y=\"1350\" font-family=\"Inter\" font-size=\"38\" fill=\"#86B38C\">Oak Park</text><text x=\"240\" y=\"1760\" font-family=\"Inter\" font-size=\"38\" fill=\"#86B38C\">Springfield School</text></svg><div style=\"position:absolute;left:300px;top:900px;width:190px;height:190px;border-radius:30px;border:7px solid #fff;background:linear-gradient(135deg,#7DB9EC,#4C8B3E);box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"position:absolute;right:-26px;top:-26px;min-width:64px;height:64px;border-radius:32px;background:#0A84FF;font:700 34px Inter;line-height:64px;text-align:center;padding:0 10px\">482</div></div><div style=\"position:absolute;left:700px;top:1250px;width:150px;height:150px;border-radius:30px;border:7px solid #fff;background:linear-gradient(135deg,#B5838D,#6D597A);box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"position:absolute;right:-26px;top:-26px;min-width:64px;height:64px;border-radius:32px;background:#0A84FF;font:700 34px Inter;line-height:64px;text-align:center;padding:0 10px\">36</div></div><div style=\"position:absolute;left:260px;top:1560px;width:150px;height:150px;border-radius:30px;border:7px solid #fff;background:linear-gradient(135deg,#90BE6D,#43AA8B);box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"position:absolute;right:-26px;top:-26px;min-width:64px;height:64px;border-radius:32px;background:#0A84FF;font:700 34px Inter;line-height:64px;text-align:center;padding:0 10px\">58</div></div><div style=\"position:absolute;left:820px;top:520px;width:150px;height:150px;border-radius:30px;border:7px solid #fff;background:linear-gradient(135deg,#577590,#277DA1);box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"position:absolute;right:-26px;top:-26px;min-width:64px;height:64px;border-radius:32px;background:#0A84FF;font:700 34px Inter;line-height:64px;text-align:center;padding:0 10px\">17</div></div><div style=\"position:absolute;left:120px;top:2000px;width:130px;height:130px;border-radius:30px;border:7px solid #fff;background:linear-gradient(135deg,#F2C14E,#E76F51);box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"position:absolute;right:-26px;top:-26px;min-width:64px;height:64px;border-radius:32px;background:#0A84FF;font:700 34px Inter;line-height:64px;text-align:center;padding:0 10px\">9</div></div><div style=\"position:absolute;left:880px;top:1880px;width:140px;height:140px;border-radius:30px;border:7px solid #fff;background:linear-gradient(135deg,#F8961E,#F3722C);box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"position:absolute;right:-26px;top:-26px;min-width:64px;height:64px;border-radius:32px;background:#0A84FF;font:700 34px Inter;line-height:64px;text-align:center;padding:0 10px\">24</div></div><div style=\"position:absolute;left:470px;top:420px;width:130px;height:130px;border-radius:30px;border:7px solid #fff;background:linear-gradient(135deg,#F2C14E,#E76F51);box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"position:absolute;right:-26px;top:-26px;min-width:64px;height:64px;border-radius:32px;background:#0A84FF;font:700 34px Inter;line-height:64px;text-align:center;padding:0 10px\">11</div></div></div>",
+   "over": "<div style=\"position:absolute;left:50%;margin-left:-260px;bottom:110px;width:520px;height:120px;border-radius:60px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:space-around;font:600 42px Inter;z-index:22\"><span style=\"background:rgba(255,255,255,.16);padding:18px 40px;border-radius:50px\">Map</span><span>Grid</span></div>"
+  },
+  "locservices": {
+   "title": "Location Services",
+   "de": [
+    "privacy",
+    "Location Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "tog": 1
+      }
+     ],
+     "f": "Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and cell tower locations to determine your approximate location. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Location Alerts"
+      },
+      {
+       "l": "Share My Location"
+      }
+     ],
+     "f": "This iPhone is being used for location sharing."
+    },
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "v": "While Using"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "Never"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "While Using",
+       "go": "loc-camera"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock",
+       "v": "While Using"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps",
+       "v": "While Using"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "While Using"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "While Using"
+      },
+      {
+       "l": "Safari Websites",
+       "ic": "safari",
+       "v": "Ask"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "v": "While Using"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp",
+       "v": "While Using"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "Always"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "System Services",
+       "ic": "settings"
+      }
+     ]
+    }
+   ]
+  },
+  "loc-camera": {
+   "title": "Camera",
+   "de": [
+    "locservices",
+    "Camera"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App",
+       "ck": 1
+      }
+     ],
+     "f": "App explanation: “Camera uses your location to tag photos and videos with where they were taken.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ],
+     "f": "Allows apps to use your specific location. With this setting off, apps can only determine your approximate location."
+    }
+   ]
+  },
+  "sharesheet": {
+   "de": [
+    "photo",
+    "Share"
+   ],
+   "nonav": true,
+   "bg": "#000",
+   "cstyle": "padding-top:300px",
+   "html": "<div style=\"background:#1C1C1E;border-radius:70px 70px 0 0;padding:70px 0 40px;min-height:2300px\"><div style=\"display:flex;align-items:center;gap:36px;margin:0 60px\"><div style=\"flex:none;width:150px;height:150px;border-radius:24px;overflow:hidden\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"tssky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"tsgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"tsfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#tssky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#tsfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#tsgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"flex:1\"><div style=\"font:600 48px Inter\">1 Photo Selected</div><div data-l=\"Options\" data-go=\"shareoptions\" style=\"display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:10px 30px;border-radius:40px;background:rgba(120,120,128,.24);font:500 40px Inter;color:#fff\">Options<svg width=\"16\" height=\"28\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div><div style=\"flex:none;width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 18 18\"><path d=\"M3 3l12 12M15 3L3 15\" stroke=\"#C7C7CC\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div><div style=\"height:2px;background:#38383A;margin:50px 0 46px\"></div><div style=\"display:flex;gap:30px;padding:0 40px;overflow:hidden\"><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:40px;overflow:hidden\"><img src=\"icones/airdrop.png\" style=\"width:170px;height:170px\"></div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">AirDrop</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#c9a27e,#8a6a4f);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">MH</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Mary Harper</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#a3b18a,#588157);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">SC</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Sam Cole</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">RD</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Ruth Davis</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#e9c46a,#bc6c25);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">JN</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Joan Nash</div></div></div><div style=\"height:2px;background:#38383A;margin:46px 0\"></div><div style=\"display:flex;gap:30px;padding:0 40px;overflow:hidden\"><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/messages.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Messages</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/mail.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Mail</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/notes.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Notes</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"icones/files.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Files</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"icones/reminders.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Reminders</div></div></div><div style=\"height:50px\"></div><div class=\"grp\" style=\"background:#2C2C2E\"><div class=\"row noic nochev\"><div class=\"l \">Copy</div></div><div class=\"row noic nochev\"><div class=\"l \">Add to Shared Album</div></div><div class=\"row noic nochev\"><div class=\"l \">Add to Album</div></div><div class=\"row noic nochev\"><div class=\"l \">Duplicate</div></div><div class=\"row noic nochev\"><div class=\"l \">Hide</div></div><div class=\"row noic nochev\"><div class=\"l \">Slideshow</div></div><div class=\"row noic nochev\"><div class=\"l \">AirPlay</div></div><div class=\"row noic nochev\"><div class=\"l \">Use as Wallpaper</div></div><div class=\"row noic nochev\"><div class=\"l \">Copy iCloud Link</div></div><div class=\"row noic nochev\"><div class=\"l \">Save to Files</div></div><div class=\"row noic nochev\"><div class=\"l \">Print</div></div></div></div>"
+  },
+  "shareoptions": {
+   "title": "Options",
+   "root": true,
+   "de": [
+    "sharesheet",
+    "Options"
+   ],
+   "navR": "Done",
+   "html": "<div style=\"display:flex;align-items:center;gap:36px;margin:0 60px\"><div style=\"flex:none;width:150px;height:150px;border-radius:24px;overflow:hidden\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"tvsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"tvgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"tvfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#tvsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#tvfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#tvgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"flex:1\"><div style=\"font:600 48px Inter\">1 Photo Selected</div><div data-l=\"Location Not Included\" style=\"height:52px;min-width:400px;width:fit-content;font:400 38px Inter;color:#8E8E93;margin-top:6px\"><span data-vk=\"v11-locnote\"></span></div><div data-l=\"Options\" style=\"display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:10px 30px;border-radius:40px;background:rgba(120,120,128,.24);font:500 40px Inter;color:#fff\">Options<svg width=\"16\" height=\"28\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div><div style=\"flex:none;width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 18 18\"><path d=\"M3 3l12 12M15 3L3 15\" stroke=\"#C7C7CC\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "h": "Include",
+     "rows": [
+      {
+       "l": "Location",
+       "tog": 1,
+       "vk_off": {
+        "v11-locnote": "Location Not Included"
+       }
+      },
+      {
+       "l": "All Photos Data",
+       "tog": 0
+      }
+     ],
+     "f": "All Photos Data includes the original file with its metadata, edit history, and depth information."
+    },
+    {
+     "h": "Send As",
+     "rows": [
+      {
+       "l": "Automatic",
+       "ck": 1
+      },
+      {
+       "l": "Individual Photos",
+       "ck": 0
+      },
+      {
+       "l": "iCloud Link",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "sharedalbum": {
+   "title": "Family Pictures",
+   "navR": "Done",
+   "de": [
+    "collections",
+    "Shared Albums"
+   ],
+   "groups": [
+    {
+     "h": "Subscribers",
+     "l": "Subscribers",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "av": "MH",
+       "sub": "Joined"
+      },
+      {
+       "l": "Jim Carter",
+       "av": "JC",
+       "sub": "Joined"
+      },
+      {
+       "l": "Paula Reyes",
+       "av": "PR",
+       "sub": "Joined"
+      },
+      {
+       "l": "Ruth Davis",
+       "av": "RD",
+       "sub": "Joined"
+      },
+      {
+       "l": "Invite People…",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Remove Subscriber",
+       "red": 1
+      }
+     ],
+     "f": "Jim Carter · jim@example.com"
+    },
+    {
+     "rows": [
+      {
+       "l": "Subscribers Can Post",
+       "tog": 1
+      }
+     ],
+     "f": "Subscribers can post photos and videos to this shared album."
+    },
+    {
+     "rows": [
+      {
+       "l": "Public Website",
+       "tog": 1
+      },
+      {
+       "l": "Share Link",
+       "blue": 1
+      }
+     ],
+     "f": "Anyone with the link can view this shared album on a web browser."
+    },
+    {
+     "rows": [
+      {
+       "l": "Show Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Show notifications when subscribers like, comment, or add photos or videos to this shared album."
+    },
+    {
+     "rows": [
+      {
+       "l": "Delete Shared Album",
+       "red": 1
+      }
+     ]
+    }
+   ],
+   "tapa": {
+    "Remove Subscriber": {
+     "alert": {
+      "t": "Remove “Jim Carter”?",
+      "m": "Jim Carter will no longer have access to “Family Pictures.”",
+      "b": [
+       "!Remove",
+       "Cancel"
+      ]
+     }
+    }
+   }
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  }
+ },
+ "cartoes": {
+  "background": {
+   "tipo": "html",
+   "html": "<h3>What a stranger can read in your photo</h3><div style=\"position:absolute;left:50%;margin-left:-585px;top:420px;width:1170px;height:1170px;border-radius:40px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)\"><svg width=\"1170\" height=\"1170\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"csky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"cgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"cfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#csky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#cfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#cgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n<circle cx=\"900\" cy=\"666\" r=\"135\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\"/><circle cx=\"900\" cy=\"666\" r=\"135\" fill=\"none\" stroke=\"#FFD60A\" stroke-width=\"5\" stroke-dasharray=\"20 14\"/><circle cx=\"1070\" cy=\"948\" r=\"110\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\"/><circle cx=\"1070\" cy=\"948\" r=\"110\" fill=\"none\" stroke=\"#FFD60A\" stroke-width=\"5\" stroke-dasharray=\"20 14\"/><circle cx=\"222\" cy=\"1022\" r=\"110\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\"/><circle cx=\"222\" cy=\"1022\" r=\"110\" fill=\"none\" stroke=\"#FFD60A\" stroke-width=\"5\" stroke-dasharray=\"20 14\"/><circle cx=\"580\" cy=\"1060\" r=\"130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"12\"/><circle cx=\"580\" cy=\"1060\" r=\"130\" fill=\"none\" stroke=\"#FFD60A\" stroke-width=\"5\" stroke-dasharray=\"20 14\"/></svg></div><div style=\"position:absolute;left:90px;right:90px;top:1640px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px\"><span style=\"font:600 44px Inter;background:rgba(255,255,255,.1);border-radius:40px;padding:16px 34px\">House number</span><span style=\"font:600 44px Inter;background:rgba(255,255,255,.1);border-radius:40px;padding:16px 34px\">License plate</span><span style=\"font:600 44px Inter;background:rgba(255,255,255,.1);border-radius:40px;padding:16px 34px\">Envelope with your address</span><span style=\"font:600 44px Inter;background:rgba(255,255,255,.1);border-radius:40px;padding:16px 34px\">Calendar: “Away until…”</span><span style=\"font:600 44px Inter;background:rgba(255,255,255,.1);border-radius:40px;padding:16px 34px\">Team shirt with your town</span></div><div class=\"rod\" style=\"font:700 54px Inter;color:#FFD60A\">Move it · Crop it · Post after you get home</div>"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "Margaret’s new ending",
+   "itens": [
+    [
+     "The photo itself",
+     "No Location (More › Adjust Location)"
+    ],
+    [
+     "The camera",
+     "Location: Never"
+    ],
+    [
+     "Sharing",
+     "Options › Location OFF"
+    ],
+    [
+     "Shared albums",
+     "Only family · Public Website OFF"
+    ]
+   ],
+   "rod": "And the stranger? He finds a cute boy, and nothing else."
+  }
+ }
+}

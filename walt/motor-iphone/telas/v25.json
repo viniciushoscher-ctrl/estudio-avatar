@@ -1,0 +1,632 @@
+{
+ "_doc": "Vídeo 25 — Five rooms (Privacy & Security). Telas além de telas/comum.json.",
+ "telas": {
+  "contacts": {
+   "title": "Contacts",
+   "de": [
+    "privacy",
+    "Contacts"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Full Access",
+       "lh": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "v": "Full Access"
+      },
+      {
+       "l": "FamilyChat",
+       "ic": "L:FC:#30A46C",
+       "v": "Limited Access"
+      },
+      {
+       "l": "Flashlight Pro",
+       "ic": "L:FL:#F5A623",
+       "v": "Full Access"
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "v": "Full Access",
+       "go": "contactsapp"
+      }
+     ],
+     "f": "Apps that have requested access to your contacts will appear here."
+    }
+   ]
+  },
+  "contactsapp": {
+   "title": "Word Garden",
+   "de": [
+    "contacts",
+    "Word Garden"
+   ],
+   "html": "<style>#s-contactsapp .lasel{display:none}#s-contactsapp:has(.chk[data-c=\"contactsapp|Limited Access\"][style*=\"visible\"]) .lasel{display:block}</style>",
+   "groups": [
+    {
+     "h": "Contacts Access",
+     "rows": [
+      {
+       "l": "None",
+       "ck": 0
+      },
+      {
+       "l": "Limited Access",
+       "ck": 0
+      },
+      {
+       "l": "Full Access",
+       "ck": 1
+      }
+     ],
+     "f": "With Limited Access, Word Garden can only see the contacts you choose. With Full Access, it can see all of your contacts, including names, phone numbers, addresses, and birthdays."
+    },
+    {
+     "cls": "lasel",
+     "h": "3 Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "av": "MH"
+      },
+      {
+       "l": "Edit Selected Contacts",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "photos": {
+   "title": "Photos",
+   "de": [
+    "privacy",
+    "Photos"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Full Access",
+       "lh": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "v": "Full Access"
+      },
+      {
+       "l": "FamilyChat",
+       "ic": "L:FC:#30A46C",
+       "v": "Limited Access"
+      },
+      {
+       "l": "Flashlight Pro",
+       "ic": "L:FL:#F5A623",
+       "v": "None"
+      },
+      {
+       "l": "Pharmacy Plus",
+       "ic": "L:P+:#16A085",
+       "v": "Add Photos Only"
+      },
+      {
+       "l": "Photo Print Shop",
+       "ic": "L:PP:#2E86DE",
+       "v": "Full Access",
+       "go": "photosapp"
+      }
+     ],
+     "f": "Apps that have requested access to your photos will appear here."
+    }
+   ]
+  },
+  "photosapp": {
+   "title": "Photo Print Shop",
+   "de": [
+    "photos",
+    "Photo Print Shop"
+   ],
+   "html": "<style>#s-photosapp .lasel{display:none}#s-photosapp:has(.chk[data-c=\"photosapp|Limited Access\"][style*=\"visible\"]) .lasel{display:block}</style>",
+   "groups": [
+    {
+     "h": "Photo Library Access",
+     "rows": [
+      {
+       "l": "None",
+       "ck": 0
+      },
+      {
+       "l": "Limited Access",
+       "ck": 0
+      },
+      {
+       "l": "Full Access",
+       "ck": 1
+      }
+     ],
+     "f": "With Limited Access, Photo Print Shop can only see the photos you choose. Everything else stays in your library."
+    },
+    {
+     "cls": "lasel",
+     "h": "2 Photos Selected",
+     "rows": [
+      {
+       "l": "Edit Selected Photos",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "localnet": {
+   "title": "Local Network",
+   "de": [
+    "privacy",
+    "Local Network"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "Doorbell Cam",
+       "ic": "L:DC:#3A7BD5",
+       "tog": 1
+      },
+      {
+       "l": "Living Room TV",
+       "ic": "L:TV:#5856D6",
+       "tog": 1
+      },
+      {
+       "l": "PrintHelper",
+       "ic": "L:PH:#8E44AD",
+       "tog": 1
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "tog": 1
+      }
+     ],
+     "f": "Apps that have requested access to find and connect to devices on your local network will appear here."
+    }
+   ]
+  },
+  "bluetooth": {
+   "title": "Bluetooth",
+   "de": [
+    "privacy",
+    "Bluetooth"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Bathroom Scale",
+       "ic": "L:BS:#00A3A3",
+       "tog": 1
+      },
+      {
+       "l": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "FitBand",
+       "ic": "L:FB:#E67E22",
+       "tog": 1
+      },
+      {
+       "l": "Hearing Aid",
+       "ic": "L:HA:#1ABC9C",
+       "tog": 1
+      },
+      {
+       "l": "MyCar",
+       "ic": "L:MC:#34495E",
+       "tog": 1
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "tog": 1
+      }
+     ],
+     "f": "Apps that have requested the ability to use Bluetooth will appear here."
+    }
+   ]
+  },
+  "calendars": {
+   "title": "Calendars",
+   "de": [
+    "privacy",
+    "Calendars"
+   ],
+   "html": "<style>#s-calendars .chk{display:none}#s-calendars .row.nochev .v{right:116px}#s-calendars .row.nochev:before{content:\"\";position:absolute;right:66px;top:50%;width:20px;height:20px;margin-top:-12px;border-top:5px solid #5B5B5F;border-right:5px solid #5B5B5F;border-radius:2px;transform:rotate(45deg)}#s-calendars:has(.chk[data-c=\"calendars|Add Events Only\"][style*=\"visible\"]) .row[data-l=\"Add Events Only\"] .v,#s-calendars:has(.chk[data-c=\"calendars|None\"][style*=\"visible\"]) .row[data-l=\"Add Events Only\"] .v,#s-calendars:has(.chk[data-c=\"calendars|None\"][style*=\"visible\"]) .row[data-l=\"None\"] .v{font-size:0}#s-calendars:has(.chk[data-c=\"calendars|Add Events Only\"][style*=\"visible\"]) .row[data-l=\"Add Events Only\"] .v:after,#s-calendars:has(.chk[data-c=\"calendars|None\"][style*=\"visible\"]) .row[data-l=\"Add Events Only\"] .v:after{content:\"Add Events Only\";font-size:51px}#s-calendars:has(.chk[data-c=\"calendars|None\"][style*=\"visible\"]) .row[data-l=\"None\"] .v:after{content:\"None\";font-size:51px}</style>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Add Events Only",
+       "lh": "Airline Trips",
+       "ic": "L:AT:#0A6CFF",
+       "v": "Full Access",
+       "ck": 0
+      },
+      {
+       "l": "None",
+       "lh": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "v": "Full Access",
+       "ck": 0
+      },
+      {
+       "l": "Full Access",
+       "lh": "TableTime",
+       "ic": "L:TT:#D35400",
+       "v": "Full Access"
+      }
+     ],
+     "f": "Apps that have requested access to your calendars will appear here."
+    }
+   ]
+  },
+  "applist": {
+   "title": "Apps",
+   "de": [
+    "settings",
+    "Apps"
+   ],
+   "idx": true,
+   "search": "Search Apps",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Default Apps",
+       "ic": "L:✓:#8E8E93",
+       "sub": "Manage default apps on iPhone"
+      }
+     ]
+    },
+    {
+     "h": "A",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Airline Trips",
+       "ic": "L:AT:#0A6CFF"
+      },
+      {
+       "l": "App Store",
+       "ic": "appstore"
+      }
+     ]
+    },
+    {
+     "h": "B",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Bathroom Scale",
+       "ic": "L:BS:#00A3A3"
+      },
+      {
+       "l": "Books",
+       "ic": "books"
+      }
+     ]
+    },
+    {
+     "h": "C",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts"
+      },
+      {
+       "l": "Coupon Hunter",
+       "ic": "L:CH:#E5484D"
+      }
+     ]
+    },
+    {
+     "h": "D",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Doorbell Cam",
+       "ic": "L:DC:#3A7BD5"
+      }
+     ]
+    },
+    {
+     "h": "F",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "FaceTime",
+       "ic": "facetime"
+      },
+      {
+       "l": "FamilyChat",
+       "ic": "L:FC:#30A46C"
+      },
+      {
+       "l": "Files",
+       "ic": "files"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy"
+      },
+      {
+       "l": "FitBand",
+       "ic": "L:FB:#E67E22"
+      },
+      {
+       "l": "Flashlight Pro",
+       "ic": "L:FL:#F5A623"
+      }
+     ]
+    },
+    {
+     "h": "H",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Health",
+       "ic": "health"
+      },
+      {
+       "l": "Hearing Aid",
+       "ic": "L:HA:#1ABC9C"
+      }
+     ]
+    },
+    {
+     "h": "L",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Living Room TV",
+       "ic": "L:TV:#5856D6"
+      }
+     ]
+    },
+    {
+     "h": "M",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Mail",
+       "ic": "mail"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages"
+      },
+      {
+       "l": "Music",
+       "ic": "music"
+      },
+      {
+       "l": "MyCar",
+       "ic": "L:MC:#34495E"
+      }
+     ]
+    },
+    {
+     "h": "N",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Notes",
+       "ic": "notes"
+      }
+     ]
+    },
+    {
+     "h": "P",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Passwords",
+       "ic": "passwords"
+      },
+      {
+       "l": "Pharmacy Plus",
+       "ic": "L:P+:#16A085"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone"
+      },
+      {
+       "l": "Photo Print Shop",
+       "ic": "L:PP:#2E86DE"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos"
+      },
+      {
+       "l": "PrintHelper",
+       "ic": "L:PH:#8E44AD"
+      }
+     ]
+    },
+    {
+     "h": "S",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Safari",
+       "ic": "safari"
+      }
+     ]
+    },
+    {
+     "h": "T",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "TableTime",
+       "ic": "L:TT:#D35400"
+      },
+      {
+       "l": "Translate",
+       "ic": "translate"
+      }
+     ]
+    },
+    {
+     "h": "W",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Wallet",
+       "ic": "walletapp"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather"
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "go": "appperm"
+      }
+     ]
+    }
+   ]
+  },
+  "appperm": {
+   "title": "Word Garden",
+   "de": [
+    "applist",
+    "Word Garden"
+   ],
+   "groups": [
+    {
+     "h": "Allow Word Garden to Access",
+     "rows": [
+      {
+       "l": "Location",
+       "ic": "location",
+       "v": "Always"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "Limited Access"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts",
+       "v": "Full Access"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "tog": 1
+      },
+      {
+       "l": "Local Network",
+       "ic": "localnet",
+       "tog": 1
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Background App Refresh",
+       "ic": "bgrefresh",
+       "tog": 1
+      },
+      {
+       "l": "Cellular Data",
+       "ic": "cellular",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Preferred Language",
+     "rows": [
+      {
+       "l": "Language",
+       "ic": "language",
+       "v": "English"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "remendos": {
+  "privacy": {
+   "Contacts": {
+    "go": "contacts"
+   },
+   "Photos": {
+    "go": "photos",
+    "sub": "2 full access, 1 limited"
+   },
+   "Local Network": {
+    "go": "localnet"
+   },
+   "Bluetooth": {
+    "go": "bluetooth",
+    "v": "6"
+   },
+   "Calendars": {
+    "go": "calendars",
+    "sub": "3 full access"
+   }
+  }
+ },
+ "cartoes": {
+  "dontallow": {
+   "tipo": "html",
+   "html": "<style>\n#card-dontallow .tt{position:absolute;left:90px;right:90px;top:140px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff;line-height:1.08}\n#card-dontallow .st{position:absolute;left:120px;right:120px;top:270px;text-align:center;font:500 50px Inter;color:#cfd8e6;line-height:1.3}\n#card-dontallow li{all:unset;display:block}\n</style><div class=\"tt\">Don't Allow is a polite answer</div><div style=\"position:absolute;left:50%;top:420px;width:1040px;margin-left:-520px;background:rgba(44,44,46,.97);border-radius:80px;padding:80px 70px 60px;text-align:center;box-shadow:0 40px 100px rgba(0,0,0,.5)\"><div style=\"display:flex;justify-content:center;margin-bottom:40px\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 87 87\" style=\"display:block;border-radius:58.62068965517241px\"><defs><linearGradient id=\"hx1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7C5CFC\" stop-opacity=\".85\"/><stop offset=\"1\" stop-color=\"#7C5CFC\"/></linearGradient></defs><rect width=\"87\" height=\"87\" rx=\"20\" fill=\"url(#hx1)\"/><text x=\"43.5\" y=\"58\" font-family=\"Inter\" font-weight=\"800\" font-size=\"40\" fill=\"#fff\" text-anchor=\"middle\">WG</text></svg></div><div style=\"font:600 66px Inter;line-height:1.25;color:#fff\">“Word Garden” Would Like to Access Your Contacts</div><div style=\"font:400 50px Inter;line-height:1.35;color:#EBEBF5;margin-top:26px\">The app uses this to find friends who also play.</div><div style=\"display:flex;flex-direction:column;gap:30px;margin-top:60px\"><div style=\"position:relative;height:170px;border-radius:85px;background:rgba(120,120,128,.32);font:600 62px Inter;line-height:170px;color:#fff;box-shadow:0 0 0 10px #30D158\">Don't Allow</div><div style=\"height:170px;border-radius:85px;background:rgba(120,120,128,.32);font:600 62px Inter;line-height:170px;color:#fff\">Continue</div></div></div><div style=\"position:absolute;left:150px;right:150px;top:1640px;text-align:center;font:500 56px Inter;line-height:1.4;color:#F6F0E4\">Needs it later? It will ask again.<br><span style=\"color:#cfd8e6\">A flashlight doesn't need your friends.<br>A crossword doesn't need your pictures.</span></div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<style>\n#card-summary .tt{position:absolute;left:90px;right:90px;top:140px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff;line-height:1.08}\n#card-summary .st{position:absolute;left:120px;right:120px;top:270px;text-align:center;font:500 50px Inter;color:#cfd8e6;line-height:1.3}\n#card-summary li{all:unset;display:block}\n#card-summary .rw{display:grid;grid-template-columns:110px 470px 1fr 90px;align-items:center;background:rgba(255,255,255,.08);border-radius:40px;padding:34px 40px;margin-bottom:30px}#card-summary .rw b{font:700 54px Inter}#card-summary .rw .bf{font:500 44px Inter;color:#FF8A80;text-decoration:line-through}#card-summary .rw .af{font:600 46px Inter;color:#7fe09a;line-height:1.2}#card-summary .hd2{display:grid;grid-template-columns:110px 470px 1fr 90px;padding:0 40px;margin-bottom:22px;font:800 40px Inter;letter-spacing:3px;color:#cfd8e6}</style><div class=\"tt\">Five keys back</div><div class=\"st\">Before → after, room by room</div><div style=\"position:absolute;left:100px;right:100px;top:440px\"><div class=\"hd2\"><span></span><span>ROOM · BEFORE</span><span>AFTER</span><span></span></div><li><div class=\"rw\"><div><svg width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"8\" cy=\"12\" r=\"5\" fill=\"none\" stroke=\"#F5B82E\" stroke-width=\"2.4\"/><path d=\"M13 12h9M19 12v4M22 12v3\" stroke=\"#F5B82E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div><b>Contacts</b><div class=\"bf\">Full Access</div></div><div class=\"af\">Limited or None</div><div style=\"font:800 64px Inter;color:#7fe09a;text-align:right\">✓</div></div></li><li><div class=\"rw\"><div><svg width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"8\" cy=\"12\" r=\"5\" fill=\"none\" stroke=\"#F5B82E\" stroke-width=\"2.4\"/><path d=\"M13 12h9M19 12v4M22 12v3\" stroke=\"#F5B82E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div><b>Photos</b><div class=\"bf\">Full Access</div></div><div class=\"af\">Limited Access</div><div style=\"font:800 64px Inter;color:#7fe09a;text-align:right\">✓</div></div></li><li><div class=\"rw\"><div><svg width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"8\" cy=\"12\" r=\"5\" fill=\"none\" stroke=\"#F5B82E\" stroke-width=\"2.4\"/><path d=\"M13 12h9M19 12v4M22 12v3\" stroke=\"#F5B82E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div><b>Local Network</b><div class=\"bf\">All on</div></div><div class=\"af\">Off for apps that don't need it</div><div style=\"font:800 64px Inter;color:#7fe09a;text-align:right\">✓</div></div></li><li><div class=\"rw\"><div><svg width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"8\" cy=\"12\" r=\"5\" fill=\"none\" stroke=\"#F5B82E\" stroke-width=\"2.4\"/><path d=\"M13 12h9M19 12v4M22 12v3\" stroke=\"#F5B82E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div><b>Bluetooth</b><div class=\"bf\">All on</div></div><div class=\"af\">Only your real gadgets</div><div style=\"font:800 64px Inter;color:#7fe09a;text-align:right\">✓</div></div></li><li data-k=\"5\"><div class=\"rw\"><div><svg width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"8\" cy=\"12\" r=\"5\" fill=\"none\" stroke=\"#F5B82E\" stroke-width=\"2.4\"/><path d=\"M13 12h9M19 12v4M22 12v3\" stroke=\"#F5B82E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div><b>Calendars</b><div class=\"bf\">Full Access</div></div><div class=\"af\">Add Events Only or None</div><div style=\"font:800 64px Inter;color:#7fe09a;text-align:right\">✓</div></div></li></div><div class=\"rod\" style=\"position:absolute;left:110px;right:110px;bottom:150px;text-align:center;font:500 44px Inter;color:#cfd8e6\">Settings › Privacy &amp; Security · Settings › Apps › (app name)</div>"
+  }
+ }
+}
