@@ -29,8 +29,12 @@ from PIL import Image; im=Image.open('$W/walt-rosto.png').convert('RGB'); w,h=im
 im.crop((x,0,x+cw,h)).resize((512,576),Image.LANCZOS).save('$W/walt-retrato.png')" || falha "retrato"
 cd $W/repo; ROT=walt/video$V/roteiro.txt
 gerar(){ # $1 pasta bruta, $2 linhas ('' = todas), $3 takes → grava/atualiza $D/hd/fala-NNN.wav
-  rm -rf $1 $1-re; LINHAS="$2" TAKES=$3 SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
-    $W/venv-voz/bin/python motor/voz_hiroshi.py $ROT $1 --parte 0 --partes 1 || return 1
+  rm -rf $1 $1-re; P=${VOZ_PARTES:-2}; PIDS=""   # P geradores em paralelo na mesma GPU (o TTS sozinho usa ~25% dela)
+  for k in $(seq 0 $((P-1))); do
+    LINHAS="$2" TAKES=$3 SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
+      PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True $W/venv-voz/bin/python motor/voz_hiroshi.py $ROT $1 --parte $k --partes $P & PIDS="$PIDS $!"
+  done
+  for p in $PIDS; do wait $p || return 1; done
   for f in $1/*.wav; do C=0; [ -f "${f%.wav}.st" ] && C=$(cat "${f%.wav}.st"); P=$(python3 -c "print(2**((-0.7+$C)/12))")
     ffmpeg -loglevel error -y -i "$f" -af "rubberband=pitch=$P:tempo=0.88:formant=preserved:pitchq=quality:window=standard" -ar 24000 "$f.t.wav" && mv "$f.t.wav" "$f"; done
   $W/venv-re/bin/resemble-enhance $1 $1-re --device cuda || cp -r $1 $1-re
