@@ -1,0 +1,350 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@800;900&display=block" rel="stylesheet">
+<style>
+/* Palco do vídeo 9: metade direita (1920x2160). iPhone em modo escuro, iOS 26, desenhado em pixels nativos
+   (tela 1170x2532, medidas tiradas de uma gravação real) e escalado inteiro — ícones nunca encolhem sozinhos. */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 35%,#6a3fb5 0%,#4a2687 45%,#2a1352 100%);overflow:hidden}
+#stage:after{content:'';position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 50%,transparent 55%,rgba(0,0,0,.35) 100%)}
+/* pílula de título do passo */
+#pill{position:absolute;left:50%;top:70px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:14px;z-index:5;transition:none}
+#pill .a{font:800 64px Inter;color:#fff;background:rgba(0,0,0,.38);border:2px solid rgba(255,255,255,.18);padding:18px 44px;border-radius:999px;white-space:nowrap;letter-spacing:-.5px}
+#pill .a b{color:#FFD60A}
+#pill .c{font:600 40px Inter;color:#fff;background:rgba(10,132,255,.85);padding:12px 32px;border-radius:999px;white-space:nowrap}
+/* celular */
+#phone{position:absolute;left:50%;top:1182px;width:1222px;height:2584px;margin:-1292px 0 0 -611px;border-radius:190px;
+  background:linear-gradient(145deg,#4a4a4f,#1c1c1f 40%,#2b2b2e 60%,#58585d);padding:26px;box-shadow:0 60px 120px rgba(0,0,0,.55),0 0 0 4px #0c0c0d inset;transform-origin:50% 50%}
+#screen{position:relative;width:1170px;height:2532px;border-radius:166px;overflow:hidden;background:#000;font-family:Inter,'SF Pro Text',system-ui;color:#fff}
+#island{position:absolute;left:50%;top:33px;width:376px;height:110px;margin-left:-188px;background:#000;border-radius:60px;z-index:40}
+#status{position:absolute;left:0;right:0;top:0;height:162px;z-index:39;pointer-events:none}
+#status .time{position:absolute;left:118px;top:48px;font:600 53px Inter;letter-spacing:-.5px}
+#status svg{position:absolute;top:58px}
+#homebar{position:absolute;left:50%;bottom:24px;width:420px;height:15px;margin-left:-210px;border-radius:9px;background:#fff;z-index:39}
+.scr{position:absolute;inset:0;background:#000;overflow:hidden}
+.nav{position:absolute;left:0;right:0;top:0;height:300px;z-index:20;background:linear-gradient(#000 70%,rgba(0,0,0,0))}
+.nav .t{position:absolute;left:0;right:0;top:178px;text-align:center;font:600 52px Inter;letter-spacing:-.3px}
+.nav .back{position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12)}
+.nav .back svg{position:absolute;left:42px;top:38px}
+.nav .txt{position:absolute;top:186px;font:500 51px Inter;color:#0A84FF}
+.content{position:absolute;left:0;right:0;top:0;padding-top:330px;padding-bottom:400px}
+.big{font:700 104px Inter;letter-spacing:-1.5px;margin:-10px 0 40px 60px}
+.grp{margin:0 48px;background:#1C1C1E;border-radius:63px;overflow:hidden}
+.gap{height:108px}
+.hd{font:500 39px Inter;color:#8E8E93;text-transform:uppercase;margin:0 0 20px 96px;letter-spacing:.3px}
+.ft{font:400 39px Inter;color:#8E8E93;margin:22px 96px 0 96px;line-height:1.32}
+.ft a{color:#0A84FF}
+.row{position:relative;height:156px;display:flex;align-items:center}
+.row.sub{height:196px}
+.row .ic{position:absolute;left:41px;top:50%;width:87px;height:87px;margin-top:-43.5px;border-radius:20px}
+.row .l{position:absolute;left:170px;right:150px;font:400 51px Inter;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row.noic .l{left:51px}
+.row .l small{display:block;font:400 39px Inter;color:#8E8E93;margin-top:4px}
+.row .v{position:absolute;right:116px;font:400 51px Inter;color:#98989F;white-space:nowrap}
+.row.nochev .v{right:51px}
+.row .ch{position:absolute;right:58px;top:50%;margin-top:-17px}
+.row:not(:last-child):after{content:'';position:absolute;left:170px;right:0;bottom:0;height:2px;background:#38383A}
+.row.noic:not(:last-child):after{left:51px}
+.row .l.blue{color:#0A84FF}.row .l.red{color:#FF453A}
+.tog{position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D}
+.tog i{position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.chk{position:absolute;right:58px;top:50%;margin-top:-22px}
+.prof{height:250px}
+.prof .av{position:absolute;left:41px;top:35px;width:180px;height:180px;border-radius:90px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 72px Inter;display:flex;align-items:center;justify-content:center;color:#fff}
+.prof .l{left:258px;font:600 57px Inter}
+.prof .l small{font:400 40px Inter}
+#hl{position:absolute;z-index:30;border-radius:40px;border:8px solid #FFD60A;box-shadow:0 0 40px 8px rgba(255,214,10,.55),inset 0 0 30px rgba(255,214,10,.25);display:none;pointer-events:none}
+#tap{position:absolute;z-index:45;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:75px;background:rgba(255,255,255,.35);border:6px solid rgba(255,255,255,.9);display:none}
+/* busca flutuante (Ajustes) */
+.fsearch{position:absolute;left:84px;right:84px;bottom:85px;height:140px;border-radius:70px;background:rgba(40,40,42,.92);border:2px solid rgba(255,255,255,.12);z-index:21;display:flex;align-items:center}
+.fsearch span{font:400 51px Inter;color:#8E8E93;margin-left:140px}
+/* senha */
+.pass{position:absolute;inset:0;background:#000;z-index:25;display:none}
+.pass .p{position:absolute;left:0;right:0;top:640px;text-align:center;font:400 54px Inter}
+.pass .dots{position:absolute;left:0;right:0;top:780px;display:flex;justify-content:center;gap:46px}
+.pass .dots i{width:40px;height:40px;border-radius:20px;border:4px solid #fff}
+.pass .dots i.f{background:#fff}
+.pass .opts{position:absolute;left:0;right:0;top:960px;text-align:center;font:500 46px Inter;color:#0A84FF}
+.pass .kp{position:absolute;left:0;right:0;top:1300px;display:grid;grid-template-columns:repeat(3,234px);gap:52px 80px;justify-content:center}
+.pass .kp div{width:234px;height:234px;border-radius:117px;background:#333336;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 104px Inter;line-height:1}
+.pass .kp div small{font:600 26px Inter;letter-spacing:5px;margin-top:4px}
+.pass .kp div.e{background:none}
+.pass .cancel{position:absolute;left:70px;top:190px;font:500 51px Inter;color:#fff}
+.sheet{position:absolute;left:40px;right:40px;bottom:60px;z-index:26;display:none}
+.sheet .box{background:rgba(44,44,46,.97);border-radius:60px;overflow:hidden}
+.sheet .box div{height:170px;display:flex;align-items:center;justify-content:center;font:400 57px Inter;color:#0A84FF;border-bottom:2px solid #48484A}
+.sheet .box div:last-child{border-bottom:0}
+.sheet .cn{margin-top:24px;background:#2C2C2E;border-radius:60px;height:170px;display:flex;align-items:center;justify-content:center;font:600 57px Inter;color:#0A84FF}
+/* tela bloqueada e Central de Controle */
+.lock{position:absolute;inset:0;background:radial-gradient(90% 60% at 30% 20%,#3b5bb5,#1d2550 55%,#0b0d1e);z-index:24;display:none}
+.lock .d{position:absolute;left:0;right:0;top:300px;text-align:center;font:600 62px Inter;color:rgba(255,255,255,.9)}
+.lock .h{position:absolute;left:0;right:0;top:360px;text-align:center;font:700 330px Inter;letter-spacing:-12px;color:rgba(255,255,255,.95)}
+.lock .pad{position:absolute;left:50%;top:205px;margin-left:-14px}
+.lock .bt{position:absolute;bottom:190px;width:150px;height:150px;border-radius:75px;background:rgba(255,255,255,.18)}
+.cc{position:absolute;inset:0;background:rgba(10,10,20,.55);backdrop-filter:blur(30px);z-index:27;display:none}
+.cc .mod{position:absolute;left:96px;top:420px;width:470px;height:470px;border-radius:84px;background:rgba(60,60,70,.75);display:grid;grid-template-columns:1fr 1fr;padding:40px;gap:40px}
+.cc .mod b{width:175px;height:175px;border-radius:88px;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center}
+.cc .mod b.on{background:#FF9F0A}.cc .mod b.g{background:#30D158}.cc .mod b.bl{background:#0A84FF}
+.cc .m2{position:absolute;left:604px;top:420px;width:470px;height:470px;border-radius:84px;background:rgba(60,60,70,.75)}
+.cc .sm{position:absolute;width:215px;height:215px;border-radius:60px;background:rgba(60,60,70,.75)}
+.cc .sl{position:absolute;top:1170px;width:215px;height:470px;border-radius:70px;background:rgba(60,60,70,.75);overflow:hidden}
+.cc .sl i{position:absolute;left:0;right:0;bottom:0;height:55%;background:rgba(255,255,255,.92)}
+/* tela inicial */
+.home{position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#2d3a66,#121629 60%,#06070d);z-index:23;display:none}
+.home .gr{position:absolute;left:84px;right:84px;top:250px;display:grid;grid-template-columns:repeat(4,196px);justify-content:space-between;row-gap:96px}
+.home .ap{position:relative;width:196px;height:196px;text-align:center}
+.home .ap img,.home .ap .hi{width:196px;height:196px;border-radius:46px;display:block}
+.home .ap span{position:absolute;left:-40px;right:-40px;top:206px;font:500 37px Inter;color:#fff;text-align:center}
+.home .dock{position:absolute;left:36px;right:36px;bottom:60px;height:290px;border-radius:110px;background:rgba(255,255,255,.18);display:flex;justify-content:space-around;align-items:center;padding:0 30px}
+.home .dock img{width:196px;height:196px;border-radius:46px}
+.hi{background:#fff;position:relative}
+/* cartões (ocupam a metade direita inteira) */
+.card{position:absolute;inset:0;display:none;z-index:8;color:#F6F0E4}
+#card-qr{background:radial-gradient(110% 90% at 50% 30%,#6a3fb5,#2a1352)}
+#card-qr .q{position:absolute;left:50%;top:330px;width:1240px;height:1240px;margin-left:-620px;background:#fff;border-radius:60px;padding:50px;box-shadow:0 40px 100px rgba(0,0,0,.5)}
+#card-qr .q img{width:100%;height:100%;image-rendering:pixelated}
+#card-qr h2{position:absolute;left:0;right:0;top:110px;text-align:center;font:800 92px Inter;letter-spacing:-1px}
+#card-qr .u{position:absolute;left:0;right:0;top:1640px;text-align:center;font:700 70px Inter;color:#FFD60A}
+#card-qr .s{position:absolute;left:0;right:0;top:1770px;text-align:center;font:500 52px Inter;color:#e8dcff}
+#card-guide{background:radial-gradient(110% 90% at 50% 30%,#3b2a1a,#140d06)}
+#card-guide .bk{position:absolute;left:50%;top:180px;width:900px;height:1170px;margin-left:-450px;perspective:2600px}
+#card-guide .bk .cv{position:absolute;inset:0;transform:rotateY(-24deg) rotateX(4deg);transform-origin:left center;box-shadow:40px 50px 90px rgba(0,0,0,.6);border-radius:10px 26px 26px 10px;overflow:hidden}
+#card-guide .bk .cv img{width:100%;height:100%;object-fit:cover}
+#card-guide .bk .pg{position:absolute;top:22px;bottom:22px;right:-44px;width:60px;background:repeating-linear-gradient(90deg,#f3eee2 0 6px,#d9d1bf 6px 8px);transform:rotateY(-24deg) rotateX(4deg) translateZ(-30px);transform-origin:left center;border-radius:0 14px 14px 0}
+#card-guide h2{position:absolute;left:0;right:0;top:1450px;text-align:center;font:900 96px 'Playfair Display',serif}
+#card-guide p{position:absolute;left:120px;right:120px;top:1600px;text-align:center;font:500 54px Inter;line-height:1.35;color:#e9dfcc}
+#card-guide p b{color:#F5B82E}
+#card-lost,#card-sum{background:radial-gradient(110% 90% at 50% 30%,#1d3557,#0b1628)}
+.card h3{position:absolute;left:0;right:0;top:170px;text-align:center;font:900 96px 'Playfair Display',serif;color:#fff}
+.card ol{position:absolute;left:130px;right:130px;top:420px;list-style:none}
+.card li{font:600 58px Inter;line-height:1.25;background:rgba(255,255,255,.08);border-radius:40px;padding:46px 50px 46px 150px;margin-bottom:46px;position:relative;opacity:0;color:#F6F0E4}
+.card li span{position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 52px Inter;display:flex;align-items:center;justify-content:center}
+.card li em{font-style:normal;color:#7fe09a;display:block;font-weight:500;font-size:48px;margin-top:10px}
+.card li.hot{background:rgba(245,184,46,.18);box-shadow:0 0 0 6px #F5B82E inset}
+</style></head><body>
+<div id="stage">
+  <div id="pill"></div>
+  <div id="phone"><div id="screen">
+    <div id="island"></div>
+    <div id="status"><div class="time">9:41</div>
+      <svg id="sig" style="left:840px" width="72" height="44" viewBox="0 0 72 44"><rect x="0" y="30" width="12" height="14" rx="3" fill="#fff"/><rect x="20" y="21" width="12" height="23" rx="3" fill="#fff"/><rect x="40" y="11" width="12" height="33" rx="3" fill="#fff"/><rect x="60" y="0" width="12" height="44" rx="3" fill="#fff"/></svg>
+      <svg id="plane" style="left:845px;display:none" width="60" height="50" viewBox="0 0 24 20"><path fill="#fff" d="M22 9.2c0-.9-.8-1.4-1.6-1.4h-5.6L9.6 0H7.5l2.6 7.8H5.2L3.3 5.4H1.6L2.8 10 1.6 14.6h1.7l1.9-2.4h4.9L7.5 20h2.1l5.2-7.8h5.6c.8 0 1.6-.5 1.6-1.4z"/></svg>
+      <svg style="left:935px" width="68" height="48" viewBox="0 0 34 24"><path fill="#fff" d="M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z"/></svg>
+      <svg style="left:1020px" width="96" height="46" viewBox="0 0 48 23"><rect x="1.5" y="1.5" width="39" height="20" rx="6" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><rect x="5" y="5" width="28" height="13" rx="3" fill="#fff"/><path d="M44 8v7c1.6-.5 2.6-1.9 2.6-3.5S45.6 8.5 44 8z" fill="rgba(255,255,255,.5)"/></svg>
+    </div>
+    <div id="views"></div>
+    <div class="pass" id="pass"><div class="cancel">Cancel</div><div class="p" id="pprompt">Enter your old passcode</div><div class="dots" id="pdots"></div><div class="opts" id="popts">Passcode Options</div>
+      <div class="kp"><div>1<small>&nbsp;</small></div><div>2<small>ABC</small></div><div>3<small>DEF</small></div><div>4<small>GHI</small></div><div>5<small>JKL</small></div><div>6<small>MNO</small></div><div>7<small>PQRS</small></div><div>8<small>TUV</small></div><div>9<small>WXYZ</small></div><div class="e"></div><div>0</div><div class="e"></div></div></div>
+    <div class="sheet" id="sheet"><div class="box"><div data-l="Custom Alphanumeric Code">Custom Alphanumeric Code</div><div data-l="Custom Numeric Code">Custom Numeric Code</div><div data-l="6-Digit Numeric Code">6-Digit Numeric Code</div></div><div class="cn">Cancel</div></div>
+    <div class="lock" id="lock"><svg class="pad" width="40" height="54" viewBox="0 0 20 27"><rect x="1" y="11" width="18" height="15" rx="3" fill="#fff"/><path d="M5 11V7a5 5 0 0 1 10 0v4" stroke="#fff" stroke-width="2.6" fill="none"/></svg><div class="d">Tuesday, December 2</div><div class="h">9:41</div><div class="bt" style="left:110px"></div><div class="bt" style="right:110px"></div></div>
+    <div class="cc" id="cc"><div class="mod"><b id="ccplane"><svg width="96" height="80" viewBox="0 0 24 20"><path fill="#fff" d="M22 9.2c0-.9-.8-1.4-1.6-1.4h-5.6L9.6 0H7.5l2.6 7.8H5.2L3.3 5.4H1.6L2.8 10 1.6 14.6h1.7l1.9-2.4h4.9L7.5 20h2.1l5.2-7.8h5.6c.8 0 1.6-.5 1.6-1.4z"/></svg></b><b class="g"><svg width="70" height="80" viewBox="0 0 18 20"><path fill="#fff" d="M9 0l9 20H0z" opacity=".95"/></svg></b><b class="bl"><svg width="86" height="64" viewBox="0 0 34 24"><path fill="#fff" d="M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z"/></svg></b><b class="bl"><svg width="50" height="84" viewBox="0 0 12 20"><path d="M1 5.5l10 9-5 4.5V1l5 4.5-10 9" stroke="#fff" stroke-width="2" fill="none"/></svg></b></div><div class="m2"></div>
+      <div class="sm" style="left:96px;top:925px"></div><div class="sm" style="left:351px;top:925px"></div><div class="sl" style="left:604px"><i></i></div><div class="sl" style="left:859px"><i style="height:70%"></i></div></div>
+    <div class="home" id="home"><div class="gr" id="homegr"></div><div class="dock"><img src="apps/safari.png"><img src="apps/messages.png"><img src="apps/music.png"><img src="apps/photos.png"></div></div>
+    <div id="hl"></div><div id="tap"></div>
+    <div id="homebar"></div>
+  </div></div>
+  <div class="card" id="card-qr"><h2>Scan for the workbook</h2><div class="q"><img src="qr.png"></div><div class="u">phonesecurityguide.gumroad.com</div><div class="s">Printable workbook · coupon <b>WALT10</b></div></div>
+  <div class="card" id="card-guide"><div class="bk"><div class="pg"></div><div class="cv"><img src="capa.png"></div></div><h2>The Phone Security Guide</h2><p>A workbook you <b>print at home</b>.<br>Every switch from today, with the full path<br>and a little box to tick. iPhone &amp; Android.</p></div>
+  <div class="card" id="card-lost"><h3>If your phone goes missing</h3><ol>
+    <li data-k="1"><span>1</span>icloud.com/find → <b>Mark As Lost</b><em>From any computer or a family member's phone</em></li>
+    <li data-k="2"><span>2</span>Call your phone company<em>Ask them to suspend your line</em></li>
+    <li data-k="3"><span>3</span>Change bank &amp; email passwords<em>From a safe device. Keep the phone in Find My.</em></li>
+    <li data-k="4"><span>!</span>"Your iPhone was found" + a link?<em>A trick. Apple never contacts you about that.</em></li></ol></div>
+  <div class="card" id="card-sum"><h3>Let's go over it</h3><ol id="sumol"></ol></div>
+</div>
+<script>
+const CHEV='<svg class="ch" width="22" height="36" viewBox="0 0 11 18"><path d="M2 2l7 7-7 7" stroke="#5B5B5F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const BACK='<svg width="44" height="56" viewBox="0 0 11 18"><path d="M9 2L2 9l7 7" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const CHK='<svg width="44" height="44" viewBox="0 0 20 20"><path d="M3 10.5l4.5 4.5L17 4.5" stroke="#0A84FF" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+// ícones desenhados (no estilo dos reais) para o que não aparece na gravação
+function gl(bg,svg){return `<svg class="ic" viewBox="0 0 87 87"><rect width="87" height="87" rx="20" fill="${bg}"/>${svg}</svg>`}
+const DRAWN={
+ person:gl('#8E8E93','<circle cx="43.5" cy="33" r="12" fill="#fff"/><path d="M20 68c3-14 13-20 23.5-20S64 54 67 68z" fill="#fff"/>'),
+ key:gl('#8E8E93','<circle cx="34" cy="43.5" r="13" fill="none" stroke="#fff" stroke-width="6"/><path d="M46 43.5h24M60 43.5v10M68 43.5v7" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'),
+ card:gl('#8E8E93','<rect x="17" y="25" width="53" height="37" rx="6" fill="#fff"/><rect x="17" y="33" width="53" height="7" fill="#8E8E93"/>'),
+ subs:gl('#8E8E93','<path d="M28 34a17 17 0 0 1 31 3M59 53a17 17 0 0 1-31-3" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M58 26v12H46M29 61V49h12" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round"/>'),
+ family:gl('#0A84FF','<circle cx="32" cy="35" r="9" fill="#fff"/><circle cx="55" cy="35" r="9" fill="#fff"/><path d="M16 64c2-10 9-15 16-15s14 5 16 15zM39 64c2-10 9-15 16-15s14 5 16 15z" fill="#fff"/>'),
+ findmy:gl('#30D158','<circle cx="43.5" cy="43.5" r="25" fill="none" stroke="#fff" stroke-width="5"/><circle cx="43.5" cy="43.5" r="13" fill="none" stroke="#fff" stroke-width="5"/><circle cx="43.5" cy="43.5" r="5" fill="#fff"/>'),
+ media:'<img class="ic" src="apps/appstore.png">',
+ siwa:gl('#0A84FF','<circle cx="43.5" cy="43.5" r="20" fill="none" stroke="#fff" stroke-width="6"/><path d="M43.5 33v21M33 43.5h21" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'),
+ iphone:gl('#3A3A3C','<rect x="31" y="16" width="25" height="55" rx="7" fill="none" stroke="#fff" stroke-width="5"/>'),
+ heart:gl('#fff','<path d="M60 22c-6 0-9 4-10 6-1-2-4-6-10-6-6 0-10 5-10 10 0 10 20 22 20 22s20-12 20-22c0-5-4-10-10-10z" fill="#FF2D55"/>'),
+ recov:gl('#8E8E93','<circle cx="36" cy="34" r="10" fill="#fff"/><path d="M16 64c2-11 10-16 20-16s18 5 20 16z" fill="#fff"/><path d="M58 38v16M50 46h16" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'),
+};
+function icon(n){ if(!n) return ''; if(DRAWN[n]) return DRAWN[n]; return `<img class="ic" src="icones/${n}.png">`; }
+// telas: grupos {h:cabeçalho, f:rodapé, rows:[{l, ic, v, tog:key, chk:key, blue, red, sub, nochev, noic}]}
+const T={
+ settings:{title:'Settings',search:true,prof:true,groups:[
+  {rows:[{l:'Airplane Mode',ic:'airplane',tog:'airplane'},{l:'Wi-Fi',ic:'wifi',v:'Home'},{l:'Bluetooth',ic:'bluetooth',v:'On'},{l:'Cellular',ic:'cellular'},{l:'Personal Hotspot',ic:'hotspot',v:'Off'},{l:'Battery',ic:'battery'}]},
+  {rows:[{l:'General',ic:'general'},{l:'Accessibility',ic:'accessibility'},{l:'Camera',ic:'camera'},{l:'Control Center',ic:'controlcenter'},{l:'Display & Brightness',ic:'display'},{l:'Home Screen & App Library',ic:'homescreen'},{l:'Search',ic:'search'},{l:'Siri',ic:'siri'},{l:'StandBy',ic:'standby'},{l:'Wallpaper',ic:'wallpaper'}]},
+  {rows:[{l:'Notifications',ic:'notifications'},{l:'Sounds & Haptics',ic:'sounds'},{l:'Focus',ic:'focus'},{l:'Screen Time',ic:'screentime'}]},
+  {rows:[{l:'Face ID & Passcode',ic:'faceid'},{l:'Emergency SOS',ic:'sos'},{l:'Privacy & Security',ic:'privacy'}]},
+  {rows:[{l:'Game Center',ic:'gamecenter'},{l:'iCloud',ic:'icloud'},{l:'Wallet & Apple Pay',ic:'wallet'}]},
+  {rows:[{l:'Apps',ic:'apps'}]}]},
+ facepass:{title:'Face ID & Passcode',groups:[
+  {h:'Use Face ID for:',rows:[{l:'iPhone Unlock',tog:'f1',noic:1},{l:'iTunes & App Store',tog:'f2',noic:1},{l:'Wallet & Apple Pay',tog:'f3',noic:1},{l:'Password AutoFill',tog:'f4',noic:1},{l:'Other Apps',v:'4 Apps',noic:1}],f:'iPhone can recognize the unique, three-dimensional features of your face to allow secure access to apps and payments. <a>About Face ID &amp; Privacy…</a>'},
+  {rows:[{l:'Set Up an Alternate Appearance',blue:1,noic:1,nochev:1}]},
+  {rows:[{l:'Reset Face ID',red:1,noic:1,nochev:1}]},
+  {h:'Attention',rows:[{l:'Require Attention for Face ID',tog:'f5',noic:1},{l:'Attention Aware Features',tog:'f6',noic:1}]},
+  {rows:[{l:'Turn Passcode Off',blue:1,noic:1,nochev:1},{l:'Change Passcode',blue:1,noic:1,nochev:1}]},
+  {rows:[{l:'Stolen Device Protection',v:'Off',vkey:'sdpv',noic:1}],f:'When your iPhone is away from familiar locations, some actions and settings changes require Face ID. <a>Learn more…</a>'},
+  {h:'Allow access when locked:',rows:[{l:'Today View and Search',tog:'a1',noic:1},{l:'Notification Center',tog:'a2',noic:1},{l:'Control Center',tog:'acc_cc',noic:1},{l:'Lock Screen Widgets',tog:'a4',noic:1},{l:'Live Activities',tog:'a5',noic:1},{l:'Siri',tog:'a6',noic:1},{l:'Reply with Message',tog:'acc_reply',noic:1},{l:'Home Control',tog:'a8',noic:1},{l:'Wallet',tog:'a9',noic:1},{l:'Return Missed Calls',tog:'a10',noic:1},{l:'Accessories',tog:'acc_usb',noic:1}],f:'Unlock iPhone to allow accessories to connect when it has been more than an hour since your iPhone was locked.'},
+  {rows:[{l:'Erase Data',tog:'erase',noic:1}],f:'Erase all data on this iPhone after 10 failed passcode attempts.'}]},
+ stolen:{title:'Stolen Device Protection',groups:[
+  {rows:[{l:'Stolen Device Protection',tog:'sdp',noic:1}],f:'Stolen Device Protection adds a layer of security when your iPhone is away from familiar locations, such as home or work. Some actions and settings changes require Face ID or Touch ID, with no passcode alternative. <a>Learn more…</a>'},
+  {h:'Require Security Delay',cls:'sdpdelay',rows:[{l:'Away from Familiar Locations',chk:'d1',noic:1,nochev:1},{l:'Always',chk:'d2',noic:1,nochev:1}],f:'A security delay is required before you can change some security settings, like your Apple Account password. Choosing Always adds the delay at home and work, too.'}]},
+ appleacct:{title:'Apple Account',acct:true,groups:[
+  {rows:[{l:'Personal Information',ic:'person'},{l:'Sign-In & Security',ic:'key'},{l:'Payment & Shipping',ic:'card',v:'Visa'},{l:'Subscriptions',ic:'subs'}]},
+  {rows:[{l:'iCloud',ic:'icloud',v:'50 GB'},{l:'Family',ic:'family',v:'Set Up'},{l:'Find My',ic:'findmy'},{l:'Media & Purchases',ic:'media'},{l:'Sign in with Apple',ic:'siwa'}]},
+  {rows:[{l:"Walt's iPhone",ic:'iphone',sub:'This iPhone'}]}]},
+ findmy:{title:'Find My',groups:[
+  {rows:[{l:'Find My iPhone',v:'On',noic:1}]},
+  {h:'Location Sharing',rows:[{l:'Share My Location',tog:'sml',noic:1},{l:'My Location',v:'This Device',noic:1}],f:'Share your location with family and friends in Messages and Find My, make purchases with Apple Pay, and more.'},
+  {rows:[{l:'Friend Requests',tog:'fr',noic:1}]}]},
+ findmyiphone:{title:'Find My iPhone',groups:[
+  {rows:[{l:'Find My iPhone',tog:'fmi',noic:1}],f:'Locate, lock, or erase this iPhone and supported accessories. This iPhone cannot be erased and reactivated without your password. <a>About Find My &amp; Privacy…</a>'},
+  {rows:[{l:'Find My network',tog:'fmn',noic:1}],f:'Participating in the Find My network lets you locate this iPhone even when it is offline, powered off, or in power reserve mode.'},
+  {rows:[{l:'Send Last Location',tog:'sll',noic:1}],f:'Automatically send the location of this iPhone to Apple when the battery is critically low.'}]},
+ signin:{title:'Sign-In & Security',groups:[
+  {rows:[{l:'Email & Phone Numbers',noic:1,sub:'walt@example.com'}]},
+  {rows:[{l:'Change Password',blue:1,noic:1,nochev:1}]},
+  {h:'Account Security',rows:[{l:'Two-Factor Authentication',v:'On',noic:1},{l:'Recovery Contacts',noic:1},{l:'Legacy Contact',noic:1}],f:'A recovery contact can help you get back into your account if you forget your password.'},
+  {rows:[{l:'Sign in with Apple',noic:1}]}]},
+ recovery:{title:'Recovery Contacts',rec:true,groups:[
+  {rows:[{l:'Add Recovery Contact',blue:1,noic:1,nochev:1}],f:'Your recovery contacts won’t have any access to your account, only the ability to give you a code if you ever need one.'}]},
+ medicalid:{title:'Medical ID',med:true,groups:[
+  {rows:[{l:'Walt Harper',noic:1,nochev:1,sub:'Name'},{l:'Date of Birth',v:'Mar 14, 1958',noic:1,nochev:1}]},
+  {rows:[{l:'Medical Conditions',v:'High blood pressure',noic:1,nochev:1},{l:'Medications',v:'Lisinopril 10 mg',noic:1,nochev:1},{l:'Allergies & Reactions',v:'Penicillin',noic:1,nochev:1}]},
+  {h:'Emergency Contacts',rows:[{l:'Mary (daughter)',v:'mobile',noic:1,nochev:1}]},
+  {h:'Emergency Access',rows:[{l:'Show When Locked',tog:'swl',noic:1},{l:'Share During Emergency Call',tog:'sdec',noic:1}],f:'Your Medical ID can be viewed when iPhone is locked by tapping Emergency, then Medical ID.'}]},
+};
+const ON0={airplane:0,f1:1,f2:1,f3:1,f4:1,f5:1,f6:1,a1:1,a2:1,acc_cc:1,a4:1,a5:1,a6:0,acc_reply:1,a8:1,a9:1,a10:1,acc_usb:1,erase:0,sdp:0,sml:1,fr:1,fmi:1,fmn:1,sll:0,swl:0,sdec:1};
+const CHK0={d1:1,d2:0};
+function rowHTML(r){
+  const cls=['row']; if(r.noic) cls.push('noic'); if(r.sub) cls.push('sub'); if(r.nochev||r.tog||r.chk) cls.push('nochev');
+  let h=`<div class="${cls.join(' ')}" data-l="${r.l}">`+(r.noic?'':icon(r.ic));
+  h+=`<div class="l ${r.blue?'blue':''} ${r.red?'red':''}">${r.l}${r.sub?`<small>${r.sub}</small>`:''}</div>`;
+  if(r.v) h+=`<div class="v" ${r.vkey?`data-vk="${r.vkey}"`:''}>${r.v}</div>`;
+  if(r.tog) h+=`<div class="tog" data-k="${r.tog}"><i></i></div>`;
+  if(r.chk) h+=`<div class="chk" data-c="${r.chk}">${CHK}</div>`;
+  if(!(r.nochev||r.tog||r.chk)) h+=CHEV;
+  return h+'</div>';
+}
+function build(name,s){
+  let c='';
+  if(s.prof) c+=`<div class="grp"><div class="row prof" data-l="Walt Harper"><div class="av">WH</div><div class="l">Walt Harper<small>Apple Account, iCloud, and more</small></div>${CHEV}</div></div><div class="gap"></div>`;
+  if(s.acct) c+=`<div style="text-align:center;margin:10px 0 70px"><div style="width:300px;height:300px;border-radius:150px;margin:0 auto 34px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 120px Inter;display:flex;align-items:center;justify-content:center">WH</div><div style="font:700 80px Inter">Walt Harper</div><div style="font:400 46px Inter;color:#8E8E93;margin-top:10px">walt@example.com</div></div>`;
+  if(s.rec) c+=`<div style="text-align:center;margin:30px 90px 80px"><svg width="260" height="260" viewBox="0 0 87 87"><circle cx="43.5" cy="43.5" r="42" fill="#0A84FF"/><circle cx="36" cy="34" r="10" fill="#fff"/><path d="M16 64c2-11 10-16 20-16s18 5 20 16z" fill="#fff"/><path d="M60 36v16M52 44h16" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg><div style="font:700 72px Inter;margin-top:40px">Recovery Contacts</div><div style="font:400 46px Inter;color:#AEAEB2;margin-top:24px;line-height:1.35">A recovery contact is someone you trust, like a family member or friend, who can help you get back into your account if you ever get locked out.</div></div>`;
+  if(s.med) c+=`<div style="display:flex;align-items:center;gap:40px;margin:0 60px 70px"><div style="width:200px;height:200px;border-radius:100px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px Inter;display:flex;align-items:center;justify-content:center">WH</div><div><div style="font:700 72px Inter">Walt Harper</div><div style="font:400 44px Inter;color:#FF375F;margin-top:8px">Medical ID</div></div></div>`;
+  s.groups.forEach((g,i)=>{
+    c+=`<div class="${g.cls||''}">`+(g.h?`<div class="hd">${g.h}</div>`:'')+`<div class="grp">${g.rows.map(rowHTML).join('')}</div>`+(g.f?`<div class="ft">${g.f}</div>`:'')+`</div><div class="gap"></div>`;
+  });
+  let nav=`<div class="nav"><div class="t">${s.title}</div>`+(name==='settings'?'':(s.med?`<div class="txt" style="left:70px">Cancel</div><div class="txt" style="right:70px;font-weight:600">Done</div>`:`<div class="back">${BACK}</div>`))+`</div>`;
+  const el=document.createElement('div'); el.className='scr'; el.id='s-'+name;
+  el.innerHTML=nav+`<div class="content">${c}</div>`+(s.search?`<div class="fsearch"><svg style="position:absolute;left:58px" width="58" height="58" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6.5" stroke="#fff" stroke-width="2.2" fill="none"/><path d="M13.5 13.5L18 18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></div>`:'');
+  el.style.display='none'; document.getElementById('views').appendChild(el); return el;
+}
+const EL={}; for(const k in T) EL[k]=build(k,T[k]);
+// tela inicial: ícones do sistema recortados da gravação + Saúde desenhado
+const HOME=[['clock','Clock'],['camera','Camera'],['notes','Notes'],['weather','Weather'],['books','Books'],['appstore','App Store'],['translate','Translate'],['HEALTH','Health']];
+document.getElementById('homegr').innerHTML=HOME.map(([f,n])=>f==='HEALTH'?`<div class="ap" data-l="Health"><svg class="hi" viewBox="0 0 87 87"><rect width="87" height="87" rx="20" fill="#fff"/><path d="M66 13c-5 0-7.5 3.5-8.5 5-1-1.5-3.5-5-8.5-5-5 0-8.5 4-8.5 8.5 0 8.5 17 18.5 17 18.5s17-10 17-18.5c0-4.5-3.5-8.5-8.5-8.5z" fill="#FF2D55"/></svg><span>${n}</span></div>`:`<div class="ap"><img src="apps/${f}.png"><span>${n}</span></div>`).join('');
+
+// ---------- estado e renderização determinística por tempo ----------
+let EV=[], SUM=[];
+window.iniciar=(ev,sum)=>{EV=ev;SUM=sum;document.getElementById('phone').style.transform='scale(0.7522)';medir();document.getElementById('sumol').innerHTML=sum.map((s,i)=>`<li data-k="${i+1}"><span>${i+1}</span>${s[0]}<em>${s[1]}</em></li>`).join('');};
+const ease=p=>p<0?0:p>1?1:(p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2);
+const POS={},MAXS={};
+function medir(){ for(const k in EL){ const el=EL[k]; el.style.display='block'; el.style.transform='none'; const c=el.querySelector('.content'); c.style.transform='none';
+    document.querySelectorAll('.sdpdelay').forEach(d=>d.style.display='block');
+    const sr=el.getBoundingClientRect(), s=sr.width/1170; POS[k]={};
+    el.querySelectorAll('.row').forEach(r=>{const b=r.getBoundingClientRect(); POS[k][r.dataset.l]={y:(b.top-sr.top)/s,h:b.height/s,r};});
+    MAXS[k]=Math.max(0,c.scrollHeight-2532); el.style.display='none'; } }
+function rowY(scr,l){ return (POS[scr]&&POS[scr][l])||null; }
+function scrollFor(scr,l){const p=rowY(scr,l); if(!p) return 0; return Math.max(0,Math.min(MAXS[scr],p.y+p.h/2-1150));}
+let lastKey='';
+window.render=function(t){
+  // reconstrói o estado aplicando os eventos até t
+  const st={scr:null,prev:null,tr:null,scroll:{},on:Object.assign({},ON0),chk:Object.assign({},CHK0),hl:null,tap:null,card:null,pill:null,crumb:null,reveal:0,lostk:0,lostHot:0,
+            pass:null,sheet:0,sheetHl:null,lock:0,cc:0,ccPlane:0,home:0,homeHl:0,togAnim:{},vk:{sdpv:'Off'}};
+  let scrollAnim=null;
+  for(const e of EV){ if(e.t>t) break; const p=(t-e.t)/(e.d||0.0001);
+    switch(e.op){
+      case 'show': st.scr=e.s; st.tr=null; if(e.top) st.scroll[e.s]=0; break;
+      case 'push': case 'pop': st.prev=st.scr; st.scr=e.s; st.tr={k:e.op,p:ease(p)}; if(e.top!==false) st.scroll[e.s]=st.scroll[e.s]||0; if(e.op==='push') st.scroll[e.s]=0; break;
+      case 'scroll': { const to=e.l?scrollFor(st.scr,e.l):e.y; const from=st.scroll[st.scr]||0; st.scroll[st.scr]=from+(to-from)*ease(p); break; }
+      case 'tog': st.togAnim[e.k]={from:st.on[e.k],to:e.v,p:ease(p*1.0)}; st.on[e.k]=p>=1?e.v:st.on[e.k]; if(p>=1) delete st.togAnim[e.k]; else st.on[e.k]=st.togAnim[e.k].from; break;
+      case 'chk': for(const k of e.off||[]) st.chk[k]=0; st.chk[e.k]=1; break;
+      case 'vk': st.vk[e.k]=e.v; break;
+      case 'tap': st.tap=(p>=0&&p<1)?{e,p}:null; break;
+      case 'hl': st.hl=e.l?{l:e.l,s:e.scr||null,until:e.until}:null; break;
+      case 'card': st.card=e.c; if(e.c==null) {} break;
+      case 'pill': st.pill=e.a; st.crumb=null; break;
+      case 'crumb': st.crumb=e.c; break;
+      case 'reveal': st.reveal=e.n; break;
+      case 'lost': st.lostk=e.n; st.lostHot=e.hot||0; break;
+      case 'pass': st.pass=e.v; break;
+      case 'sheet': st.sheet=e.v; st.sheetHl=e.hl||null; break;
+      case 'lock': st.lock=e.v; break;
+      case 'cc': st.cc=Math.min(1,Math.max(0,e.v?ease(p):1-ease(p))); break;
+      case 'ccplane': st.ccPlane=e.v; break;
+      case 'home': st.home=e.v; st.homeHl=e.hl||0; break;
+      case 'focus': st.focus=e.l?{l:e.l,p:ease(p),ini:e.t}:(st.focus?{l:st.focus.l,p:1-ease(p),out:1}:null); if(st.focus&&st.focus.out&&p>=1) st.focus=null; break;
+    }
+  }
+  if(st.hl&&st.hl.until!=null&&t>st.hl.until) st.hl=null;
+  // aplica no DOM
+  for(const k in EL){ const el=EL[k]; const vis=(k===st.scr)||(st.tr&&st.tr.p<1&&k===st.prev);
+    el.style.display=vis?'block':'none'; if(!vis) continue;
+    let x=0; if(st.tr&&st.tr.p<1){ if(st.tr.k==='push') x=(k===st.scr)?(1-st.tr.p)*1170:-st.tr.p*350; else x=(k===st.scr)?-(1-st.tr.p)*350:st.tr.p*1170; }
+    el.style.transform=`translateX(${x}px)`; el.style.zIndex=(k===st.scr)===(st.tr&&st.tr.k==='push')?2:1;
+    el.querySelector('.content').style.transform=`translateY(${-(st.scroll[k]||0)}px)`;
+  }
+  document.querySelectorAll('.tog').forEach(tg=>{const k=tg.dataset.k; let v=st.on[k]?1:0; const a=st.togAnim[k]; if(a) v=a.from+(a.to-a.from)*a.p;
+    tg.style.background=v>0.5?'#34C759':'#39393D'; tg.querySelector('i').style.left=(4+v*64)+'px';});
+  document.querySelectorAll('.chk').forEach(c=>c.style.visibility=st.chk[c.dataset.c]?'visible':'hidden');
+  document.querySelectorAll('[data-vk]').forEach(v=>v.textContent=st.vk[v.dataset.vk]);
+  document.querySelectorAll('.sdpdelay').forEach(d=>d.style.display=st.on.sdp?'block':'none');
+  // senha / folha / bloqueio / CC / tela inicial
+  const ps=document.getElementById('pass'); ps.style.display=st.pass?'block':'none';
+  if(st.pass){ document.getElementById('pprompt').textContent=st.pass.prompt; document.getElementById('pdots').innerHTML=Array.from({length:st.pass.n||6},(_,i)=>`<i class="${i<(st.pass.f||0)?'f':''}"></i>`).join(''); document.getElementById('popts').style.visibility=st.pass.opts?'visible':'hidden'; }
+  const sh=document.getElementById('sheet'); sh.style.display=st.sheet?'block':'none';
+  document.getElementById('lock').style.display=st.lock?'block':'none';
+  const cc=document.getElementById('cc'); cc.style.display=st.cc>0?'block':'none'; cc.style.opacity=st.cc; cc.style.transform=`translateY(${-(1-st.cc)*400}px)`;
+  document.getElementById('ccplane').className=st.ccPlane?'on':'';
+  document.getElementById('plane').style.display=st.ccPlane?'block':'none'; document.getElementById('sig').style.display=st.ccPlane?'none':'block';
+  document.getElementById('home').style.display=st.home?'block':'none';
+  // destaque
+  const hl=document.getElementById('hl'); hl.style.display='none';
+  if(st.hl){ let box=null;
+    if(st.sheet&&st.sheetHl){ const r=sh.querySelector(`[data-l="${CSS.escape(st.hl.l)}"]`); if(r){const sr=sh.getBoundingClientRect(),rr=r.getBoundingClientRect(),s=screenScale(); box={x:(rr.left-scrLeft())/s,y:(rr.top-scrTop())/s,w:rr.width/s,h:rr.height/s};} }
+    else if(st.home&&st.homeHl){ const a=document.querySelector('#homegr .ap[data-l="Health"]'); const s=screenScale(),rr=a.getBoundingClientRect(); box={x:(rr.left-scrLeft())/s-14,y:(rr.top-scrTop())/s-14,w:196+28,h:196+28}; }
+    else { const p=rowY(st.scr,st.hl.l); if(p){ const g=p.r.closest('.grp'); box={x:48,y:p.y-(st.scroll[st.scr]||0),w:1074,h:p.h}; } }
+    if(box){ const pulse=0.75+0.25*Math.sin(t*5); hl.style.display='block'; Object.assign(hl.style,{left:(box.x-8)+'px',top:(box.y-8)+'px',width:(box.w+16)+'px',height:(box.h+16)+'px',opacity:pulse}); }
+  }
+  // toque
+  const tp=document.getElementById('tap'); tp.style.display='none';
+  if(st.tap){ const e=st.tap.e; let x=e.x,y=e.y;
+    if(e.l){ const p=rowY(st.scr,e.l); if(p){ y=p.y+p.h/2-(st.scroll[st.scr]||0); x=e.tg?1000:(e.x||560);} }
+    if(e.sheet){ const r=sh.querySelector(`[data-l="${CSS.escape(e.sheet)}"]`); const s=screenScale(),rr=r.getBoundingClientRect(); x=(rr.left+rr.width/2-scrLeft())/s; y=(rr.top+rr.height/2-scrTop())/s; }
+    if(e.health){ const a=document.querySelector('#homegr .ap[data-l="Health"]'); const s=screenScale(),rr=a.getBoundingClientRect(); x=(rr.left+rr.width/2-scrLeft())/s; y=(rr.top+rr.height/2-scrTop())/s; }
+    const p=st.tap.p; tp.style.display='block'; tp.style.left=x+'px'; tp.style.top=y+'px';
+    tp.style.transform=`scale(${0.55+0.6*Math.min(1,p*2.5)})`; tp.style.opacity=p<0.6?1:1-(p-0.6)/0.4; }
+  // cartões e pílula
+  for(const c of ['qr','guide','lost','sum']) document.getElementById('card-'+c).style.display=st.card===c?'block':'none';
+  document.querySelectorAll('#card-sum li').forEach(li=>li.style.opacity=(+li.dataset.k<=st.reveal)?1:0);
+  document.querySelectorAll('#card-lost li').forEach(li=>{li.style.opacity=(+li.dataset.k<=st.lostk)?1:0; li.classList.toggle('hot',+li.dataset.k===st.lostHot);});
+  const pill=document.getElementById('pill'); pill.style.display=(st.card||!st.pill)?'none':'flex'; pill.style.opacity=st.focus?Math.max(0,1-2*st.focus.p):1;
+  pill.innerHTML=st.pill?`<div class="a">${st.pill}</div>`+(st.crumb?`<div class="c">${st.crumb}</div>`:''):'';
+  // movimento leve contínuo do celular (nunca parado)
+  const ph=document.getElementById('phone'); const base=0.7522;
+  let z=base*(1+0.015*Math.sin(t*2*Math.PI/14)); let dx=14*Math.sin(t*2*Math.PI/14+1.3), dy=10*Math.sin(t*2*Math.PI/9.5);
+  if(st.focus){ const p=rowY(st.scr,st.focus.l); if(p){ const yRow=p.y+p.h/2-(st.scroll[st.scr]||0); // centro da linha na tela
+      const k=1+0.30*st.focus.p; const off=(yRow-1266)*base*0.85; z*=k; dy+=-off*(k-1); } }
+  ph.style.transform=`translate(${dx}px,${dy}px) scale(${z})`;
+  return true;
+};
+function screenScale(){return document.getElementById('screen').getBoundingClientRect().width/1170;}
+function scrLeft(){return document.getElementById('screen').getBoundingClientRect().left;}
+function scrTop(){return document.getElementById('screen').getBoundingClientRect().top;}
+</script></body></html>
