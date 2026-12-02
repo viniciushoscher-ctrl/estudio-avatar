@@ -1,0 +1,73 @@
+[w: fala-555] Your grandson tells a story at the dinner table. Everybody laughs. And you laugh too, because you didn't catch a single word.
+[w: fala-556] Or the doctor's office calls, talks fast, and hangs up before you can say, could you repeat that.
+[w: fala-557] Your iPhone can help with both. It puts words on the screen, and it turns your earbuds into a listening helper.
+[w: fala-558] Today, five settings for your ears. Stay to the end. Number five is something most people with AirPods never turn on.
+[a: go settings] [p: #1  Live Captions → ON] Number one. Open Settings. That's the gray icon with the gear.
+[a: go accessibility] Scroll down a little, and tap Accessibility. The blue icon, with a little person in a circle.
+[a: go livecaptions] Now scroll down to the section called Hearing, and tap Live Captions.
+[a: hl Live Captions] Let me say that again. Settings. Accessibility. Live Captions.
+[p: Settings › Accessibility › Live Captions] Pause here, if you want to write it down.
+[pausa: 5] [a: on Live Captions] Turn on the switch at the top, so it's green. On some iPhones, it still says Beta next to the name. That's alright. It works.
+[a: go captionsbox] Now a small box appears on your screen. Whatever your phone is playing, a video, a voice message, even a phone call, gets typed out in that box, as people talk.
+[a: hl Live Captions] On a phone call, you hear the voice, and you read the words at the same time. If you miss a date, or a phone number, it's right there in writing.
+[a: hl Live Captions] It works on FaceTime calls, and on videos that have no subtitles, too. The words show up a second or two after people say them. That's normal.
+[a: go captionsbox] And you can drag the box anywhere on the screen with your finger, so it doesn't cover a face.
+[w: fala-559] [qr] I put every one of these settings in a workbook you print at home. Point your camera at the code.
+[w: fala-560] Take your time. The link pops right up. Alright. A couple of quick notes on captions, then number two.
+[a: hl Appearance] Tap Appearance, on that same screen, to make the words bigger, or bolder. Make them big enough to read without your glasses.
+[a: hl Live Captions] Two honest warnings. This works on the iPhone 11 and newer, and it works best in English. And it's not perfect. Sometimes it writes a wrong word.
+[w: fala-561] So for something important, like medicine, ask them to repeat it anyway. Captions help. They don't replace a good ear.
+[a: home] [p: #2  Live Listen with AirPods] Number two. This one is for a noisy restaurant. You need AirPods, or Beats earbuds, connected to your phone.
+[a: go controlcenter] First, swipe down from the top right corner of your screen. That opens Control Center.
+[a: tap Add a Control] We need to add one button here. Touch and hold an empty spot, until the edit screen opens. Then tap Add a Control, at the bottom.
+[a: hl Hearing] In the search box at the top, type the word Hearing. Tap the Hearing button with the little ear. Now it lives in your Control Center.
+[p: Control Center › Add a Control › Hearing] Again. Control Center. Touch and hold. Add a Control. Hearing. Pause here.
+[pausa: 5] [a: go hearingcontrol] Now, with your AirPods in, tap that ear button, then tap Live Listen. You'll see a little sound meter.
+[a: on Live Listen] Here's what happens. Your iPhone becomes a microphone. Set it on the table, close to the person you want to hear, and their voice goes straight into your ears.
+At a busy restaurant, put the phone right in front of your friend, and their voice comes through over the clatter of dishes. Tap Live Listen again to turn it off.
+[a: hl Live Listen] It's also wonderful in the car, when the person in the back seat is hard to hear. Pass the phone back to them. Just start with the volume low, and turn it up slowly.
+[w: fala-562] I'll be honest. The first time, it feels a little like spy equipment. Then you realize you're finally part of the conversation.
+[a: hl Live Listen] If you wear real hearing aids made for iPhone, look in Settings, Accessibility, Hearing Devices. Many of them can use Live Listen too.
+[w: fala-563] One polite tip. Tell people you're using it. Nobody minds. Most of them think it's pretty clever.
+[a: root] [p: #3  Headphone Accommodations] Number three. Go back to Settings. Tap Accessibility again. In the Hearing section, tap Audio and Visual.
+[a: go audiovisual] Then tap Headphone Accommodations.
+[a: hl Headphone Accommodations] Let me say that again. Settings. Accessibility. Audio and Visual. Headphone Accommodations.
+[p: Settings › Accessibility › Audio & Visual › Headphone Accommodations] Pause here.
+[pausa: 5] [a: on Headphone Accommodations] Turn on the switch. This works with AirPods, and with some Beats and Apple earphones.
+[a: tap Custom Audio Setup] Then tap Custom Audio Setup. Put your earbuds in. Your phone plays a few short sounds and asks which one sounds better to you. Just answer honestly.
+[a: hl Custom Audio Setup] When you're done, your phone tunes the sound to your ears. Soft voices get a little boost, and the sounds you have trouble with get a little clearer. Phone calls, music, and videos.
+[a: hl Headphone Accommodations] If you don't hear much difference, that's fine too. Leave it on, or turn it off. Nothing breaks. And if you later turn on the hearing aid from number five, that one takes over this job. You only need one.
+[w: fala-564] For a lot of people, voices on the phone suddenly sound less muffled. It takes about two minutes.
+[w: fala-565] Let me stop here for a second. You can now read your calls, and hear across a noisy room.
+[w: fala-566] [a: card guide] Phones change with every update. That's why I made The Phone Security Guide.
+[w: fala-567] [quadro] It's a workbook you print at home, for iPhone and for Android. Every path, with a little box to tick.
+[w: fala-568] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: go audiovisual] [p: #4  Mono Audio and Balance] Number four. Stay on the same Audio and Visual screen. Look for Mono Audio.
+[a: hl Mono Audio] Again. Settings. Accessibility. Audio and Visual. Mono Audio.
+[p: Settings › Accessibility › Audio & Visual › Mono Audio] Pause here.
+[pausa: 5] [a: on Mono Audio] Normally, some sounds play only in your left ear, and some only in your right. If one ear is weaker than the other, you miss half the music, or half the voices in a movie.
+Turn on Mono Audio, and both ears get the very same sound. It's also perfect if you like to wear just one earbud, so you can still hear the doorbell. It doesn't make anything louder. It just makes sure nothing is missing.
+[a: hl Mono Audio] And if you ever share one pair of earbuds with your husband or wife on a plane, one earbud each, this setting is a must.
+[a: hl Balance] Right below, you'll see a slider with an L and an R. That's the balance. If your right ear is the weaker one, slide it a little toward the R. Small moves. You can always slide it back.
+[w: fala-569] My neighbor turned this on and said, I thought my left earbud was broken for two years.
+[a: home] [p: #5  Hearing Aid on AirPods Pro] Number five. The one I promised you. This is only for AirPods Pro 2, or AirPods Pro 3. Put them in your ears, and open Settings.
+[a: go airpods] Right near the top, under your name, you'll see the name of your AirPods. Tap it.
+[a: hl Hearing Assistance] Scroll down to the Hearing Health section, and tap Hearing Assistance.
+[p: Settings › [your AirPods] › Hearing Assistance] Again. Settings. Your AirPods. Hearing Assistance. Pause here.
+[pausa: 5] [a: go hearingtest] Your phone first offers a hearing test. Sit in a quiet room. You hear beeps, and you tap the screen each time you hear one. It only takes a few minutes.
+[a: hl Take a Hearing Test] Make sure your AirPods are charged first. It's no fun when one dies halfway through.
+[a: hl Turn On Hearing Aid] If the test shows mild to moderate hearing loss, your iPhone offers to turn your AirPods Pro into a hearing aid. Follow the steps, and tap Turn On Hearing Aid.
+[a: hl Hearing Aid] From then on, while you wear them, they make the voices around you louder and clearer, tuned to your own test. Apple made it for grown-ups, eighteen and over.
+[a: hl Hearing Aid] It works when your AirPods are in Transparency mode, the mode where you hear the room around you. And you can make it louder or softer later, on that same Hearing Assistance screen.
+[a: hl Take a Hearing Test] If your test says your hearing is fine, wonderful. The results are kept in your Health app, and you can test again next year.
+[a: hl Hearing Assistance] And if you already have a hearing test on paper from your hearing doctor, your phone can use that instead.
+[w: fala-570] I'm not a doctor. If your hearing has changed, please see a hearing professional. This is a helper, not a diagnosis.
+[w: fala-571] But if you already own these earbuds, it costs you nothing to try. That's why I saved it for last.
+[a: go controlcenter] [p: Bonus  Voice Isolation on calls] And a bonus. This one helps the other person hear you. During a phone call, swipe down from the top right corner, to open Control Center.
+[a: hl Mic Mode] At the top, tap the phone controls button. Under Mic Mode, choose Voice Isolation. Your phone keeps your voice, and pushes away the noise behind you.
+The dishwasher, the TV, the wind. Your sister hears you, not your kitchen. And the phone remembers your choice for the next call.
+[a: hl Automatic] On newer iPhones, there's also a choice called Automatic, that does this on its own. Voice Isolation just makes sure.
+[a: card summary] [w: fala-572] Let's go over it. One. Live Captions, on. Two. Live Listen, from the Hearing button in Control Center.
+[a: reveal 5] [w: fala-573] Three. Headphone Accommodations. Four. Mono Audio and the balance slider. And five. The hearing test on AirPods Pro.
+[w: fala-574] Which one would help you the most at the dinner table? Tell me below. I read every comment.
+[w: fala-575] [end] If somebody you love keeps saying what, send them this video. I'm Walt. Take care of yourself.

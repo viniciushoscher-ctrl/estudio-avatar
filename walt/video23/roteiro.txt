@@ -1,0 +1,71 @@
+[w: fala-525] It's dark in the parking lot, your hands are full of groceries, and you're poking at your phone looking for the flashlight.
+[w: fala-526] Or the print on a pill bottle is so small, you'd need a magnifying glass you left at home.
+[w: fala-527] Here's the good news. Your iPhone has a hidden button on its back. You can't see it, but it's there.
+[w: fala-528] Today I'll wake it up, and show you four more shortcuts. Stay to the end. Number five fixes typing for good.
+[a: go settings] [p: #1  Back Tap → Double Tap: Magnifier] Number one. Open Settings. That's the gray icon with the gear.
+[a: go accessibility] Scroll down a little, and tap Accessibility. The icon is blue, with a little person in a circle.
+[a: go touch] Now tap Touch. It's in the section called Physical and Motor.
+[a: go backtap] Scroll all the way to the bottom of that screen, and tap Back Tap.
+[a: hl Back Tap] Let me say that again. Settings. Accessibility. Touch. Back Tap.
+[p: Settings › Accessibility › Touch › Back Tap] Pause here, if you want to write it down.
+[pausa: 5] [a: hl Double Tap] You'll see two choices. Double Tap, and Triple Tap. Right now, both of them probably say None. Tap Double Tap.
+[a: go backtaplist] Now you get a long list of things your phone can do. Scroll down until you see Magnifier. It's in the Accessibility part of the list. Tap it, so there's a check mark next to it.
+[a: check Magnifier] There. That's all. Now go back to your Home Screen, and try it. Tap the back of your phone twice, with one finger, right below the camera. Tap, tap. Like knocking on a door.
+[a: go magnifier] And look at that. Your phone just turned into a magnifying glass. Point it at a pill bottle, or a restaurant menu, or the tiny print on a bill. Slide the bar to zoom in closer.
+[w: fala-529] [qr] Every step from today is in a workbook you print at home. Point your camera at the code on the screen.
+[w: fala-530] Take your time. The link pops right up. Alright. Two quick tips, then number two.
+[a: hl Flashlight] There's even a button in the Magnifier to turn on its own little light, for a dark restaurant. To close it, swipe up from the bottom, like any other app.
+[a: hl Double Tap] If nothing happens, tap a little firmer, and a little quicker. It works through most phone cases. And Back Tap is on the iPhone 8 and every iPhone since. So even an older phone has it.
+[a: go backtap] [p: #2  Back Tap → Triple Tap: Screenshot] Number two. Go back to the Back Tap screen. Same path. Settings. Accessibility. Touch. Back Tap.
+[a: hl Triple Tap] This time, tap Triple Tap.
+[a: go backtaplist] In the first part of the list, under System, find Screenshot, and tap it.
+[a: check Screenshot] Again. Settings. Accessibility. Touch. Back Tap. Triple Tap. Screenshot.
+[p: Settings › Accessibility › Touch › Back Tap › Triple Tap] Pause here.
+[pausa: 5] Now, three quick taps on the back, and your phone takes a picture of whatever is on your screen. You'll see a little flash, and a small picture in the corner. It goes into your Photos app.
+[w: fala-531] Why do I like this one? Because when something strange pops up on your phone, you want a picture of it.
+[a: hl Screenshot] A weird message that says your account is locked. A pop-up that says you have a virus. Take a picture with three taps, and show it to your son or daughter before you touch anything else.
+[a: hl Screenshot] And you can draw on it, too. Tap the little picture in the corner right after you take it, and circle the part you want to ask about.
+[w: fala-532] One tip. If it goes off by accident in your pocket, you can always set it back to None.
+[a: root] [p: #3  The Action Button → Flashlight] Number three. Go back to the main Settings screen. Scroll down a little, and look for Action Button.
+[a: hl Action Button] Now, not every iPhone has this one. It's on the iPhone 15 Pro, and on newer iPhones. It's the small button on the left side, above the volume buttons.
+On older iPhones, there's a little switch there instead, for silent mode. If that's your phone, don't worry. Number four still gives you a fast flashlight.
+[a: go actionbutton] If you do have it, tap Action Button. You'll see a picture of your phone, and you swipe left or right to pick what the button does.
+[a: hl Flashlight] Swipe until you see Flashlight. Then just leave it there. That's all it takes.
+[a: hl Flashlight] Let me say that again. Settings. Action Button. Swipe to Flashlight.
+[p: Settings › Action Button › Flashlight] Pause here.
+[pausa: 5] Now press and hold that little button on the side, for about a second. The flashlight comes on. Press and hold again, and it goes off. Even when the phone is locked. Even with gloves on.
+[a: hl Flashlight] If you press the button quickly, without holding, it just shows you what it's set to. That's normal. Nothing breaks, and nothing turns on.
+[w: fala-533] Back to that dark parking lot. One button, no looking, no fumbling. Your groceries stay right where they are.
+[a: hl Magnifier] The Action Button can do other jobs, too. It can open the Camera, or the Magnifier, or turn on silent mode. Pick the one you'll use the most. You can change it any time.
+[a: hl Silent Mode] And if you'd rather keep it as a silent button, that's fine too. Pick Silent Mode in the same list. Then a long press quiets the ringer for church, or the movies.
+[w: fala-534] Let me stop here for a second. You already have two hidden buttons working for you, and we're only halfway done.
+[w: fala-535] [a: card guide] Phones change with every update. That's why I made The Phone Security Guide.
+[w: fala-536] [quadro] It's a workbook you print at home, for iPhone and for Android. Every path, with a little box to tick.
+[w: fala-537] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: go lockscreen] [p: #4  Flashlight: brighter or softer] Number four. Your flashlight has a few more tricks, even if your phone doesn't have the Action Button.
+[a: hl Flashlight] On the lock screen, look at the bottom left corner. There's usually a little flashlight button. Press it firmly, and hold, for a moment. The light comes on. Do it again to turn it off.
+[a: hl Flashlight] By the way, if you ever see light coming out of your pocket, that's the flashlight. The little button turns bright when it's on. Press and hold it once more, and the light goes off.
+[a: go controlcenter] Here's the trick nobody tells you. Swipe down from the top right corner of the screen. That opens Control Center.
+[a: hl Flashlight] Now, instead of tapping the flashlight button, touch it and hold your finger there. A big bar opens up.
+[a: hl Brightness] Slide your finger up for a brighter light, and down for a softer one. The soft light is wonderful at night, so you don't wake up the whole house, or blind yourself in the hallway.
+[p: Control Center › touch and hold Flashlight] Again. Swipe down from the top right. Touch and hold the flashlight. Slide up or down. Pause here.
+[pausa: 5] And if your hands are full, just ask. Say, Siri, turn on the flashlight. Then, Siri, turn off the flashlight. That works on every iPhone.
+[w: fala-538] I like that one in the garage. Both hands on a box, and the light comes on anyway.
+[a: go messages] [p: #5  Space bar = cursor] Number five. The one I promised you. Open a text message, or a note, and start typing something.
+[a: hl Space] Now, you made a typo, way back in the middle of a sentence. Most people try to tap right on the mistake with their finger. And it never lands in the right spot.
+[a: hl Space] Here's the secret. Touch the space bar, the long key at the bottom, and keep holding it. Don't let go.
+[a: go trackpad] Watch the keyboard. All the letters disappear. Now the keyboard is like a little mouse pad. Slide your finger around, and the blinking line in your text moves with it.
+[a: hl Cursor] Move it right behind the mistake, lift your finger, and tap delete. Then type the right letter. That's it.
+[p: Touch and hold the space bar] Again. Touch and hold the space bar. Slide. Let go. Pause here and try it.
+[pausa: 5] It takes two or three tries to get the feel. But once you have it, you'll never poke at the screen again. It works in emails, in notes, and in the search bar on the internet. Anywhere you see a keyboard.
+[w: fala-539] That's the one that surprises people most. Years of fighting with typos, and the fix was the space bar.
+[a: root] [p: Bonus  AssistiveTouch] And a bonus. This one is a button that floats right on your screen. Open Settings. Accessibility. Touch.
+[a: go assistivetouch] At the very top, tap AssistiveTouch. Then turn the switch on.
+[a: on AssistiveTouch] Again. Settings. Accessibility. Touch. AssistiveTouch. A gray round button appears on the edge of your screen. You can drag it anywhere.
+[a: hl Customize Top Level Menu] Tap it, and a menu opens. Home, Control Center, Siri. Tap Device, and you'll find the volume, and Lock Screen. All without pressing a single real button.
+This is a lifesaver if the side button gets stiff, or a finger is sore with arthritis. If you don't want it, just turn the switch off again.
+[a: hl Single-Tap] On that same AssistiveTouch screen, you can also choose what a single tap, or a double tap, on the floating button does. Keep it simple at first. The menu is plenty.
+[a: card summary] [w: fala-540] Let's go over it. One. Back Tap, two taps for the Magnifier. Two. Three taps for a screenshot.
+[a: reveal 5] [w: fala-541] Three. The Action Button for the flashlight. Four. Hold the flashlight to dim it. And five. Hold the space bar.
+[w: fala-542] Did you know your phone had a button on the back? Tell me below. I read every comment.
+[w: fala-543] [end] Go knock on the back of your phone, and show somebody the trick. I'm Walt. Take care of yourself.

@@ -1,0 +1,70 @@
+[w: fala-495] You drive across town, wait in line at the pharmacy, and pay to copy one single form for your doctor.
+[w: fala-496] Or worse, you snap a blurry picture of your insurance card, and the office says they can't read it.
+[w: fala-497] Here's the thing. Your iPhone has a real document scanner built in. It's free, and almost nobody knows where it is.
+[w: fala-498] Today I'll show you that scanner, and four more free tools. Stay to the end. Number five feels like magic.
+[a: go notes] [p: #1  Scan a document in Notes] Number one. Open the Notes app. That's the yellow and white icon that looks like a little notepad.
+[a: tap New Note] Tap the button at the bottom right to start a new note. It looks like a square with a pencil.
+[a: tap Attachments] Now look at the row of buttons just above the keyboard. Tap the one that looks like a paper clip. On older iPhones, it's a little camera instead.
+[a: hl Scan Documents] A menu opens. Tap Scan Documents.
+[a: hl Scan Documents] Let me say that again. Notes. New note. The paper clip. Scan Documents.
+[p: Notes › New Note › Attachments (paper clip) › Scan Documents] Pause here, if you want to write it down.
+[pausa: 5] [a: go scanner] Now the camera opens. Lay your paper flat on a dark table, so the white page stands out. Hold the phone right above it.
+[a: hl Auto] Here's the nice part. You don't press anything. When the phone finds the four corners of the page, a yellow box appears, and it takes the picture by itself.
+[a: tap Done] It straightens the page, cleans up the shadows, and makes it look like it came out of an office copier. Scan the next page if you have one, then tap Done.
+[a: hl Retake] If a page comes out crooked, or your thumb got in the picture, don't fret. Tap that page, and you can drag the corners into place, or tap Retake and try it again. Nobody gets graded on this.
+[w: fala-499] [qr] I put every one of these tools in a workbook you print at home. Point your camera at this code.
+[w: fala-500] Take your time. The link pops right up. Alright. Now let me show you what to do with that scan.
+[a: go notescan] Your scan is now saved inside the note, as a P D F. That's the kind of file every doctor's office and every bank knows how to open.
+[a: tap Share] To send it, tap the scan, then tap the Share button. That's the square with the arrow pointing up. You can send it in an email, or in a text message, or print it, if you have a printer at home.
+[w: fala-501] There you go. No line, no copy shop. And it looks better than the copy machine.
+[w: fala-502] One warning. Never scan your Social Security card or Medicare card for someone who calls asking for it.
+[w: fala-503] A real office asks in person, or through its own website. A stranger on the phone wants it for a reason.
+[a: home] [p: #2  Scan straight into Files] Number two. Go back to your Home Screen, and open the Files app. That's the blue icon that looks like a folder.
+[a: go files] At the bottom, tap Browse. Then tap On My iPhone, or iCloud Drive. Either one is fine.
+[a: tap More] Now look at the top right corner. Tap the button with three little dots. That's called More.
+[a: hl Scan Documents] And in that menu, tap Scan Documents.
+[a: hl Scan Documents] Again. Files. Browse. The three dots. Scan Documents.
+[p: Files › Browse › More (•••) › Scan Documents] Pause here.
+[pausa: 5] [a: go scanner] It's the very same scanner you saw a minute ago. Hold the phone over the page, let it snap the picture by itself, and tap Done.
+[a: go filesaved] This time the scan is saved as its own file, right in that folder. So you can make a folder called Medical, or Taxes, and keep all your papers together, in one place.
+[a: hl Rename] The file gets a plain name, like Scanned Document. To give it a better one, touch and hold the file, tap Rename, and type something you'll remember, like Blood Test March.
+[w: fala-504] Think about it. Prescriptions, warranty cards, car insurance. All in your pocket, and none of it lost in a drawer.
+[a: home] [p: #3  Copy text from a photo] Number three. This one surprises everybody. Open the Photos app, and tap a picture that has words in it.
+[a: go photo] Maybe a recipe card from your mother, or the label on a pill bottle, or a sign on a store window.
+[a: tap Detect Text] Now look at the bottom right corner of the picture. You'll see a small button that looks like a few lines of text inside a little frame.
+[a: hl Detect Text] On newer iPhones, it's called the Detect Text button. On older iPhones, it's called the Live Text button. Same button, same job. Tap it.
+[a: hl Copy] Now all the words in the picture light up. Touch and hold a word, and drag the little handles to pick what you want. Then tap Copy.
+[a: hl Copy] Again. Photos. Open a picture. The button at the bottom right. Touch and hold. Copy.
+[p: Photos › [a picture] › Detect Text button › Copy] Pause here.
+[pausa: 5] Now open a text message, or a note, touch and hold where you want it, and tap Paste. The words from the picture show up as real typing. No retyping, and no squinting.
+[a: hl Phone Number] And if the picture has a phone number in it, a little button shows up at the bottom of the screen. Tap it, and your iPhone offers to call it. Same thing with an address. Tap it, and it opens the map.
+[a: hl Detect Text] It works in the Camera too, without even taking the picture. Point the camera at the words, wait for the yellow frame, and tap that same button in the corner.
+[w: fala-505] I tried this on an old recipe card. Grandma's handwriting, and it read most of it. Not bad at all.
+[a: hl Detect Text] No button? Don't worry. The phone just didn't find words in that picture. Try one with bigger letters.
+[w: fala-506] Let me stop here for a second. You already have a scanner, a filing cabinet, and a typist in your pocket.
+[w: fala-507] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide.
+[w: fala-508] [quadro] It's a workbook you print at home, for iPhone and for Android. Every path, with a little box to tick.
+[w: fala-509] [quadro] There's even a page called Your Phone May Look Different, for when your screen doesn't match mine.
+[w: fala-510] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: home] [p: #4  Translate with the camera] Number four. Open the Translate app. It's the blue icon with two speech bubbles. If you don't see it, swipe down on the Home Screen and type Translate.
+[a: go translate] At the bottom, tap Camera.
+[a: hl Camera] Let me say that again. The Translate app. Camera, at the bottom.
+[p: Translate › Camera] Pause here.
+[pausa: 5] [a: go transcam] Now point the phone at a menu, or a sign, or the instructions on a box. Pick the language at the top, and the words on the screen change into English, right on top of the picture.
+This is wonderful on a trip. Or when a medicine came with instructions in another language. Or when the grandkids send you something in Spanish to test you.
+[a: hl Conversation] There's also a tab called Conversation. You speak into the phone, and it says your words out loud in the other language. Very handy with a new neighbor, or a taxi driver on vacation.
+[w: fala-511] You don't even need the Translate app. In Camera or Photos, tap that Detect Text button, then Translate.
+[a: home] [p: #5  Visual Look Up] Number five. The one I promised you. Go back to the Photos app, and open a picture of a flower, or a dog, or a famous building.
+[a: go photoinfo] Now look at the bottom of the screen for the small letter i, inside a circle. That's the Info button.
+[a: hl Info] If that i has a tiny star on it, your iPhone recognized something in the picture. Tap it.
+[a: hl Look Up] Then tap Look Up. Your phone tells you what kind of flower it is, or what breed the dog is, or the name of the building, with a link to read more.
+[p: Photos › [a picture] › Info (i) › Look Up] Again. Photos. Open a picture. The Info button with the star. Look Up. Pause here.
+[pausa: 5] On newer iPhones, it can even read the little laundry symbols on a clothing tag, and tell you if that sweater can go in the dryer. If you don't see a star, that's alright. It just didn't recognize anything in that picture.
+[w: fala-512] That's what I meant by magic. Point, tap, and your phone tells you what you're looking at.
+[a: go notescan] [p: Bonus  Sign a form without a printer] And a bonus. Go back to the scan you made in Notes, and tap it. Then tap the Markup button. It looks like the tip of a pen.
+[a: hl Add Signature] Tap the plus button, then tap Add Signature. Sign your name with your finger, right on the screen. Then drag your signature onto the line, and tap Done. Now you can send it back, signed, without ever printing a thing.
+[a: hl Done] This is perfect for a lease, a permission slip, or a form from the doctor's office. Just read it carefully before you sign, the same as you would on paper.
+[a: card summary] [w: fala-513] Let's go over it. One. Notes, the paper clip, Scan Documents. Two. The Files app, the three dots, Scan Documents.
+[a: reveal 5] [w: fala-514] Three. Copy words from a photo. Four. Translate with the camera. And five. Visual Look Up, the little star.
+[w: fala-515] Which one are you going to try first? Tell me below. I read every comment.
+[w: fala-516] [end] If this saved you a trip to the copy machine, show it to a friend. I'm Walt. Take care of yourself.
