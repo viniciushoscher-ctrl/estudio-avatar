@@ -1,0 +1,72 @@
+[w: fala-465] Someone can drop a tracker the size of a coin into your purse, or under your car seat, and follow you home.
+[w: fala-466] It happens with AirTags, and with other trackers too. Sometimes it's a stranger. Sometimes it's someone you know.
+[w: fala-467] Your iPhone can warn you. But only if a few settings are on, and many phones have one of them off.
+[w: fala-468] Today, five steps to catch one. Stay to the end. I'll tell you what to do the moment you find it.
+[a: go settings] [p: #1  Tracking Notifications → ON] Number one. Open Settings. That's the gray icon with the gear.
+[a: go notifications] Tap Notifications. It's near the top, with a red icon.
+[a: go trackingnotif] Now scroll down, through the list of apps, until you see Tracking Notifications. Tap it.
+[a: hl Allow Notifications] Let me say that again. Settings. Notifications. Tracking Notifications.
+[p: Settings › Notifications › Tracking Notifications] Pause here, if you want to write it down.
+[pausa: 5] [a: on Allow Notifications] At the top, there's a switch called Allow Notifications. Make sure it's green. If it's gray, tap it.
+This is the switch that lets your iPhone tell you, out loud and on the screen, when an unknown tracker is traveling with you.
+And it's not just AirTags. Newer iPhones also warn about many other brands of trackers, the kind people buy online.
+[w: fala-469] If that switch is off, your phone may notice the tracker, and never say a word. So check it today.
+[w: fala-470] There you go. But that switch can't do its job alone. It needs three helpers. That's number two.
+[a: root] [p: #2  The three helpers] Number two. Go back to Settings. First helper. Tap Bluetooth, and make sure it's on.
+[a: go bluetooth] Your iPhone listens for trackers with Bluetooth. With Bluetooth off, it can't hear them. So leave it on. That's also how your phone talks to your car, and your earbuds.
+Why does this matter so much? Because a tracker is small, cheap, and quiet. Anyone can buy one at a store, for about the price of a nice dinner.
+[w: fala-471] [qr] I put every step from today in a workbook you print at home. Point your camera at the code on the screen.
+[w: fala-472] Take your time. The link pops right up. Alright. The second helper.
+[a: go privacy] Go back to Settings, and tap Privacy and Security. Then tap Location Services. Make sure the switch at the top is on.
+[a: go systemservices] Now scroll all the way down that same screen, and tap System Services. Then tap Significant Locations. If your screen looks a little different, that's alright. The words are the same.
+[a: hl Significant Locations] Again. Settings. Privacy and Security. Location Services. System Services. Significant Locations.
+[p: Settings › Privacy & Security › Location Services › System Services › Significant Locations] Pause here.
+[pausa: 5] [a: on Significant Locations] Apple's own instructions say this one should be on, so your iPhone can tell when something follows you from place to place.
+[w: fala-473] Now, I have to be honest with you. In my earlier video about location, we talked about turning this one off.
+[w: fala-474] It keeps a private list of places you go. So it's a trade-off, and it's your choice.
+If you live alone, if you've ever felt followed, or if someone in your life has ever scared you, I'd turn it back on. Being warned is worth more.
+[a: root] [a: hl Airplane Mode] And the third helper is simple. Airplane mode must be off. While airplane mode is on, you won't get tracking alerts at all. If you use airplane mode at night to sleep, remember to turn it off in the morning.
+[w: fala-475] So. One switch, three helpers. Now let's talk about what the warning looks like, so you don't panic.
+[a: card alert] [p: #3  AirTag Found Moving With You] Number three. If a tracker is moving with you, a message pops up on your screen. It says AirTag Found Moving With You.
+For other trackers, it may say Unknown Accessory Detected, or the name of the product. For someone's earbuds, it may say AirPods Detected. Don't worry about remembering every name. Any message like this means the same thing.
+[w: fala-476] Don't ignore it. And don't throw your phone in a drawer. Just tap the message, and follow along with me.
+[a: tap Continue] Tap the message. Then tap Continue. You'll see a map of where the tracker has been with you. Remember that map. If you ever need the police, it helps.
+[a: tap Play Sound] Then tap Play Sound. The tracker starts to chirp. Be quiet, and listen. Check your purse, your coat pockets, your car, and your bags.
+If Play Sound doesn't work, the tracker may not be with you anymore, or it may be back near its owner. You can try again later.
+[p: Alert › Continue › Play Sound] Again. Tap the message. Continue. Play Sound. Pause here.
+[pausa: 5] [a: hl Find Nearby] On newer iPhones, with an AirTag, you may also see Find Nearby. Your phone shows an arrow, and tells you how far away it is. Walk slowly, and follow the arrow.
+[w: fala-477] Places people find them? The lining of a purse. Under a car seat. Inside a gift. In the trunk.
+[a: hl Play Sound] And here's the good news. Sometimes it's harmless. If you borrowed your son's car, or your friend's bag, their AirTag can set it off. Just ask them.
+[w: fala-478] [a: card guide] These screens change with every update. That's why I made The Phone Security Guide. A workbook you print at home.
+[w: fala-479] [quadro] It's for iPhone and for Android, with the full path, and a little box to tick for each step.
+[w: fala-480] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: home] [p: #4  Check anytime in Find My] Number four. You don't have to wait for a message. You can look yourself. Open the Find My app. The green icon with a blue dot.
+[a: go finditems] At the bottom, tap Items. That's where people keep their own AirTags, the ones on their keys, or on their suitcase.
+[a: go unknownitems] Scroll to the very bottom of that list, and tap Unknown Items Detected with You.
+[a: hl Unknown Items Detected with You] Again. Find My. Items. Then scroll to the bottom.
+[p: Find My › Items › Unknown Items Detected with You] Pause here.
+[pausa: 5] If anything is listed there, your iPhone noticed it moving with you. Tap it, and you can play a sound from here too. Your phone keeps this list for you, so you don't have to remember anything.
+[w: fala-481] I like to check this after a long trip, or after a day of errands. It takes ten seconds.
+[w: fala-482] Now, the moment you find one. This is what I promised you. Write it down.
+[a: card found] [p: #5  You found it. Now what?] Number five. Hold the top of your iPhone near the white side of the AirTag. Like you're tapping it.
+[a: hl Serial Number] A message pops up. Tap it. A page opens, with the serial number, and the last four digits of the owner's phone number.
+[w: fala-483] Before you do anything else, take a screenshot of that page. Press the side button and volume up together.
+If the owner marked it as lost, you may see a message with a way to contact them. That's usually just a kind person who dropped their keys.
+[a: hl Instructions to Disable] Then tap Instructions to Disable. With an AirTag, you push down on the shiny cover, turn it, and take out the little round battery.
+Once the battery is out, the owner stops getting updates about where it is. Turning off your own Bluetooth doesn't do that. Only the battery does. Keep the battery and the tracker together, in a little bag. Don't throw them away.
+[w: fala-484] But listen to me. If you feel unsafe, don't go home first. Go somewhere public, with people around.
+[w: fala-485] Then call the police. Keep the tracker, and your screenshot. The police can ask Apple about it.
+[a: hl Serial Number] Apple says it can work with the police and share information about that tracker. So the person who hid it is not as hidden as they think.
+When you talk to the police, show them your screenshot, and the map from the alert. Tell them where you've been, and when the message came.
+[w: fala-486] And please, tell a family member, or a friend. You don't have to handle this by yourself.
+[a: card android] [p: Bonus  Android phones warn too] And a bonus, for your family members with Android phones. Trackers can follow them too.
+Android phones, version six or newer, can warn about an unknown tracker by themselves. On many Android phones, look in Settings for Unknown tracker alerts. There's even a button to scan right now.
+Apple also makes a free app for Android, called Tracker Detect. It's in the Google Play store, and it looks for AirTags near you.
+[w: fala-487] So if your sister has an Android, she's protected too. She just needs to check that setting.
+[a: card summary] [w: fala-488] Let's go over it. One. Tracking Notifications. On. Two. Bluetooth, Significant Locations, and no airplane mode.
+[a: reveal 5] [w: fala-489] Three. Tap the alert, and play the sound. Four. Check Find My, Items. And five. Screenshot, battery out, police.
+[w: fala-490] Most alerts turn out to be a borrowed bag, or a friend's earbuds. But you check every time.
+[w: fala-491] Have you ever gotten one of these alerts? What was it? Tell me below. I read every comment.
+[w: fala-492] And if you know someone who drives alone a lot, or lives alone, send them this video.
+[w: fala-493] It takes ten minutes, and it might be the most important ten minutes of their week.
+[w: fala-494] [end] Your phone can be a good watchdog, if you let it. I'm Walt. Take care of yourself.

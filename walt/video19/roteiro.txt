@@ -1,0 +1,73 @@
+[w: fala-405] Someone you shared your location with years ago may still see a little dot that shows exactly where you are.
+[w: fala-406] Maybe a friend on a road trip. A grandchild at the airport. An old phone you sold. It never stops by itself.
+[w: fala-407] Your iPhone has a tool that shows every person, app, and device that can see you. Most people have never opened it.
+[w: fala-408] Today we do five simple checks together. And stay to the end. One button stops all sharing at once.
+[a: go settings] [p: #1  Safety Check] Number one. Open Settings. That's the gray icon with the gear.
+[a: go privacy] Scroll down a little, and tap Privacy and Security.
+[a: go safetycheck] Now scroll all the way to the bottom of that screen, and tap Safety Check.
+[a: hl Safety Check] Let me say that again. Settings. Privacy and Security. Safety Check.
+[p: Settings › Privacy & Security › Safety Check] Pause here, if you want to write it down.
+[pausa: 5] [a: hl Emergency Reset] You'll see two big choices. The first one, Emergency Reset, is the strong one. We'll save that for the end.
+[a: hl Manage Sharing & Access] Today we use the gentle one. Tap Manage Sharing and Access. It may ask for your face, or your passcode.
+[w: fala-409] Don't worry. Nothing changes until you choose it. This screen only shows you what's going on.
+[a: go sharingpeople] First you see People. This is everyone your iPhone shares something with. Your location, a photo album, a calendar, a note.
+[a: hl People] Read every name slowly. Do you still know this person? Do you still want them to know where you are, all day long?
+You might find a neighbor who watched your house one summer. An old coworker. Someone from a church trip. They're not bad people. They just don't need to see you anymore.
+[w: fala-410] [qr] I put every step from today in a workbook you print at home. Point your camera at the code on the screen.
+[w: fala-411] Take your time. The link pops right up. Alright. Back to that list of names.
+[a: check Dave Miller] If a name doesn't belong there anymore, tap the circle next to it, then tap Review Sharing. Your iPhone shows what you share with that person. Tap Stop Sharing on anything you want to end.
+[a: hl Apps] At the top, there's a second list, called Apps. These are apps that can see your location, your photos, or your camera. If you don't use an app anymore, stop its access too.
+For example, a weather app needs your location to tell you if it's going to rain. A flashlight app does not. If it doesn't make sense to you, stop it.
+[a: tap Continue] When you're done, tap Continue. The next screens are about your devices and your account. You can follow them right here, or I'll show you the regular way in a minute.
+[w: fala-412] There you go. That one screen already told you more than most people ever find out about their own phone.
+[a: home] [p: #2  Find My › People] Number two. Go to your home screen, and open the Find My app. It's the green icon with a blue dot in the middle.
+[a: go findmypeople] At the bottom of the screen, you'll see a few tabs. Tap People. If your screen looks a little different, that's alright. Look for the word People.
+[a: hl People] Again. The Find My app. People.
+[p: Find My › People] Pause here.
+[pausa: 5] Every name on this list is someone who shares with you, or someone you share with. Sometimes both. If you're in Family Sharing, your family can show up here on their own.
+[a: go findmyperson] Tap a name. If you see Stop Sharing My Location, that person can see you right now. If you don't want that anymore, tap it, then tap Stop Sharing Location.
+[w: fala-413] Now, a gentle warning. Apple says the other person may notice you stopped. On some older phones, they even get a message.
+[w: fala-414] If that could cause trouble at home, stop and talk to someone you trust first. Your safety comes before any setting.
+[a: hl Hide Location] There's a softer choice too. Tap the More button, and choose Hide Location. That pauses sharing, and it turns back on by itself the next day.
+[a: go findmyme] Then tap Me, at the bottom. If you turn off Share My Location here, you stop sharing with everybody at once.
+[a: hl Notifications About You] Now scroll down to Notifications About You. If someone set an alert for when you leave home, or arrive somewhere, it shows up right here.
+[w: fala-415] Funny thing. A lot of people turned this on for one holiday trip, and then forgot about it for five years.
+[a: hl Share My Location] And if a family member shares with you, and you share with them on purpose, that's perfectly fine. Leave it. This is only about the names you forgot.
+[w: fala-416] Here's a question. Do you know every phone and computer that's signed into your account? Number three shows you.
+[a: go settings] [p: #3  Devices on your account] Number three. Open Settings again. At the very top, tap your name.
+[a: go appleacct] Now scroll down, past all the buttons. You'll see a list of devices. The phone in your hand is at the top.
+[a: hl This iPhone] Again. Settings. Your name. Then scroll down to your devices.
+[p: Settings › (your name) › your devices] Pause here.
+[pausa: 5] Look at every one. An old iPad you gave to a grandchild. A phone you traded in. A computer you don't recognize at all.
+Why does this matter? A device signed into your account can often see your photos, your notes, and yes, where your phone is. Even if it sits in a drawer at someone else's house.
+[a: go device] If one doesn't belong to you anymore, tap it. Then tap Remove from Account, and confirm.
+If a device is lost or stolen, and not just old, use Find My first to lock it. Removing it from your account comes later.
+[w: fala-417] One small catch. If that device is still signed in, it can come back. So sign out on that device too.
+[w: fala-418] And if you see a device you have never owned, don't panic. Remove it, and do number four right away.
+[w: fala-419] [a: card guide] These menus move with every update. That's why I made The Phone Security Guide. A workbook you print at home.
+[w: fala-420] [quadro] It's for iPhone and for Android. Every step from today is in there, with a little box to tick.
+[w: fala-421] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: back] [p: #4  Phone numbers and password] Number four. Go back to your name, and tap Sign-In and Security.
+[a: go signin] Again. Settings. Your name. Sign-In and Security.
+[p: Settings › (your name) › Sign-In & Security] Pause here.
+[pausa: 5] [a: hl Email & Phone Numbers] Look at the email addresses and phone numbers near the top. These are where your security codes go. Every single one should be yours, or belong to someone you truly trust.
+[w: fala-422] If an old number is there, from a phone you don't have anymore, that's a door left open. Remove it.
+Some people put a son's or a daughter's number here years ago, to help them. That's fine, as long as you still trust that person, and that number still belongs to them.
+[a: hl Two-Factor Authentication] A little lower, you'll see Two-Factor Authentication. It should say On. That's what sends a code to your own phone when someone tries to sign in somewhere new.
+[a: hl Change Password] And if anyone else ever knew your Apple password, tap Change Password. Type your passcode, then pick a brand new one. Something nobody in the house could guess.
+[w: fala-423] Changing your password is like changing the locks after you move into a new house. It just makes sense.
+[w: fala-424] Now, the button I promised you. Most people don't know it exists, and I hope you never need it.
+[a: go safetycheck] [p: Bonus  Emergency Reset and Quick Exit] And a bonus. Go back to Settings. Privacy and Security. Safety Check.
+[a: hl Emergency Reset] The first big choice is Emergency Reset. This one stops sharing with all people and all apps at once. Then it walks you through your devices, your phone numbers, and your password.
+It also lets you check your emergency contacts, and change your passcode and your Face ID. If someone ever learned your passcode, that part matters a lot.
+[w: fala-425] This is for a hard day. Someone you no longer trust, and you need them out of your phone, quickly.
+[a: hl Quick Exit] Now look at the top right corner. There's a button called Quick Exit. Tap it, and Settings closes right away. You're back on your home screen, and what you already changed stays changed.
+[w: fala-426] So if someone walks into the room, one tap, and that screen is gone. Quick Exit. Top right corner.
+[w: fala-427] And if you ever feel unsafe, call nine one one. A phone setting is never a replacement for real help.
+[w: fala-428] Most days, you won't need any of that. You'll just find an old name, and say, oh, I forgot about that.
+[a: card summary] [w: fala-429] Let's go over it. One. Safety Check, Manage Sharing and Access. Two. Find My, People. Stop what you don't need.
+[a: reveal 5] [w: fala-430] Three. Remove old devices. Four. Check your phone numbers and your password. And five. Emergency Reset and Quick Exit.
+[w: fala-431] Do this check once every few months. I like to do mine when I change the clocks for daylight saving time.
+[w: fala-432] How many names did you find on your list? Were you surprised? Tell me below. I read every comment.
+[w: fala-433] And if someone you love shares their location with the whole family, send them this video. It takes ten minutes.
+[w: fala-434] [end] Your location belongs to you, and you decide who gets to see it. I'm Walt. Take care of yourself.
