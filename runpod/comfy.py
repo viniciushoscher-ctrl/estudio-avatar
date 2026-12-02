@@ -26,7 +26,8 @@ def workflow(img, aud, prompt, w, h, seed, segs, prefixo):
         "10": {"class_type": "LongCatAvatarVideo", "inputs": {
             "model": ["2", 0], "positive": ["4", 0], "vae": ["5", 0], "audio_features": ["9", 0], "audio": ["7", 0],
             "start_image": ["6", 0], "dmd_lora": DMD, "opsd_lora": OPSD, "seed": seed, "width": w, "height": h,
-            "max_segments": segs, "sampler_name": "euler", "mix_steps": 4, "mix_alpha": 1.0, "ref_img_index": 10,
+            "max_segments": segs, "sampler_name": "euler", "mix_steps": int(__import__("os").environ.get("MIX_STEPS", 4)),
+            "mix_alpha": float(__import__("os").environ.get("MIX_ALPHA", 1.0)), "ref_img_index": 10,
             "encoder": "auto"}},
         "11": {"class_type": "SaveVideo", "inputs": {"video": ["10", 0], "filename_prefix": prefixo,
                                                        "format": "auto", "codec": "auto"}},
@@ -34,9 +35,15 @@ def workflow(img, aud, prompt, w, h, seed, segs, prefixo):
 
 
 def pedir(url, dados=None, headers=None, timeout=90):
-    req = urllib.request.Request(url, data=dados, headers=headers or {})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    """HTTP pelo curl: no Windows o urllib leva ~40 s por chamada no proxy da Runpod (e o proxy recusa o
+    User-Agent do Python com 403). Corpo vai pelo stdin."""
+    import subprocess
+    cmd = ["curl", "-sS", "--fail-with-body", "-4", "--max-time", str(timeout), "-A", "Mozilla/5.0 estudio-avatares"]
+    for k, v in (headers or {}).items(): cmd += ["-H", f"{k}: {v}"]
+    if dados is not None: cmd += ["--data-binary", "@-"]
+    r = subprocess.run(cmd + [url], input=dados, capture_output=True)
+    if r.returncode: raise RuntimeError(f"curl {r.returncode} {url}: {r.stderr.decode(errors='replace')[:300]} {r.stdout[:300]!r}")
+    return r.stdout
 
 
 def enviar(base, arq: Path):

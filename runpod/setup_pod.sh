@@ -13,6 +13,11 @@ python3 --version; python3 -c "import torch;print('torch',torch.__version__,'cud
 [ -d venv ] || python3 -m venv --system-site-packages venv
 . venv/bin/activate
 pip install -q -U pip
+# A imagem vem com PyTorch CUDA 12.8; com ele o ComfyUI desliga os kernels CUDA do int8 ("performance will be terrible").
+# O driver da Runpod aceita CUDA 13 → PyTorch cu130 no venv (testado: torch 2.14.1+cu130 na 4090).
+python -c "import torch,sys;sys.exit(0 if torch.version.cuda and torch.version.cuda.startswith('13') else 1)" 2>/dev/null || \
+  pip install -q --upgrade torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu130
+python -c "import torch;print('torch venv',torch.__version__,torch.version.cuda)"
 
 # 2) ComfyUI na tag estável mais nova
 [ -d ComfyUI ] || git clone -q https://github.com/comfyanonymous/ComfyUI.git
