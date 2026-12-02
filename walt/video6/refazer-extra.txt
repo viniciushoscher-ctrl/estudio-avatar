@@ -1,0 +1,14 @@
+Let me say it again. Settings. General. iPhone Storage.
+You might also see a gray part called System Data, or iOS. That's the phone's own working space. You can't delete it by hand, and you shouldn't try.
+It grows and shrinks on its own. A simple restart often gives some of it back.
+One more thing. The space only comes back after those thirty days. If you're sure, open the Photos app, scroll down to Recently Deleted, and tap Delete All.
+But only do that when you're really sure. After that, there's no way to bring them back.
+One more time. Settings. Apps. Messages. Keep Messages.
+One more time. Settings. Apps. App Store. Offload Unused Apps.
+Now, a warning, because scammers love this exact problem.
+They send texts and emails that say, your iCloud storage is full, and your photos will be deleted today. Pay now to keep them.
+There's a link, and it leads to a fake page that asks for your card number, or your Apple Account password.
+Apple won't threaten to delete your photos in a text message. And it won't ask for your password in an email.
+So never tap the link. If you're worried, open Settings yourself, tap your name, and look at iCloud. That's the only place to check.
+And one place people forget. Downloaded movies, shows, music and podcasts. Each app keeps its own downloads, and some of them are huge.
+Open the app, find its Downloads section, and remove the ones you already watched. You can always download them again later.

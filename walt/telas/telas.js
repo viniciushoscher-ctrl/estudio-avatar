@@ -112,7 +112,7 @@ const TELAS = {
   sysservices: {titulo: 'System Services', voltar: 'Location Services', grupos: [
     {rows: [{l:'Cellular Network Search', tog:true}, {l:'Compass Calibration', tog:true}, {l:'Emergency Calls & SOS', tog:true}, {l:'Find My iPhone', tog:true}, {l:'HomeKit', tog:true}, {l:'Location-Based Alerts', tog:true}, {l:'Networking & Wireless', tog:true}, {l:'Setting Time Zone', tog:true}, {l:'System Customization', tog:true}]},
     {rows: [{l:'Significant Locations & Routes', v:'On', to:'siglocs'}]},
-    {h:'Product Improvement', rows: [{l:'iPhone Analytics', tog:true}, {l:'Routing & Traffic', tog:true}]},
+    {h:'Product Improvement', rows: [{l:'iPhone Analytics', tog:true}, {l:'Routing & Traffic', tog:true}, {l:'Improve Maps', tog:true}]},
   ]},
   siglocs: {titulo: 'Significant Locations & Routes', voltar: 'System Services', grupos: [
     {rows: [{l:'Significant Locations & Routes', tog:true}], f:'Allow iPhone to learn places and routes significant to you. This data is stored on your device.'},
