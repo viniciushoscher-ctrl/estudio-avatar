@@ -15,7 +15,8 @@ def troca(a, b, n=1):
     assert a in s, f"trecho não encontrado: {a[:60]!r}"
     s = s.replace(a, b, n)
 
-troca("import torch\n", "import torch\nimport threading\n_TL = threading.local()  # notas em paralelo: atributos por thread\n")
+troca("dtype=torch.float32", "dtype=torch.bfloat16")  # precisão recomendada pelo Qwen3-TTS na GPU: metade da memória, 2-3 geradores por GPU
+troca("import torch\n","import torch\nimport threading\n_TL = threading.local()  # notas em paralelo: atributos por thread\n")
 troca("def dizer(texto):",
       "def dizer_lote(texto, n, semente):\n"
       "    torch.manual_seed(semente)\n"
