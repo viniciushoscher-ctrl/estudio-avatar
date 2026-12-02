@@ -3,13 +3,6 @@
 [w: fala-049] And some new phone features keep extra files tucked away, where you'd never think to look.
 [w: fala-050] Today we clean it up, safely. No lost photos, and no lost messages you care about.
 [w: fala-051] I'll show you each screen before we touch anything, and I'll tell you what's safe to remove.
-[a: home] [p: Storage almost full?] Here's the thing nobody tells you. When that message pops up, the phone often suggests you buy more iCloud storage.
-Sometimes that's the right answer. But most of the time, the phone is just full of things you'll never miss.
-A two-minute video of the grandkids can take more room than a thousand text messages. And every photo someone sends you in a text gets saved again, inside Messages.
-So before you spend a dollar, let's look at where your space actually went.
-[w: fala-052] I keep my own cleanup list on paper, so I don't have to hunt for these menus every time.
-[w: fala-053] [qr] Point your camera here, and the link to my printable guide pops up.
-[w: fala-054] Alright. Let's see what's eating your space.
 [a: go settings] [p: #1  Check the storage bar] Number one. Open Settings. That's the gray icon with the gear.
 [a: go general] Tap General.
 [a: go storage] Then tap iPhone Storage. Give it a few seconds. The phone has to count everything first.
@@ -18,6 +11,8 @@ So before you spend a dollar, let's look at where your space actually went.
 [w: fala-055] [pausa: 5] See that colored bar? Each color is a different kind of thing. Let's find the biggest one.
 [a: hl Photos] Below the bar, your apps are listed from biggest to smallest. The ones at the top are where the space went.
 [w: fala-056] There. Now we know where to start. Usually, it's photos or messages.
+By the way, I keep this whole cleanup list on paper, in a workbook you print at home.
+[w: fala-053] [qr] Point your camera here, and the link to my printable guide pops up.
 [a: hl Review Personal Videos] [p: #2  Big videos first] Number two. Big videos first. Look for the suggestions near the top. One says Review Personal Videos.
 [a: go videos] Tap it. Your phone lists every video, biggest first, with its size.
 [a: hl Fishing trip] Most of us have a few long ones we filmed by accident. The inside of a pocket, or the ceiling.
@@ -30,6 +25,10 @@ And if a video is precious, don't delete it. Send it to a family member first, o
 [w: fala-060] [a: card guide] I made The Phone Security Guide for moments like this. It's a workbook you print at home.
 [w: fala-061] [quadro] It has a box for every step, so you always know where you stopped. Even if you come back next week.
 [w: fala-062] [quadro] It works for iPhone and for Android. The link is in the first comment. Okay. Next one.
+[a: home] [p: Storage almost full?] Here's the thing nobody tells you. When that message pops up, the phone often suggests you buy more iCloud storage.
+Sometimes that's the right answer. But most of the time, the phone is just full of things you'll never miss.
+A two-minute video of the grandkids can take more room than a thousand text messages. And every photo someone sends you in a text gets saved again, inside Messages.
+So before you spend a dollar, let's look at where your space actually went.
 [a: go settings] [p: #3  Old message attachments] Number three. Go back to iPhone Storage. Settings. General. iPhone Storage.
 [a: go general] Now look for the suggestion called Review Large Attachments.
 [a: go storage] Every photo, video and voice note anyone ever sent you in a text is saved here, sometimes for years.

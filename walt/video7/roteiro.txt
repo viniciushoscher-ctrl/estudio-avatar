@@ -3,16 +3,6 @@
 [w: fala-071] They look like they come from the post office, your bank, even the toll road. They don't.
 [w: fala-072] Your iPhone can help. I'll show you how to send them to their own folder, report them, and delete them without opening anything.
 [w: fala-073] We'll go step by step. And at the end, I'll tell you what to do if you already tapped one.
-[a: go msglist] [p: The fake text trick] Let's look at one together, so you know it the moment you see it.
-[a: hl USPS] Here's a common one. It says a package couldn't be delivered, and you need to update your address. There's a link, and a deadline.
-[a: hl E-ZPass] Here's another. An unpaid toll, with a late fee if you don't pay today.
-Notice what they have in common. A company you know. A small amount of money. A link. And a reason to hurry.
-The post office doesn't text you links to pay fees. The toll road doesn't either. The link leads to a fake page that looks real, and it asks for your card number.
-[a: hl USPS] Look at who sent it, too. A real company texts from a short number, or from its name. These come from an email address, or a long number from another country.
-And the link is a little off. A strange word, or extra letters after the company name. That's not a typo. That's the trap.
-[w: fala-074] Before we go on. Want all of this on one sheet of paper, right next to your phone?
-[w: fala-075] [qr] Aim your camera at the code on the screen, and wait for the little link. That's my printable workbook.
-[w: fala-076] Okay. Let's get those texts out of your way.
 [a: go settings] [p: #1  Filter unknown senders → ON] Number one. Open Settings. The gray icon with the gear.
 [a: go apps] Scroll all the way down, and tap Apps.
 [a: go messages] Find Messages, and tap it.
@@ -22,9 +12,18 @@ And the link is a little off. A strange word, or extra letters after the company
 [a: on Filter Spam] And if you see Filter Spam right below it, make sure that's on too.
 [w: fala-077] There. From now on, messages from people who aren't in your contacts go into their own list.
 [w: fala-078] Don't worry. Your family's texts still show up right where they always did.
+By the way, all of this fits on one sheet of paper, in a workbook you print at home.
+[w: fala-075] [qr] Aim your camera at the code on the screen, and wait for the little link. That's my printable workbook.
 [a: home] [p: Where the filtered texts go] So where do the others go? Open the Messages app.
 [a: go msglist] At the top, tap the little button with lines, called Filters. You'll see Known Senders, Unknown Senders, and Spam.
 Once a week or so, take a quick look in Unknown Senders. The pharmacy reminder, or a new doctor, might land there. Everything else, you can ignore.
+[p: The fake text trick] Let's look at one together, so you know it the moment you see it.
+[a: hl USPS] Here's a common one. It says a package couldn't be delivered, and you need to update your address. There's a link, and a deadline.
+[a: hl E-ZPass] Here's another. An unpaid toll, with a late fee if you don't pay today.
+Notice what they have in common. A company you know. A small amount of money. A link. And a reason to hurry.
+The post office doesn't text you links to pay fees. The toll road doesn't either. The link leads to a fake page that looks real, and it asks for your card number.
+[a: hl USPS] Look at who sent it, too. A real company texts from a short number, or from its name. These come from an email address, or a long number from another country.
+And the link is a little off. A strange word, or extra letters after the company name. That's not a typo. That's the trap.
 [w: fala-079] Now, see that small link that says Report Junk? That's your new best friend.
 [a: go scamtext] [p: #2  Report Junk → Delete] Number two. When a fake text arrives, open it. Opening it is safe. Just don't tap the link inside.
 [a: hl Report Junk] Under the message, you'll see Report Junk, in blue.

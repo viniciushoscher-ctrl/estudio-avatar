@@ -1,10 +1,3 @@
-Let's look at one together, so you know it the moment you see it.
-Here's a common one. It says a package couldn't be delivered, and you need to update your address. There's a link, and a deadline.
-Here's another. An unpaid toll, with a late fee if you don't pay today.
-Notice what they have in common. A company you know. A small amount of money. A link. And a reason to hurry.
-The post office doesn't text you links to pay fees. The toll road doesn't either. The link leads to a fake page that looks real, and it asks for your card number.
-Look at who sent it, too. A real company texts from a short number, or from its name. These come from an email address, or a long number from another country.
-And the link is a little off. A strange word, or extra letters after the company name. That's not a typo. That's the trap.
 Number one. Open Settings. The gray icon with the gear.
 Scroll all the way down, and tap Apps.
 Find Messages, and tap it.
@@ -12,9 +5,17 @@ Scroll down to the part called Message Filtering. Let me say it again. Settings.
 Pause here, if you want to write it down.
 Turn on Screen Unknown Senders. On some phones it's called Filter Unknown Senders. Same switch.
 And if you see Filter Spam right below it, make sure that's on too.
+By the way, all of this fits on one sheet of paper, in a workbook you print at home.
 So where do the others go? Open the Messages app.
 At the top, tap the little button with lines, called Filters. You'll see Known Senders, Unknown Senders, and Spam.
 Once a week or so, take a quick look in Unknown Senders. The pharmacy reminder, or a new doctor, might land there. Everything else, you can ignore.
+Let's look at one together, so you know it the moment you see it.
+Here's a common one. It says a package couldn't be delivered, and you need to update your address. There's a link, and a deadline.
+Here's another. An unpaid toll, with a late fee if you don't pay today.
+Notice what they have in common. A company you know. A small amount of money. A link. And a reason to hurry.
+The post office doesn't text you links to pay fees. The toll road doesn't either. The link leads to a fake page that looks real, and it asks for your card number.
+Look at who sent it, too. A real company texts from a short number, or from its name. These come from an email address, or a long number from another country.
+And the link is a little off. A strange word, or extra letters after the company name. That's not a typo. That's the trap.
 Number two. When a fake text arrives, open it. Opening it is safe. Just don't tap the link inside.
 Under the message, you'll see Report Junk, in blue.
 Tap it. Then tap Delete and Report Junk. The message is gone, and Apple and your phone company learn about that sender.

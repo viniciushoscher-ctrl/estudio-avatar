@@ -1,9 +1,3 @@
-First, let's talk about how this works, because once you see the trick, it loses a lot of its power.
-Scammers don't dial you because they know you. Computers dial thousands of numbers a minute, mostly at random.
-When someone picks up, or presses a button, or even says hello, the computer marks that number as live.
-And a live number gets sold, and shared, and called again. Often from a number that looks local, so you'll think it's a neighbor.
-So the goal tonight is simple. Your phone should only ring for the people who matter. Everyone else can leave a message.
-And here's something worth knowing. Real people leave a message. The doctor's office does. Your bank does. Robots almost never do.
 Number one. Open Settings. That's the gray icon with the gear.
 Scroll all the way down, and tap Apps.
 Find Phone in the list, and tap it.
@@ -13,6 +7,7 @@ Pause here, if you want to write it down.
 Choose Silence. Now, calls from numbers that aren't in your contacts won't ring. They go straight to voicemail, and they still show up in your call list.
 On newer iPhones, there's also Ask Reason for Calling. Your phone answers for you, asks who's calling and why, and only then lets you decide. That's a good choice too.
 On older iPhones, this is one switch called Silence Unknown Callers. Turn it on.
+By the way, I put every one of these steps on paper, in a workbook you print at home.
 One warning, and it's an important one. Before you turn this on, save your doctor, your pharmacy, and your grandkids in your Contacts.
 Anyone who isn't saved will go to voicemail. That's the whole point. So make sure the people you need are on the list.
 Number two. Tap Back, to the Phone screen.
@@ -21,6 +16,12 @@ Again. Settings. Apps. Phone. Call Blocking and Identification.
 Pause here.
 If you see an app here with a switch, turn it on. Most phone companies have a free call filter. You install their app once, from the App Store, and it shows up in this list.
 It warns you with words like Spam Likely, or blocks the worst calls before they ever ring.
+Now, let's talk about how this works, because once you see the trick, it loses a lot of its power.
+Scammers don't dial you because they know you. Computers dial thousands of numbers a minute, mostly at random.
+When someone picks up, or presses a button, or even says hello, the computer marks that number as live.
+And a live number gets sold, and shared, and called again. Often from a number that looks local, so you'll think it's a neighbor.
+So the goal tonight is simple. Your phone should only ring for the people who matter. Everyone else can leave a message.
+And here's something worth knowing. Real people leave a message. The doctor's office does. Your bank does. Robots almost never do.
 Number three. Every time a scam call gets through, block that number. It only takes a moment.
 Open the Phone app. That's the green icon with the phone. Tap Recents at the bottom. On the newest iPhones, your calls are right there on the first screen.
 Find the call you didn't want. Next to it, there's a small letter i in a circle. Tap that.

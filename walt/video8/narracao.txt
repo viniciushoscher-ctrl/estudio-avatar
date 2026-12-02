@@ -1,7 +1,3 @@
-First, why does this list exist at all? Your phone uses it to be helpful.
-It can tell you how long the drive home will take, before you ask. It can suggest the next place on your calendar. It can show memories in your Photos from a trip.
-That's handy. But it also means that, over months, your phone builds a pretty good diary of your life. Where you sleep, which doctor you see, and when you're usually away from home.
-Apple says this list is encrypted, and it stays on your device. That's good. But a phone can be lost, borrowed, or picked up by someone you live with. So let's look at it together, and you decide.
 Number one. Open Settings. The gray icon with the gear.
 Scroll down and tap Privacy and Security.
 Tap Location Services, at the very top.
@@ -9,8 +5,13 @@ Now scroll all the way to the bottom, and tap System Services.
 Scroll down again, and tap Significant Locations and Routes. Your phone will ask for your Face ID or your passcode. That's normal.
 Let me say the whole path again. Settings. Privacy and Security. Location Services. System Services. Significant Locations.
 Pause here, and write it down. It's a long one. Five taps.
+By the way, these menus are buried deep, so I wrote every path down in a workbook you print at home.
 To clear it, scroll to the bottom and tap Clear History. Then confirm. The list is wiped.
 To stop it for good, tap the switch at the top, so it turns gray. Your maps and directions still work. You just lose a few automatic suggestions.
+So why does this list exist at all? Your phone uses it to be helpful.
+It can tell you how long the drive home will take, before you ask. It can suggest the next place on your calendar. It can show memories in your Photos from a trip.
+That's handy. But it also means that, over months, your phone builds a pretty good diary of your life. Where you sleep, which doctor you see, and when you're usually away from home.
+Apple says this list is encrypted, and it stays on your device. That's good. But a phone can be lost, borrowed, or picked up by someone you live with. So let's look at it together, and you decide.
 Number two. Go back to Settings, and tap Privacy and Security.
 Then tap Tracking, right under Location Services.
 Again. Settings. Privacy and Security. Tracking.

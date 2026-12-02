@@ -1,19 +1,20 @@
-Here's the thing nobody tells you. When that message pops up, the phone often suggests you buy more iCloud storage.
-Sometimes that's the right answer. But most of the time, the phone is just full of things you'll never miss.
-A two-minute video of the grandkids can take more room than a thousand text messages. And every photo someone sends you in a text gets saved again, inside Messages.
-So before you spend a dollar, let's look at where your space actually went.
 Number one. Open Settings. That's the gray icon with the gear.
 Tap General.
 Then tap iPhone Storage. Give it a few seconds. The phone has to count everything first.
 Let me say that again. Settings. General. iPhone Storage.
 Pause here, if you want to write it down.
 Below the bar, your apps are listed from biggest to smallest. The ones at the top are where the space went.
+By the way, I keep this whole cleanup list on paper, in a workbook you print at home.
 Number two. Big videos first. Look for the suggestions near the top. One says Review Personal Videos.
 Tap it. Your phone lists every video, biggest first, with its size.
 Most of us have a few long ones we filmed by accident. The inside of a pocket, or the ceiling.
 Tap Edit at the top. Then tap the red circle next to a video you don't need, and tap Delete.
 Here's the safety net. Deleted photos and videos wait thirty days in an album called Recently Deleted, inside the Photos app. So if you change your mind, you can bring it back.
 And if a video is precious, don't delete it. Send it to a family member first, or keep it. We're only after the ones you'd never watch again.
+Here's the thing nobody tells you. When that message pops up, the phone often suggests you buy more iCloud storage.
+Sometimes that's the right answer. But most of the time, the phone is just full of things you'll never miss.
+A two-minute video of the grandkids can take more room than a thousand text messages. And every photo someone sends you in a text gets saved again, inside Messages.
+So before you spend a dollar, let's look at where your space actually went.
 Number three. Go back to iPhone Storage. Settings. General. iPhone Storage.
 Now look for the suggestion called Review Large Attachments.
 Every photo, video and voice note anyone ever sent you in a text is saved here, sometimes for years.

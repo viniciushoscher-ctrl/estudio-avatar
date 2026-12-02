@@ -3,15 +3,6 @@
 [w: fala-025] There's a switch on your iPhone that stops those calls from ringing. Your family and friends still get through.
 [w: fala-026] Tonight I'll show you that switch, and four more ways to make the scam calls quieter.
 [w: fala-027] We'll go slow. I'll say every step twice. And stay with me until number four. That's the one most people miss.
-[a: home] [p: Why the calls keep coming] First, let's talk about how this works, because once you see the trick, it loses a lot of its power.
-Scammers don't dial you because they know you. Computers dial thousands of numbers a minute, mostly at random.
-When someone picks up, or presses a button, or even says hello, the computer marks that number as live.
-And a live number gets sold, and shared, and called again. Often from a number that looks local, so you'll think it's a neighbor.
-So the goal tonight is simple. Your phone should only ring for the people who matter. Everyone else can leave a message.
-And here's something worth knowing. Real people leave a message. The doctor's office does. Your bank does. Robots almost never do.
-[w: fala-028] Before we start. I put every one of these steps on paper, in a workbook you print at home.
-[w: fala-029] [qr] Point your phone camera at the square code on the screen. Hold still a second, and a link shows up.
-[w: fala-030] No rush. I'll wait. Alright, here we go. Number one.
 [a: go settings] [p: #1  Unknown callers → Silence] Number one. Open Settings. That's the gray icon with the gear.
 [a: go apps] Scroll all the way down, and tap Apps.
 [a: go phone] Find Phone in the list, and tap it.
@@ -22,6 +13,8 @@ And here's something worth knowing. Real people leave a message. The doctor's of
 [a: hl Ask Reason for Calling] On newer iPhones, there's also Ask Reason for Calling. Your phone answers for you, asks who's calling and why, and only then lets you decide. That's a good choice too.
 On older iPhones, this is one switch called Silence Unknown Callers. Turn it on.
 [w: fala-031] There you go. That one switch already makes a big difference. Let's keep going.
+By the way, I put every one of these steps on paper, in a workbook you print at home.
+[w: fala-029] [qr] Point your phone camera at the square code on the screen. Hold still a second, and a link shows up.
 [a: hl Silence] [p: Save these numbers first] One warning, and it's an important one. Before you turn this on, save your doctor, your pharmacy, and your grandkids in your Contacts.
 Anyone who isn't saved will go to voicemail. That's the whole point. So make sure the people you need are on the list.
 [w: fala-032] Now, this next one sounds technical, but it's just two taps. Watch my finger.
@@ -37,6 +30,12 @@ It warns you with words like Spam Likely, or blocks the worst calls before they 
 [w: fala-036] [quadro] It has a six-step plan for spam calls and texts, with a box to tick for each step.
 [w: fala-037] [quadro] You put it next to your phone, and when a strange call comes in, you know exactly what to do.
 [w: fala-038] [quadro] The link is in the first comment, and at the top of the description. Okay. Number three.
+[a: home] [p: Why the calls keep coming] Now, let's talk about how this works, because once you see the trick, it loses a lot of its power.
+Scammers don't dial you because they know you. Computers dial thousands of numbers a minute, mostly at random.
+When someone picks up, or presses a button, or even says hello, the computer marks that number as live.
+And a live number gets sold, and shared, and called again. Often from a number that looks local, so you'll think it's a neighbor.
+So the goal tonight is simple. Your phone should only ring for the people who matter. Everyone else can leave a message.
+And here's something worth knowing. Real people leave a message. The doctor's office does. Your bank does. Robots almost never do.
 [a: home] [p: #3  Block the number] Number three. Every time a scam call gets through, block that number. It only takes a moment.
 [a: go recents] Open the Phone app. That's the green icon with the phone. Tap Recents at the bottom. On the newest iPhones, your calls are right there on the first screen.
 [a: hl (555) 301-7788] Find the call you didn't want. Next to it, there's a small letter i in a circle. Tap that.
