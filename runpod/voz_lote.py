@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 p = Path(sys.argv[1]); s = p.read_text(encoding="utf-8")
-if "ThreadPoolExecutor" in s:
+if "def dizer_lote" in s:
     print("já em lote"); sys.exit(0)
 
 def troca(a, b, n=1):
@@ -41,11 +41,9 @@ troca("            for k in range(TAKES):\n"
       "            def _nt(wsr):\n"
       "                r = nota(wsr[0], wsr[1], fala)\n"
       "                return r, {x: getattr(_TL, x) for x in (\"ultima_sim\", \"smin\", \"ultima_creak\", \"ultima_sig\") if hasattr(_TL, x)}\n"
-      "            from concurrent.futures import ThreadPoolExecutor\n"
-      "            with ThreadPoolExecutor(len(lote)) as _ex:\n"
-      "                notas = list(_ex.map(_nt, lote))\n"
+      "            notas = [_nt(x) for x in lote]  # uma por vez: threads + numba davam segfault\n"
       "            for k in range(TAKES):\n"
       "                w, sr = lote[k]\n"
       "                (n, st, erro, buraco, cps), _at = notas[k]\n"
       "                for _x, _v in _at.items(): setattr(_TL, _x, _v)\n")
-p.write_text(s, encoding="utf-8"); print("voz em lote + notas em paralelo: ok")
+p.write_text(s, encoding="utf-8"); print("voz em lote (bf16, notas uma por vez): ok")
