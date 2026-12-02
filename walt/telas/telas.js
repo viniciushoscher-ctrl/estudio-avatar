@@ -8,7 +8,7 @@ const TELAS = {
     {rows: [{l:'General', ic:[C.gray,'⚙'], to:'general'}, {l:'Accessibility', ic:[C.blue,'♿'], to:'accessibility'}, {l:'Camera', ic:[C.gray,'◎']}, {l:'Control Center', ic:[C.gray,'☰']}, {l:'Display & Brightness', ic:[C.blue,'☀']}, {l:'Home Screen & App Library', ic:[C.indigo,'▦']}, {l:'Search', ic:[C.gray,'⌕']}, {l:'Apple Intelligence & Siri', ic:[C.dark,'◐'], to:'siri'}, {l:'StandBy', ic:[C.dark,'◑']}, {l:'Wallpaper', ic:[C.teal,'✿']}]},
     {rows: [{l:'Notifications', ic:[C.red,'●'], to:'notifications'}, {l:'Sounds & Haptics', ic:[C.pink,'♪']}, {l:'Focus', ic:[C.indigo,'☾']}, {l:'Screen Time', ic:[C.indigo,'⧗']}]},
     {rows: [{l:'Face ID & Passcode', ic:[C.green,'☺']}, {l:'Emergency SOS', ic:[C.red,'SOS']}, {l:'Privacy & Security', ic:[C.blue,'✋'], to:'privacy'}]},
-    {rows: [{l:'Game Center', ic:[C.pink,'◈']}, {l:'iCloud', ic:[C.blue,'☁']}, {l:'Wallet & Apple Pay', ic:[C.dark,'▤']}]},
+    {rows: [{l:'Game Center', ic:[C.pink,'◈']}, {l:'iCloud', ic:[C.blue,'☁'], to:'icloudphotos'}, {l:'Wallet & Apple Pay', ic:[C.dark,'▤']}]},
     {rows: [{l:'Apps', ic:[C.purple,'▦'], to:'apps'}]},
   ]},
   privacy: {titulo: 'Privacy & Security', voltar: 'Settings', grupos: [
@@ -43,7 +43,7 @@ const TELAS = {
     {rows: [{l:'Blocked Contacts'}]},
   ]},
   recents: {titulo: 'Recents', grande: true, grupos: [
-    {rows: [{l:'(555) 301-7788', sub:'Unknown · Spam Likely', v:'9:12 AM'}, {l:'Mary (daughter)', sub:'mobile', v:'8:40 AM'}, {l:'(555) 884-1290', sub:'Unknown', v:'Yesterday'}, {l:'Dr. Patel Office', sub:'work', v:'Yesterday'}, {l:'(555) 662-0415', sub:'Unknown', v:'Monday'}, {l:'Tom (grandson)', sub:'mobile', v:'Sunday'}]},
+    {rows: [{l:'(555) 301-7788', sub:'Unknown · Spam Likely', v:'9:12 AM', to:'info'}, {l:'Mary (daughter)', sub:'mobile', v:'8:40 AM'}, {l:'(555) 884-1290', sub:'Unknown', v:'Yesterday'}, {l:'Dr. Patel Office', sub:'work', v:'Yesterday'}, {l:'(555) 662-0415', sub:'Unknown', v:'Monday'}, {l:'Tom (grandson)', sub:'mobile', v:'Sunday'}]},
   ]},
   info: {titulo: '(555) 301-7788', voltar: 'Recents', grupos: [
     {rows: [{l:'Today 9:12 AM', sub:'Incoming call · 0 seconds'}]},

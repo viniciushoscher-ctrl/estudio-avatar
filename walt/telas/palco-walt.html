@@ -185,7 +185,8 @@ function setScroll(v, y){ v._scroll = y; const c = v.querySelector('.content'); 
   if(v.classList.contains('grande')){ const nt = v.querySelector('.navtitle'), nv = v.querySelector('.nav'); nt.style.opacity = y > 60 ? 1 : 0; nv.style.background = y > 30 ? 'rgba(242,242,247,.97)' : 'transparent'; } }
 function linha(v, l){
   const rows = [...v.querySelectorAll('[data-l]')];
-  return rows.find(r => r.dataset.l === l) || rows.find(r => r.dataset.l.startsWith(l)) || rows.find(r => r.dataset.l.toLowerCase().includes(l.toLowerCase()));
+  const r = rows.find(r => r.dataset.l === l) || rows.find(r => r.dataset.l.startsWith(l)) || rows.find(r => r.dataset.l.toLowerCase().includes(l.toLowerCase()));
+  if(!r) console.log('ERRO linha não achada:', l, 'na tela', v.dataset.id); return r;
 }
 function linhaPara(v, alvo){ return [...v.querySelectorAll('[data-to]')].find(r => r.dataset.to === alvo); }
 // posição de um elemento relativa à tela (#screen), já com a rolagem aplicada
