@@ -10,10 +10,10 @@ on:
   workflow_dispatch:
     inputs:
       video:
-        description: número do vídeo (ex.: 10)
+        description: "número do vídeo, ex. 10"
         required: true
       linhas:
-        description: só refazer estas linhas (ex.: "3 17 40"); vazio = todas
+        description: "só refazer estas linhas, ex. 3 17 40 (vazio = todas)"
         default: ""
       rodada:
         description: rodada de refação (uso interno)
