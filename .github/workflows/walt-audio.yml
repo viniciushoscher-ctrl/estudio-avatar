@@ -142,7 +142,7 @@ jobs:
 
   pacote:
     needs: hd
-    if: always() && needs.hd.result != 'skipped'
+    if: ${{ !cancelled() && needs.hd.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
