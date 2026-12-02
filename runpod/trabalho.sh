@@ -34,6 +34,8 @@ curl -fsSL $RAW/avatares/walt-rosto.png -o $W/walt-rosto.png && curl -fsSL $RAW/
 (ffmpeg -hide_banner -filters 2>/dev/null | grep -q rubberband) || { apt-get update -qq && apt-get install -y -qq ffmpeg sox zip >/dev/null; } || falha "ffmpeg"
 [ -d venv-voz ] || python3 -m venv --system-site-packages venv-voz
 venv-voz/bin/pip install -q qwen-tts soundfile librosa faster-whisper speechbrain speechmos pyloudnorm scipy pillow || falha "pip voz"
+# cache do numba por processo: vários geradores escrevendo o mesmo cache do librosa corrompiam e davam segfault
+echo 'import os; os.environ.setdefault("NUMBA_CACHE_DIR", "/tmp/numba-%d" % os.getpid())' > $(ls -d venv-voz/lib/python3*/site-packages)/zz_numba_cache.pth
 pip install -q uv && { [ -d venv-re ] || uv venv -q -p 3.10 venv-re; } || falha "uv"
 VIRTUAL_ENV=$W/venv-re uv pip install -q torch==2.1.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu121 || falha "torch re"
 VIRTUAL_ENV=$W/venv-re DS_BUILD_OPS=0 uv pip install -q resemble-enhance || falha "resemble"
