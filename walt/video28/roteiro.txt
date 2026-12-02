@@ -1,0 +1,72 @@
+[w: fala-675] You hand your iPhone to someone to show them one photo of the grandkids. Then they swipe. Just once.
+[w: fala-676] Now they're looking at your other photos, your text messages, maybe your email. You didn't mean to show them any of that.
+[w: fala-677] It happens at the kitchen table, or at church. Most of the time, nobody means any harm. But your phone is private.
+[w: fala-678] Today I'll show you five switches that lock your phone to just what you choose to share.
+[w: fala-679] And stay to the end. Number four is the one almost nobody knows about.
+[a: go settings] [p: #1  Guided Access → ON] Number one. Open Settings. That's the gray icon with the gear.
+[a: go accessibility] Scroll down a little, and tap Accessibility. It has a blue icon with a little person in a circle.
+[a: go guidedaccess] Now scroll all the way down, to a section called General, and tap Guided Access.
+[a: hl Guided Access] Let me say that again. Settings. Accessibility. Guided Access.
+[p: Settings › Accessibility › Guided Access] Pause here, if you want to write it down.
+[pausa: 5] [a: on Guided Access] Turn on the switch at the top. Make it green. Don't worry, nothing changes yet. It just waits until you call it.
+[a: hl Passcode Settings] Then tap Passcode Settings. Turn on Face ID, so only your face can end it. Or tap Set Guided Access Passcode, and pick a number only you know. Face ID is easier. Nothing to remember.
+[w: fala-680] Here's what this does. It locks your phone inside one single app. Nobody can leave it.
+Not with a swipe, not with a button, not by going back to the Home Screen. The phone stays right where you put it, until you say so.
+[w: fala-681] [qr] I put every one of these steps in a workbook you print at home. Point your camera at this code.
+[w: fala-682] Take your time. The link pops right up. Alright. Let me show you how to use it.
+[a: go photosapp] [p: Triple-click the side button] Open the photo you want to show. Then press the side button three times, quickly. Click, click, click. That's the long button on the right side of the phone.
+[a: hl Guided Access] If you already use the triple click for something else, like the Magnifier, a little menu pops up. Just tap Guided Access.
+[a: hl Start] A screen slides up that says Guided Access.
+[a: tap Options] Want them to see just that one photo? Before you start, tap Options at the bottom, and turn off Touch. On some updates, it's called Session Settings. Tap Done. Then tap Start, at the top right.
+[a: hl Guided Access started] Now hand over the phone. They can look all they want, but they can't swipe, and they can't go to your messages, your email, or anything else. It's like handing someone one photo, instead of the keys to your house.
+[a: tap End] When you get the phone back, click the side button three times again. Look at the phone, and Face ID ends it. Or type your Guided Access passcode, and tap End.
+[w: fala-683] When a little one wants to watch a cartoon, this is perfect. They stay in that one app.
+[w: fala-684] One small thing. Emergency calls and Crash Detection don't work during Guided Access. So end it when you're done.
+[a: home] [p: #2  Lock an app with Face ID] Number two. Go to your Home Screen. Find an app that's private to you. Your bank app, your email, or Messages. Pick one to start.
+[a: hold Messages] Touch and hold the app icon with your finger, and don't let go. Wait until a little menu pops up.
+[a: hl Require Face ID] In that menu, tap Require Face ID. Then tap it once more to confirm.
+[a: hl Require Face ID] Let me say that again. Touch and hold the app. Require Face ID.
+[p: Hold the app › Require Face ID] Pause here.
+[pausa: 5] [a: lockdemo] Now, when anybody opens that app, the phone checks for your face first. Even if they're holding your unlocked phone, that app stays closed. Not your grandson, not the nosy neighbor, not anybody.
+And here's a nice extra. What's inside a locked app doesn't show up in your notification previews, or when somebody searches your phone.
+[a: hl Don't Require Face ID] Do the same for every app you'd like to keep to yourself. And if you change your mind later, touch and hold the app, and tap Don't Require Face ID.
+[w: fala-685] There you go. Your bank app now opens only for you. If your screen looks different, that's alright.
+[a: home] [p: #3  Hide an app] Number three. Some apps, you don't want people to even see. Maybe a dating app, or a health app. That's nobody's business.
+[a: hold App] Touch and hold the app icon again. This time, tap Hide and Require Face ID. Look at the phone, then tap Hide App. Don't worry, nothing gets deleted. The app and everything in it stay safe.
+[a: go applibrary] The app disappears from your Home Screen. It goes into a folder called Hidden, at the very bottom of your App Library. That's the last screen, when you swipe left past all your pages.
+[a: hl Hidden] Again. Touch and hold the app. Hide and Require Face ID. Hide App.
+[p: Hold the app › Hide and Require Face ID › Hide App] Pause here.
+[pausa: 5] [a: hl Hidden] To open it later, tap the Hidden folder, and look at the phone. Only your face opens it.
+[a: go hiddenapps] And if you ever forget what you hid, go to Settings, tap Apps, and tap Hidden Apps, at the top. There's your list. And only you can open it.
+[w: fala-686] One thing to know. You can only hide apps you downloaded. The ones that came with the phone can't be hidden.
+[w: fala-687] Let me stop here for a second. Your phone is already a lot more private than most phones out there.
+[w: fala-688] [a: card guide] These menus move with every update. That's why I made The Phone Security Guide.
+[w: fala-689] [quadro] It's a workbook you print at home, for iPhone and for Android.
+[w: fala-690] [quadro] Every switch from today is in there, with the full path and a little box to tick.
+[w: fala-691] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: root] [p: #4  Hidden & Recently Deleted → Face ID] Number four. This is the one I promised you. Go back to Settings. Scroll down, and tap Apps.
+[a: go apps] Find Photos in the list, and tap it.
+[a: go photossettings] Scroll down a little, and look for a switch called Use Face ID.
+[a: hl Use Face ID] Let me say that again. Settings. Apps. Photos. Use Face ID. On older iPhones, Photos is right in the main Settings list.
+[p: Settings › Apps › Photos › Use Face ID] Pause here.
+[pausa: 5] [a: on Use Face ID] Make sure it's green. On newer updates, it's usually on already. Some people turn it off because they're tired of looking at the phone. But it's easy to turn off by accident, so check it.
+[w: fala-692] Here's why this matters. When you delete a photo, it's not really gone. It waits in Recently Deleted for thirty days.
+[a: go photosapp] [a: hl Recently Deleted] That's handy when you delete something by mistake. But every photo you hide also waits, in a folder called Hidden. With this switch on, both of those folders need your face to open. Without it, anybody holding your phone can open them.
+[a: hl Hide] And if you have a photo you'd rather keep private, touch and hold it in the Photos app, and tap Hide. It moves to the Hidden folder, behind your face. It's still yours, just out of sight.
+[w: fala-693] Most people think a deleted photo disappears right away. Now you know where it really goes. Number five.
+[a: root] [p: #5  Screen Time limit for the grandkids] Number five. This one is for grandparents who lend the phone for games. Go back to Settings, and tap Screen Time. It has a purple icon with an hourglass.
+[a: go screentime] If it asks, tap Turn On Screen Time, then tap Continue, and choose This is My iPhone.
+[a: go applimits] Now tap App Limits, then tap Add Limit. Check the box next to Games, tap Next, and choose a time. Maybe thirty minutes a day. Then tap Add. You can pick social apps too, or any single app you like.
+[a: hl App Limits] Again. Settings. Screen Time. App Limits. Add Limit.
+[p: Settings › Screen Time › App Limits] Pause here.
+[pausa: 5] [a: tap Lock Screen Time Settings] Grandkids are clever, so here's the part that stops them from changing the limit. Go back one screen, and tap Lock Screen Time Settings. Pick a four digit code that's different from your phone passcode. Write it down at home.
+[a: hl Lock Screen Time Settings] On older iPhones, this is called Use Screen Time Passcode. Same thing.
+[a: hl Block at End of Limit] Now, when the time runs out, the games stop, and only your code gives more time. No more arguments about five more minutes. And you can always change the limit yourself, with that code.
+[w: fala-694] That's it for the five. Now a quick bonus, for the private things you write down.
+[a: go notes] [p: Bonus  Lock a note] Open the Notes app. That's the yellow and white one. Open a note with private things in it. Maybe your doctors, your medicines, or your bills.
+[a: tap Lock] Tap the button with three dots at the top, and tap Lock. The first time, it asks how you want to lock your notes. Choose your iPhone passcode. It's the easiest one to remember.
+[a: hl Locked] Now that note shows only its title. The rest stays hidden until you look at the phone. So give it a title that helps you, but not a stranger. Like Bills, instead of Bank Password.
+[a: card summary] [w: fala-695] Let's go over it. One. Guided Access, with a triple click. Two. Your private apps locked with Face ID.
+[a: reveal 5] [w: fala-696] Three. Hide the apps that are nobody's business. Four. Hidden and Recently Deleted, behind your face. Five. Game limits.
+[w: fala-697] Who do you hand your phone to the most? Tell me below. I read every comment.
+[w: fala-698] [end] Next time someone asks to see a picture, you'll smile and say, of course. I'm Walt. Take care of yourself.
