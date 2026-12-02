@@ -1,158 +1,160 @@
-# Cenas — video22
+Formato: contagem regressiva de 7 ferramentas grátis "que você está pagando à toa", do #7 ao #1, cada item com um apelido (flower guesser, pocket interpreter, typist, copy shop, print shop, filing cabinet); CTA da apostila logo antes do #1; recap em forma de recibo de caixa (7 itens, total zero dólares).
+
+# Vídeo 22 — 7 ferramentas grátis que você paga à toa — cenas
+
+Falas do Walt: fala-495 a fala-516 (22). Linha = posição no `roteiro.txt` (começa em 1). Linhas sem `[w]` = narração na voz do Walt sobre a tela do iPhone. Legendas `#7`…`#1` contam para baixo.
 
 ## Cenas
 
 | linha | tipo | tela/cartão | o que aparece e o que acontece | legenda |
 |---|---|---|---|---|
-| 1 | WALT câmera | — | Walt fala (fala-495) · “You drive across town, wait in line at the…” | — |
-| 2 | WALT câmera | — | Walt fala (fala-496) · “Or worse, you snap a blurry picture of your…” | — |
-| 3 | WALT câmera | — | Walt fala (fala-497) · “Here's the thing. Your iPhone has a real document…” | — |
-| 4 | WALT câmera | — | Walt fala (fala-498) · “Today I'll show you that scanner, and four more…” | — |
-| 5 | TELA | notes | abre tela notes · “Number one. Open the Notes app. That's the yellow…” | #1  Scan a document in Notes |
-| 6 | TELA | notes | toca em New Note · “Tap the button at the bottom right to start…” | — |
-| 7 | TELA | notes | toca em Attachments · “Now look at the row of buttons just above…” | — |
-| 8 | TELA | notes | destaca Scan Documents · “A menu opens. Tap Scan Documents.…” | — |
-| 9 | TELA | notes | destaca Scan Documents · “Let me say that again. Notes. New note. The…” | — |
-| 10 | TELA | notes | “Pause here, if you want to write it down.…” | Notes › New Note › Attachments (paper clip) › Scan Documents |
-| 11 | TELA | scanner | pausa 5 s parada · abre tela scanner · “Now the camera opens. Lay your paper flat on…” | — |
-| 12 | TELA | scanner | destaca Auto · “Here's the nice part. You don't press anything. When…” | — |
-| 13 | TELA | scanner | toca em Done · “It straightens the page, cleans up the shadows, and…” | — |
-| 14 | TELA | scanner | destaca Retake · “If a page comes out crooked, or your thumb…” | — |
-| 15 | QR | qr | Walt fala (fala-499) · “I put every one of these tools in a…” | — |
-| 16 | WALT câmera | — | Walt fala (fala-500) · “Take your time. The link pops right up. Alright.…” | — |
-| 17 | TELA | notescan | abre tela notescan · “Your scan is now saved inside the note, as…” | — |
-| 18 | TELA | notescan | toca em Share · “To send it, tap the scan, then tap the…” | — |
-| 19 | WALT câmera | — | Walt fala (fala-501) · “There you go. No line, no copy shop. And…” | — |
-| 20 | WALT câmera | — | Walt fala (fala-502) · “One warning. Never scan your Social Security card or…” | — |
-| 21 | WALT câmera | — | Walt fala (fala-503) · “A real office asks in person, or through its…” | — |
-| 22 | TELA | home | tela inicial · “Number two. Go back to your Home Screen, and…” | #2  Scan straight into Files |
-| 23 | TELA | files | abre tela files · “At the bottom, tap Browse. Then tap On My…” | — |
-| 24 | TELA | files | toca em More · “Now look at the top right corner. Tap the…” | — |
-| 25 | TELA | files | destaca Scan Documents · “And in that menu, tap Scan Documents.…” | — |
-| 26 | TELA | files | destaca Scan Documents · “Again. Files. Browse. The three dots. Scan Documents.…” | — |
-| 27 | TELA | files | “Pause here.…” | Files › Browse › More (•••) › Scan Documents |
-| 28 | TELA | scanner | pausa 5 s parada · abre tela scanner · “It's the very same scanner you saw a minute…” | — |
-| 29 | TELA | filesaved | abre tela filesaved · “This time the scan is saved as its own…” | — |
-| 30 | TELA | filesaved | destaca Rename · “The file gets a plain name, like Scanned Document.…” | — |
-| 31 | WALT câmera | — | Walt fala (fala-504) · “Think about it. Prescriptions, warranty cards, car insurance. All…” | — |
-| 32 | TELA | home | tela inicial · “Number three. This one surprises everybody. Open the Photos…” | #3  Copy text from a photo |
-| 33 | TELA | photo | abre tela photo · “Maybe a recipe card from your mother, or the…” | — |
-| 34 | TELA | photo | toca em Detect Text · “Now look at the bottom right corner of the…” | — |
-| 35 | TELA | photo | destaca Detect Text · “On newer iPhones, it's called the Detect Text button.…” | — |
-| 36 | TELA | photo | destaca Copy · “Now all the words in the picture light up.…” | — |
-| 37 | TELA | photo | destaca Copy · “Again. Photos. Open a picture. The button at the…” | — |
-| 38 | TELA | photo | “› Detect Text button › Copy] Pause here.…” | Photos › [a picture |
-| 39 | TELA | photo | pausa 5 s parada · “Now open a text message, or a note, touch…” | — |
-| 40 | TELA | photo | destaca Phone Number · “And if the picture has a phone number in…” | — |
-| 41 | TELA | photo | destaca Detect Text · “It works in the Camera too, without even taking…” | — |
-| 42 | WALT câmera | — | Walt fala (fala-505) · “I tried this on an old recipe card. Grandma's…” | — |
-| 43 | TELA | photo | destaca Detect Text · “No button? Don't worry. The phone just didn't find…” | — |
-| 44 | WALT câmera | — | Walt fala (fala-506) · “Let me stop here for a second. You already…” | — |
-| 45 | WALT câmera + CARTÃO | card guide | cartão guide · Walt fala (fala-507) · “These menus change with every update. That's why I…” | — |
-| 46 | WALT quadro | card guide | Walt fala (fala-508) · “It's a workbook you print at home, for iPhone…” | — |
-| 47 | WALT quadro | card guide | Walt fala (fala-509) · “There's even a page called Your Phone May Look…” | — |
-| 48 | WALT quadro | card guide | Walt fala (fala-510) · “The link is in the first comment, and at…” | — |
-| 49 | TELA | home | tela inicial · “Number four. Open the Translate app. It's the blue…” | #4  Translate with the camera |
-| 50 | TELA | translate | abre tela translate · “At the bottom, tap Camera.…” | — |
-| 51 | TELA | translate | destaca Camera · “Let me say that again. The Translate app. Camera,…” | — |
-| 52 | TELA | translate | “Pause here.…” | Translate › Camera |
-| 53 | TELA | transcam | pausa 5 s parada · abre tela transcam · “Now point the phone at a menu, or a…” | — |
-| 54 | TELA | transcam | “This is wonderful on a trip. Or when a…” | — |
-| 55 | TELA | transcam | destaca Conversation · “There's also a tab called Conversation. You speak into…” | — |
-| 56 | WALT câmera | — | Walt fala (fala-511) · “You don't even need the Translate app. In Camera…” | — |
-| 57 | TELA | home | tela inicial · “Number five. The one I promised you. Go back…” | #5  Visual Look Up |
-| 58 | TELA | photoinfo | abre tela photoinfo · “Now look at the bottom of the screen for…” | — |
-| 59 | TELA | photoinfo | destaca Info · “If that i has a tiny star on it,…” | — |
-| 60 | TELA | photoinfo | destaca Look Up · “Then tap Look Up. Your phone tells you what…” | — |
-| 61 | TELA | photoinfo | “› Info (i) › Look Up] Again. Photos. Open…” | Photos › [a picture |
-| 62 | TELA | photoinfo | pausa 5 s parada · “On newer iPhones, it can even read the little…” | — |
-| 63 | WALT câmera | — | Walt fala (fala-512) · “That's what I meant by magic. Point, tap, and…” | — |
-| 64 | TELA | notescan | abre tela notescan · “And a bonus. Go back to the scan you…” | Bonus  Sign a form without a printer |
-| 65 | TELA | notescan | destaca Add Signature · “Tap the plus button, then tap Add Signature. Sign…” | — |
-| 66 | TELA | notescan | destaca Done · “This is perfect for a lease, a permission slip,…” | — |
-| 67 | WALT câmera + CARTÃO | card summary | cartão summary · Walt fala (fala-513) · “Let's go over it. One. Notes, the paper clip,…” | — |
-| 68 | WALT câmera | — | revela itens até 5 · Walt fala (fala-514) · “Three. Copy words from a photo. Four. Translate with…” | — |
-| 69 | WALT câmera | — | Walt fala (fala-515) · “Which one are you going to try first? Tell…” | — |
-| 70 | WALT câmera | — | Walt fala (fala-516) · fim do vídeo · “If this saved you a trip to the copy…” | — |
+| 1 | WALT câmera | — | Walt fala (fala-495) · “Somewhere in your kitchen there's a drawer full of…” | — |
+| 2 | WALT câmera | — | Walt fala (fala-496) · “Meanwhile, the phone in your hand can scan, sign,…” | — |
+| 3 | WALT câmera | — | Walt fala (fala-497) · “So today we count down seven things your iPhone…” | — |
+| 4 | WALT câmera | — | Walt fala (fala-498) · “Seven is the fun one. Pick up your phone,…” | — |
+| 5 | TELA | photoinfo | abre tela photoinfo · “Number seven. The flower guesser. Some folks pay for…” | #7  Name that flower |
+| 6 | TELA | photoinfo | destaca Info · “Tap a picture of a flower, a dog, or…” | — |
+| 7 | TELA | photoinfo | destaca Info · “If that little i wears a tiny star, your…” | — |
+| 8 | TELA | photoinfo | destaca Look Up · “A card slides up with the name of the…” | — |
+| 9 | TELA | photoinfo | “Photos. A picture. The little i with the star.…” | Photos › (a picture) › Info (i) › Look Up |
+| 10 | TELA | photoinfo | pausa 5 s parada · “On newer iPhones, it can even read the laundry…” | — |
+| 11 | WALT câmera | — | Walt fala (fala-499) · “My neighbor argued with his wife for years about…” | — |
+| 12 | QR | qr | Walt fala (fala-500) · “Before number six, here's a code. It opens my…” | — |
+| 13 | WALT câmera | — | Walt fala (fala-501) · “No rush. When the link appears, tap it, and…” | — |
+| 14 | TELA | home | volta à Tela de Início · “Number six. A pocket interpreter. Find the Translate app.…” | #6  A pocket interpreter |
+| 15 | TELA | translate | abre tela translate · “At the bottom you'll see a few tabs. Tap…” | — |
+| 16 | TELA | translate | destaca Conversation · “Translate. Conversation. That's the whole path. Short enough to…” | — |
+| 17 | TELA | translate | “Pick your language on one side, and the other…” | Translate › Conversation |
+| 18 | TELA | translate | destaca Conversation · “Tap the microphone, say your sentence, and your iPhone…” | — |
+| 19 | TELA | translate | “It's lovely with a new neighbor, a home health…” | — |
+| 20 | WALT câmera | — | Walt fala (fala-502) · “The first time I tried it, the waiter answered…” | — |
+| 21 | TELA | translate | abre tela translate · “Number five lives right next door. In that same…” | #5  Translate with the camera |
+| 22 | TELA | transcam | abre tela transcam · “Point your phone at a menu, a sign, or…” | — |
+| 23 | TELA | transcam | “Translate, then Camera. Here it is on the screen,…” | Translate › Camera |
+| 24 | TELA | transcam | pausa 5 s parada · destaca Detect Text · “And here's a shortcut. In your regular Camera, or…” | — |
+| 25 | WALT câmera | — | Walt fala (fala-503) · “Think of a medicine that came with instructions in…” | — |
+| 26 | TELA | photo | abre tela photo · “Number four. The typist you never have to pay.…” | #4  Copy words out of a picture |
+| 27 | TELA | photo | toca em Detect Text · “Look at the bottom right corner of the picture…” | — |
+| 28 | TELA | photo | destaca Copy · “All the words light up. Touch and hold a…” | — |
+| 29 | TELA | photo | “Photos, a picture, the corner button, touch and hold,…” | Photos › (a picture) › Detect Text button › Copy |
+| 30 | TELA | photo | pausa 5 s parada · “Now open a note, or a text message, touch…” | — |
+| 31 | TELA | photo | destaca Phone Number · “Even better. If the picture holds a phone number,…” | — |
+| 32 | WALT câmera | — | Walt fala (fala-504) · “I copied my mother's old pound cake recipe this…” | — |
+| 33 | WALT câmera | — | Walt fala (fala-505) · “Four down, three to go. And these last three…” | — |
+| 34 | TELA | notes | abre tela notes · “Number three. The copy shop in your pocket. Open…” | #3  A scanner in Notes |
+| 35 | TELA | notes | toca em Attachments · “Just above the keyboard, there's a row of buttons.…” | — |
+| 36 | TELA | notes | destaca Scan Documents · “From the menu that opens, choose Scan Documents.…” | — |
+| 37 | TELA | notes | “Notes, a new note, the paper clip, Scan Documents.…” | Notes › New Note › Attachments (paper clip) › Scan Documents |
+| 38 | TELA | scanner | pausa 5 s parada · abre tela scanner · “Lay your page flat on a dark table, so…” | — |
+| 39 | TELA | scanner | destaca Auto · “When the phone finds all four corners, a yellow…” | — |
+| 40 | TELA | scanner | destaca Retake · “Crooked? Thumb in the picture? Tap that page and…” | — |
+| 41 | TELA | notescan | abre tela notescan · “Your scan now sits inside the note as a…” | — |
+| 42 | TELA | notescan | toca em Share · “Tap the scan, then the Share button. That's the…” | — |
+| 43 | WALT câmera | — | Walt fala (fala-506) · “One thing, though. Never scan your Medicare card or…” | — |
+| 44 | WALT câmera | — | Walt fala (fala-507) · “A real office asks you in person, or through…” | — |
+| 45 | TELA | notescan | abre tela notescan · “Number two saves you a trip to the print…” | #2  Sign without a printer |
+| 46 | TELA | notescan | destaca Add Signature · “Tap the plus button, then tap Add Signature. Sign…” | — |
+| 47 | TELA | notescan | destaca Done · “Drag your signature onto the line, make it bigger…” | — |
+| 48 | TELA | notescan | “Open the scan. Markup. The plus button. Add Signature.…” | (your scan) › Markup › + › Add Signature |
+| 49 | TELA | notescan | pausa 5 s parada · “It's perfect for a permission slip, a lease, or…” | — |
+| 50 | WALT câmera | — | Walt fala (fala-508) · “Before number one, a word about paper. Some of…” | — |
+| 51 | CARTÃO + WALT quadro | guide | Walt fala (fala-509) · cartão guide · “So I made The Phone Security Guide. It's a…” | — |
+| 52 | WALT quadro | guide | Walt fala (fala-510) · “Every path is written out, with a box to…” | — |
+| 53 | WALT quadro | guide | Walt fala (fala-511) · “You'll find the link in the first comment, and…” | — |
+| 54 | TELA | home | volta à Tela de Início · “Number one. Remember that kitchen drawer? This is where…” | #1  A filing cabinet that never loses a thing |
+| 55 | TELA | files | abre tela files · “At the bottom, tap Browse. Then tap On My…” | — |
+| 56 | TELA | files | toca em More · “In the top right corner, tap the button with…” | — |
+| 57 | TELA | files | “Files. Browse. The three dots. Scan Documents. Copy it…” | Files › Browse › More (•••) › Scan Documents |
+| 58 | TELA | scanner | pausa 5 s parada · abre tela scanner · “It's the very same scanner you just met. Let…” | — |
+| 59 | TELA | filesaved | abre tela filesaved · “This time the scan is saved as its own…” | — |
+| 60 | TELA | filesaved | destaca Rename · “The scan arrives with a dull name, like Scanned…” | — |
+| 61 | TELA | filesaved | destaca Search · “And here's why it's number one. Months from now,…” | — |
+| 62 | WALT câmera | — | Walt fala (fala-512) · “Prescriptions, warranties, the roof estimate, the car insurance card.…” | — |
+| 63 | CARTÃO + WALT quadro | summary | Walt fala (fala-513) · cartão summary · “Let me ring you up. Look Up, the interpreter,…” | — |
+| 64 | CARTÃO + WALT quadro | summary | Walt fala (fala-514) · recap revela até o item 7 · “Then the scanner, your signature, and the filing cabinet.…” | — |
+| 65 | WALT câmera | — | Walt fala (fala-515) · “What's something you used to pay for that your…” | — |
+| 66 | WALT câmera | — | Walt fala (fala-516) · fim do vídeo · “Keep your money in your wallet, and your papers…” | — |
 
 ## Telas
 
 Todas no visual do iOS 26 (vidro "Liquid Glass" nas barras e botões flutuantes), texto em tamanho real, modo claro.
 
-### settings / home
-- `home`: Tela de Início com os apps Notes (amarelo/branco), Files (pasta azul), Photos, Translate (azul, dois balões), Camera, Settings. Usada como transição entre passos.
+### home
+- Tela de Início com os apps Photos, Translate (azul, dois balões), Notes (amarelo/branco), Files (pasta azul), Camera, Settings. Transição entre itens.
 
-### notes
-- Título: lista de notas "Notes" (pasta iCloud). Barra inferior flutuante com campo de busca e o botão **New Note** (quadrado com lápis) no canto inferior direito.
-- `tap New Note`: abre uma nota vazia com teclado. Acima do teclado, barra de botões: Aa (formato), lista de verificação, tabela, **Attachments (clipe de papel)**, caneta (Markup), Apple Intelligence (se houver).
-- `tap Attachments`: abre menu com: Choose Photo or Video, Take Photo or Video, **Scan Documents**, Scan Text, Attach File, Record Audio (ordem aproximada; destaque em Scan Documents).
-- Em iPhones antigos (iOS 17 ou anterior) o botão é uma câmera; só mencionado na fala.
+### photoinfo (#7)
+- Photos: foto de uma flor (hortênsia junto a uma cerca). Barra inferior com Share, Favorite, **Info (i com estrelinha)**, Delete.
+- `hl Info` → `hl Look Up`: ícone de folha aparece sobre a flor e sobe o painel **Look Up — Plant** com o nome da planta e links.
 
-### scanner
-- Câmera de digitalização em tela cheia. No topo: Flash, Filters (ícone de círculos), **Auto/Manual** (destaque `hl Auto`). Folha branca sobre mesa escura; quando detecta, aparece retângulo amarelo translúcido sobre a página e a foto é feita sozinha; miniatura aparece no canto inferior esquerdo.
-- `hl Retake`: tela de ajuste da página com os quatro cantos arrastáveis e botões **Retake** e **Keep Scan**.
-- `tap Done`: botão Done (canto inferior direito) com contador ("Done (1)").
+### translate (#6 e #5)
+- App Translate. Abas embaixo: Translate, **Camera**, **Conversation**. #6: destaque em Conversation; tela com dois lados (English | Spanish) e botão de microfone grande; a frase falada aparece nos dois idiomas.
+- #5: linha 21 volta a esta tela e toca na aba Camera.
 
-### notescan
-- A nota com o documento digitalizado inserido como PDF (miniatura da página com nome "Scanned Document").
-- `tap Share`: ao tocar a digitalização abre a visualização em tela cheia; botão **Share** (quadrado com seta para cima) abre folha de compartilhar com Mail, Messages, Print.
-- Bônus: na mesma visualização, botão **Markup** (ponta de caneta). Em Markup, botão **+** abre menu: Add Text, **Add Signature**, Add Shape… → quadro "Signature" para assinar com o dedo → assinatura arrastada para a linha → **Done**.
-
-### files
-- App Files, aba **Browse** (barra inferior: Recents, Shared, Browse). Locais: iCloud Drive, On My iPhone. Abrimos uma pasta.
-- `tap More`: botão **More** (três pontos, canto superior direito) abre menu: New Folder, **Scan Documents**, Connect to Server, Select, Icons/List…
-### filesaved
-- A pasta com o novo arquivo "Scanned Document" (PDF) e pastas "Medical" e "Taxes".
-- `hl Rename`: toque longo no arquivo abre menu com **Rename**, Duplicate, Move, Share…; nome digitado "Blood Test March".
-
-### photo
-- Photos: foto de uma receita escrita à mão / rótulo de frasco de remédio. No canto inferior direito da foto, o botão **Detect Text** (linhas de texto dentro de um quadro; em iOS mais antigo chamado Live Text).
-- `tap Detect Text`: o texto da foto fica destacado; abaixo aparecem ações rápidas (ex.: um número de telefone com ação de ligar, um endereço).
-- `hl Copy`: texto selecionado com alças e menu **Copy**, Select All, Look Up, Translate, Search Web, Share.
-- `hl Phone Number`: botão de ação rápida com o número de telefone na parte de baixo.
-- `hl Detect Text` (linha 41): mesma coisa na câmera ao vivo: moldura amarela em volta do texto e o botão no canto.
-
-### translate
-- App Translate. Abas na parte de baixo: Translate, **Camera**, Conversation (destaque em Camera; depois `hl Conversation`).
-### transcam
+### transcam (#5)
 - Câmera do Translate apontada para um cardápio em espanhol; seletor de idiomas no topo (Spanish → English); o texto em inglês aparece sobre a imagem.
+- `hl Detect Text` (linha 24): na câmera normal, moldura amarela em volta de um texto e o botão Detect Text no canto; menu com **Translate**.
 
-### photoinfo
-- Photos: foto de uma flor (ou cachorro). Barra inferior com Share, Favorite, **Info (i com estrelinha)**, Delete.
-- `hl Info` → `hl Look Up`: aparece um ícone sobre a flor e o painel **Look Up — Plant** com o nome da planta e links da web.
+### photo (#4)
+- Photos: foto de um cartão de receita escrito à mão ("Mom's Pound Cake") com um telefone escrito embaixo. No canto inferior direito, o botão **Detect Text** (linhas de texto dentro de um quadro; "Live Text" em iOS antigo).
+- `tap Detect Text`: o texto da foto fica destacado. `hl Copy`: seleção com alças e menu **Copy**, Select All, Look Up, Translate, Share.
+- `hl Phone Number`: botão de ação rápida com o número de telefone na parte de baixo (ligar).
+
+### notes (#3)
+- Lista de notas; botão **New Note** (quadrado com lápis) no canto inferior direito → nota vazia com teclado; barra acima do teclado com Aa, checklist, tabela, **Attachments (clipe)**, Markup.
+- `tap Attachments`: menu com Choose Photo or Video, Take Photo or Video, **Scan Documents**, Scan Text, Attach File, Record Audio (ordem aproximada).
+
+### scanner (#3 e #1)
+- Câmera de digitalização em tela cheia; no topo Flash, Filters, **Auto/Manual** (`hl Auto`). Folha branca sobre mesa escura; retângulo amarelo translúcido quando detecta; foto automática; miniatura no canto inferior esquerdo.
+- `hl Retake`: página com os quatro cantos arrastáveis, botões **Retake** e **Keep Scan**; botão Done ("Done (1)").
+
+### notescan (#3 e #2)
+- A nota com o PDF digitalizado ("Scanned Document"). `tap Share`: visualização em tela cheia, botão **Share** abre folha com Mail, Messages, Print.
+- #2: na visualização, botão **Markup** (ponta de caneta) → **+** → menu Add Text, **Add Signature**, Add Shape… → quadro "Signature" → assinatura arrastada para a linha de um formulário de autorização → **Done**.
+
+### files (#1)
+- App Files, aba **Browse** (Recents, Shared, Browse). Locais: iCloud Drive, On My iPhone. `tap More`: botão **More** (•••) no canto superior direito abre menu: **New Folder**, **Scan Documents**, Connect to Server, Select…
+
+### filesaved (#1)
+- Pasta com o novo arquivo "Scanned Document" (PDF) e as pastas novas **Medical**, **Taxes**, **House**.
+- `hl Rename`: toque longo no arquivo → menu com **Rename**, Duplicate, Move, Share; nome digitado "Blood Test March".
+- `hl Search`: campo de busca do Files; digita "blood test" e aparece "Blood Test March".
 
 ## Cartões
 
-- `card guide`: capa de "The Phone Security Guide" — "The print-at-home phone workbook · iPhone & Android · 38 pages". Texto: "Link in the first comment". Walt em quadro ao lado.
-- `qr` (linha 15): QR code ENORME para phonesecurityguide.gumroad.com, com o texto "phonesecurityguide.gumroad.com".
-- `card summary` (recap, `reveal 5` revela os 5 itens em sequência):
-  1. Notes › 📎 › Scan Documents — FREE SCANNER
-  2. Files › ••• › Scan Documents — SAVED AS PDF
-  3. Photos › Detect Text › Copy — COPY TEXT
-  4. Translate › Camera — TRANSLATE
-  5. Photos › Info ⓘ › Look Up — LOOK UP
+- `qr` (linha 12): QR code ENORME para phonesecurityguide.gumroad.com, com o texto "phonesecurityguide.gumroad.com". Fundo branco limpo.
+- `card guide` (linhas 51–53, antes do #1): capa de "The Phone Security Guide" — "The print-at-home phone workbook · iPhone & Android · 38 pages", folha impressa ao lado de um lápis. Texto: "Link in the first comment". Walt em quadro ao lado.
+- `card summary` (recap como RECIBO de caixa; `reveal 7` revela os 7 itens; linha 63 mostra os itens 1 a 4, linha 64 os itens 5 a 7 e o TOTAL):
+  - Recibo comprido, fonte de máquina registradora, cabeçalho "WALT'S RECEIPT"
+  1. Look Up (Photos › ⓘ) .......... $0
+  2. Interpreter (Translate › Conversation) .......... $0
+  3. Camera translator (Translate › Camera) .......... $0
+  4. Copy words (Photos › Detect Text) .......... $0
+  5. Scanner (Notes › 📎 › Scan Documents) .......... $0
+  6. Signature (Markup › + › Add Signature) .......... $0
+  7. Filing cabinet (Files › ••• › Scan Documents) .......... $0
+  - Rodapé: "TOTAL  $0.00" circulado.
 
 ## Walt
 
-- **fala-495** (linha 1): "You drive across town, wait in line at the pharmacy, and pay to copy one single form for your doctor." — levemente indignado, balança a cabeça
-- **fala-496** (linha 2): "Or worse, you snap a blurry picture of your insurance card, and the office says they can't read it." — sorriso de quem já passou por isso
-- **fala-497** (linha 3): "Here's the thing. Your iPhone has a real document scanner built in. It's free, and almost nobody knows where it is." — inclina-se para a câmera, tom de segredo
-- **fala-498** (linha 4): "Today I'll show you that scanner, and four more free tools. Stay to the end. Number five feels like magic." — animado, levanta um dedo
-- **fala-499** (linha 15): "I put every one of these tools in a workbook you print at home. Point your camera at this code." — aponta para o lado (QR)
-- **fala-500** (linha 16): "Take your time. The link pops right up. Alright. Now let me show you what to do with that scan." — paciente, gesto de calma com a mão
-- **fala-501** (linha 19): "There you go. No line, no copy shop. And it looks better than the copy machine." — satisfeito, aceno
-- **fala-502** (linha 20): "One warning. Never scan your Social Security card or Medicare card for someone who calls asking for it." — sério, dedo levantado
-- **fala-503** (linha 21): "A real office asks in person, or through its own website. A stranger on the phone wants it for a reason." — sério, olhar direto
-- **fala-504** (linha 31): "Think about it. Prescriptions, warranty cards, car insurance. All in your pocket, and none of it lost in a drawer." — reflexivo, toca o bolso
-- **fala-505** (linha 42): "I tried this on an old recipe card. Grandma's handwriting, and it read most of it. Not bad at all." — sorriso caloroso, lembrança
-- **fala-506** (linha 44): "Let me stop here for a second. You already have a scanner, a filing cabinet, and a typist in your pocket." — orgulhoso, sorriso
-- **fala-507** (linha 45): "These menus change with every update. That's why I made The Phone Security Guide." — explicativo, aponta para o cartão
-- **fala-508** (linha 46): "It's a workbook you print at home, for iPhone and for Android. Every path, with a little box to tick." — calmo, mão no peito
-- **fala-509** (linha 47): "There's even a page called Your Phone May Look Different, for when your screen doesn't match mine." — leve humor
-- **fala-510** (linha 48): "The link is in the first comment, and at the top of the description. Okay. Number four." — aponta para baixo (descrição)
-- **fala-511** (linha 56): "You don't even need the Translate app. In Camera or Photos, tap that Detect Text button, then Translate." — dica esperta, sobrancelha levantada
-- **fala-512** (linha 63): "That's what I meant by magic. Point, tap, and your phone tells you what you're looking at." — maravilhado, abre as mãos
-- **fala-513** (linha 67): "Let's go over it. One. Notes, the paper clip, Scan Documents. Two. The Files app, the three dots, Scan Documents." — conta nos dedos, um e dois
-- **fala-514** (linha 68): "Three. Copy words from a photo. Four. Translate with the camera. And five. Visual Look Up, the little star." — conta nos dedos, três a cinco
-- **fala-515** (linha 69): "Which one are you going to try first? Tell me below. I read every comment." — curioso, inclina a cabeça
-- **fala-516** (linha 70): "If this saved you a trip to the copy machine, show it to a friend. I'm Walt. Take care of yourself." — caloroso, leve aceno de despedida
+- **fala-495** (linha 1): "Somewhere in your kitchen there's a drawer full of papers. Copies you paid for, forms you printed, and one you can't find." — meio cansado, aponta para o lado como se fosse a gaveta
+- **fala-496** (linha 2): "Meanwhile, the phone in your hand can scan, sign, file, copy, and translate. All of it free, and already installed." — ergue o celular, sorriso maroto
+- **fala-497** (linha 3): "So today we count down seven things your iPhone does for nothing, from the handy to the one that empties that drawer." — conta nos dedos, tom de quem vai abrir um presente
+- **fala-498** (linha 4): "Seven is the fun one. Pick up your phone, and open your Photos app with me." — animado, convida com a mão
+- **fala-499** (linha 11): "My neighbor argued with his wife for years about a bush in their yard. The phone settled it in seconds." — rindo, balança a cabeça
+- **fala-500** (linha 12): "Before number six, here's a code. It opens my print-at-home workbook. Hold your camera up to it." — aponta para o lado (QR), tom simples
+- **fala-501** (linha 13): "No rush. When the link appears, tap it, and come right back. Now, number six." — paciente, gesto de calma com a mão
+- **fala-502** (linha 20): "The first time I tried it, the waiter answered so fast, I just handed him my phone. He thought it was wonderful." — rindo de si mesmo
+- **fala-503** (linha 25): "Think of a medicine that came with instructions in another language. That's the day this one earns its keep." — sério, mas gentil
+- **fala-504** (linha 32): "I copied my mother's old pound cake recipe this way. Her handwriting, straight into a text for my daughter." — sorriso caloroso, lembrança
+- **fala-505** (linha 33): "Four down, three to go. And these last three are the ones that keep real money in your pocket." — conta nos dedos, um pouco de suspense
+- **fala-506** (linha 43): "One thing, though. Never scan your Medicare card or Social Security card for somebody who calls asking for it." — sério, dedo levantado
+- **fala-507** (linha 44): "A real office asks you in person, or through its own website. A stranger on the phone has his own reasons." — olhar direto, leve aceno
+- **fala-508** (linha 50): "Before number one, a word about paper. Some of us still like paper in our hands. I'm one of them." — pausa, tom de conversa
+- **fala-509** (linha 51): "So I made The Phone Security Guide. It's a workbook you print at home, for iPhone and for Android." — mão no peito, sorriso
+- **fala-510** (linha 52): "Every path is written out, with a box to tick. And there's a page for when your screen looks different from mine." — calmo, aponta para o cartão
+- **fala-511** (linha 53): "You'll find the link in the first comment, and at the top of the description. Now, number one." — aponta para baixo (descrição), retoma o ritmo
+- **fala-512** (linha 62): "Prescriptions, warranties, the roof estimate, the car insurance card. All of it in your pocket, and none of it lost." — satisfeito, bate de leve no bolso
+- **fala-513** (linha 63): "Let me ring you up. Look Up, the interpreter, the camera translator, and copying words from a picture. Zero dollars each." — tom de caixa de mercado, conta nos dedos
+- **fala-514** (linha 64): "Then the scanner, your signature, and the filing cabinet. Zero, zero, and zero. Your total today is nothing at all." — abre as mãos, sorri largo no 'nothing at all'
+- **fala-515** (linha 65): "What's something you used to pay for that your phone does now? Tell me below. I read every comment." — curioso, inclina a cabeça
+- **fala-516** (linha 66): "Keep your money in your wallet, and your papers in your phone. This is Walt, signing off. With my finger, of course." — piscadela, assina no ar com o dedo

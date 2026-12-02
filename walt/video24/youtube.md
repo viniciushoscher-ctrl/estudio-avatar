@@ -1,43 +1,47 @@
 # YouTube — Vídeo 24
 
-## Título principal
-iPhone Users: Turn This ON If You Say "What?" (your phone can help you hear)
+Formato: comparação em 5 rounds "aparelho auditivo x o que você já tem", veredito honesto em cada round, CTA no meio (entre os rounds 3 e 4), recap como placar final.
 
-## Títulos alternativos (teste A/B)
-1. Can't Hear on the Phone? Turn On These 5 iPhone Settings (most people never do)
-2. AirPods Users: Turn This ON Today! (they can work like a hearing helper)
+## Título principal
+Before You Buy a Hearing Aid, See What Your iPhone Can Already Do
+
+## Títulos alternativos (teste A/B, moldes diferentes)
+1. Missing Words on Phone Calls? Your iPhone Can Type Them Out (pergunta + benefício)
+2. Your AirPods Pro Have a Hearing Test Built In (most owners never try it) (descoberta)
 
 ## Thumbnail
-- Texto (vermelho, enorme): **HEAR AGAIN**
-- Imagem: Walt com a mão em concha atrás da orelha, um AirPod visível; ao lado, a tela "Live Captions" com o switch verde circulado em vermelho e a caixinha de legendas mostrando "your appointment is Tuesday…".
+- Conceito: "ouvir de novo", calmo e positivo. Fundo VERDE-ÁGUA (teal) claro, liso.
+- Centro-esquerda: ilustração grande e limpa de uma orelha de perfil, com um AirPod Pro branco encaixado; saindo dele, 3 arcos de ondas sonoras brancas que crescem para fora (como sinal de Wi-Fi deitado).
+- Direita: um iPhone pequeno inclinado, tela mostrando só o ícone de orelha do controle Hearing (sem texto legível de Ajustes).
+- Texto: **HEAR BETTER** em branco, letras grossas, com sombra azul-escura suave, em duas linhas no topo direito. Sem Walt, sem vermelho, sem setas.
 
 ## Descrição
-Missing words on phone calls, or at a noisy dinner table? Your iPhone has free settings that help you hear. In this video I show you, slowly and step by step, how to turn on Live Captions so phone calls are typed on your screen, how to use Live Listen to hear across a noisy restaurant with AirPods, how to tune your earbuds to your own ears, how Mono Audio helps when one ear is weaker, and the hearing test and Hearing Aid feature built into AirPods Pro 2 and AirPods Pro 3. Plus a bonus so people hear you better on calls.
+Hearing aids can be a big expense. Before you buy anything, it's worth knowing what's already inside the phone in your pocket. I put a hearing aid and an iPhone side by side for five rounds, and I tell you honestly which one wins each time. The phone doesn't win them all.
+
+Round by round:
+• Round 1, phone calls (phone wins): Settings › Accessibility › Live Captions, so calls and videos are typed on your screen (iPhone 11 and newer, best in English)
+• Round 2, the noisy restaurant (a tie): Control Center › Add a Control › Hearing › Live Listen, with AirPods or Beats
+• Round 3, tuned to your ears (hearing aid wins): Settings › Accessibility › Audio & Visual › Headphone Accommodations › Custom Audio Setup
+• Round 4, one weaker ear (phone wins): Settings › Accessibility › Audio & Visual › Mono Audio, plus the Balance slider
+• Round 5, the surprise: Settings › [your AirPods Pro] › Hearing Assistance, the hearing test and the Hearing Aid feature on AirPods Pro 2 and AirPods Pro 3 (ages 18 and up, mild to moderate hearing loss)
+• Bonus, so people hear YOU: during a call, Control Center › Mic Mode › Voice Isolation
 
 🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
 (Link also on my channel page, under About.)
 
-What you'll learn:
-1. Settings › Accessibility › Live Captions → ON (iPhone 11 and newer, English)
-2. Control Center › Add a Control › Hearing › Live Listen (AirPods or Beats)
-3. Settings › Accessibility › Audio & Visual › Headphone Accommodations › Custom Audio Setup
-4. Settings › Accessibility › Audio & Visual › Mono Audio + Balance slider
-5. Settings › [your AirPods Pro] › Hearing Assistance (hearing test and Hearing Aid, AirPods Pro 2 or 3, ages 18+)
-Bonus: during a call, Control Center › Mic Mode › Voice Isolation
-
-This video is not medical advice. If your hearing has changed, please see a hearing professional.
+Walt is not a doctor and this is not medical advice. If your hearing has changed, please see a hearing professional.
 
 ⏱️ Chapters
-0:00 Missing words at the dinner table?
-0:36 #1 Live Captions: read your phone calls
-2:01 Free printable workbook
-2:49 #2 Live Listen with AirPods
-4:50 #3 Headphone Accommodations
-6:13 The Phone Security Guide
-6:36 #4 Mono Audio and Balance
-7:56 #5 The hearing test on AirPods Pro
-10:04 Bonus: Voice Isolation on calls
-10:46 Recap
+0:00 The joke you didn't hear
+0:33 Round 1: phone calls (Live Captions)
+1:58 Free printable workbook
+2:44 Round 2: the noisy restaurant (Live Listen)
+4:40 Round 3: tuned to your ears (Headphone Accommodations)
+5:50 The Phone Security Guide
+6:13 Round 4: one weaker ear (Mono Audio and Balance)
+7:40 Round 5: the AirPods Pro hearing test
+9:42 Bonus: Voice Isolation on calls
+10:17 The final score
 
 📚 Sources
 - Use Live Captions on iPhone (Apple iPhone User Guide): https://support.apple.com/guide/iphone/live-captions-beta-iphe0990f7bb/ios
@@ -51,8 +55,8 @@ This video is not medical advice. If your hearing has changed, please see a hear
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
 ## Primeiro comentário (fixado)
-🖨️ Every step from today, on paper: The Phone Security Guide, the print-at-home workbook for iPhone and Android, with the full path and a little box to tick for each step → phonesecurityguide.gumroad.com (coupon WALT10)
-Which one would help you most: captions on calls, Live Listen, or the hearing test? Tell me below. I read every comment. — Walt
+Final score: Phone 2, Hearing Aid 1, one tie, and round five is up to your AirPods Pro. 🎧 Which round surprised you most? Even one word down here is plenty.
+Every path from today is in The Phone Security Guide, the workbook you print at home, for iPhone and Android, with a box to tick at each step → phonesecurityguide.gumroad.com (coupon WALT10) — Walt
 
 ## Tags
-iphone hearing settings, live captions iphone, live listen airpods, airpods pro hearing aid, airpods hearing test, headphone accommodations, mono audio iphone, voice isolation iphone calls, hard of hearing iphone, iphone accessibility, iphone tips for seniors, iphone for beginners, ios 26 tips, walter harper tips, iphone 17 tips
+iphone hearing aid, airpods pro hearing aid, airpods hearing test, live captions iphone, live listen airpods, headphone accommodations, mono audio iphone, iphone hard of hearing, hearing loss iphone settings, voice isolation iphone calls, iphone accessibility hearing, iphone tips for seniors, iphone for beginners, ios 26 tips, walter harper tips

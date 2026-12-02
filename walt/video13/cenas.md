@@ -1,129 +1,130 @@
-# Vídeo 13 — Assinaturas escondidas (cenas)
+# Vídeo 13 — How much your iPhone charges you every month (cenas)
+
+Formato: Auditoria do dinheiro: Walt soma em voz alta, com caneta e envelope, quanto um iPhone de exemplo cobra por mês; 3 lugares onde olhar (Subscriptions, Purchase History, reportaproblem.apple.com), cada um com o corte/proteção certo; fecha com o recibo antes/depois e recap em quiz. CTA antes do último lugar.
 
 ## Cenas
 
 | linha | tipo | tela/cartão | o que aparece e o que acontece | legenda |
 |---|---|---|---|---|
-| 1 | WALT câmera | — | Walt fala (fala-225: "Look at your bank statement. See a small charge…") |  |
-| 2 | WALT câmera | — | Walt fala (fala-226: "Most of the time, it's a subscription. An app…") |  |
-| 3 | WALT câmera | — | Walt fala (fala-227: "Your iPhone has one screen that shows every single…") |  |
-| 4 | WALT câmera | — | Walt fala (fala-228: "I'll show you that screen, plus four ways to…") |  |
-| 5 | TELA | settings | abre a tela `settings`. Narração ("Number one. Open Settings. That's the gray icon with…") | #1  Find every subscription |
-| 6 | TELA | appleacct | abre a tela `appleacct`. Narração ("At the very top, tap your name. Your picture…") |  |
-| 7 | TELA | subs | abre a tela `subs`. Narração ("Now tap Subscriptions. It may take a second or…") |  |
-| 8 | TELA | subs | destaca "Subscriptions". Narração ("Let me say that again. Settings. Your name. Subscriptions.…") |  |
-| 9 | TELA | subs | Narração ("Pause here, if you want to write it down.…") | Settings › Your Name › Subscriptions |
-| 10 | TELA | subs | destaca "Active"; pausa 5 s parado no caminho. Narração ("At the top, under Active, is everything you're paying…") |  |
-| 11 | WALT câmera | — | Walt fala (fala-229: "Read that list slowly. And for each line, ask…") |  |
-| 12 | TELA | subdetail | abre a tela `subdetail`. Narração ("If the answer is no, tap it. You'll see…") |  |
-| 13 | TELA | subdetail | destaca "Cancel Subscription". Narração ("Scroll down a little, and tap Cancel Subscription. If…") |  |
-| 14 | TELA | subdetail | dedo toca "Cancel Subscription". Narração ("Don't worry about losing it today. You can usually…") |  |
-| 15 | TELA | subdetail | destaca "Expires". Narração ("And if you don't see a Cancel button, or…") |  |
-| 16 | QR | qr | QR code ENORME phonesecurityguide.gumroad.com. Walt fala (fala-230: "I put every step from today in a workbook…") |  |
-| 17 | WALT câmera | — | Walt fala (fala-231: "Take your time. The link pops right up. Alright.…") |  |
-| 18 | TELA | home | tela inicial. Narração ("Number two. Now let's see what you've actually paid…") | #2  Purchase history |
-| 19 | TELA | appstore | abre a tela `appstore`. Narração ("Tap your picture, or your initials, up in the…") |  |
-| 20 | TELA | account | abre a tela `account`. Narração ("Then tap Purchase History. On some iPhones, you tap…") |  |
-| 21 | TELA | account | destaca "Purchase History". Narração ("Let me say that again. App Store. Your picture.…") |  |
-| 22 | TELA | account | Narração ("Pause here.…") | App Store › Your Picture › Purchase History |
-| 23 | TELA | history | abre a tela `history`; pausa 5 s parado no caminho. Narração ("This is a list of every charge, with the…") |  |
-| 24 | TELA | history | destaca "Last 90 Days". Narração ("At the top, it says Last Ninety Days. Tap…") |  |
-| 25 | TELA | history | Narração ("Look for the same price, on the same day,…") |  |
-| 26 | WALT câmera | — | Walt fala (fala-232: "Here's a little trick. If your bank shows a…") |  |
-| 27 | TELA | history | destaca "Search". Narração ("The charge pops right up, with the name of…") |  |
-| 28 | TELA | history | Narração ("And if the charge isn't on this list at…") |  |
-| 29 | TELA | history | Narração ("If you find an app you don't recognize, don't…") |  |
-| 30 | TELA | subs | abre a tela `subs`. Narração ("One word of caution, before you cancel anything. If…") |  |
-| 31 | WALT câmera | — | Walt fala (fala-233: "There you go. Now you know where every dollar…") |  |
-| 32 | TELA | subs | abre a tela `subs`. Narração ("Number three. Free trials. This is how most of…") | #3  Free trials, two days early |
-| 33 | TELA | subs | Narração ("An app says, try it free for a week.…") |  |
-| 34 | WALT câmera | — | Walt fala (fala-234: "The free trial isn't the problem. Forgetting about it…") |  |
-| 35 | TELA | subs | destaca "Free Trial". Narração ("So right after you start a trial, go back…") |  |
-| 36 | TELA | subs | Narração ("Pause here.…") | Settings › Your Name › Subscriptions |
-| 37 | TELA | subs | destaca "Cancel Subscription"; pausa 5 s parado no caminho. Narração ("Apple says to cancel at least twenty-four hours before…") |  |
-| 38 | TELA | subs | Narração ("I give myself more room than that. I put…") |  |
-| 39 | TELA | subs | Narração ("And read the screen before you tap yes on…") |  |
-| 40 | WALT câmera | — | Walt fala (fala-235: "Two days early. That's the rule. Write it on…") |  |
-| 41 | WALT câmera | — | Walt fala (fala-236: "Let me stop here for a second. I bet…") |  |
-| 42 | WALT câmera | card guide | cartão `guide` entra. Walt fala (fala-237: "These menus change with every update. That's why I…") |  |
-| 43 | WALT quadro | card guide | Walt fala (fala-238: "It's a workbook you print at home, for iPhone…") |  |
-| 44 | WALT quadro | card guide | Walt fala (fala-239: "The link is in the first comment, and at…") |  |
-| 45 | CARTÃO | card refund | cartão `refund` entra. Narração ("Number four. If Apple charged you for something you…") | #4  Ask for a refund |
-| 46 | CARTÃO | card refund | Narração ("A lot of people never try. They think it's…") |  |
-| 47 | TELA | mail | abre a tela `mail`. Narração ("Before you start, look in your email for the…") |  |
-| 48 | TELA | safari | abre a tela `safari`. Narração ("Now open Safari. That's the blue compass. Tap the…") |  |
-| 49 | TELA | safari | destaca "reportaproblem.apple.com". Narração ("Let me say that again. Report a problem. All…") |  |
-| 50 | TELA | safari | Narração ("Pause here, and write it down.…") | reportaproblem.apple.com |
-| 51 | TELA | reportproblem | abre a tela `reportproblem`; pausa 5 s parado no caminho. Narração ("Sign in with your Apple account. The same one…") |  |
-| 52 | TELA | reportproblem | destaca "Request a refund". Narração ("You'll see a box that says I'd like to.…") |  |
-| 53 | TELA | reportproblem | destaca "Choose reason". Narração ("Then pick the reason. Something like, I didn't mean…") |  |
-| 54 | TELA | reportproblem | destaca "Submit". Narração ("Choose the subscription or the app from the list,…") |  |
-| 55 | TELA | reportproblem | Narração ("If you don't see the charge there yet, it…") |  |
-| 56 | WALT câmera | — | Walt fala (fala-240: "Now, Apple doesn't say yes to every request. But…") |  |
-| 57 | TELA | reportproblem | Narração ("Apple says to check back in a day or…") |  |
-| 58 | TELA | reportproblem | Narração ("And please, don't wait for months. The day you…") |  |
-| 59 | TELA | settings | volta a Ajustes (`settings`). Narração ("Number five. Let's make sure nobody buys anything on…") | #5  Face ID for every purchase |
-| 60 | TELA | facepass | abre a tela `facepass`. Narração ("Scroll down, and tap Face ID and Passcode. Type…") |  |
-| 61 | TELA | facepass | destaca "iTunes & App Store". Narração ("Near the top, under Use Face ID For, find…") |  |
-| 62 | TELA | facepass | Narração ("Pause here.…") | Settings › Face ID & Passcode › iTunes & App Store |
-| 63 | TELA | facepass | switch "iTunes & App Store" vira verde (ON); pausa 5 s parado no caminho. Narração ("Make sure it's green. Now every purchase needs a…") |  |
-| 64 | WALT câmera | — | Walt fala (fala-241: "I like that one. A grandchild can borrow your…") |  |
-| 65 | TELA | mediapurch | abre a tela `mediapurch`. Narração ("If you'd rather type a password instead, turn that…") |  |
-| 66 | TELA | mediapurch | Narração ("Either way is fine. The point is simple. Nothing…") |  |
-| 67 | TELA | home | tela inicial. Narração ("And a bonus. Watch out for fake renewal emails.…") | Bonus  Fake renewal emails |
-| 68 | TELA | home | Narração ("That's a scam. There's usually no real charge at…") |  |
-| 69 | WALT câmera | — | Walt fala (fala-242: "So here's my rule. Never call the number in…") |  |
-| 70 | TELA | subs | abre a tela `subs`. Narração ("Instead, open Settings yourself. Tap your name, then Subscriptions.…") |  |
-| 71 | WALT câmera | card summary | cartão `summary` entra. Walt fala (fala-243: "Let's go over it. One. Settings, your name, Subscriptions.…") |  |
-| 72 | WALT câmera | card summary | recap revela até o item 5. Walt fala (fala-244: "Three. Cancel trials two days early. Four. Report a…") |  |
-| 73 | WALT câmera | — | Walt fala (fala-245: "How many subscriptions did you find on your phone…") |  |
-| 74 | WALT câmera | card summary | fim do vídeo. Walt fala (fala-246: "If this saved you a few dollars, share it…") |  |
+| 1 | WALT câmera | — | Walt fala (fala-225: "Grab a pen and an old envelope. Today we…") |  |
+| 2 | WALT câmera | — | Walt fala (fala-226: "Not a guess. A real number. Most of us…") |  |
+| 3 | WALT câmera | — | Walt fala (fala-227: "There are only three places to look. Two are…") |  |
+| 4 | WALT câmera | — | Walt fala (fala-228: "By the third place, you'll know your number, and…") |  |
+| 5 | TELA | settings | abre a tela `settings`. Narração ("The first place is in Settings. Find it on…") | Place 1  Your subscriptions list |
+| 6 | TELA | appleacct | abre a tela `appleacct`. Narração ("Right at the top is your name, with your…") |  |
+| 7 | TELA | subs | abre a tela `subs`. Narração ("Then tap Subscriptions. Give it a second or two…") |  |
+| 8 | TELA | subs | Narração ("Settings. Your name. Subscriptions. Pause here, if you want…") | Settings › (your name) › Subscriptions |
+| 9 | TELA | subs | pausa de 5 s, tela parada com a legenda. destaca "Active". Narração ("Under the word Active is everything you're paying for…") |  |
+| 10 | WALT câmera | — | Walt fala (fala-229: "Now let's do the math together, out loud. I'll…") |  |
+| 11 | TELA | subs | destaca "PhotoPro Editor". Narração ("First, a photo editor. Nine dollars and ninety-nine cents…") |  |
+| 12 | TELA | subs | destaca "Weather Plus". Narração ("Next, a weather app. Four ninety-nine a month. Nine…") |  |
+| 13 | TELA | subs | destaca "iCloud+". Narração ("And iCloud, where the photos are kept. Two ninety-nine.…") |  |
+| 14 | TELA | subs | destaca "Free Trial". Narração ("Now look at this last line. A puzzle game,…") |  |
+| 15 | WALT câmera | — | Walt fala (fala-230: "That's about three dollars and thirty-three cents a month.…") |  |
+| 16 | QR | qr (phonesecurityguide.gumroad.com) | Walt fala (fala-231: "This code opens my print-at-home workbook, with every step…") |  |
+| 17 | WALT câmera | — | Walt fala (fala-232: "No rush, the link will wait for you. Now,…") |  |
+| 18 | TELA | subdetail | abre a tela `subdetail`. Narração ("Ask one question for each line. Did I use…") | Cut  Cancel what you don't use |
+| 19 | TELA | subdetail | destaca "Cancel Subscription". Narração ("So tap one of them. Near the bottom is…") |  |
+| 20 | TELA | subdetail | toca em "Cancel Subscription". Narração ("Now the line says Expires, with a date. You…") |  |
+| 21 | TELA | subdetail | destaca "Expires". Narração ("And if you ever see no Cancel button at…") |  |
+| 22 | TELA | subs | abre a tela `subs`. Narração ("One careful word about iCloud. That's often where your…") |  |
+| 23 | TELA | subs | destaca "Free Trial". Narração ("Now the puzzle game. Apple says to cancel a…") |  |
+| 24 | WALT câmera | — | Walt fala (fala-233: "My own rule is two days early. Put a…") |  |
+| 25 | TELA | subs | Narração ("And before you say yes to any free trial,…") |  |
+| 26 | TELA | home | tela inicial. Narração ("The second place shows things the subscriptions list doesn't.…") | Place 2  Your purchase history |
+| 27 | TELA | appstore | abre a tela `appstore`. Narração ("Up in the top right corner, there's a small…") |  |
+| 28 | TELA | account | abre a tela `account`. Narração ("Then tap Purchase History. On some iPhones, you tap…") |  |
+| 29 | TELA | account | Narração ("App Store. Your picture. Purchase History. Jot it down…") | App Store › (your picture) › Purchase History |
+| 30 | TELA | history | pausa de 5 s, tela parada com a legenda. abre a tela `history`. Narração ("This is every charge, with a date and a…") |  |
+| 31 | TELA | history | destaca "Last 90 Days". Narração ("At the top, it says Last Ninety Days. Tap…") |  |
+| 32 | WALT câmera | — | Walt fala (fala-234: "Here's what to look for. The same price, on…") |  |
+| 33 | TELA | history | destaca "Coins". Narração ("And on my example phone, here's a surprise. A…") |  |
+| 34 | WALT câmera | — | Walt fala (fala-235: "Four times ninety-nine cents is almost four dollars. Somebody…") |  |
+| 35 | TELA | history | destaca "Search". Narração ("A little trick. If your bank statement shows an…") |  |
+| 36 | TELA | history | Narração ("And if it isn't on this list at all,…") |  |
+| 37 | TELA | settings | volta a Settings. Narração ("So let's make sure nothing gets bought without you.…") | Lock it  Face ID for purchases |
+| 38 | TELA | facepass | abre a tela `facepass`. Narração ("Type your passcode. On iPhones with a Home button,…") |  |
+| 39 | TELA | facepass | destaca "iTunes & App Store". Narração ("Under Use Face ID For, find the switch for…") |  |
+| 40 | TELA | facepass | liga "iTunes & App Store". Narração ("Turn it on, so it's green. Now every purchase…") | Settings › Face ID & Passcode › iTunes & App Store |
+| 41 | TELA | mediapurch | abre a tela `mediapurch`. Narração ("Prefer typing a password? Turn that switch off instead.…") |  |
+| 42 | WALT câmera | — | Walt fala (fala-236: "Before we visit the third place, a quick word…") |  |
+| 43 | WALT câmera + CARTÃO | card guide | cartão `guide`. Walt fala (fala-237: "It's called The Phone Security Guide. A workbook you…") |  |
+| 44 | WALT quadro | card guide | Walt fala (fala-238: "Every step has the full path written out, and…") |  |
+| 45 | WALT quadro | card guide | Walt fala (fala-239: "The link is in the first comment, and at…") |  |
+| 46 | CARTÃO | card refund | cartão `refund`. Narração ("The third place isn't in Settings at all. It's…") | Place 3  reportaproblem.apple.com |
+| 47 | TELA | safari | abre a tela `safari`. Narração ("Open Safari. That's the blue compass. Tap the address…") |  |
+| 48 | TELA | safari | Narração ("Report a problem, all one word, dot apple dot…") | reportaproblem.apple.com |
+| 49 | TELA | reportproblem | pausa de 5 s, tela parada com a legenda. abre a tela `reportproblem`. Narração ("Sign in with the same Apple account you use…") |  |
+| 50 | TELA | reportproblem | destaca "Request a refund". Narração ("You'll see a box that says I'd like to.…") |  |
+| 51 | TELA | reportproblem | destaca "Choose reason". Narração ("Then pick the reason. For example, a child bought…") |  |
+| 52 | TELA | reportproblem | destaca "Submit". Narração ("Choose the purchase from the list. In our example,…") |  |
+| 53 | TELA | reportproblem | Narração ("If you can't see the charge yet, it may…") |  |
+| 54 | WALT câmera | — | Walt fala (fala-240: "Apple doesn't say yes to every request. But asking…") |  |
+| 55 | TELA | reportproblem | Narração ("Apple says to check back in a day or…") |  |
+| 56 | TELA | mail | abre a tela `mail`. Narração ("Now, one warning about Apple charges. Some of them…") | Careful  Fake renewal emails |
+| 57 | TELA | mail | Narração ("That's a scam. There's usually no charge at all.…") |  |
+| 58 | WALT câmera | — | Walt fala (fala-241: "So don't call that number, and don't tap that…") |  |
+| 59 | TELA | subs | abre a tela `subs`. Narração ("If the charge isn't on that list, it's not…") |  |
+| 60 | CARTÃO | card receipt | cartão `receipt`. Narração ("Now let's finish our math. We started at about…") | Our example  before and after |
+| 61 | TELA | card receipt | destaca "Total". Narração ("We canceled the photo editor and the weather app.…") |  |
+| 62 | WALT câmera | — | Walt fala (fala-242: "That's a little over eighteen dollars a month back…") |  |
+| 63 | WALT câmera | — | Walt fala (fala-243: "Your numbers will be different, of course. But now…") |  |
+| 64 | WALT câmera + CARTÃO | card summary | cartão `summary`. Walt fala (fala-244: "Now, a quick quiz. No peeking. Where is the…") |  |
+| 65 | TELA | card summary | revela até o item 1. Narração ("Settings. Your name. Subscriptions.…") |  |
+| 66 | TELA | card summary | revela até o item 2. Narração ("Where do you see every charge, even game coins?…") |  |
+| 67 | TELA | card summary | revela até o item 3. Narração ("When do you cancel a free trial? Two days…") |  |
+| 68 | TELA | card summary | revela até o item 4. Narração ("Where do you ask for your money back? Report…") |  |
+| 69 | WALT câmera | — | revela até o item 5. Walt fala (fala-245: "And what stops anyone buying on your phone? Face…") |  |
+| 70 | WALT câmera | — | Walt fala (fala-246: "So, what was your monthly number? Round it to…") |  |
+| 71 | WALT câmera | — | Walt fala (fala-247: "Now go spend that money on something nicer. A…"). fim do vídeo |  |
 
 ## Telas
 
-Todas as telas no estilo iOS 26 (Liquid Glass: barras e botões de vidro translúcido, fundo agrupado claro), texto em tamanho real do iPhone 17. Nomes fictícios nos exemplos de assinatura (nunca marcas reais de terceiros).
+Todas no estilo iOS 26 (Liquid Glass: barras e botões de vidro translúcido, fundo agrupado claro), texto em tamanho real do iPhone 17. Nomes de apps fictícios nos exemplos (nunca marcas reais de terceiros). Os valores na tela são exatamente os que o Walt soma em voz alta.
 
 - **settings** — título "Settings". Barra de busca no topo. Cartão com foto + "Walter Harper / Apple Account, iCloud, and more". Depois: Wi-Fi, Bluetooth, Cellular, Battery; General, Accessibility, Camera, Control Center, Display & Brightness, Home Screen & App Library, Search, Siri, StandBy, Wallpaper; Notifications, Sounds & Haptics, Focus, Screen Time; Face ID & Passcode, Emergency SOS, Privacy & Security; Game Center, iCloud, Wallet & Apple Pay; Apps. Sem switches.
-- **appleacct** — título "Apple Account" (foto e nome no topo). Itens na ordem: Personal Information, Sign-In & Security, Payment & Shipping, Subscriptions; iCloud, Family, Find My, Media & Purchases; lista de dispositivos. Destaque em Subscriptions.
-- **subs** — título "Subscriptions". Seção ACTIVE: 3 linhas com ícone genérico, nome, preço e data ("PhotoPro Editor — $9.99/month — Renews Dec 18", "Weather Plus — $4.99/month — Renews Jan 3", "iCloud+ — $2.99/month — Renews Dec 22"). Para o passo 3, uma linha "Word Puzzle Deluxe — Free Trial — Ends Dec 9, then $39.99/year" (alvo do `hl Free Trial`). Seção INACTIVE: 2 linhas cinzas "Expired". Muda: no `hl Active` brilha o cabeçalho ACTIVE.
-- **subdetail** — título "Edit Subscription" com nome do app "PhotoPro Editor", lista de planos (✓ "1 Month $9.99"), texto "Renews December 18", botão vermelho "Cancel Subscription" embaixo. No `tap`: alerta "Confirm Cancellation" (Confirm / Not Now) → depois a linha mostra "Expires December 18" em vermelho (`hl Expires`).
-- **appstore** — App Store, aba Today, ícone redondo da conta (foto/iniciais) no canto superior direito (destacado).
-- **account** — folha "Account": nome e e-mail, itens: Apps & Purchase History (em algumas versões) / Purchase History, Notifications, Redeem Gift Card or Code, Send Gift Card by Email, Add Money to Account, Personalized Recommendations, Subscriptions. `hl Purchase History`.
-- **history** — título "Purchase History". Filtro no topo "Last 90 Days ▾", barra de busca "Search". Lista por data: "PhotoPro Editor — $9.99", "Weather Plus — $4.99", "iCloud+ — $2.99", repetindo mês a mês (mesmo valor, mesmo dia). `hl Search`: digita "9.99" e a lista filtra.
-- **mail** — app Mail com um e-mail "Your receipt from Apple" aberto: valor, item, Apple Account (e-mail mascarado).
-- **safari** — Safari iOS 26 com barra de endereço (vidro) embaixo; teclado digitando "reportaproblem.apple.com" (`hl` no endereço).
-- **reportproblem** — site reportaproblem.apple.com: tela de login Apple Account; depois "What can we help you with?" com menu "I'd like to…" → "Request a refund" (`hl`); "Tell us more…" com motivos (`hl Choose reason`) e botão Next; lista de compras com caixas de seleção e botão "Submit" (`hl Submit`).
-- **facepass** — título "Face ID & Passcode" (pede código antes). Seção USE FACE ID FOR: iPhone Unlock (ON), iTunes & App Store (estado inicial OFF → vira ON), Wallet & Apple Pay (ON), Password AutoFill (ON), Other Apps. Depois: Set Up an Alternate Appearance, Reset Face ID, Require Attention for Face ID (ON), Attention Aware Features (ON), Turn Passcode Off, Change Passcode, Stolen Device Protection.
-- **mediapurch** — folha "Media & Purchases": View Account, Password Settings (destacado), Sign Out. Dentro de Password Settings: PURCHASES AND IN-APP PURCHASES: Always Require (✓) / Require After 15 Minutes. (Aparece só com o switch iTunes & App Store desligado.)
-- **home** — tela inicial do iPhone (papel de parede neutro, ícones Settings, App Store, Safari, Mail).
+- **appleacct** — título "Apple Account" (foto e nome no topo). Itens: Personal Information, Sign-In & Security, Payment & Shipping, Subscriptions; iCloud, Family, Find My, Media & Purchases; lista de dispositivos.
+- **subs** — título "Subscriptions". Seção ACTIVE: "PhotoPro Editor — $9.99/month — Renews Dec 18", "Weather Plus — $4.99/month — Renews Jan 3", "iCloud+ — $2.99/month — Renews Dec 22", "Word Puzzle Deluxe — Free Trial — Ends Dec 9, then $39.99/year" (alvo de `hl Free Trial`). Seção INACTIVE: 2 linhas cinzas "Expired". Cada `hl` acende a linha citada e, no canto, um post-it amarelo vai somando: 9.99 → 14.98 → 17.97 → ≈ 21.30/mês.
+- **subdetail** — "Edit Subscription", app "Weather Plus": plano ✓ "1 Month $4.99", "Renews January 3", botão vermelho "Cancel Subscription". No `tap`: alerta "Confirm Cancellation" (Confirm / Not Now) → a linha vira "Expires January 3" em vermelho (`hl Expires`).
+- **appstore** — App Store, aba Today; círculo da conta (foto/iniciais) no canto superior direito, destacado.
+- **account** — folha "Account": nome e e-mail; Purchase History (em algumas versões "Apps & Purchase History" antes), Notifications, Redeem Gift Card or Code, Send Gift Card by Email, Add Money to Account, Personalized Recommendations, Subscriptions.
+- **history** — "Purchase History". Filtro "Last 90 Days ▾" (`hl`), barra "Search". Lista por data com as cobranças repetidas mês a mês (PhotoPro Editor $9.99, Weather Plus $4.99, iCloud+ $2.99) e, no mês passado, 4 linhas "Card Castle — 100 Coins — $0.99" (`hl Coins`). `hl Search`: digita "4.99" e a lista filtra.
+- **facepass** — "Face ID & Passcode" (pede código antes). USE FACE ID FOR: iPhone Unlock (ON), iTunes & App Store (OFF → ON), Wallet & Apple Pay (ON), Password AutoFill (ON), Other Apps. Depois: Set Up an Alternate Appearance, Reset Face ID, Require Attention for Face ID, Attention Aware Features, Turn Passcode Off, Change Passcode, Stolen Device Protection.
+- **mediapurch** — folha "Media & Purchases": View Account, Password Settings (destacado), Sign Out. Dentro: PURCHASES AND IN-APP PURCHASES: Always Require (✓) / Require After 15 Minutes.
+- **safari** — Safari iOS 26, barra de endereço de vidro embaixo; teclado digitando "reportaproblem.apple.com".
+- **reportproblem** — reportaproblem.apple.com: login Apple Account; depois "What can we help you with?" com menu "I'd like to…" → "Request a refund" (`hl`); "Tell us more…" com motivos (`hl Choose reason`) e Next; lista de compras com caixas (Card Castle — 100 Coins marcada) e botão "Submit" (`hl Submit`).
+- **mail** — app Mail com e-mail FALSO: remetente estranho, assunto "Your subscription renewed — $399.99", botão "Call to cancel" e número de telefone; carimbo vermelho "SCAM" aparece no fim da linha.
+- **home** — tela inicial (ícones Settings, App Store, Safari, Mail).
 
 ## Cartões
 
 - **guide** — capa da apostila "The Phone Security Guide" (workbook print-at-home), selos "iPhone + Android", "38 pages", "Print at home". Rodapé: "Link in the first comment".
-- **refund** — título "Charged by mistake?" e 3 linhas: "1. reportaproblem.apple.com", "2. I'd like to… › Request a refund", "3. Choose reason › Submit". Rodapé: "Check back in 1–2 days".
-- **summary** — "Today's 5 checks": 1 Subscriptions → CHECKED; 2 Purchase History → CHECKED; 3 Free trials → cancel 2 days early; 4 reportaproblem.apple.com → refund; 5 Face ID for purchases → ON. Itens aparecem com `reveal`.
+- **refund** — "Place 3: money back" com 3 linhas: "reportaproblem.apple.com", "I'd like to… › Request a refund", "Choose reason › Submit". Rodapé: "Check back in a day or two".
+- **receipt** — recibo de papel comprido (o mesmo da thumbnail): BEFORE: PhotoPro Editor 9.99, Weather Plus 4.99, iCloud+ 2.99, Word Puzzle (yearly) ≈ 3.33 → "≈ $21.30 / month". Depois cada linha cancelada leva um risco vermelho e o total novo "$2.99 / month" aparece circulado (`hl Total`), com a nota "Saved: about $18 a month, $200+ a year (example)".
+- **summary** — "Pop quiz": 5 perguntas, cada resposta aparece com `reveal`: 1 Where are all your subscriptions? → Settings › your name › Subscriptions; 2 Every charge, even game coins? → App Store › your picture › Purchase History; 3 When do you cancel a free trial? → 2 days early; 4 Money back? → reportaproblem.apple.com; 5 Nobody buys without you? → Face ID for purchases ON.
 
 ## Walt
 
-- **fala-225** — "Look at your bank statement. See a small charge from Apple, every month? Most people have no idea what it is." — sério, segura o olhar na câmera, leve inclinação para frente
-- **fala-226** — "Most of the time, it's a subscription. An app you tried once. A free trial you forgot. And it keeps charging, quietly." — conta nos dedos (um app, um teste), tom de quem desvenda
-- **fala-227** — "Your iPhone has one screen that shows every single one of them. Most people have never even opened it." — levanta o indicador, meio sorriso de segredo
-- **fala-228** — "I'll show you that screen, plus four ways to stop paying for things you don't use. Number four can get money back." — caloroso e firme, aceno de promessa
-- **fala-229** — "Read that list slowly. And for each line, ask yourself one simple question. Did I use this last month?" — calmo, devagar, mão aberta como quem lê uma lista
-- **fala-230** — "I put every step from today in a workbook you print at home. Point your camera at the code on the screen." — sorriso, aponta para o lado do QR
-- **fala-231** — "Take your time. The link pops right up. Alright. Number two." — paciente, pequena pausa, aceno
-- **fala-232** — "Here's a little trick. If your bank shows a strange amount, type that amount in the search box." — cúmplice, sobrancelha levantada ("um truque")
-- **fala-233** — "There you go. Now you know where every dollar went. Let's keep going." — satisfeito, sorriso, aceno curto
-- **fala-234** — "The free trial isn't the problem. Forgetting about it is the problem." — sério e gentil, balança a cabeça levemente
-- **fala-235** — "Two days early. That's the rule. Write it on the fridge if you have to." — humor gentil, ri de leve no "fridge"
-- **fala-236** — "Let me stop here for a second. I bet you already found a charge or two you don't need." — relaxa os ombros, tom de conversa
-- **fala-237** — "These menus change with every update. That's why I made The Phone Security Guide." — explicativo, gesto para o cartão
-- **fala-238** — "It's a workbook you print at home, for iPhone and Android. Every step has the full path, and a box to tick." — orgulhoso e simples, mão mostrando "uma folha"
-- **fala-239** — "The link is in the first comment, and at the top of the description. Okay. Number four. Money back." — convite calmo, depois energia no "Number four. Money back."
-- **fala-240** — "Now, Apple doesn't say yes to every request. But it costs you nothing to ask." — honesto, dá de ombros leve, sorriso
-- **fala-241** — "I like that one. A grandchild can borrow your phone for a game, without borrowing your credit card." — divertido, ri de leve, carinhoso
-- **fala-242** — "So here's my rule. Never call the number in that email. And never tap the link." — sério, dedo levantado, firme
-- **fala-243** — "Let's go over it. One. Settings, your name, Subscriptions. Cancel what you don't use. Two. Check your purchase history." — didático, conta nos dedos 1 e 2
-- **fala-244** — "Three. Cancel trials two days early. Four. Report a problem dot apple dot com, for refunds. Five. Face ID for every purchase." — didático, conta nos dedos 3, 4, 5
-- **fala-245** — "How many subscriptions did you find on your phone today? Tell me below. I read every comment." — curioso, sorriso, aponta para baixo (comentários)
-- **fala-246** — "If this saved you a few dollars, share it with a friend who needs it. I'm Walt. Take care of yourself." — caloroso, aceno de despedida
+- **fala-225** — "Grab a pen and an old envelope. Today we find out how much your iPhone charges you, every single month." — animado e prático, mostra uma caneta e um envelope para a câmera
+- **fala-226** — "Not a guess. A real number. Most of us think it's a few dollars. Then we add it up." — sobrancelha levantada, meio sorriso de quem sabe, pausa antes de 'Then we add it up'
+- **fala-227** — "There are only three places to look. Two are on your phone. The third is a website most people never visit." — conta nos dedos: um, dois... e três com ênfase
+- **fala-228** — "By the third place, you'll know your number, and how to ask Apple for some of it back. Let's start counting." — confiante, aceno de cabeça, 'Let's start counting' com energia
+- **fala-229** — "Now let's do the math together, out loud. I'll use the example phone you see on the screen." — óculos na ponta do nariz, tom de contador de bairro, olha para baixo como quem anota
+- **fala-230** — "That's about three dollars and thirty-three cents a month. So our total is about twenty-one dollars and thirty cents. Every month." — faz as contas no ar com o dedo, termina sério em 'Every month'
+- **fala-231** — "This code opens my print-at-home workbook, with every step from today. Just point your phone's camera at it." — sorriso calmo, aponta para o lado do QR
+- **fala-232** — "No rush, the link will wait for you. Now, let's start cutting that twenty-one dollars down." — paciente, depois esfrega as mãos: 'let's start cutting'
+- **fala-233** — "My own rule is two days early. Put a reminder on your calendar the same day you start the trial." — gentil e firme, levanta dois dedos ('two days')
+- **fala-234** — "Here's what to look for. The same price, on the same day, month after month. That's a subscription, every time." — didático, dedo indicador levantado, bate de leve na mesa em 'every time'
+- **fala-235** — "Four times ninety-nine cents is almost four dollars. Somebody loves that game. I have a feeling it was a grandchild." — ri de leve, balança a cabeça com carinho ao falar do neto
+- **fala-236** — "Before we visit the third place, a quick word about something I made for you." — relaxado, tom de conversa, leve inclinação para a câmera
+- **fala-237** — "It's called The Phone Security Guide. A workbook you print at home, for iPhone and for Android." — gesto para o cartão da apostila ao lado
+- **fala-238** — "Every step has the full path written out, and a little box to tick. Menus move around after updates. Paper doesn't." — orgulhoso e simples, mão mostrando 'uma folha', sorriso em 'Paper doesn't'
+- **fala-239** — "The link is in the first comment, and at the top of the description. Now, place three. The money back." — convite calmo, depois energia em 'The money back'
+- **fala-240** — "Apple doesn't say yes to every request. But asking costs nothing, and the sooner you ask, the better." — honesto, dá de ombros leve, sorriso
+- **fala-241** — "So don't call that number, and don't tap that link. Go back to place one instead. Your own Subscriptions list." — sério, dedo levantado, firme
+- **fala-242** — "That's a little over eighteen dollars a month back in your pocket. Over a year, more than two hundred dollars." — satisfeito, bate no envelope imaginário, sorriso largo
+- **fala-243** — "Your numbers will be different, of course. But now you know exactly where to look." — caloroso, mãos abertas, tom realista
+- **fala-244** — "Now, a quick quiz. No peeking. Where is the list of every subscription you pay for?" — brincalhão, cobre os olhos com a mão em 'No peeking'
+- **fala-245** — "And what stops anyone buying on your phone? Face ID for purchases. Five for five? Well done." — aplaude de leve, orgulhoso do espectador
+- **fala-246** — "So, what was your monthly number? Round it to the nearest dollar. Tell me below. I read every comment." — curioso, aponta para baixo (comentários)
+- **fala-247** — "Now go spend that money on something nicer. A good pie, maybe. See you next time." — bem-humorado, piscadela no 'A good pie, maybe', aceno de despedida

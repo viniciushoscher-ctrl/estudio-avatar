@@ -1,75 +1,65 @@
-[w: fala-435] Right now, one of your passwords may be sitting on a list that criminals pass around online.
-[w: fala-436] When a company gets hacked, passwords leak. If you use the same one for your bank, they try it there too.
-[w: fala-437] Your iPhone already checks for this, quietly. It even keeps a list for you. Most people have never looked at it.
-[w: fala-438] Today, five steps to find it and fix it. Stay to the end. Number five is a mistake in almost every kitchen.
-[a: go settings] [p: #1  Detect Compromised Passwords → ON] Number one. Open Settings. That's the gray icon with the gear.
-[a: go apps] Scroll all the way down, and tap Apps.
-[a: go passwordsapp] Find Passwords in the list, and tap it. The list is in alphabetical order, so look under the letter P.
-[a: hl Detect Compromised Passwords] Let me say that again. Settings. Apps. Passwords.
-[p: Settings › Apps › Passwords] Pause here, if you want to write it down.
-[pausa: 5] [a: on Detect Compromised Passwords] Look for a switch called Detect Compromised Passwords. Make sure it's green. If it's gray, tap it.
-Here's what it does. Your iPhone keeps comparing your saved passwords with lists of passwords that leaked from websites. If one of yours shows up, it warns you.
-A warning doesn't mean your iPhone was hacked. It means a website you used was hacked. Your phone is simply the one who noticed, and told you.
-[w: fala-439] And don't worry. Apple says it does this without showing your passwords to Apple. They stay yours.
-On older iPhones, there's no Apps button, and no Passwords app. Go to Settings, then Passwords, then Security Recommendations. The same switch is in there.
-[w: fala-440] There you go. Now your phone is watching for you. But the warnings it already found are still waiting.
-[a: home] [p: #2  Passwords app › Security] Number two. Go to your home screen, and open the Passwords app. Look for the icon with a key on it.
-[a: unlock] It will ask for your face, or your passcode. That's good. That means nobody can open it without you.
-[w: fala-441] [qr] I put every step from today in a workbook you print at home. Point your camera at the code on the screen.
-[w: fala-442] Take your time. The link pops right up. Alright. Let's look at that list.
-[a: go pwhome] On the first screen, you'll see a few boxes. All, Passkeys, Codes, Wi-Fi, and one called Security. Tap Security.
-If your screen looks a little different, that's alright. On some phones these boxes are a list down the side. Look for the word Security.
-[a: hl Security] [p: Passwords › Security] Again. The Passwords app. Security. Pause here, if you're writing it down.
-[pausa: 5] [a: go pwsecurity] This is your list. Each account has a short message under it, that tells you what's wrong.
-[a: hl appeared in a data leak] Some will say the password appeared in a data leak. Those are the urgent ones. Somewhere out there, that password is on a list, and strangers can read it.
-[a: hl reused] Some will say the password is reused. That means you typed the same password on more than one website.
-[a: hl easy to guess] And some will say it's easy to guess. A name, a birthday, or the word password, with a one at the end.
-If your Security list is empty, wonderful. Your passwords are in good shape. Keep watching anyway, because number four is for everybody.
-[w: fala-443] Now, if your list is long, don't feel bad. Mine was long too, the first time. Almost everybody's is.
-[w: fala-444] You don't have to fix them all tonight. Just the right ones, in the right order. That's number three.
-[a: go pwsecurity] [p: #3  Fix the important ones first] Number three. On that same Security list, look for two kinds of accounts. Your email, and anything with money. Your bank, your credit card, your pharmacy.
-[w: fala-445] Why email first? Because your email can reset every other password. It's the key to all the other keys.
-[a: go pwaccount] Tap the account. Then tap Change Password. Your iPhone opens the website or the app for that account.
-[a: hl Use Strong Password] Find the place to change your password. When you tap the new password box, your iPhone offers a strong password. Tap Use Strong Password.
-It's a long jumble of letters and numbers. You never have to remember it, or type it. Your iPhone fills it in for you, with your face.
+[w: fala-435] Every few weeks, the news says another company was hacked, and customers' passwords got out. Maybe yours was one of them.
+[w: fala-436] Here's the strange part. Your iPhone has probably noticed already. It keeps a list, and it's waiting for you to look.
+[w: fala-437] People ask me the same five questions about this, again and again. So today I'll answer all five, in order.
+[w: fala-438] The first question is the big one. How would I even know? Let's find out together, right now.
+[a: go settings] [p: Question 1  How would I even know?] Open Settings, and scroll all the way to the bottom. Tap Apps.
+[a: go apps] The apps are listed in alphabetical order. Slide down to the letter P, and tap Passwords.
+[a: go passwordsapp] Let me say that again. Settings. Apps. Passwords.
+[p: Settings › Apps › Passwords] If you're writing these down, now is a good moment.
+[pausa: 5] [a: on Detect Compromised Passwords] There's a switch called Detect Compromised Passwords. It should be green. If it's gray, give it a tap.
+That's your night watchman. Your iPhone keeps comparing your saved passwords with lists of passwords that leaked from websites. When one matches, it tells you.
+[w: fala-439] And Apple says it does this without showing your passwords to Apple. They stay on your side of the fence.
+On older iPhones, you won't see Apps, or a Passwords app. Go to Settings, then Passwords, then Security Recommendations instead. The same switch lives in there.
+[a: unlock] Now for the list itself. Go to your home screen, and open the Passwords app. It's the one with a key. It will ask for your face, or your passcode. Good. That's the lock doing its job.
+[a: go pwhome] On the first screen, you'll see a few boxes. All, Passkeys, Codes, Wi-Fi, and one called Security. Tap Security. On some iPhones these show up as a list along the side instead.
+[w: fala-440] [qr] This code on your screen opens my printable workbook. Point your camera at it, and wait a second.
+[w: fala-441] No rush at all. It'll be there when you're ready. Now, back to that Security list.
+[a: go pwsecurity] [p: Passwords app › Security] Passwords app. Then Security. This is your answer to question one. Each account here has a short note under it, saying what's wrong.
+If the list is empty, wonderful. Your passwords are in fine shape. Stick around anyway, because question four is about something no phone can fix for you.
+[w: fala-442] Which brings us to question two. The one people ask with a worried face. Was my iPhone hacked?
+[a: hl appeared in a data leak] [p: Question 2  Was my iPhone hacked?] No. A warning here means a website you used was hacked. Your phone is simply the one who noticed, and told you.
+Read the little notes. Some say the password appeared in a data leak. Those are the urgent ones. That password is on a list somewhere, and strangers can read it.
+[a: hl reused] Some say the password is reused. You typed the same one on more than one website. So if one website leaks, a crook can try it on all the others.
+[a: hl easy to guess] And some say it's easy to guess. A grandchild's name, a birthday, or the word password with a one at the end.
+So the order of trouble goes like this. Leaked first. Then reused. Then easy to guess. We'll fix them in roughly that order.
+[w: fala-443] If your list is long, please don't feel embarrassed. Almost everybody's is long, the first time they look.
+[w: fala-444] [a: card guide] Now, these screens shift a little with every update. So I wrote it all down in The Phone Security Guide.
+[w: fala-445] [quadro] It's a workbook you print at home, for iPhone or Android, with every path and a box to tick.
+[w: fala-446] [quadro] The link's waiting in the first comment, and at the top of the description. Alright. Question three.
+[a: go pwsecurity] [p: Question 3  Do I have to change them all?] Not tonight, no. Start with two kinds of accounts. Your email, and anything that touches money. Your bank, your credit card, your pharmacy.
+[w: fala-447] Why email first? Because email can reset every other password you own. It's the key that opens all the other keys.
+[a: go pwaccount] Tap the account in the Security list. Then tap Change Password. Your iPhone opens the website or the app for that account.
+[a: hl Use Strong Password] Find the place to set a new password. When you tap the new password box, your iPhone suggests one. Tap Use Strong Password.
+It's a long jumble of letters and numbers. You never need to remember it, or type it. Your iPhone fills it in for you, after it sees your face.
 If the website asks for your old password first, go back to the Passwords app, tap the account, tap the password, and choose Copy Password. Then paste it in.
-[w: fala-446] Let me say the whole thing again, slowly. Passwords app. Security. Tap the account. Change Password.
-[p: Passwords › Security › (account) › Change Password] Pause here.
-[pausa: 5] [a: hl Change Password] And if a website offers a passkey, say yes. A passkey signs you in with your face, and there's no password to leak.
-If there's one you can't fix right now, you can tap Hide, and it moves out of the way. But please, don't hide your email or your bank.
-[w: fala-447] One a day is plenty. Do your email today, your bank tomorrow. In a week, your list is much shorter.
-[w: fala-448] Next, something a scammer will ask you for on the phone. Never, ever read it to them.
-[a: go pwhome] [p: #4  Codes are never shared] Number four. Verification codes. Those six numbers that come in a text message when you sign in somewhere.
-[a: hl Codes] Inside the Passwords app, there's a box called Codes. Some websites let your iPhone make these codes for you, right here, instead of by text.
-[a: hl Codes] [p: Passwords › Codes] Again. The Passwords app. Codes. Pause here.
-[pausa: 5] Wherever the code comes from, a text, an email, or this screen, the rule is the same. That code is only for you, typed into your own phone.
-[w: fala-449] Here's the trick. Someone calls, says they're from your bank, and says, I just sent you a code. Read it to me.
-[w: fala-450] That code is the last lock on your door. The moment you read it out loud, they're inside.
-Your bank won't call you and ask for that code. Apple won't either. Not the post office, not the police, nobody. If anyone asks, hang up. Then call the number on the back of your card yourself.
-[a: card signinrequest] One more you'll see. When someone signs into your Apple Account on a new device, your iPhone shows a box with a little map. If it wasn't you, tap Don't Allow.
-[w: fala-451] [a: card guide] These screens change with every update. That's why I made The Phone Security Guide. A workbook you print at home.
-[w: fala-452] [quadro] It's for iPhone and for Android, with the full path, and a little box to tick for each step.
-[w: fala-453] [quadro] The link is in the first comment, and at the top of the description. Okay. The one in the kitchen.
-[a: card notebook] [p: #5  The notebook next to the phone] Number five. A lot of us keep a little notebook with every password in it. And where does it live? Right next to the phone.
-[w: fala-454] My neighbor kept hers taped inside the kitchen cabinet. Right above the phone charger. With the passcode on page one.
-Think about who walks through your kitchen in a month. A repair man. A helper. A visitor. A grandchild's new friend. They don't need your phone, if they have the notebook.
-[w: fala-455] Now, I'm not going to tell you to throw it away. Paper doesn't get hacked from far away. That's true.
-[a: hl Notebook] But keep it in a drawer in another room, or a small safe. Never in your purse, never in your wallet, and never next to the phone.
-And never write your iPhone passcode on the same page as your passwords. If someone has both, they have everything.
-Here's a trick that helps. Instead of the whole password, write a hint that only you would understand. The name of your first dog, plus the year you got married, for example.
-[w: fala-456] Better still. Once your passwords live in the Passwords app, locked with your face, the notebook only needs a few.
-[a: go settings] [p: Bonus  AutoFill Passwords → ON] And a bonus. Go back to Settings, and tap General. Then tap AutoFill and Passwords.
-[a: go autofill] Again. Settings. General. AutoFill and Passwords.
-[p: Settings › General › AutoFill & Passwords] Pause here.
-[pausa: 5] [a: on AutoFill Passwords and Passkeys] Turn on AutoFill Passwords and Passkeys. Now, when a website asks for your password, your iPhone offers to fill it in.
-And when you make a new account somewhere, your iPhone offers to save the new password for you. Say yes. It goes straight into the Passwords app.
-[a: hl Passwords] On older iPhones, this lives in Settings, then Passwords, then Password Options.
-[w: fala-457] And here's a nice surprise. AutoFill also protects you from fake websites.
-A fake bank website has a different address, so your iPhone won't offer the password for your real bank. If it doesn't offer, stop, and look very closely at the address before you type anything.
-[w: fala-458] That little pause has saved a lot of people. Your phone noticed something you didn't.
-[a: card summary] [w: fala-459] Let's go over it. One. Detect Compromised Passwords. On. Two. The Security list in the Passwords app.
-[a: reveal 5] [w: fala-460] Three. Email and bank first. Four. Never read a code to anyone. And five. The notebook stays far from the phone.
-[w: fala-461] Do one password a day this week. By Sunday, you'll be safer than most people you know.
-[w: fala-462] How many warnings did you find on your Security list? Tell me below. I read every comment.
-[w: fala-463] And if you know someone who uses the same password everywhere, send them this video. Gently.
-[w: fala-464] [end] A good password is like a good lock. You never think about it, until the day it matters. I'm Walt. Take care.
+You don't need to write the new password down. It goes straight into the Passwords app, and it stays locked behind your face.
+[p: Passwords › Security › (account) › Change Password] So. Passwords app. Security. The account. Change Password. Take a few seconds to write that.
+[pausa: 5] [a: hl Change Password] And if a website offers you a passkey, say yes. A passkey signs you in with your face, and there's no password to leak at all.
+Not every website has passkeys yet. That's alright. A strong password made by your iPhone is the next best thing.
+If there's one you can't fix right now, tap Hide, and it steps out of the way. But please don't hide your email or your bank.
+[w: fala-448] One account a day is plenty. Email today, the bank tomorrow. By next week, that list looks much friendlier.
+[w: fala-449] Question four comes from the phone calls. Someone says, I just sent you a code, can you read it to me?
+[a: go pwhome] [p: Question 4  Can I read the code to them?] Short answer, never. Those six numbers that arrive by text when you sign in are meant for one person. You.
+[a: hl Codes] Inside the Passwords app there's also a box called Codes. Some websites let your iPhone make these codes right here, instead of sending a text. Same rule applies.
+[p: Passwords › Codes] Whether it comes by text, by email, or from this screen, a code is typed into your own phone, by you. It is never read out loud to anyone.
+[w: fala-450] That code is the last lock on your door. The moment you read it to a caller, they're standing in your hallway.
+Scammers sound polite, and they sound rushed. They might say your account is frozen, or that someone is taking your money this very minute. The hurry is the trick.
+Your bank won't call and ask for it. Apple won't either. Not the post office, not the police, nobody. If anyone asks, hang up, and call the number on the back of your card yourself.
+[a: card signinrequest] And one more you may see. When someone signs into your Apple Account on a new device, your iPhone shows a box with a little map. If it wasn't you, tap Don't Allow.
+[w: fala-451] And the last question, usually whispered. Walt, is it alright that I keep my passwords in a little notebook?
+[a: card notebook] [p: Question 5  Is my notebook alright?] Honest answer? Paper can't be hacked from across the ocean. That's true. The trouble is where the notebook lives.
+Most of the time, it's right next to the phone. On the kitchen counter. Taped inside a cabinet. With the passcode on page one.
+Think about who passes through your kitchen in a month. A repair man. A helper. A visitor. A grandchild's new friend. If they have the notebook, they barely need your phone.
+[a: hl Notebook] So keep it in a drawer in another room, or a small safe. Not in your purse, not in your wallet, and never next to the phone. And never write your iPhone passcode on the same page.
+Some families keep one copy with a trusted son or daughter. That's fine too, as long as it's stored somewhere safe, and everyone knows it's private.
+Here's a trick. Instead of the whole password, write a hint only you would understand. The name of your first dog, plus the year you got married, for example.
+[a: go settings] Even better, let your iPhone remember for you. Open Settings, tap General, then tap AutoFill and Passwords.
+[a: go autofill] [p: Settings › General › AutoFill & Passwords] Turn on AutoFill Passwords and Passkeys. Now when a website asks for a password, your iPhone offers to fill it in. And when you make a new account, it offers to save it.
+[a: on AutoFill Passwords and Passkeys] On older iPhones, look in Settings, then Passwords, then Password Options. And there's a bonus. A fake bank website has a different address, so your iPhone won't offer your real bank password there.
+[w: fala-452] If your phone doesn't offer the password, stop. Look closely at the address before you type a single letter.
+[a: card summary] [w: fala-453] Alright, a little quiz. No grades. Where does your iPhone keep the list of leaked passwords? Say it out loud.
+[a: reveal 5] Passwords app, then Security. Which accounts come first? Email, and money. Who gets your text codes? Nobody. Where does the notebook live? Far from the phone. And the switch, Detect Compromised Passwords, stays on.
+[w: fala-454] Five out of five? Then you know more about passwords than a few companies I've read about in the news.
+[w: fala-455] Tonight, open that Security list and fix one account. Your email. Just one. That's all I ask.
+[w: fala-456] Which of these five questions were you secretly wondering about? Or do you have a sixth? Leave it underneath this video.
+[w: fala-457] [end] A good password is like a good lock. You forget it's there, until the day it matters. Goodnight from Walt.

@@ -1,151 +1,147 @@
+Formato: faxina guiada de permissões "vamos limpar juntos", sala por sala (Room 1 Contacts, Room 2 Photos, Room 3 Local Network, Room 4 Bluetooth, Room 5 Calendars) + "back door" (Settings › Apps); CTA antes da última sala; recap em checklist antes/depois; sem passos numerados "Number one".
+
 # Vídeo 25: cenas
 
-Arquivo-fonte: `walt/video25/roteiro.txt` (74 linhas). Número da linha = posição no roteiro.
+Arquivo-fonte: `walt/video25/roteiro.txt`. Número da linha = posição no roteiro.
 
 ## Cenas
 
 | linha | tipo | tela/cartão | o que aparece e o que acontece | legenda |
 |---|---|---|---|---|
-| 1 | WALT câmera | — | Walt fala para a câmera. Fala: "That free flashlight app you downloaded years ago may have a copy …" |  |
-| 2 | WALT câmera | — | Walt fala para a câmera. Fala: "Your daughter's cell. Your grandson's home address. Your doctor's office. All of …" |  |
-| 3 | WALT câmera | — | Walt fala para a câmera. Fala: "You tapped yes on one little pop-up, years ago, and forgot. Your …" |  |
-| 4 | WALT câmera | — | Walt fala para a câmera. Fala: "Today we take back five of those yeses. Stay to the end. …" |  |
-| 5 | TELA | settings | abre a tela `settings`. Fala: "Number one. Open Settings. That's the gray icon with the gear." | #1  Contacts → Limited or None |
-| 6 | TELA | privacy | abre a tela `privacy`. Fala: "Scroll down a little, and tap Privacy and Security. It has a …" |  |
-| 7 | TELA | contacts | abre a tela `contacts`. Fala: "Now tap Contacts." |  |
-| 8 | TELA | contacts | destaca "Contacts". Fala: "Let me say that again. Settings. Privacy and Security. Contacts." |  |
-| 9 | TELA | contacts | mantém a tela. Fala: "Pause here, if you want to write it down." | Settings › Privacy & Security › Contacts |
-| 10 | TELA | contacts | tela parada 5 s para anotar, depois. Fala: "This list shows every app that ever asked for your contacts. Next …" |  |
-| 11 | TELA | contacts | destaca "Full Access". Fala: "Full Access means that app can read every name, every phone number, …" |  |
-| 12 | WALT câmera | — | Walt fala para a câmera. Fala: "So ask yourself one question, for each app on this list. Does …" |  |
-| 13 | TELA | contactsapp | abre a tela `contactsapp`. Fala: "Tap an app you're not sure about. Let's say this word game. …" |  |
-| 14 | TELA | contactsapp | marca a opção "None" (✓). Fala: "Choose None, and the app can't see your contacts at all." |  |
-| 15 | TELA | contactsapp | marca a opção "Limited Access" (✓). Fala: "Or choose Limited Access, and pick only the few people that app …" |  |
-| 16 | TELA | contactsapp | mantém a tela. Fala: "On older iPhones, you'll see a plain switch instead of these choices. …" |  |
-| 17 | QR | qr | Walt fala para a câmera. Fala: "I put every one of these steps in a workbook you print …" |  |
-| 18 | WALT câmera | — | Walt fala para a câmera. Fala: "Take your time. The link pops right up. Alright. Number two." |  |
-| 19 | TELA | privacy | abre a tela `privacy`. Fala: "Number two. Tap Back, to Privacy and Security. Then tap Photos." | #2  Photos → Limited Access |
-| 20 | TELA | photos | abre a tela `photos`. Fala: "Again. Settings. Privacy and Security. Photos." |  |
-| 21 | TELA | photos | mantém a tela. Fala: "Pause here." | Settings › Privacy & Security › Photos |
-| 22 | TELA | photos | tela parada 5 s para anotar, depois. Fala: "Same idea. Next to each app, it says Full Access, Limited Access, …" |  |
-| 23 | TELA | photos | destaca "Full Access". Fala: "Now think about what's in your photos. Your grandkids' faces. A picture …" |  |
-| 24 | TELA | photosapp | abre a tela `photosapp`. Fala: "Tap an app that has Full Access." |  |
-| 25 | TELA | photosapp | marca a opção "Limited Access" (✓). Fala: "If it only needs a picture now and then, choose Limited Access. …" |  |
-| 26 | TELA | photosapp | marca a opção "None" (✓). Fala: "And if you never share photos from that app, choose None." |  |
-| 27 | TELA | photosapp | mantém a tela. Fala: "Don't worry about breaking anything. If the app needs a picture later, …" |  |
-| 28 | WALT câmera | — | Walt fala para a câmera. Fala: "There you go. Your photo album belongs to you again. Let's keep …" |  |
-| 29 | WALT câmera | — | Walt fala para a câmera. Fala: "This next one has a funny name, but it matters. Most people …" |  |
-| 30 | TELA | privacy | abre a tela `privacy`. Fala: "Number three. Tap Back, and scroll down to Local Network." | #3  Local Network |
-| 31 | TELA | localnet | abre a tela `localnet`. Fala: "Let me say that again. Settings. Privacy and Security. Local Network." |  |
-| 32 | TELA | localnet | mantém a tela. Fala: "Pause here." | Settings › Privacy & Security › Local Network |
-| 33 | TELA | localnet | tela parada 5 s para anotar, depois. Fala: "Your local network is everything hooked up to the Wi-Fi in your …" |  |
-| 34 | TELA | localnet | destaca "Coupon Hunter". Fala: "Every app on this list asked to look around your home Wi-Fi …" |  |
-| 35 | TELA | localnet | destaca "Doorbell Cam". Fala: "Some apps really need it. The app for your TV, your printer, …" |  |
-| 36 | TELA | localnet | desliga o switch "Coupon Hunter" (fica cinza). Fala: "But a game, a shopping app, or a coupon app has no …" |  |
-| 37 | TELA | localnet | mantém a tela. Fala: "Turning it off doesn't break the app. It can still use the …" |  |
-| 38 | TELA | localnet | mantém a tela. Fala: "If your screen looks a little different, that's alright. Every update moves …" |  |
-| 39 | WALT câmera | — | Walt fala para a câmera. Fala: "Let me stop here a second. You just closed three doors most …" |  |
-| 40 | WALT câmera + CARTÃO | card guide | cartão `guide`. Fala: "These menus move around with every update. That's why I made The …" |  |
-| 41 | WALT quadro | card guide | Walt fala para a câmera. Fala: "It's a workbook you print at home, for iPhone and for Android. …" |  |
-| 42 | WALT quadro | card guide | Walt fala para a câmera. Fala: "The link is in the first comment, and at the top of …" |  |
-| 43 | TELA | privacy | abre a tela `privacy`. Fala: "Number four. Tap Back again, and tap Bluetooth. This is the one …" | #4  Bluetooth |
-| 44 | TELA | bluetooth | abre a tela `bluetooth`. Fala: "Again. Settings. Privacy and Security. Bluetooth." |  |
-| 45 | TELA | bluetooth | mantém a tela. Fala: "Pause here." | Settings › Privacy & Security › Bluetooth |
-| 46 | TELA | bluetooth | tela parada 5 s para anotar, depois. Fala: "You'd think Bluetooth is just for your hearing aids, your car, and …" |  |
-| 47 | WALT câmera | — | Walt fala para a câmera. Fala: "But some apps ask for Bluetooth so they can sense little gadgets …" |  |
-| 48 | TELA | bluetooth | destaca "Coupon Hunter". Fala: "Some stores put small Bluetooth beacons on the shelves. A store app …" |  |
-| 49 | TELA | bluetooth | destaca "Hearing Aid". Fala: "Now look down your list. Your hearing aid app, your car app, …" |  |
-| 50 | TELA | bluetooth | desliga o switch "Coupon Hunter" (fica cinza). Fala: "A store app, a coupon app, a game? Turn them off. They …" |  |
-| 51 | TELA | bluetooth | mantém a tela. Fala: "And if you turn off the wrong one, nothing breaks for good. …" |  |
-| 52 | TELA | privacy | abre a tela `privacy`. Fala: "Number five. Tap Back, and tap Calendars." | #5  Calendars → Add Events Only |
-| 53 | TELA | calendars | abre a tela `calendars`. Fala: "Let me say that again. Settings. Privacy and Security. Calendars." |  |
-| 54 | TELA | calendars | mantém a tela. Fala: "Pause here." | Settings › Privacy & Security › Calendars |
-| 55 | TELA | calendars | tela parada 5 s para anotar, depois. Fala: "Your calendar knows a lot about you. Your doctor appointments. Your trips. …" |  |
-| 56 | TELA | calendars | destaca "Full Access". Fala: "Next to each app, it says Full Access, Add Events Only, or …" |  |
-| 57 | TELA | calendars | marca a opção "Add Events Only" (✓). Fala: "Here's a nice trick. If an app only needs to put something …" |  |
-| 58 | TELA | calendars | marca a opção "None" (✓). Fala: "And if you can't remember why an app is even on this …" |  |
-| 59 | WALT câmera | — | Walt fala para a câmera. Fala: "There you go. Your schedule is nobody's business but yours." |  |
-| 60 | TELA | privacy | abre a tela `privacy`. Fala: "And a bonus. On some iPhones, this same list also has Files …" | Bonus  One app, every permission |
-| 61 | TELA | settings | volta ao topo de Ajustes (`settings`). Fala: "Now here's the quick way to check one app at a time. …" |  |
-| 62 | TELA | applist | abre a tela `applist`. Fala: "Find an app you don't fully trust. Let's say a game you …" |  |
-| 63 | TELA | appperm | abre a tela `appperm`. Fala: "Right at the top, you'll see everything that app is allowed to …" |  |
-| 64 | TELA | appperm | destaca "Contacts". Fala: "Again. Settings. Apps. Then the app's name. Anything you don't like, tap …" |  |
-| 65 | TELA | appperm | mantém a tela. Fala: "Pause here." | Settings › Apps › App Name |
-| 66 | TELA | appperm | tela parada 5 s para anotar, depois; desliga o switch "Bluetooth" (fica cinza). Fala: "I like this screen. You see the whole picture for one app, …" |  |
-| 67 | WALT câmera | — | Walt fala para a câmera. Fala: "And here's the part nobody tells you. When a new app pops …" |  |
-| 68 | CARTÃO | card dontallow | cartão `dontallow`. Fala: "Tap Don't Allow. If the app truly needs it later, it will …" |  |
-| 69 | WALT câmera | — | Walt fala para a câmera. Fala: "And that app you haven't opened in a year? Just delete it. …" |  |
-| 70 | WALT câmera + CARTÃO | card summary | cartão `summary`. Fala: "Let's go over it. One. Contacts, limited or none. Two. Photos, limited …" |  |
-| 71 | WALT câmera | — | Walt fala para a câmera. Fala: "Three. Local Network, off for apps that don't need your Wi-Fi." |  |
-| 72 | WALT câmera | — | recap revela até o item 5. Fala: "Four. Bluetooth, only for your real gadgets. And five. Calendars, add events …" |  |
-| 73 | WALT câmera | — | Walt fala para a câmera. Fala: "Which app surprised you most on those lists? Tell me below. I …" |  |
-| 74 | WALT câmera | — | último plano, fim. Fala: "Tonight, help someone you love check their lists too. I'm Walt. Take …" |  |
+| 1 | WALT câmera | — | Walt fala (fala-585) · “Think of your iPhone as a house. Over the…” | — |
+| 2 | WALT câmera | — | Walt fala (fala-586) · “One got your address book, with your daughter's cell…” | — |
+| 3 | WALT câmera | — | Walt fala (fala-587) · “So today, you and I are going to walk…” | — |
+| 4 | WALT câmera | — | Walt fala (fala-588) · “Five rooms. The third one is a room most…” | — |
+| 5 | TELA | settings | abre tela settings · “Open your Settings app. Then scroll down a little,…” | Room 1  Contacts |
+| 6 | TELA | privacy | abre tela privacy · “Tap it. Think of this screen as the hallway…” | — |
+| 7 | TELA | contacts | abre tela contacts · “The first room is Contacts. Tap Contacts.…” | — |
+| 8 | TELA | contacts | “So that's Settings, then Privacy and Security, then Contacts.…” | Settings › Privacy & Security › Contacts |
+| 9 | TELA | contacts | pausa 5 s parada · “You're looking at every app that ever asked to…” | — |
+| 10 | TELA | contacts | destaca Full Access · “Full Access is the big one. That app can…” | — |
+| 11 | WALT câmera | — | Walt fala (fala-589) · “One question for this room. Would I hand this…” | — |
+| 12 | TELA | contactsapp | abre tela contactsapp · “Let's try one together. Tap the word game. You'll…” | — |
+| 13 | TELA | contactsapp | marca None · “None means the game sees nobody at all. For…” | — |
+| 14 | TELA | contactsapp | marca Limited Access · “Limited Access is for apps that need just a…” | — |
+| 15 | TELA | contactsapp | “On older iPhones, you'll see a simple switch here…” | — |
+| 16 | QR | qr | Walt fala (fala-590) · “Quick break. This code opens my printable workbook. Hold…” | — |
+| 17 | WALT câmera | — | Walt fala (fala-591) · “No rush at all. I'll wait right here. Then…” | — |
+| 18 | TELA | privacy | abre tela privacy · “Tap Back once, and you're in the hallway again.…” | Room 2  Photos |
+| 19 | TELA | photos | abre tela photos · “Settings. Privacy and Security. Photos. Same hallway, different door.…” | — |
+| 20 | TELA | photos | “Next to each app, you'll see words like Full…” | Settings › Privacy & Security › Photos |
+| 21 | TELA | photos | destaca Full Access · “Now think about what lives in your photo album.…” | — |
+| 22 | TELA | photosapp | abre tela photosapp · “Tap an app that says Full Access. On my…” | — |
+| 23 | TELA | photosapp | marca Limited Access · “Choose Limited Access. Then pick just the photos you…” | — |
+| 24 | TELA | photosapp | marca None · “And if you never send pictures from that app…” | — |
+| 25 | TELA | photosapp | “One more choice you may see is Add Photos…” | — |
+| 26 | TELA | photosapp | “If you guess wrong, nothing breaks. The next time…” | — |
+| 27 | WALT câmera | — | Walt fala (fala-592) · “Two rooms tidied up already. See? This isn't hard.…” | — |
+| 28 | TELA | privacy | abre tela privacy · “Now the room I promised you. Tap Back, and…” | Room 3  Local Network |
+| 29 | TELA | localnet | abre tela localnet · “Settings. Privacy and Security. Local Network. It's a funny…” | — |
+| 30 | TELA | localnet | “Your local network is everything connected to the Wi-Fi…” | Settings › Privacy & Security › Local Network |
+| 31 | TELA | localnet | destaca Coupon Hunter · “Every app on this list asked for permission to…” | — |
+| 32 | WALT câmera | — | Walt fala (fala-593) · “Exactly. It doesn't need to. That's why this room…” | — |
+| 33 | TELA | localnet | destaca Doorbell Cam · “Some apps do belong here. The app for your…” | — |
+| 34 | TELA | localnet | desliga switch Coupon Hunter · “Games, shopping apps, coupon apps? Switch them off. They…” | — |
+| 35 | TELA | localnet | “If something stops working later, like printing from one…” | — |
+| 36 | WALT câmera | — | Walt fala (fala-594) · “Three rooms done. You're already ahead of most people…” | — |
+| 37 | TELA | privacy | abre tela privacy · “Room four is Bluetooth. Back to the hallway, and…” | Room 4  Bluetooth |
+| 38 | TELA | bluetooth | abre tela bluetooth · “Settings. Privacy and Security. Bluetooth.…” | — |
+| 39 | TELA | bluetooth | “Pause it here if you're writing these down. Bluetooth…” | Settings › Privacy & Security › Bluetooth |
+| 40 | TELA | bluetooth | pausa 5 s parada · “For those, it's wonderful. But some apps ask for…” | — |
+| 41 | TELA | bluetooth | destaca Coupon Hunter · “Some stores put small Bluetooth beacons on their shelves.…” | — |
+| 42 | WALT câmera | — | Walt fala (fala-595) · “I just wanted a coupon for paper towels. I…” | — |
+| 43 | TELA | bluetooth | destaca Hearing Aid · “Your hearing aid app, your car app, your fitness…” | — |
+| 44 | TELA | bluetooth | desliga switch Coupon Hunter · “Store apps, coupon apps, games, and any name you…” | — |
+| 45 | WALT câmera + CARTÃO | card guide | cartão guide · Walt fala (fala-596) · “Before the last room, a word about The Phone…” | — |
+| 46 | WALT quadro | card guide | Walt fala (fala-597) · “It's a workbook you print at home, for iPhone…” | — |
+| 47 | WALT quadro | card guide | Walt fala (fala-598) · “When Apple moves things again, you'll still know where…” | — |
+| 48 | TELA | privacy | abre tela privacy · “Last room. Calendars. Back to the hallway one more…” | Room 5  Calendars |
+| 49 | TELA | calendars | abre tela calendars · “Settings. Privacy and Security. Calendars.…” | — |
+| 50 | TELA | calendars | “Your calendar knows your doctor visits, your trips, and…” | Settings › Privacy & Security › Calendars |
+| 51 | TELA | calendars | destaca Full Access · “Full Access means the app can read everything on…” | — |
+| 52 | TELA | calendars | marca Add Events Only · “For an airline app or a restaurant app, Add…” | — |
+| 53 | TELA | calendars | marca None · “And for any app on this list you can't…” | — |
+| 54 | WALT câmera | — | Walt fala (fala-599) · “And with that, every room in the house has…” | — |
+| 55 | TELA | settings | volta a Ajustes · “One more trick before you go. Sometimes it's easier…” | The back door  Settings › Apps › (app name) |
+| 56 | TELA | applist | abre tela applist · “The list is in alphabetical order. Find an app…” | — |
+| 57 | TELA | appperm | abre tela appperm · “Right at the top, you'll see everything that app…” | — |
+| 58 | TELA | appperm | desliga switch Bluetooth · “Anything you don't like, tap it and change it…” | — |
+| 59 | TELA | appperm | “Do it with a cup of coffee on a…” | — |
+| 60 | TELA | appperm | destaca Location · “While you're on this screen, peek at Location too.…” | — |
+| 61 | WALT câmera | — | Walt fala (fala-600) · “And when a new app pops up asking for…” | — |
+| 62 | CARTÃO | card dontallow | cartão dontallow · “If the app truly needs it later, it will…” | — |
+| 63 | WALT câmera | — | Walt fala (fala-601) · “Haven't opened an app in a year? Delete it.…” | — |
+| 64 | WALT câmera + CARTÃO | card summary | cartão summary · Walt fala (fala-602) · “Here's our checklist, before and after. Contacts went from…” | — |
+| 65 | WALT câmera | — | Walt fala (fala-603) · “Local Network, off for apps that don't need your…” | — |
+| 66 | WALT câmera | — | revela itens até 5 · Walt fala (fala-604) · “And Calendars, down to Add Events Only, or None.…” | — |
+| 67 | WALT câmera | — | Walt fala (fala-605) · “Which room gave you the biggest surprise? Put the…” | — |
+| 68 | WALT câmera | — | Walt fala (fala-606) · fim do vídeo · “Next time you visit a friend, offer to tidy…” | — |
 
 ## Telas
 
-Visual do iOS 26 (iPhone 17): fundo cinza-claro do Ajustes, listas agrupadas em cartões arredondados, barra de busca e botão Back em "Liquid Glass" (vidro translúcido), texto no tamanho real do sistema. Nomes de apps de terceiros abaixo são fictícios (não usar marcas reais).
+Visual do iOS 26 (iPhone 17): fundo cinza-claro do Ajustes, listas agrupadas em cartões arredondados, barra de busca e botão Back em "Liquid Glass", texto no tamanho real. Nomes de apps de terceiros são fictícios (sem marcas reais). Fio visual do vídeo: em cada "Room", um pequeno ícone de porta com o nome do cômodo no canto superior esquerdo (Room 1 Contacts ... Room 5 Calendars).
 
 ### `settings` — Settings
-Ordem real (resumida): busca no topo · cartão da conta (nome, "Apple Account, iCloud+, and more") · Airplane Mode (switch off), Wi-Fi, Bluetooth, Cellular, Personal Hotspot, Battery · General, Accessibility, Camera, Control Center, Display & Brightness, Home Screen & App Library, Search, Siri, StandBy, Wallpaper · Notifications, Sounds & Haptics, Focus, Screen Time · Face ID & Passcode, Emergency SOS, **Privacy & Security** (ícone mão branca em quadrado azul) · Game Center, iCloud, Wallet & Apple Pay · **Apps** (último item). Muda: rola até Privacy & Security (linha 6) e, depois, até o fim para Apps (linha 61).
+Busca · cartão da conta (nome, "Apple Account, iCloud+, and more") · Airplane Mode (off), Wi-Fi, Bluetooth, Cellular, Personal Hotspot, Battery · General, Accessibility, Camera, Control Center, Display & Brightness … · Notifications, Sounds & Haptics, Focus, Screen Time · Face ID & Passcode, Emergency SOS, **Privacy & Security** (mão branca em quadrado azul) · Game Center, iCloud, Wallet & Apple Pay · **Apps** (último). Muda: rola até Privacy & Security; na "back door" (`root`), rola até o fim e toca Apps.
 
-### `privacy` — Privacy & Security
-Ordem: Location Services (On) · Tracking · Calendars · **Contacts** · Files & Folders · Health · Home · Media & Apple Music · **Photos** · Reminders · Accessories · **Bluetooth** · Camera · **Local Network** · Microphone · Motion & Fitness · Nearby Interactions · Speech Recognition … · App Privacy Report. À direita de cada categoria, o número de apps (ex.: "6"). Muda: destaca e abre Contacts, Photos, Local Network, Bluetooth e Calendars, em momentos diferentes.
+### `privacy` — Privacy & Security ("o corredor")
+Location Services (On) · Tracking · **Calendars** · **Contacts** · Files & Folders · Health · Home · Media & Apple Music · **Photos** · Reminders · Accessories · **Bluetooth** · Camera · **Local Network** · Microphone · Motion & Fitness · … · App Privacy Report. À direita de cada categoria, o número de apps. Muda: cada volta ao corredor destaca o próximo cômodo.
 
 ### `contacts` — Contacts
-Texto do topo: "Apps that have requested access to your contacts will appear here." Lista (app à esquerda, nível de acesso em cinza à direita): Coupon Hunter — Full Access · FamilyChat — Full Access · Flashlight Pro — Full Access · Word Garden — Full Access · Pharmacy Plus — Limited Access. Muda: destaque em "Full Access".
+Texto do topo: "Apps that have requested access to your contacts will appear here." Lista (app — nível em cinza): Coupon Hunter — Full Access · FamilyChat — Limited Access · Flashlight Pro — Full Access · Word Garden — Full Access. Muda: destaque em "Full Access".
 
 ### `contactsapp` — Word Garden (Contacts)
-Título "Word Garden". Opções com marca ✓: None · Limited Access · Full Access (✓ inicial). Rodapé cinza explicando o acesso. Muda: ✓ vai para None (linha 14), depois para Limited Access (linha 15), quando aparece abaixo o botão azul "Edit Selected Contacts" e a contagem de contatos escolhidos (ex.: "3 contacts").
+Opções com ✓: None · Limited Access · Full Access (✓ inicial). Muda: ✓ vai para None; depois Limited Access, quando aparece "Edit Selected Contacts" e a contagem (ex.: "3 contacts").
 
 ### `photos` — Photos
-Lista: Coupon Hunter — Full Access · Photo Print Shop — Full Access · FamilyChat — Limited Access · Word Garden — Add Photos Only · Safari — Private Access · Flashlight Pro — None. Muda: destaque em "Full Access".
+Lista: Coupon Hunter — Full Access · Photo Print Shop — Full Access · FamilyChat — Limited Access · Pharmacy Plus — Add Photos Only · Flashlight Pro — None. Muda: destaque em "Full Access"; na fala sobre Add Photos Only, destaque leve em Pharmacy Plus.
 
 ### `photosapp` — Photo Print Shop (Photos)
-Opções ✓: None · Limited Access · Full Access (✓ inicial). Muda: ✓ vai para Limited Access (aparece "Edit Selected Photos" e miniaturas de 2 fotos), depois para None.
+Opções ✓: None · Limited Access · Full Access (✓ inicial). Muda: ✓ para Limited Access (aparece "Edit Selected Photos" com 2 miniaturas), depois para None.
 
 ### `localnet` — Local Network
-Texto do topo: "Apps that have requested access to find and connect to devices on your local network will appear here." Switches (todos verdes no início): Living Room TV · PrintHelper · Doorbell Cam · Coupon Hunter · Word Garden. Muda: destaque em Coupon Hunter, depois em Doorbell Cam; switch de Coupon Hunter fica cinza (off).
+Texto do topo: "Apps that have requested access to find and connect to devices on your local network will appear here." Switches (todos verdes): Living Room TV · PrintHelper · Doorbell Cam · Coupon Hunter · Word Garden. Muda: destaque em Coupon Hunter, depois em Doorbell Cam; Coupon Hunter fica cinza.
 
 ### `bluetooth` — Bluetooth
-Texto do topo: "Apps that have requested access to Bluetooth will appear here." Switches (todos verdes): Hearing Aid · MyCar · FitBand · Bathroom Scale · Coupon Hunter · Word Garden. Muda: destaque em Coupon Hunter, depois em Hearing Aid; switch de Coupon Hunter fica cinza (off).
+Texto do topo: "Apps that have requested access to Bluetooth will appear here." Switches (verdes): Hearing Aid · MyCar · FitBand · Bathroom Scale · Coupon Hunter · Word Garden. Muda: destaque em Coupon Hunter, depois Hearing Aid; Coupon Hunter fica cinza.
 
 ### `calendars` — Calendars
-Lista: TableTime — Full Access · Airline Trips — Add Events Only · Coupon Hunter — Full Access · Word Garden — Full Access. Muda: destaque em "Full Access"; no `check Add Events Only` abre o detalhe de TableTime (opções ✓: None · Add Events Only · Full Access) e a ✓ passa para Add Events Only; no `check None` o detalhe é o de Coupon Hunter e a ✓ passa para None.
+Lista: TableTime — Full Access · Airline Trips — Full Access · Coupon Hunter — Full Access. Muda: destaque em "Full Access"; no `check Add Events Only` abre o detalhe de Airline Trips (✓: None · Add Events Only · Full Access) e a ✓ vai para Add Events Only; no `check None` abre Coupon Hunter e a ✓ vai para None.
 
 ### `applist` — Apps
-Lista alfabética com ícones: App Store, Books, Calculator, Calendar, Camera, Contacts … Coupon Hunter … Photos … Word Garden. Muda: rola até Word Garden e toca.
+Lista alfabética com ícones: App Store, Books, Calculator, Calendar, Camera … Coupon Hunter … Word Garden. Muda: rola até Word Garden e toca.
 
 ### `appperm` — Word Garden
-Seção "Allow Word Garden to Access": Location — Never · Photos — Limited Access · Contacts — Full Access · Bluetooth (switch verde) · Local Network (switch verde) · Siri & Search · Notifications · Background App Refresh (switch) · Cellular Data (switch). Muda: destaque em Contacts; depois switch Bluetooth fica cinza (off).
+"Allow Word Garden to Access": Location — Always · Photos — Limited Access · Contacts — Full Access · Bluetooth (switch verde) · Local Network (switch verde) · Siri & Search · Notifications · Background App Refresh · Cellular Data. Muda: switch Bluetooth fica cinza; depois destaque em Location (abre opções Never · Ask Next Time Or When I Share · While Using the App · Always).
 
 ## Cartões
 
-- `qr` — QR code ENORME para phonesecurityguide.gumroad.com, com o texto "The Phone Security Guide · print-at-home workbook" e a URL em letras grandes.
-- `guide` — capa da apostila "The Phone Security Guide" (workbook para imprimir, iPhone e Android); com Walt no quadro menor ao lado nas linhas `[quadro]`; rodapé "Link in the first comment · top of the description".
-- `dontallow` — simulação do pedido do sistema: "“Word Garden” Would Like to Access Your Contacts" com dois botões, "Don't Allow" (destacado com círculo vermelho) e "Continue". Texto grande embaixo: "You can always say Don't Allow".
-- `summary` — recap com 5 itens (de `resumo.json`), revelados um a um até `reveal 5`: Contacts — Limited or None · Photos — Limited Access · Local Network — OFF for apps that don't need it · Bluetooth — only your real gadgets · Calendars — Add Events Only or None.
+- `qr` — QR code ENORME para phonesecurityguide.gumroad.com, com "The Phone Security Guide · print-at-home workbook" e a URL grande. Fundo rosa-claro (cor do vídeo).
+- `guide` — capa da apostila "The Phone Security Guide" (workbook para imprimir, iPhone e Android); Walt no quadro menor nas linhas `[quadro]`; rodapé "Link in the first comment · top of the description".
+- `dontallow` — pedido do sistema: "“Word Garden” Would Like to Access Your Contacts", botões "Don't Allow" (círculo verde) e "Continue". Texto grande: "Don't Allow is a polite answer".
+- `summary` — checklist ANTES/DEPOIS em duas colunas (de `resumo.json`), cada linha marcada com ✓ até `reveal 5`: Contacts (Full Access → Limited or None) · Photos (Full Access → Limited Access) · Local Network (all on → off for apps that don't need it) · Bluetooth (all on → only your real gadgets) · Calendars (Full Access → Add Events Only or None). Ícone de chave em cada linha.
 
 ## Walt
 
-- `fala-585` — "That free flashlight app you downloaded years ago may have a copy of every name, number, and address in your phone." — sério, olhar direto, leve inclinação para frente
-- `fala-586` — "Your daughter's cell. Your grandson's home address. Your doctor's office. All of it, handed to a company you never heard of." — preocupado, conta nos dedos
-- `fala-587` — "You tapped yes on one little pop-up, years ago, and forgot. Your iPhone didn't. That yes stays until you take it back." — tom de confidência, leve balançar de cabeça
-- `fala-588` — "Today we take back five of those yeses. Stay to the end. Number four is the one almost nobody checks." — firme e acolhedor, aponta para a câmera no fim
-- `fala-589` — "So ask yourself one question, for each app on this list. Does this app really need my whole address book?" — pensativo, mão no queixo
-- `fala-590` — "I put every one of these steps in a workbook you print at home. Point your camera at the code." — caloroso, aponta para o lado onde está o QR
-- `fala-591` — "Take your time. The link pops right up. Alright. Number two." — paciente, sorriso leve
-- `fala-592` — "There you go. Your photo album belongs to you again. Let's keep going." — satisfeito, aceno de cabeça
-- `fala-593` — "This next one has a funny name, but it matters. Most people scroll right past it." — curioso, sobrancelha levantada
-- `fala-594` — "Let me stop here a second. You just closed three doors most people don't even know are open." — orgulhoso do espectador, sorriso
-- `fala-595` — "These menus move around with every update. That's why I made The Phone Security Guide." — sério, explicativo
-- `fala-596` — "It's a workbook you print at home, for iPhone and for Android. Every switch from today, with a little box to tick." — caloroso, gesto com a mão aberta
-- `fala-597` — "The link is in the first comment, and at the top of the description. Okay. Number four." — convidativo, aponta para baixo
-- `fala-598` — "But some apps ask for Bluetooth so they can sense little gadgets nearby. That can tell them where you are standing." — confidente, inclina-se um pouco
-- `fala-599` — "There you go. Your schedule is nobody's business but yours." — surpreso, leve gesto de 'imagine só'
-- `fala-600` — "And here's the part nobody tells you. When a new app pops up a question, you don't have to say yes." — conselho de avô, dedo levantado
-- `fala-601` — "And that app you haven't opened in a year? Just delete it. That's the best privacy setting of all." — bem-humorado, sorriso de canto
-- `fala-602` — "Let's go over it. One. Contacts, limited or none. Two. Photos, limited access." — recapitulando, conta nos dedos (1, 2)
-- `fala-603` — "Three. Local Network, off for apps that don't need your Wi-Fi." — conta nos dedos (3)
-- `fala-604` — "Four. Bluetooth, only for your real gadgets. And five. Calendars, add events only, or none." — conta nos dedos (4, 5), aceno
-- `fala-605` — "Which app surprised you most on those lists? Tell me below. I read every comment." — curioso, convida a comentar
-- `fala-606` — "Tonight, help someone you love check their lists too. I'm Walt. Take care of yourself." — caloroso, despedida com aceno
+- **fala-585** (linha 1): "Think of your iPhone as a house. Over the years, you handed out keys to apps you barely remember downloading." — calmo, gesto de desenhar uma casinha no ar
+- **fala-586** (linha 2): "One got your address book, with your daughter's cell and your grandson's home address. Another got every photo you ever took." — preocupado, conta nos dedos
+- **fala-587** (linha 3): "So today, you and I are going to walk through that house together, room by room, and collect a few keys back." — acolhedor, convida com a mão aberta
+- **fala-588** (linha 4): "Five rooms. The third one is a room most people don't even know they have. Get your phone, and let's start." — animado, ergue o celular para a câmera
+- **fala-589** (linha 11): "One question for this room. Would I hand this app my paper address book? If not, no digital one either." — pensativo, mão no queixo
+- **fala-590** (linha 16): "Quick break. This code opens my printable workbook. Hold your camera over it, whenever you're ready." — descontraído, aponta para o lado do QR
+- **fala-591** (linha 17): "No rush at all. I'll wait right here. Then we head down the hall to room two." — paciente, recosta-se, sorriso
+- **fala-592** (linha 27): "Two rooms tidied up already. See? This isn't hard. It's just a little housekeeping." — satisfeito, bate as mãos de leve como quem tirou pó
+- **fala-593** (linha 32): "Exactly. It doesn't need to. That's why this room surprises so many people." — cúmplice, sobrancelhas levantadas
+- **fala-594** (linha 36): "Three rooms done. You're already ahead of most people I know. Only two to go." — orgulhoso do espectador, polegar para cima
+- **fala-595** (linha 42): "I just wanted a coupon for paper towels. I never signed up to be followed down the cereal aisle." — humor seco, revira os olhos de leve
+- **fala-596** (linha 45): "Before the last room, a word about The Phone Security Guide. I made it for exactly this kind of housekeeping." — tom de conversa, pega a apostila
+- **fala-597** (linha 46): "It's a workbook you print at home, for iPhone and for Android, with every path written out and a box to check." — mostra a apostila, folheia
+- **fala-598** (linha 47): "When Apple moves things again, you'll still know where to look. Link's in the first comment, and atop the description." — aponta para baixo (descrição)
+- **fala-599** (linha 54): "And with that, every room in the house has been tidied. Well done, really." — caloroso, aplauso curto
+- **fala-600** (linha 61): "And when a new app pops up asking for something, Don't Allow is a perfectly polite answer." — conselho de avô, dedo levantado
+- **fala-601** (linha 63): "Haven't opened an app in a year? Delete it. A key you throw away can't open anything." — bem-humorado, gesto de jogar chave fora
+- **fala-602** (linha 64): "Here's our checklist, before and after. Contacts went from Full Access to Limited, or None. Photos, to Limited Access." — conferindo uma prancheta imaginária
+- **fala-603** (linha 65): "Local Network, off for apps that don't need your Wi-Fi. Bluetooth, only for the gadgets you really own." — continua a lista, marca no ar
+- **fala-604** (linha 66): "And Calendars, down to Add Events Only, or None. Five rooms, and five keys back in your pocket." — sorriso, bate no bolso
+- **fala-605** (linha 67): "Which room gave you the biggest surprise? Put the room in the comments, and the app too, if you like." — curioso, inclina a cabeça
+- **fala-606** (linha 68): "Next time you visit a friend, offer to tidy their rooms too. This is Walt, wishing you a quiet phone." — despedida serena, aceno

@@ -1,18 +1,30 @@
 # Vídeo 11 — YouTube
 
-## Título principal
-iPhone Users: Do This Before You Send a Photo! (it shows where you live)
+Formato: História — o caso da Margaret primeiro, depois as 4 "doors" sem números.
 
-## Títulos alternativos (teste A/B)
-1. Your iPhone Photos Show Your Home Address (turn this off)
-2. Every Photo You Send Has a Hidden Map. Here's How to Remove It
+## Título principal (molde: história + ação)
+She Posted One Backyard Photo. A Stranger Found Her House.
+
+## Títulos alternativos (teste A/B, moldes diferentes)
+1. (pergunta de curiosidade) Where Was This Photo Taken? Anyone Can Find Out in Seconds
+2. (como fazer + benefício) How to Remove the Hidden Map From Your iPhone Photos
 
 ## Thumbnail
-- Texto (vermelho, enorme): **YOUR ADDRESS?**
-- Tela circulada: o painel de info de uma foto (deslizado para cima) com o mapinho e o pino em cima de uma casa, circulado em vermelho. Walt ao lado, sobrancelha levantada, segurando o iPhone.
+- Conceito: **a foto é a prova**. SEM rosto do Walt e sem iPhone em destaque.
+- Imagem inteira: foto ensolarada de um quintal com grama, um balanço e uma cerca de madeira (menino de costas, sem rosto visível; tudo gerado, nenhuma pessoa ou casa real).
+- Em cima da foto, um PINO DE MAPA VERMELHO enorme, em 3D, "cravado" no gramado, com uma sombra leve.
+- Faixa preta horizontal no terço de baixo, de ponta a ponta, com o texto branco, enorme: **1 PHOTO**
+- Só esse texto. Sem setas, sem círculos.
 
 ## Descrição
-If your iPhone camera is allowed to use your location, it writes the exact spot into your photos, and that spot can travel along when you send them. In this video, Walt shows you, slowly and step by step, how to stop the camera from saving your location, how to see where any photo was taken, how to remove the location from a photo, how to share a picture without its location, and how to check who can see your Shared Albums. Plus a bonus: the mistake in the background of your photos that no switch can fix.
+Margaret posts one photo of her grandson playing in the backyard. A stranger saves it, finds a hidden map inside, spots the house number on the fence, and knows where she lives. Margaret is made up, but every part of her story can really happen with an iPhone photo.
+
+In this video, Walt walks you through the four "doors" that stranger used, and shows you how to close each one, slowly and step by step:
+— the photo itself: how to see where any photo was taken, and remove it (No Location)
+— the camera: how to stop it from saving your location in new photos
+— the moment you share: Options › Location off, every time you send
+— your Shared Albums: who can still see them, and the Public Website switch
+And one clue no switch can fix: what's sitting in the background of your pictures.
 
 🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
 (Link also on my channel page, under About.)
@@ -20,15 +32,14 @@ If your iPhone camera is allowed to use your location, it writes the exact spot 
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
 ⏱️ Chapters
-0:00 The hidden spot inside your photos
-0:39 #1 Stop the camera saving your location
-2:39 #2 See where a photo was taken
-4:33 #3 Remove the location from a photo
-6:02 The Phone Security Guide
-6:28 #4 Share a photo without your location
-8:16 #5 Check your Shared Albums
-9:50 Bonus: look at the background
-10:45 Recap
+0:00 Margaret's backyard photo
+0:36 The first door: the photo itself
+3:38 The second door: your camera
+5:23 The third door: when you hit send
+7:30 The Phone Security Guide
+7:56 The fourth door: Shared Albums
+9:24 The clue no switch can fix
+10:21 A better ending, and one thing for tonight
 
 📚 Sources
 - Manage location metadata in Photos (Apple Personal Safety User Guide: Location Services › Camera › Never; Info/swipe up; Adjust Location › No Location; Share › Options › Location; Map collection): https://support.apple.com/guide/personal-safety/ips0d7a5df82/web
@@ -37,8 +48,8 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 - Find your Favorites and albums in Photos on your iPhone or iPad (Collections, Utilities): https://support.apple.com/121870
 
 ## Primeiro comentário (fixado)
-📌 The Phone Security Guide — every step from this video, with the full path and a box to tick, in a workbook you print at home (iPhone and Android): phonesecurityguide.gumroad.com — coupon WALT10.
-Did you know your photos carried your address? Tell me below. I read every comment. — Walt
+📌 Tonight's little homework: open your last photo of home, swipe up, and look at the map. Was it there? The four doors from this video are also in The Phone Security Guide, a workbook you print at home, with every path and a box to tick (iPhone and Android): phonesecurityguide.gumroad.com — coupon WALT10.
+Has someone you know ever posted a photo they wish they hadn't? Your story could protect someone else. — Walt
 
 ## Tags
-iphone photo location, remove location from photos iphone, iphone camera location off, share photo without location, iphone privacy settings, photo metadata iphone, iphone shared albums, iphone photos map, ios 26 photos, iphone 17 settings, iphone for seniors, iphone tips for beginners, protect your privacy iphone, grandparents iphone tips, walter harper tips
+iphone photo location, remove location from photos iphone, photo shows where you live, share photo without location, iphone camera location never, photo metadata iphone, iphone shared albums public website, iphone photos map, grandparents posting photos safety, ios 26 photos, iphone 17 settings, iphone for seniors, iphone tips for beginners, iphone privacy settings, walter harper tips

@@ -1,72 +1,69 @@
-[w: fala-705] Your iPhone slips out of your pocket in a parking lot. A car rolls over it. The screen goes black.
-[w: fala-706] Ten years of grandkids, birthdays, and the last pictures of people you've lost. Were they only on that phone?
-[w: fala-707] For a lot of people, nobody ever checked. And they find out on the worst day possible.
-[w: fala-708] Today we check five things, so your photos and your phone numbers are safe, even if the phone isn't.
-[w: fala-709] Stay with me. Number four is the one almost everybody misses, and it's the one you'll miss the most.
-[a: go settings] [p: #1  iCloud Backup → ON] Number one. Open Settings. That's the gray icon with the gear.
-[a: go appleacct] At the very top, tap your name. If you don't see your name, tap Sign in to your iPhone first.
-[a: go icloud] Then tap iCloud. It has a little blue cloud next to it.
-[a: go icloudbackup] Now scroll down a little, and tap iCloud Backup. On newer iPhones, it's under a section called Device Backups.
-[a: hl iCloud Backup] Let me say that again. Settings. Your name. iCloud. iCloud Backup.
-[p: Settings › (your name) › iCloud › iCloud Backup] Pause here, if you want to write it down.
-[pausa: 5] [a: on Back Up This iPhone] At the top, there's a switch called Back Up This iPhone. Make sure it's green. If it's gray, tap it.
-[a: hl Last successful backup] Now look right under the button that says Back Up Now. You'll see a date and a time. That's the last time your phone made a copy of itself.
-[w: fala-710] Here's the question. Is that date from last night? Or is it from two years ago?
-I've seen phones that hadn't backed up in a very long time, and the owner had no idea.
-The switch was on, but something was stopping it. Maybe it was never plugged in on Wi-Fi at night, or iCloud ran out of room.
-[w: fala-711] [qr] I put every one of these checks in a workbook you print at home. Point your camera at this code.
-[w: fala-712] Take your time. The link pops right up. Alright. Let's make that backup happen.
-[a: hl Back Up Now] Your iPhone backs itself up on its own, but only when three things are true. It's plugged in. It's on Wi-Fi. And the screen is locked. All three, at the same time.
-[a: hl Back Up Now] So the easiest way is at night. Plug it in by your bed, on your home Wi-Fi, and let it sleep. It does the work while you do.
-[a: tap Back Up Now] If your date is old, tap Back Up Now right here, and stay on Wi-Fi until it finishes. The first one can take a while. That's normal. You'll see a little bar moving, and the time left.
-[a: hl iCloud storage] And if your iPhone says there's not enough iCloud storage, that's usually the reason the backups stopped.
-[a: hl iCloud storage] Every Apple account gets five gigabytes free. A lot of phones need more than that. You can see how full it is at the top of the iCloud screen. If you need more room, Apple offers bigger plans, for a monthly fee.
-[w: fala-713] There you go. Check that date once a month. It takes five seconds, and it can save you a lot of tears.
-[a: back] [p: #2  iCloud Photos → ON] Number two. Your photos. Tap Back, to the iCloud screen.
-[a: go icloud] Under Saved to iCloud, tap Photos. It's usually first in the list, with the colorful flower icon.
-[a: go icloudphotos] At the top, there's a switch. On newer iPhones, it's called Sync this iPhone. On older iPhones, it's called iCloud Photos.
-[a: hl Sync this iPhone] Again. Settings. Your name. iCloud. Photos. Sync this iPhone.
-[p: Settings › (your name) › iCloud › Photos › Sync this iPhone] Pause here.
-[pausa: 5] [a: on Sync this iPhone] Make sure it's green. Now every picture you take is copied up to iCloud. If the phone is crushed tomorrow, your pictures are still waiting for you. And your videos, too.
-[a: hl Sync this iPhone] When you get a new phone, you sign in with the same Apple account, and your photos come back. All of them. And you can see them on an iPad, or a computer, too.
-[w: fala-714] Now, I have to warn you about one thing. This is not a separate copy. It's the same album, in two places.
-[a: hl Recently Deleted] If you delete a photo on your phone, it's deleted from iCloud too. It goes to Recently Deleted for thirty days. After that, it's gone everywhere.
-[w: fala-715] So if you're cleaning up old pictures, go slow. And if you delete one by mistake, look in Recently Deleted.
-[a: hl Optimize iPhone Storage] [p: #3  Optimize iPhone Storage] Number three. Stay on this same screen, and look below the switch. You'll see two choices.
-[a: check Optimize iPhone Storage] The first one is Optimize iPhone Storage. Your phone keeps smaller copies of your pictures, and iCloud keeps the full size ones. When you tap a photo, the big one downloads in a second.
-[a: hl Download and Keep Originals] The second one is Download and Keep Originals. Every full size picture stays on the phone, and in iCloud. That's good if your phone has lots of room. But most of us don't.
-[a: hl Optimize iPhone Storage] Again. Settings. Your name. iCloud. Photos. Optimize iPhone Storage.
-[p: Settings › (your name) › iCloud › Photos › Optimize iPhone Storage] Pause here.
-[pausa: 5] [a: check Optimize iPhone Storage] For most people, I'd choose Optimize. Your phone stays roomy, and the originals are safe in iCloud. You just need the internet to see the big version. If your screen looks a little different, that's alright. The words are the same.
-[w: fala-716] Let me stop here for a second. You've already done more than most people ever do. Your pictures are safe.
-[w: fala-717] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide.
-[w: fala-718] [quadro] It's a workbook you print at home, for iPhone and for Android.
-[w: fala-719] [quadro] Every check from today is in there, with the full path and a little box to tick.
-[w: fala-720] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
-[a: go icloud] [p: #4  Contacts in iCloud → ON] Number four. The one I promised. Go back to the iCloud screen. Under Saved to iCloud, tap See All.
-[a: go icloudall] Now find Contacts in the list, and tap it. It's a little further down. Take your time.
-[a: hl Contacts] Let me say that again. Settings. Your name. iCloud. See All. Contacts.
-[p: Settings › (your name) › iCloud › See All › Contacts] Pause here.
-[pausa: 5] [a: on Contacts] Make sure the switch is green. If it asks what to do with the contacts already on your phone, choose Merge. That keeps all of them.
-[w: fala-721] Think about it. Do you know your daughter's phone number by heart? Your doctor's? Your best friend's?
-Most of us don't anymore. They live in the phone. And if the phone is gone and this switch was off, those numbers are gone with it. Your church friends, your pharmacy, the plumber who finally showed up on time.
-[a: on Calendars] While you're on this list, turn on Calendars and Notes too, if they're not already green. Your appointments and your notes come back on a new phone, just like your pictures.
-[a: on Messages] And check Messages, in this same list. With it on, your text messages are kept in iCloud, so your old conversations come back on a new phone too.
-[w: fala-722] That one switch can save you from calling every single person you know to ask for their number.
-[a: home] [p: #5  A second copy on a computer] Number five. This one is optional, but I like it. It's for extra peace of mind. A second copy, at home, on a computer.
-[a: card computer] If you have a Mac, plug your iPhone into it with the cable. Open Finder, and click your iPhone on the left side. On older Macs, you use iTunes instead. Same idea.
-[a: card computer] If you have a Windows computer, download the free Apple Devices app from the Microsoft Store, then plug in your iPhone and open it.
-[a: hl Trust] Your iPhone will ask, Trust This Computer? Tap Trust, and type your passcode. Only do this on your own computer, or one in your family.
-[a: hl Back Up Now] On the computer, click Back Up Now, and wait until it's done. When it finishes, it shows the date of the last backup, just like your phone did. The first time can take a while. Go make a cup of coffee.
-[p: Mac: Finder › your iPhone › Back Up Now] Again. Plug it in. Open Finder, or the Apple Devices app. Click your iPhone. Back Up Now.
-[pausa: 5] [a: hl Encrypt local backup] There's also a box called Encrypt local backup. If you check it, choose a password and write it on paper, at home. Without that password, the backup can't be opened.
-Do this every few months, before a trip, and before you switch to a new iPhone.
-[w: fala-723] Why bother, if you have iCloud? Because a second copy is like a spare house key.
-[w: fala-724] You hope you never need it. But you're sure glad it's there. Now, a quick bonus.
-[a: card icloudweb] [p: Bonus  See your photos at icloud.com] From any computer, or a tablet, go to icloud dot com. Sign in with your Apple account, and click Photos. It's the same website on any computer, at home or at the library.
-[a: card icloudweb] If your pictures are there, they're safe, even without your phone. If they're not, go back to number two and turn on that switch. You can see your contacts and your calendar there too.
-[a: card icloudweb] And one warning. If anyone calls or texts saying your photos will be deleted unless you pay right now, that's a scam. Hang up, and check for yourself, in Settings.
-[a: card summary] [w: fala-725] Let's go over it. One. iCloud Backup on, with a recent date. Two. Photos syncing to iCloud.
-[a: reveal 5] [w: fala-726] Three. Optimize iPhone Storage. Four. Contacts in iCloud. And five. A second copy on your computer.
-[w: fala-727] When did your phone last back up? Go check, and tell me the date below. I read every comment.
-[w: fala-728] [end] If this helped, check your spouse's phone too, tonight. I'm Walt. Take care of yourself.
+[w: fala-705] Pick up your iPhone right now. Really, grab it. We're going to look at one date together.
+[w: fala-706] That one date tells you whether your photos would survive if this phone slipped into the sink tonight.
+[w: fala-707] Some people see yesterday. Some see a date from years ago. And some see nothing at all.
+[w: fala-708] Let's find out which one is you. Then we'll fix whatever needs fixing. Ready?
+[a: go settings] [p: The test  Find your backup date] Open Settings. At the very top of the list, you'll see your own name. Tap it.
+[a: go appleacct] If there's no name, and it says Sign in to your iPhone, make a note of that. It matters, and we'll come back to it.
+[a: go icloud] Next, tap iCloud. It's the one with the little blue cloud.
+[a: go icloudbackup] Scroll down until you see iCloud Backup, and tap it. On newer iPhones, it sits under a heading called Device Backups.
+[a: hl iCloud Backup] So the trail is Settings. Your name. iCloud. iCloud Backup.
+[p: Settings › (your name) › iCloud › iCloud Backup] Write that trail somewhere you'll find it again.
+[pausa: 5] [a: hl Last successful backup] Now look just under the Back Up Now button. There's a line of small gray text, with a date and a time. That's the last time your phone saved a copy of itself.
+[w: fala-709] Found it? Good. Keep that date in your head for a minute. Here's how to read it.
+[a: card results] [p: Today or yesterday = you pass] If it says today, or yesterday, you pass. Your phone is doing its job. Stay with me anyway, because two more checks catch plenty of careful people.
+[a: card results] [p: Weeks or months ago = something stopped it] If the date is weeks or months old, the switch is probably on, but something has been quietly getting in the way.
+[a: card results] [p: No date, or the switch is off = no copy] And if there's no date at all, or the switch at the top is gray, then right now there's no iCloud copy of this phone.
+[w: fala-710] [qr] The test, and every fix, are in a workbook you print at home. Point your camera at this square.
+[w: fala-711] It opens in a moment. Now, if your date wasn't from last night, let's fix it together.
+[a: go icloudbackup] [a: on Back Up This iPhone] [p: Fix 1  Back Up This iPhone → ON] First fix. At the top of this same screen is the switch called Back Up This iPhone. If it's gray, tap it, so it turns green.
+[a: hl Back Up Now] Next, know the three conditions. Your phone only backs up on its own when it's plugged in, connected to Wi-Fi, and the screen is locked. All three, at the same time.
+[w: fala-712] So the easy way is bedtime. Charger by the bed, home Wi-Fi, phone resting. It works while you sleep.
+[a: tap Back Up Now] [p: Fix 2  Back Up Now] Don't want to wait for tonight? Tap Back Up Now, and stay on Wi-Fi. A little bar shows the time left. The very first one can be slow. That's normal. Let it finish.
+[a: go icloud] [a: hl iCloud storage] [p: Fix 3  Not enough iCloud storage] Third fix. If your phone ever says there's not enough iCloud storage, that's very often the reason the backups stopped. Go back one screen, to iCloud.
+[a: hl iCloud storage] The bar at the top shows how full it is. Every Apple account gets five gigabytes free. A lot of phones need more than that.
+[a: hl iCloud storage] Apple sells more room for a monthly fee. Whether that's worth it is up to you. But a full iCloud means no fresh backup. That's the plain truth.
+[a: go icloudbackup] [a: hl Back Up Over Cellular] On some iPhones, there's also a switch called Back Up Over Cellular. That lets it back up without Wi-Fi, using your phone plan's data. If you have a small data plan, I'd leave it off.
+[a: go appleacct] And if earlier you saw Sign in to your iPhone, instead of your name, that explains everything. Nothing goes to iCloud until you sign in with your Apple account. Tap it, sign in, and then come back to this screen.
+[w: fala-713] Look at that date again tomorrow morning. If it says last night, you fixed it. Well done.
+[w: fala-714] But a backup date isn't the whole story. Two more checks, and the last one surprises almost everybody.
+[a: go icloud] [a: hl Photos] [p: Check 2  Are your photos syncing?] Check number two. Your photos. Back on the iCloud screen, under Saved to iCloud, tap Photos.
+[a: go icloudphotos] Look at the switch at the top. Newer iPhones call it Sync this iPhone. Older ones call it iCloud Photos.
+[a: hl Sync this iPhone] The trail. Settings. Your name. iCloud. Photos.
+[p: Settings › (your name) › iCloud › Photos › Sync this iPhone] Put that under the first one.
+[pausa: 5] [a: on Sync this iPhone] Green means you pass. Every new picture and video goes up to iCloud as you take it. Gray means not yet. Tap it, and it turns green.
+[a: hl Sync this iPhone] With this on, when you get a new phone and sign in with the same Apple account, your pictures come back. You can see them on an iPad, or a computer, too.
+[a: hl Sync this iPhone] And here's a little detail. Once Photos is syncing, your pictures aren't tucked inside the backup anymore. They live in iCloud Photos instead. So don't worry if the backup seems smaller than you expected.
+[w: fala-715] Now here's what people get wrong. This is not a spare copy. It's one album, shown in two places.
+[a: hl Recently Deleted] Delete a picture on your phone, and it's deleted from iCloud too. It waits in Recently Deleted for thirty days. After that, it's gone everywhere. So if you're tidying up, go slowly.
+[a: check Optimize iPhone Storage] Below the switch, you'll see two choices. Optimize iPhone Storage keeps smaller copies on the phone, and the full size ones in iCloud. Download and Keep Originals keeps the full ones in both places.
+[a: hl Optimize iPhone Storage] If your phone is short on room, Optimize is usually the better pick. When you tap a picture, the full one comes down in a second, as long as you're online.
+[a: go icloud] [a: hl See All] [p: Check 3  Are your contacts saved?] Check number three. This is the one that catches the most people. Back on the iCloud screen, under Saved to iCloud, tap See All.
+[a: go icloudall] Slide down until you find Contacts. Is that switch green?
+[a: hl Contacts] The trail. Settings. Your name. iCloud. See All. Contacts.
+[p: Settings › (your name) › iCloud › See All › Contacts] Add it to your list.
+[pausa: 5] [a: on Contacts] If it's gray, tap it. If the phone asks what to do with the contacts already on it, choose Merge. That keeps every single one.
+[w: fala-716] Quick question. Could you dial your doctor from memory? Your neighbor? Your own son?
+Most of us can't anymore. Those numbers live only in the phone. Lose the phone with this switch off, and they go with it. The pharmacy, the church office, the plumber who finally showed up on time.
+[a: on Calendars] While you're on this list, look at Calendars and Notes. Green on both means your appointments and your notes come back on a new phone, too.
+[a: on Messages] And Messages, a little further down. When it's on, your text conversations are kept in iCloud, so they follow you to the next phone.
+[w: fala-717] One last thing, and it's optional. A second copy at home, on your own computer. Like a spare house key.
+[a: card computer] [p: Extra  A copy on your computer] On a Mac, plug the iPhone in with its cable, open Finder, and click your iPhone in the sidebar on the left. Older Macs use iTunes instead.
+[a: card computer] On a Windows computer, get the free Apple Devices app from the Microsoft Store. Then plug in the phone, and open the app.
+[a: hl Trust] The iPhone asks, Trust This Computer? Tap Trust, and type your passcode. Only say yes to your own computer, or a family member's.
+[a: hl Back Up Now] On the computer, click Back Up Now. When it's done, it shows the date of that backup, just like the phone did. The first time can take a while. Go pour yourself a coffee.
+[a: hl Encrypt local backup] There's also a box called Encrypt local backup. If you check it, choose a password, and write it on paper. Without that password, the backup won't open. Not for you, not for anyone.
+[w: fala-718] I'd do this every few months, and always before you trade in for a new phone.
+[a: card scam] And a warning. If anyone calls or texts saying your photos will be erased unless you pay right now, that's a scam. Hang up. You know exactly where to look now, and it's free to look.
+[a: card icloudweb] [p: Extra  Peek at icloud.com] Want to see it with your own eyes? From any computer, at home or at the library, go to icloud dot com. Sign in with your Apple account, and click Photos.
+[a: card icloudweb] If your pictures are there, they're safe, even without the phone. If they're not, go back to check number two, and turn on that switch. Your contacts and your calendar are there too.
+[a: card icloudweb] And from now on, a quick look at that backup date once a month is plenty.
+[w: fala-719] Seeing your grandkids' faces on a computer screen, safe and sound, is a very nice feeling.
+[a: card summary] [a: reveal 1] [w: fala-720] Alright, let's score your phone. One point for a backup date from last night.
+[a: reveal 3] [w: fala-721] One point if Photos is syncing. One more if Contacts has a green switch.
+[w: fala-722] Three out of three? Your memories are in good shape. Fewer than three? Now you know what to fix.
+[a: reveal 4] [w: fala-723] And a bonus point if there's a copy on your computer. That's the spare key.
+[w: fala-724] [a: card guide] If you'd like this scorecard on paper, it's in The Phone Security Guide.
+[w: fala-725] [quadro] It's a workbook you print at home, for iPhone and Android, with a box to tick for every check.
+[w: fala-726] [quadro] The link sits at the top of the description, and in the first comment.
+[w: fala-727] So, what date did your phone show? Write it down below. I'm curious how many of you passed.
+[w: fala-728] [end] Now go give the same test to your husband's phone, or your wife's. See you next time.

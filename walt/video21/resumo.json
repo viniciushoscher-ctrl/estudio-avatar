@@ -1,7 +1,7 @@
 [
   ["Tracking Notifications › Allow Notifications", "ON"],
-  ["Bluetooth · Significant Locations · Airplane Mode", "ON · ON · OFF"],
-  ["AirTag Found Moving With You", "TAP › Continue › Play Sound"],
-  ["Find My › Items › Unknown Items", "CHECK anytime"],
-  ["Found a tracker", "SCREENSHOT · battery out · police"]
+  ["Bluetooth · Airplane Mode", "ON · OFF"],
+  ["Location Services › Significant Locations", "ON"],
+  ["The alert › Continue › Play Sound", "TAP · LISTEN · SCREENSHOT"],
+  ["Feel unsafe?", "PUBLIC PLACE · CALL POLICE"]
 ]

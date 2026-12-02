@@ -1,152 +1,140 @@
-# Vídeo 21 — Hidden tracker in your purse or car (AirTag alerts) — cenas
+# Vídeo 21 — Found a tracker? The first 5 minutes — cenas
 
-Número da linha = posição no `roteiro.txt` (começa em 1). Linhas sem `[w]` = narração na voz do Walt por cima da tela do iPhone.
+Formato: plano de ação com relógio — "os primeiros 5 minutos" depois do alerta de rastreador (Minute one … Minute five, com cronômetro 5:00 → 1:00), depois "Before it happens" (como deixar os alertas ligados) e Android; CTA da apostila junto com o recap no fim; recap = cartão checklist "Before it happens / When it happens".
+
+Linha = posição no `roteiro.txt` (começa em 1). Linhas sem `[w]` = narração na voz do Walt por cima da tela ou do cartão. Durante as linhas 5–37, um cronômetro grande no canto superior direito mostra o minuto da legenda (5:00, 4:00, 3:00, 2:00, 1:00), fundo preto e amarelo nas legendas de minuto.
 
 ## Cenas
 
 | linha | tipo | tela/cartão | o que aparece e o que acontece | legenda |
 |---|---|---|---|---|
-| 1 | WALT câmera | — | Walt fala (fala-465); “Someone can drop a tracker the size of a coin into your purse, or u...” | — |
-| 2 | WALT câmera | — | Walt fala (fala-466); “It happens with AirTags, and with other trackers too. Sometimes it'...” | — |
-| 3 | WALT câmera | — | Walt fala (fala-467); “Your iPhone can warn you. But only if a few settings are on, and ma...” | — |
-| 4 | WALT câmera | — | Walt fala (fala-468); “Today, five steps to catch one. Stay to the end. I'll tell you what...” | — |
-| 5 | TELA | `settings` | abre a tela `settings`; narração (voz do Walt) sobre a tela; “Number one. Open Settings. That's the gray icon with the gear.” | #1  Tracking Notifications → ON |
-| 6 | TELA | `notifications` | abre a tela `notifications`; narração (voz do Walt) sobre a tela; “Tap Notifications. It's near the top, with a red icon.” | — |
-| 7 | TELA | `trackingnotif` | abre a tela `trackingnotif`; narração (voz do Walt) sobre a tela; “Now scroll down, through the list of apps, until you see Tracking N...” | — |
-| 8 | TELA | `trackingnotif` | destaca "Allow Notifications"; narração (voz do Walt) sobre a tela; “Let me say that again. Settings. Notifications. Tracking Notificati...” | — |
-| 9 | TELA | `trackingnotif` | narração (voz do Walt) sobre a tela; “Pause here, if you want to write it down.” | Settings › Notifications › Tracking Notifications |
-| 10 | TELA | `trackingnotif` | pausa parada de 5 s; liga o switch "Allow Notifications" (fica verde); narração (voz do Walt) sobre a tela; “At the top, there's a switch called Allow Notifications. Make sure ...” | — |
-| 11 | TELA | `trackingnotif` | narração (voz do Walt) sobre a tela; “This is the switch that lets your iPhone tell you, out loud and on ...” | — |
-| 12 | TELA | `trackingnotif` | narração (voz do Walt) sobre a tela; “And it's not just AirTags. Newer iPhones also warn about many other...” | — |
-| 13 | WALT câmera | — | Walt fala (fala-469); “If that switch is off, your phone may notice the tracker, and never...” | — |
-| 14 | WALT câmera | — | Walt fala (fala-470); “There you go. But that switch can't do its job alone. It needs thre...” | — |
-| 15 | TELA | `settings` | volta a Ajustes; narração (voz do Walt) sobre a tela; “Number two. Go back to Settings. First helper. Tap Bluetooth, and m...” | #2  The three helpers |
-| 16 | TELA | `bluetooth` | abre a tela `bluetooth`; narração (voz do Walt) sobre a tela; “Your iPhone listens for trackers with Bluetooth. With Bluetooth off...” | — |
-| 17 | TELA | `bluetooth` | narração (voz do Walt) sobre a tela; “Why does this matter so much? Because a tracker is small, cheap, an...” | — |
-| 18 | QR | QR (phonesecurityguide.gumroad.com) | cartão do QR ENORME na tela, Walt pequeno no canto; Walt fala (fala-471); “I put every step from today in a workbook you print at home. Point ...” | — |
-| 19 | WALT câmera | — | Walt fala (fala-472); “Take your time. The link pops right up. Alright. The second helper.” | — |
-| 20 | TELA | `privacy` | abre a tela `privacy`; narração (voz do Walt) sobre a tela; “Go back to Settings, and tap Privacy and Security. Then tap Locatio...” | — |
-| 21 | TELA | `systemservices` | abre a tela `systemservices`; narração (voz do Walt) sobre a tela; “Now scroll all the way down that same screen, and tap System Servic...” | — |
-| 22 | TELA | `systemservices` | destaca "Significant Locations"; narração (voz do Walt) sobre a tela; “Again. Settings. Privacy and Security. Location Services. System Se...” | — |
-| 23 | TELA | `systemservices` | narração (voz do Walt) sobre a tela; “Pause here.” | Settings › Privacy & Security › Location Services › System Services › Significant Locations |
-| 24 | TELA | `systemservices` | pausa parada de 5 s; liga o switch "Significant Locations" (fica verde); narração (voz do Walt) sobre a tela; “Apple's own instructions say this one should be on, so your iPhone ...” | — |
-| 25 | WALT câmera | — | Walt fala (fala-473); “Now, I have to be honest with you. In my earlier video about locati...” | — |
-| 26 | WALT câmera | — | Walt fala (fala-474); “It keeps a private list of places you go. So it's a trade-off, and ...” | — |
-| 27 | TELA | `systemservices` | narração (voz do Walt) sobre a tela; “If you live alone, if you've ever felt followed, or if someone in y...” | — |
-| 28 | TELA | `settings` | volta a Ajustes; destaca "Airplane Mode"; narração (voz do Walt) sobre a tela; “And the third helper is simple. Airplane mode must be off. While ai...” | — |
-| 29 | WALT câmera | — | Walt fala (fala-475); “So. One switch, three helpers. Now let's talk about what the warnin...” | — |
-| 30 | CARTÃO | cartão `alert` | mostra o cartão `alert`; narração (voz do Walt) sobre a tela; “Number three. If a tracker is moving with you, a message pops up on...” | #3  AirTag Found Moving With You |
-| 31 | CARTÃO | cartão alert | narração (voz do Walt) sobre a tela; “For other trackers, it may say Unknown Accessory Detected, or the n...” | — |
-| 32 | WALT câmera | — | Walt fala (fala-476); “Don't ignore it. And don't throw your phone in a drawer. Just tap t...” | — |
-| 33 | CARTÃO | cartão alert | toque em "Continue"; narração (voz do Walt) sobre a tela; “Tap the message. Then tap Continue. You'll see a map of where the t...” | — |
-| 34 | CARTÃO | cartão alert | toque em "Play Sound"; narração (voz do Walt) sobre a tela; “Then tap Play Sound. The tracker starts to chirp. Be quiet, and lis...” | — |
-| 35 | CARTÃO | cartão alert | narração (voz do Walt) sobre a tela; “If Play Sound doesn't work, the tracker may not be with you anymore...” | — |
-| 36 | CARTÃO | cartão alert | narração (voz do Walt) sobre a tela; “Again. Tap the message. Continue. Play Sound. Pause here.” | Alert › Continue › Play Sound |
-| 37 | CARTÃO | cartão alert | pausa parada de 5 s; destaca "Find Nearby"; narração (voz do Walt) sobre a tela; “On newer iPhones, with an AirTag, you may also see Find Nearby. You...” | — |
-| 38 | WALT câmera | — | Walt fala (fala-477); “Places people find them? The lining of a purse. Under a car seat. I...” | — |
-| 39 | CARTÃO | cartão alert | destaca "Play Sound"; narração (voz do Walt) sobre a tela; “And here's the good news. Sometimes it's harmless. If you borrowed ...” | — |
-| 40 | WALT câmera + CARTÃO | cartão `guide` | mostra o cartão `guide`; Walt fala (fala-478); “These screens change with every update. That's why I made The Phone...” | — |
-| 41 | WALT quadro | cartão `guide` | Walt em quadro menor ao lado do cartão da apostila; Walt fala (fala-479); “It's for iPhone and for Android, with the full path, and a little b...” | — |
-| 42 | WALT quadro | cartão `guide` | Walt em quadro menor ao lado do cartão da apostila; Walt fala (fala-480); “The link is in the first comment, and at the top of the description...” | — |
-| 43 | TELA | `home` | tela inicial do iPhone; narração (voz do Walt) sobre a tela; “Number four. You don't have to wait for a message. You can look you...” | #4  Check anytime in Find My |
-| 44 | TELA | `finditems` | abre a tela `finditems`; narração (voz do Walt) sobre a tela; “At the bottom, tap Items. That's where people keep their own AirTag...” | — |
-| 45 | TELA | `unknownitems` | abre a tela `unknownitems`; narração (voz do Walt) sobre a tela; “Scroll to the very bottom of that list, and tap Unknown Items Detec...” | — |
-| 46 | TELA | `unknownitems` | destaca "Unknown Items Detected with You"; narração (voz do Walt) sobre a tela; “Again. Find My. Items. Then scroll to the bottom.” | — |
-| 47 | TELA | `unknownitems` | narração (voz do Walt) sobre a tela; “Pause here.” | Find My › Items › Unknown Items Detected with You |
-| 48 | TELA | `unknownitems` | pausa parada de 5 s; narração (voz do Walt) sobre a tela; “If anything is listed there, your iPhone noticed it moving with you...” | — |
-| 49 | WALT câmera | — | Walt fala (fala-481); “I like to check this after a long trip, or after a day of errands. ...” | — |
-| 50 | WALT câmera | — | Walt fala (fala-482); “Now, the moment you find one. This is what I promised you. Write it...” | — |
-| 51 | CARTÃO | cartão `found` | mostra o cartão `found`; narração (voz do Walt) sobre a tela; “Number five. Hold the top of your iPhone near the white side of the...” | #5  You found it. Now what? |
-| 52 | CARTÃO | cartão found | destaca "Serial Number"; narração (voz do Walt) sobre a tela; “A message pops up. Tap it. A page opens, with the serial number, an...” | — |
-| 53 | WALT câmera | — | Walt fala (fala-483); “Before you do anything else, take a screenshot of that page. Press ...” | — |
-| 54 | CARTÃO | cartão found | narração (voz do Walt) sobre a tela; “If the owner marked it as lost, you may see a message with a way to...” | — |
-| 55 | CARTÃO | cartão found | destaca "Instructions to Disable"; narração (voz do Walt) sobre a tela; “Then tap Instructions to Disable. With an AirTag, you push down on ...” | — |
-| 56 | CARTÃO | cartão found | narração (voz do Walt) sobre a tela; “Once the battery is out, the owner stops getting updates about wher...” | — |
-| 57 | WALT câmera | — | Walt fala (fala-484); “But listen to me. If you feel unsafe, don't go home first. Go somew...” | — |
-| 58 | WALT câmera | — | Walt fala (fala-485); “Then call the police. Keep the tracker, and your screenshot. The po...” | — |
-| 59 | CARTÃO | cartão found | destaca "Serial Number"; narração (voz do Walt) sobre a tela; “Apple says it can work with the police and share information about ...” | — |
-| 60 | CARTÃO | cartão found | narração (voz do Walt) sobre a tela; “When you talk to the police, show them your screenshot, and the map...” | — |
-| 61 | WALT câmera | — | Walt fala (fala-486); “And please, tell a family member, or a friend. You don't have to ha...” | — |
-| 62 | CARTÃO | cartão `android` | mostra o cartão `android`; narração (voz do Walt) sobre a tela; “And a bonus, for your family members with Android phones. Trackers ...” | Bonus  Android phones warn too |
-| 63 | CARTÃO | cartão android | narração (voz do Walt) sobre a tela; “Android phones, version six or newer, can warn about an unknown tra...” | — |
-| 64 | CARTÃO | cartão android | narração (voz do Walt) sobre a tela; “Apple also makes a free app for Android, called Tracker Detect. It'...” | — |
-| 65 | WALT câmera | — | Walt fala (fala-487); “So if your sister has an Android, she's protected too. She just nee...” | — |
-| 66 | WALT câmera + CARTÃO | cartão `summary` | mostra o cartão `summary`; Walt fala (fala-488); “Let's go over it. One. Tracking Notifications. On. Two. Bluetooth, ...” | — |
-| 67 | WALT câmera | — | recap revela até o item 5; Walt fala (fala-489); “Three. Tap the alert, and play the sound. Four. Check Find My, Item...” | — |
-| 68 | WALT câmera | — | Walt fala (fala-490); “Most alerts turn out to be a borrowed bag, or a friend's earbuds. B...” | — |
-| 69 | WALT câmera | — | Walt fala (fala-491); “Have you ever gotten one of these alerts? What was it? Tell me belo...” | — |
-| 70 | WALT câmera | — | Walt fala (fala-492); “And if you know someone who drives alone a lot, or lives alone, sen...” | — |
-| 71 | WALT câmera | — | Walt fala (fala-493); “It takes ten minutes, and it might be the most important ten minute...” | — |
-| 72 | WALT câmera | — | Walt fala (fala-494); FIM do vídeo; “Your phone can be a good watchdog, if you let it. I'm Walt. Take ca...” | — |
+| 1 | WALT câmera | — | Walt fala (fala-465); “Your phone buzzes in your purse. The screen says, AirTag Found Movi...” | — |
+| 2 | WALT câmera | — | Walt fala (fala-466); “Someone may have slipped a tracker into your bag, or under your car...” | — |
+| 3 | WALT câmera | — | Walt fala (fala-467); “Either way, the first five minutes matter most. So I'll walk you th...” | — |
+| 4 | WALT câmera | — | Walt fala (fala-468); “Afterward, I'll show you the switches that let your iPhone warn you...” | — |
+| 5 | CARTÃO | cartão `alert` | mostra o cartão `alert`; narração (voz do Walt) sobre o cartão; “Minute one. Don't toss the phone in a drawer, and don't swipe the m...” | 5:00  Minute one  Read it, then tap it |
+| 6 | CARTÃO | cartão `alert` | toque em "Continue"; narração (voz do Walt) sobre o cartão; “Then tap Continue. You'll see a map of the places where that tracke...” | — |
+| 7 | WALT câmera + CARTÃO | cartão `alert` | Walt fala (fala-469); “That picture is your evidence. If you ever need the police, it show...” | — |
+| 8 | CARTÃO | cartão `alert` | narração (voz do Walt) sobre o cartão; “For other trackers, the message might show the product's name, or s...” | — |
+| 9 | WALT câmera + CARTÃO | cartão `alert` | Walt fala (fala-470); “Minute two. Now we make the little thing talk.” | — |
+| 10 | CARTÃO | cartão `alert` | toque em "Play Sound"; narração (voz do Walt) sobre o cartão; “On that same screen, tap Play Sound. The tracker starts to chirp. S...” | 4:00  Minute two  Play Sound |
+| 11 | CARTÃO | cartão `alert` | narração (voz do Walt) sobre o cartão; “Check your purse, every pocket of your coat, the outside pockets of...” | — |
+| 12 | CARTÃO | cartão `alert` | narração (voz do Walt) sobre o cartão; “So, the alert. Continue. Play Sound. Say it once out loud, and it s...” | Alert › Continue › Play Sound |
+| 13 | CARTÃO | cartão `alert` | destaca "Find Nearby"; narração (voz do Walt) sobre o cartão; “If it's an AirTag, and your iPhone is a newer one, you may also see...” | — |
+| 14 | QR | QR (phonesecurityguide.gumroad.com) | cartão do QR ENORME na tela, Walt pequeno no canto; Walt fala (fala-471); “While you search, here's the code for my print-at-home workbook. Ai...” | — |
+| 15 | WALT câmera + CARTÃO | cartão `alert` | Walt fala (fala-472); “It'll keep. One last word about that sound, and then minute three, ...” | — |
+| 16 | CARTÃO | cartão `alert` | narração (voz do Walt) sobre o cartão; “If Play Sound isn't there, the tracker may not be with you anymore,...” | — |
+| 17 | CARTÃO | cartão `harmless` | mostra o cartão `harmless`; narração (voz do Walt) sobre o cartão; “Minute three. Ask yourself, did I borrow anything today? Your son's...” | 3:00  Minute three  Is it harmless? |
+| 18 | CARTÃO | cartão `harmless` | narração (voz do Walt) sobre o cartão; “Same with earbuds. If you sat beside someone's AirPods on a long bu...” | — |
+| 19 | CARTÃO | cartão `harmless` | narração (voz do Walt) sobre o cartão; “Grandchildren sometimes tuck an AirTag into a backpack, or a stuffe...” | — |
+| 20 | WALT câmera + CARTÃO | cartão `harmless` | Walt fala (fala-473); “So before you panic, ask around. One phone call to your daughter ca...” | — |
+| 21 | CARTÃO | cartão `harmless` | narração (voz do Walt) sobre o cartão; “If the owner marked it as lost, you may also see a message with a w...” | — |
+| 22 | WALT câmera + CARTÃO | cartão `harmless` | Walt fala (fala-474); “But if you didn't borrow anything, and it keeps following you, let'...” | — |
+| 23 | CARTÃO | cartão `found` | mostra o cartão `found`; narração (voz do Walt) sobre o cartão; “Minute four. If you found an AirTag, hold the top of your iPhone ne...” | 2:00  Minute four  Read the tracker |
+| 24 | CARTÃO | cartão `found` | destaca "Serial Number"; narração (voz do Walt) sobre o cartão; “A message pops up. Tap it. A page opens with the serial number, and...” | — |
+| 25 | CARTÃO | cartão `found` | destaca "Instructions to Disable"; narração (voz do Walt) sobre o cartão; “You'll also see Instructions to Disable. With an AirTag, you press ...” | — |
+| 26 | CARTÃO | cartão `found` | narração (voz do Walt) sobre o cartão; “Take your time with that cover. It can be stiff. Press with both th...” | — |
+| 27 | CARTÃO | cartão `found` | narração (voz do Walt) sobre o cartão; “Other brands look different. Some are flat cards that slide into a ...” | — |
+| 28 | CARTÃO | cartão `found` | narração (voz do Walt) sobre o cartão; “Turning off your own Bluetooth doesn't do that. Turning off Locatio...” | — |
+| 29 | WALT câmera + CARTÃO | cartão `found` | Walt fala (fala-475); “One thing, though. If you feel scared, leave the battery alone for ...” | — |
+| 30 | CARTÃO | cartão `police` | mostra o cartão `police`; narração (voz do Walt) sobre o cartão; “Minute five. If you feel unsafe, don't drive home. Go somewhere pub...” | 1:00  Minute five  Get safe, get help |
+| 31 | WALT câmera + CARTÃO | cartão `police` | Walt fala (fala-476); “Then call the police. Bring the tracker, and your screenshots. Let ...” | — |
+| 32 | CARTÃO | cartão `police` | narração (voz do Walt) sobre o cartão; “If your hands are shaking, that's normal. Take one slow breath befo...” | — |
+| 33 | CARTÃO | cartão `police` | narração (voz do Walt) sobre o cartão; “Apple says the police can work with Apple, and you may be asked for...” | — |
+| 34 | CARTÃO | cartão `police` | narração (voz do Walt) sobre o cartão; “When you talk to the police, show them both screenshots, the map an...” | — |
+| 35 | CARTÃO | cartão `police` | narração (voz do Walt) sobre o cartão; “And if the person who frightens you lives in your own home, tell th...” | — |
+| 36 | WALT câmera + CARTÃO | cartão `police` | Walt fala (fala-477); “And call a family member, or a friend. You do not have to handle th...” | — |
+| 37 | WALT câmera + CARTÃO | cartão `police` | Walt fala (fala-478); “That's the five minutes. Now let's go back in time, and make sure y...” | — |
+| 38 | TELA | `settings` | abre a tela `settings`; narração (voz do Walt) sobre a tela; “Open Settings, and tap Notifications. It's near the top, with a red...” | Before it happens  Tracking Notifications |
+| 39 | TELA | `notifications` | abre a tela `notifications`; narração (voz do Walt) sobre a tela; “Scroll down through the list of apps, almost to the bottom, until y...” | — |
+| 40 | TELA | `notifications` | narração (voz do Walt) sobre a tela; “If your screen looks a little different, that's alright. Some iPhon...” | — |
+| 41 | TELA | `trackingnotif` | abre a tela `trackingnotif`; narração (voz do Walt) sobre a tela; “Settings. Notifications. Tracking Notifications. Here's your moment...” | Settings › Notifications › Tracking Notifications |
+| 42 | TELA | `trackingnotif` | pausa parada de 5 s; liga o switch "Allow Notifications" (fica verde); narração (voz do Walt) sobre a tela; “At the top, there's a switch called Allow Notifications. It needs t...” | — |
+| 43 | TELA | `trackingnotif` | narração (voz do Walt) sobre a tela; “And it isn't only for AirTags. Newer iPhones can also warn you abou...” | — |
+| 44 | WALT câmera | — | Walt fala (fala-479); “Without that switch, your phone might notice a tracker, and never s...” | — |
+| 45 | TELA | `settings` | volta para a tela principal de Settings; destaca "Bluetooth"; narração (voz do Walt) sobre a tela; “Then go back to Settings. Bluetooth should be on. Your iPhone liste...” | — |
+| 46 | TELA | `settings` | narração (voz do Walt) sobre a tela; “That's also how your phone talks to your car, and your earbuds, so ...” | — |
+| 47 | TELA | `settings` | destaca "Airplane Mode"; narração (voz do Walt) sobre a tela; “Airplane mode should be off. While it's on, tracking alerts can't r...” | — |
+| 48 | TELA | `systemservices` | abre a tela `systemservices`; narração (voz do Walt) sobre a tela; “Now tap Privacy and Security, then Location Services. The switch at...” | Settings › Privacy & Security › Location Services › System Services |
+| 49 | WALT câmera | — | Walt fala (fala-480); “Now, in my earlier video about location, I suggested turning that o...” | — |
+| 50 | TELA | `systemservices` | narração (voz do Walt) sobre a tela; “It keeps a private list of places you go. But Apple's own instructi...” | — |
+| 51 | TELA | `systemservices` | narração (voz do Walt) sobre a tela; “If you live alone, if you've ever felt followed, or if someone in y...” | — |
+| 52 | TELA | `finditems` | tela inicial do iPhone; abre a tela `finditems`; narração (voz do Walt) sobre a tela; “You can also check anytime, without waiting for an alert. Open the ...” | — |
+| 53 | TELA | `finditems` | narração (voz do Walt) sobre a tela; “Your own AirTags sit at the top of that list, the ones on your keys...” | — |
+| 54 | TELA | `unknownitems` | abre a tela `unknownitems`; narração (voz do Walt) sobre a tela; “Scroll to the very bottom, and tap Unknown Items Detected with You....” | Find My › Items › Unknown Items Detected with You |
+| 55 | TELA | `unknownitems` | narração (voz do Walt) sobre a tela; “I like to peek at it after a long trip, or a day full of errands. I...” | — |
+| 56 | CARTÃO | cartão `android` | mostra o cartão `android`; narração (voz do Walt) sobre o cartão; “And for family members with Android phones. Android version six or ...” | — |
+| 57 | CARTÃO | cartão `android` | narração (voz do Walt) sobre o cartão; “Apple also makes a free app for Android, called Tracker Detect. It'...” | — |
+| 58 | CARTÃO | cartão `android` | narração (voz do Walt) sobre o cartão; “So if your sister has an Android phone, she's covered too. She just...” | — |
+| 59 | WALT câmera + CARTÃO | cartão `summary` | mostra o cartão `summary`; Walt fala (fala-481); “Here's the whole plan on one card. Before it happens. Tracking Noti...” | — |
+| 60 | WALT câmera + CARTÃO | cartão `summary` | recap revela até o item 5; Walt fala (fala-482); “When it happens. Tap, play the sound, screenshot. If you're scared,...” | — |
+| 61 | CARTÃO | cartão `summary` | narração (voz do Walt) sobre o cartão; “Most alerts turn out to be a borrowed bag, or a friend's earbuds. B...” | — |
+| 62 | WALT câmera + CARTÃO | cartão `guide` | mostra o cartão `guide`; Walt fala (fala-483); “If you'd like this on paper by the phone, it's in The Phone Securit...” | — |
+| 63 | WALT quadro | cartão `guide` | Walt em quadro menor ao lado do cartão da apostila; Walt fala (fala-484); “iPhone and Android, step by step, with a box to tick beside each one.” | — |
+| 64 | WALT quadro | cartão `guide` | Walt em quadro menor ao lado do cartão da apostila; Walt fala (fala-485); “You'll find the link in the first comment, or right at the top of t...” | — |
+| 65 | WALT câmera + CARTÃO | cartão `guide` | Walt fala (fala-486); “Did your Tracking Notifications switch say on, or off, when you che...” | — |
+| 66 | WALT câmera + CARTÃO | cartão `guide` | Walt fala (fala-487); FIM do vídeo; “Five calm minutes beat five hours of worry. Keep your phone ready, ...” | — |
 
 ## Telas
 
 Estilo iOS 26: listas agrupadas em cartões arredondados, barras e botões de vidro "Liquid Glass", texto em tamanho real. Voltar = "‹" em círculo de vidro no canto superior esquerdo.
 
 ### `settings` — Settings
-Barra de busca; cartão do nome ("Margaret Hall"); Airplane Mode (switch OFF — destacado na linha 28), Wi-Fi, **Bluetooth** ("On"), Cellular, Battery; General, Accessibility, Action Button, Apple Intelligence & Siri, Camera, Control Center, Display & Brightness, Home Screen & App Library, Search, StandBy, Wallpaper; **Notifications** (ícone vermelho), Sounds & Haptics, Focus, Screen Time; Face ID & Passcode, Emergency SOS, **Privacy & Security**; Game Center, iCloud, Wallet & Apple Pay; Apps.
+Barra de busca; cartão do nome ("Margaret Hall"); **Airplane Mode** (switch OFF — destacado na linha 47), Wi-Fi, **Bluetooth** ("On" — destacado na linha 45), Cellular, Battery; General …; **Notifications** (ícone vermelho), Sounds & Haptics, Focus, Screen Time; Face ID & Passcode, Emergency SOS, **Privacy & Security**; Game Center, iCloud, Wallet & Apple Pay; Apps.
 
 ### `notifications` — Notifications
-Display As, Scheduled Summary, Show Previews, Screen Sharing; Siri: Announce Notifications; seção "Notification Style" com lista de apps (App Store, Calendar, Find My, Mail, Messages, Phone, Photos, …) e, rolando para baixo, **Tracking Notifications**.
+Display As, Scheduled Summary, Show Previews, Screen Sharing; Siri; lista de apps (App Store, Calendar, Find My, Mail, Messages, Phone, Photos…) e, rolando para baixo, **Tracking Notifications**. Linha 40: mostra a barra de busca de Settings com "tracking" digitado.
 
 ### `trackingnotif` — Tracking Notifications
-Switch **Allow Notifications** no topo (começa OFF, vira ON na linha 10); abaixo: Alerts (Lock Screen, Notification Center, Banners), Banner Style, Sounds.
+Switch **Allow Notifications** no topo (começa OFF, vira ON na linha 42); abaixo: Alerts (Lock Screen, Notification Center, Banners), Banner Style, Sounds.
 
-### `bluetooth` — Bluetooth
-Switch **Bluetooth** (ON); "My Devices": "Margaret's AirPods" (Not Connected), "CAR MULTIMEDIA" (Not Connected).
+### `systemservices` — Location Services › System Services › Significant Locations
+Sequência rápida na linha 48: Privacy & Security → Location Services (switch ON no topo) → rola até **System Services** → lista de switches (Alerts & Shortcuts Automations, Cell Network Search, Compass Calibration, Emergency Calls & SOS, Find My iPhone, …) → **Significant Locations** ("Off" → abre, Face ID, switch vira ON).
 
-### `privacy` — Privacy & Security
-**Location Services** ("On") no topo, Tracking; lista de permissões. Na linha 20, toca em Location Services e mostra o switch **Location Services** (ON) no topo e a lista de apps.
-
-### `systemservices` — Location Services › System Services
-Lista de switches: Alerts & Shortcuts Automations, Apple Pay Merchant Identification, Cell Network Search, Compass Calibration, Emergency Calls & SOS, Find My iPhone, HomeKit, Location-Based Alerts, … ; mais abaixo: **Significant Locations** ("Off" → abre a tela com o switch, que vira ON na linha 24; pede Face ID). Linha 21 rola até o fim.
+### `home` — tela inicial
+Destaque no app Find My (ícone verde com ponto azul).
 
 ### `finditems` — Find My › Items
-App Find My, mapa em cima, painel de vidro com abas no rodapé: People, Devices, **Items** (selecionada), Me. Lista: "Keys" (AirTag, "With You"), "Suitcase" (AirTag, "Home"). No fim da lista: "Identify Found Item" e **Unknown Items Detected with You**.
+Mapa em cima, painel de vidro com abas: People, Devices, **Items** (selecionada), Me. Lista: "Keys" (AirTag, "With You"), "Suitcase" (AirTag, "Home"). No fim: "Identify Found Item" e **Unknown Items Detected with You**.
 
 ### `unknownitems` — Unknown Items Detected with You
-Lista com um item: "AirTag — Found moving with you · Today, 2:14 PM" com botão **Play Sound**.
+Um item: "AirTag — Found moving with you · Today, 2:14 PM" com botão **Play Sound**.
 
 ## Cartões
 
-- `alert` — notificação na tela bloqueada do iPhone: ícone do Find My, "**AirTag Found Moving With You** — The location of this AirTag can be seen by the owner." Depois (linhas 33–37) a sequência: tela com mapa e pontos vermelhos do trajeto → botão **Continue** → botão **Play Sound** (ondas de som saindo) → **Find Nearby** com a seta grande e "12 ft".
-- `found` — mão segurando um AirTag branco perto do topo do iPhone; aparece a página "AirTag" com **Serial Number** (ex.: "XXXXXXXXXXXX"), "Owner's phone: •••-•••-0142" e o botão **Instructions to Disable**; depois ilustração da tampa metálica girando e da bateria redonda saindo.
-- `android` — celular Android genérico (sem marca) com a tela "Unknown tracker alerts" e o botão "Scan now"; ao lado, ícone genérico de app "Tracker Detect".
-- `guide` — capa "The Phone Security Guide" (workbook para imprimir, iPhone e Android), "38 pages · 45 methods · a box to tick for every step", phonesecurityguide.gumroad.com.
-- `summary` — "Hidden tracker? Check these 5", itens do `resumo.json` revelados com `reveal 5`.
+- `alert` — notificação na tela bloqueada: ícone do Find My, "**AirTag Found Moving With You** — The location of this AirTag can be seen by the owner." Linha 6: toque → tela com mapa e pontos vermelhos do trajeto → botão **Continue** → flash de screenshot (borda branca piscando). Linha 8: variações do texto do alerta ("Unknown Accessory Detected", "AirPods Detected"). Linha 10: botão **Play Sound** com ondas de som. Linha 11: ilustração de bolsa aberta, bolso de casaco, banco do carro, porta-malas. Linha 13: **Find Nearby** com seta grande e "12 ft" (só AirTag em iPhone compatível).
+- `harmless` — ilustração calma (tons amarelos): chaveiro com AirTag do filho, bolsa de tecido de uma amiga, mochila de neto com bichinho de pelúcia; balão "Did I borrow anything today?".
+- `found` — mão segurando AirTag branco perto do topo do iPhone; página "AirTag" com **Serial Number** (ex.: "XXXXXXXXXXXX") e telefone parcialmente oculto do dono "•••-•••-0142"; botão **Instructions to Disable**; depois ilustração da tampa metálica sendo pressionada e girada para a esquerda e da bateria redonda saindo; na linha 27, outros formatos de rastreador (cartão fino de carteira, quadradinho de chaveiro), sem marca.
+- `police` — ilustração: loja/farmácia iluminada com pessoas, ícone de telefone "911" e as duas screenshots (mapa + página do AirTag) lado a lado.
+- `android` — celular Android genérico (sem marca) com a tela "Unknown tracker alerts" e o botão "Scan now"; ao lado, ícone genérico do app "Tracker Detect".
+- `summary` — checklist de geladeira em duas colunas: **BEFORE IT HAPPENS** (itens 1–3 do `resumo.json`) e **WHEN IT HAPPENS** (itens 4–5), revelados com `reveal 5`.
+- `guide` — capa "The Phone Security Guide" (workbook para imprimir, iPhone e Android), "38 pages · 45 methods · a box to tick for every step", phonesecurityguide.gumroad.com, presa por um ímã de geladeira ao lado do cartão `summary`.
 - QR (`[qr]`): QR enorme de phonesecurityguide.gumroad.com, "Point your camera here".
 
 ## Walt
 
 | fala | texto | emoção / gesto |
 |---|---|---|
-| fala-465 | Someone can drop a tracker the size of a coin into your purse, or under your car seat, and follow you home. | sério, voz baixa, olhar direto |
-| fala-466 | It happens with AirTags, and with other trackers too. Sometimes it's a stranger. Sometimes it's someone you know. | sério, leve pausa antes de "someone you know" |
-| fala-467 | Your iPhone can warn you. But only if a few settings are on, and many phones have one of them off. | inclina para a frente, sobrancelha erguida |
-| fala-468 | Today, five steps to catch one. Stay to the end. I'll tell you what to do the moment you find it. | promessa, dedo indicador levantado |
-| fala-469 | If that switch is off, your phone may notice the tracker, and never say a word. So check it today. | firme, aceno curto |
-| fala-470 | There you go. But that switch can't do its job alone. It needs three helpers. That's number two. | explicativo, mostra três dedos |
-| fala-471 | I put every step from today in a workbook you print at home. Point your camera at the code on the screen. | caloroso, aponta para baixo (o QR) |
-| fala-472 | Take your time. The link pops right up. Alright. The second helper. | paciente, sorriso pequeno |
-| fala-473 | Now, I have to be honest with you. In my earlier video about location, we talked about turning this one off. | honesto, mão no peito |
-| fala-474 | It keeps a private list of places you go. So it's a trade-off, and it's your choice. | calmo, mãos como balança (prós e contras) |
-| fala-475 | So. One switch, three helpers. Now let's talk about what the warning looks like, so you don't panic. | tranquilizando, mãos abertas para baixo |
-| fala-476 | Don't ignore it. And don't throw your phone in a drawer. Just tap the message, and follow along with me. | sério e calmo, "não ignore", gesto de parar |
-| fala-477 | Places people find them? The lining of a purse. Under a car seat. Inside a gift. In the trunk. | contando nos dedos os esconderijos |
-| fala-478 | These screens change with every update. That's why I made The Phone Security Guide. A workbook you print at home. | explicativo, mostra o cartão com a mão |
-| fala-479 | It's for iPhone and for Android, with the full path, and a little box to tick for each step. | caloroso, aceno |
-| fala-480 | The link is in the first comment, and at the top of the description. Okay. Number four. | convite, aponta para baixo |
-| fala-481 | I like to check this after a long trip, or after a day of errands. It takes ten seconds. | dica de avô, sorriso |
-| fala-482 | Now, the moment you find one. This is what I promised you. Write it down. | sério, "escreva isso", gesto de caneta |
-| fala-483 | Before you do anything else, take a screenshot of that page. Press the side button and volume up together. | gesto de tirar foto, firme |
-| fala-484 | But listen to me. If you feel unsafe, don't go home first. Go somewhere public, with people around. | muito sério, voz baixa, mão espalmada |
-| fala-485 | Then call the police. Keep the tracker, and your screenshot. The police can ask Apple about it. | firme, aceno decidido |
-| fala-486 | And please, tell a family member, or a friend. You don't have to handle this by yourself. | caloroso, mão no peito |
-| fala-487 | So if your sister has an Android, she's protected too. She just needs to check that setting. | leve, sorriso, "sua irmã" |
-| fala-488 | Let's go over it. One. Tracking Notifications. On. Two. Bluetooth, Significant Locations, and no airplane mode. | contando nos dedos, ritmo calmo |
-| fala-489 | Three. Tap the alert, and play the sound. Four. Check Find My, Items. And five. Screenshot, battery out, police. | contando nos dedos, aceno final |
-| fala-490 | Most alerts turn out to be a borrowed bag, or a friend's earbuds. But you check every time. | tranquilizando, depois firme em "every time" |
-| fala-491 | Have you ever gotten one of these alerts? What was it? Tell me below. I read every comment. | curioso, inclina a cabeça |
-| fala-492 | And if you know someone who drives alone a lot, or lives alone, send them this video. | sério e caloroso, aponta para a câmera |
-| fala-493 | It takes ten minutes, and it might be the most important ten minutes of their week. | caloroso, mão aberta |
-| fala-494 | Your phone can be a good watchdog, if you let it. I'm Walt. Take care of yourself. | sorriso caloroso, despedida com aceno |
+| fala-465 | Your phone buzzes in your purse. The screen says, AirTag Found Moving With You. And your stomach drops. | sério, olha para baixo como se o celular vibrasse, depois para a câmera |
+| fala-466 | Someone may have slipped a tracker into your bag, or under your car seat. Or it may be nothing at all. | calmo, mão aberta, 'ou pode não ser nada' |
+| fala-467 | Either way, the first five minutes matter most. So I'll walk you through them, one minute at a time, starting now. | firme, aponta para o relógio no pulso |
+| fala-468 | Afterward, I'll show you the switches that let your iPhone warn you at all. Plenty of phones have one switched off. | promessa, levanta um dedo |
+| fala-469 | That picture is your evidence. If you ever need the police, it shows them where, and when. | sério, gesto de segurar uma foto |
+| fala-470 | Minute two. Now we make the little thing talk. | leve humor, sorriso pequeno |
+| fala-471 | While you search, here's the code for my print-at-home workbook. Aim your camera at it whenever you like. | caloroso, aponta para baixo (o QR) |
+| fala-472 | It'll keep. One last word about that sound, and then minute three, the one that calms people down. | paciente, depois levanta três dedos |
+| fala-473 | So before you panic, ask around. One phone call to your daughter can solve the whole mystery. | aliviado, mão no ouvido como telefone |
+| fala-474 | But if you didn't borrow anything, and it keeps following you, let's look at it closely. Minute four. | sério de novo, inclina para a frente |
+| fala-475 | One thing, though. If you feel scared, leave the battery alone for now, and go straight to minute five. | protetor, mão levantada como 'espera' |
+| fala-476 | Then call the police. Bring the tracker, and your screenshots. Let them guide you on what comes next. | firme e calmo, aceno |
+| fala-477 | And call a family member, or a friend. You do not have to handle this by yourself. Not for one minute. | caloroso, mão no peito |
+| fala-478 | That's the five minutes. Now let's go back in time, and make sure your iPhone can warn you at all. | tom de virada, gesto de rebobinar com o dedo |
+| fala-479 | Without that switch, your phone might notice a tracker, and never say a word. That's the one I'd check tonight. | sério, bate de leve com o dedo na palma |
+| fala-480 | Now, in my earlier video about location, I suggested turning that one off. So here's the honest trade-off. | honesto, ombros levemente erguidos, 'é uma troca' |
+| fala-481 | Here's the whole plan on one card. Before it happens. Tracking Notifications on, Bluetooth on, airplane mode off. | organizado, conta nos dedos |
+| fala-482 | When it happens. Tap, play the sound, screenshot. If you're scared, go somewhere public, and call the police. | firme, conta nos dedos, termina com aceno |
+| fala-483 | If you'd like this on paper by the phone, it's in The Phone Security Guide, my print-at-home workbook. | explicativo, mostra o cartão com a mão |
+| fala-484 | iPhone and Android, step by step, with a box to tick beside each one. | caloroso, gesto de marcar um tique |
+| fala-485 | You'll find the link in the first comment, or right at the top of the description. | convite, aponta para baixo |
+| fala-486 | Did your Tracking Notifications switch say on, or off, when you checked? Type on or off below. I'm curious. | curioso, sobrancelha erguida, sorriso |
+| fala-487 | Five calm minutes beat five hours of worry. Keep your phone ready, and keep your people close. | sereno, sorriso, despedida com aceno |

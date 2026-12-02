@@ -1,18 +1,29 @@
 # Vídeo 26: YouTube
 
-## Título principal
-iPhone Mail Users: Turn This ON Tonight! (emails know when you open them)
+## Título principal (molde: por quê + como)
+Why That Store Email Knows You Opened It (and how to stop it)
 
-## Títulos alternativos (teste A/B)
-1. That Email Just Told the Sender You Opened It (here's how to stop it on iPhone)
-2. Every iPhone User Should Change These 5 Email Settings Today!
+## Títulos alternativos (teste A/B, moldes diferentes)
+1. (descoberta) There's an Invisible Picture Hiding in Your Emails
+2. (instrução direta) Do This in iPhone Mail Before You Open Another Coupon Email
 
-## Thumbnail
-- Texto (vermelho, enorme): **THEY KNOW**
-- Tela circulada: Settings › Apps › Mail › Privacy Protection, com o switch "Protect Mail Activity" circulado em vermelho. Ao lado, um envelope aberto com um "olho" pequeno. Walt à direita, sobrancelha levantada.
+## Thumbnail (conceito: envelope espião)
+- Fundo azul-marinho escuro, liso.
+- No centro, um envelope de papel creme, grande, entreaberto; pela fresta da aba espia um único olho realista (sobrancelha levantada).
+- Um pontinho brilhante no canto do envelope, com um traço fino de "sinal" saindo dele para fora do quadro.
+- Texto branco, enorme, em duas linhas à direita: **THEY KNOW**.
+- Walt pequeno no canto inferior esquerdo, só do peito para cima, segurando o envelope de lado e olhando desconfiado para ele (não para a câmera).
+- Sem tela de Ajustes, sem círculo vermelho, sem seta.
 
 ## Descrição
-Many emails carry a tiny invisible picture that tells the sender when you opened the message, and can hint at where you are. In this video, Walt shows you, slowly and step by step, how to stop that on your iPhone with Protect Mail Activity, the stricter Block All Remote Content, and Hide My Email (with iCloud+). Then he shows how to spot a fake sender in two seconds, and how to block and junk scam emails the right way. Bonus: how to unsubscribe safely.
+Imagine a paper coupon with a dot glued in the corner. The moment you unfold it, the dot mails a postcard back to the store: opened, Tuesday, 9:15 a.m., somewhere near your town. Many emails do exactly that with a tiny invisible picture.
+
+Walt first explains how that "tracking pixel" works, in plain words and with a paper letter. Then he fixes it on your iPhone, four ways:
+• Fix 1: turn on Protect Mail Activity (Settings › Apps › Mail › Privacy Protection)
+• Fix 2: the strict way, Block All Remote Content plus Hide IP Address
+• Fix 3: Hide My Email, a separate "post office box" address for each store (iCloud+)
+• Fix 4: tap the sender's name to read the real address, then block it or move it to Junk
+And at the end, a 4-question quiz to see if it stuck.
 
 🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
 (Link also on my channel page, under About.)
@@ -20,16 +31,17 @@ Many emails carry a tiny invisible picture that tells the sender when you opened
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
 ⏱️ Chapters
-0:00 The invisible picture in your email
-0:34 #1 Protect Mail Activity
-2:13 The printable workbook (QR code)
-2:26 #2 The strict way: Block All Remote Content
-3:57 #3 Hide My Email
-6:12 The Phone Security Guide
-6:42 #4 Check who really sent it (the one most people miss)
-8:37 #5 Block it, and mark it Junk
-9:51 Bonus: unsubscribe the safe way
-11:02 Recap
+0:00 Emails that report back
+0:37 Get the right screen ready
+1:04 The paper letter: how the invisible picture works
+2:17 Printable workbook (QR code)
+2:29 Fix 1: Protect Mail Activity
+3:37 Fix 2: Block All Remote Content (the strict way)
+4:53 The Phone Security Guide
+5:19 Fix 3: Hide My Email
+7:12 Fix 4: Read the real address, block, junk
+9:23 Unsubscribe the safe way
+9:51 Quick quiz
 
 📚 Sources
 - Use Mail Privacy Protection on iPhone (Settings › Apps › Mail › Privacy Protection › Protect Mail Activity): https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios
@@ -39,7 +51,8 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 - Use Hide My Email in Mail and Safari (iCloud User Guide): https://support.apple.com/guide/icloud/mm9d9012c9e8/icloud
 
 ## Primeiro comentário (fixar)
-🖨️ Every step from this video, with the full path and a box to tick, is in The Phone Security Guide, a workbook you print at home, for iPhone and for Android: phonesecurityguide.gumroad.com (coupon WALT10). What's the strangest email that ever pretended to be somebody important? Tell me below. I read every comment. — Walt
+Quiz time is over, now it's your turn: has a fake email ever almost fooled you? What gave it away? Your story might save someone else a headache. — Walt
+P.S. The four fixes, with each path written out and a box to tick, are in The Phone Security Guide, a workbook you print at home, for iPhone and for Android: phonesecurityguide.gumroad.com (coupon WALT10)
 
 ## Tags
-iphone mail privacy protection, protect mail activity, email tracking pixel, block all remote content, hide my email, icloud plus, iphone mail settings, fake email sender, phishing email iphone, block email sender iphone, iphone tips for seniors, iphone for beginners, ios 26 settings, seniors technology help, walter harper tips
+email tracking pixel, why emails know when you open them, protect mail activity, mail privacy protection iphone, block all remote content, hide my email, icloud plus, iphone mail settings, fake email sender, how to spot a phishing email, block email sender iphone, iphone tips for seniors, ios 26 settings, seniors technology help, walter harper tips

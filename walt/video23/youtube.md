@@ -1,41 +1,45 @@
 # YouTube — Vídeo 23
 
-## Título principal
-iPhone Users: There's a Hidden Button! (it's on the back of your phone)
+Formato: demonstração de truque (primeiro o "uau", depois a configuração, depois 3 momentos de uso), recap em quiz, CTA no fim junto do quiz.
 
-## Títulos alternativos (teste A/B)
-1. Tap the Back of Your iPhone Twice (you'll wish you knew this sooner)
-2. Seniors: Your iPhone Has Secret Buttons! (flashlight, magnifier and more)
+## Título principal
+Knock Twice on the Back of Your iPhone and Watch What Happens
+
+## Títulos alternativos (teste A/B, moldes diferentes)
+1. Did You Know Your iPhone Has a Button You Can't See? (pergunta direta)
+2. Read Tiny Print in One Second With This Hidden iPhone Button (benefício + tempo)
 
 ## Thumbnail
-- Texto (vermelho, enorme): **TAP HERE**
-- Imagem: Walt segurando o iPhone virado de costas, com um círculo vermelho e uma seta grande nas costas do aparelho, logo abaixo da câmera; ao lado, a tela "Back Tap" com Double Tap › Magnifier circulada.
+- Conceito: "toc toc". Fundo ROXO intenso, liso, com leve vinheta.
+- Centro: close de uma mão (pele de pessoa mais velha, aliança no dedo) com o indicador tocando as COSTAS de um iPhone preto, logo abaixo das câmeras. Em volta do ponto de toque, 3 ondas concêntricas brancas (como ondas de água) e pequenos traços de impacto.
+- Uma seta amarela grossa e curva vindo do canto superior esquerdo até o ponto de toque.
+- Texto: **TAP TAP** em branco, letras enormes e arredondadas, no lado direito, levemente inclinado. Sem rosto do Walt, sem tela de Ajustes, sem vermelho.
 
 ## Descrição
-Your iPhone has a hidden button on its back. Tap twice and it becomes a magnifying glass, tap three times and it takes a screenshot of anything strange on your screen. In this video I show you, slowly and step by step, how to set up Back Tap, how to make the Action Button turn on your flashlight, how to dim the flashlight at night, the space bar trick that fixes typos, and a floating on-screen button for sore fingers.
+Watch the first ten seconds: two knocks on the back of the phone, and it turns into a magnifying glass. That button is called Back Tap, it's hiding on almost every iPhone since the iPhone 8, and it takes about a minute to set up.
+
+In this video:
+→ The setup: Settings › Accessibility › Touch › Back Tap
+→ Moment 1, the tiny print: Double Tap › Magnifier
+→ Moment 2, the scary pop-up: Triple Tap › Screenshot (show it to someone you trust before you tap anything)
+→ Moment 3, the dark parking lot: Settings › Action Button › Flashlight (iPhone 15 Pro and newer), or touch and hold the flashlight in Control Center to dim it
+→ Two extras: hold the space bar to move the cursor, and Settings › Accessibility › Touch › AssistiveTouch for sore fingers
+→ A five-question pop quiz at the end. How many will you get?
 
 🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
 (Link also on my channel page, under About.)
 
-What you'll learn:
-1. Settings › Accessibility › Touch › Back Tap › Double Tap › Magnifier
-2. Settings › Accessibility › Touch › Back Tap › Triple Tap › Screenshot
-3. Settings › Action Button › Flashlight (iPhone 15 Pro and newer)
-4. Control Center › touch and hold Flashlight › slide to dim
-5. Touch and hold the space bar to move the cursor
-Bonus: Settings › Accessibility › Touch › AssistiveTouch
-
 ⏱️ Chapters
-0:00 The hidden button on your iPhone
-0:36 #1 Back Tap: a magnifying glass in two taps
-2:05 Free printable workbook
-2:50 #2 Three taps for a screenshot
-4:13 #3 The Action Button flashlight
-6:23 The Phone Security Guide
-6:45 #4 Make your flashlight brighter or softer
-8:24 #5 The space bar trick for typos
-9:51 Bonus: AssistiveTouch
-10:52 Recap
+0:00 Two knocks, and look what happens
+0:41 Setting up the hidden button
+1:52 Free printable workbook
+2:08 Moment 1: the tiny print (Magnifier)
+3:45 Moment 2: the scary pop-up (Screenshot)
+5:24 Moment 3: the dark parking lot (Action Button and Flashlight)
+7:50 Extra: the space bar trick
+8:44 Extra: AssistiveTouch
+9:36 Pop quiz
+10:22 The Phone Security Guide
 
 📚 Sources
 - Back Tap on iPhone (Apple iPhone User Guide, iOS 26): https://support.apple.com/guide/iphone/back-tap-iphaa57e7885/26/ios/26
@@ -49,8 +53,8 @@ Bonus: Settings › Accessibility › Touch › AssistiveTouch
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
 ## Primeiro comentário (fixado)
-🖨️ Every step from today, on paper: The Phone Security Guide, the print-at-home workbook for iPhone and Android, with the full path and a little box to tick for each step → phonesecurityguide.gumroad.com (coupon WALT10)
-Did you know about the button on the back? Tell me which job you gave it. I read every comment. — Walt
+Knock knock. 👋 Quiz score check: how many did you get out of five? And what job did you give your back button? Magnifier, screenshot, something else? Write it here, I'd love to know.
+The quiz and every path from today are in The Phone Security Guide, the workbook you print at home (iPhone and Android) → phonesecurityguide.gumroad.com (coupon WALT10) — Walt
 
 ## Tags
-iphone back tap, hidden iphone button, iphone action button, iphone flashlight trick, dim iphone flashlight, iphone magnifier, iphone screenshot, space bar cursor iphone, assistivetouch, iphone tips for seniors, iphone for beginners, ios 26 tips, iphone hidden features, walter harper tips, iphone 17 tips
+iphone back tap, hidden iphone button, back of iphone tap, iphone magnifier, iphone screenshot trick, iphone action button, iphone flashlight trick, dim iphone flashlight, space bar cursor iphone, assistivetouch, iphone tricks, iphone tips for seniors, iphone for beginners, ios 26 tips, walter harper tips

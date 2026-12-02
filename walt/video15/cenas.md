@@ -1,126 +1,130 @@
-# Vídeo 15 — Enxergue tudo (cenas)
+# Vídeo 15 — Seven reading helpers, counted down (cenas)
+
+Formato: Tutorial positivo e calmo de LIGAR: contagem regressiva de 7 ajustes de leitura, do menor (#7 Bold Text) ao mais útil (#1 Magnifier), sem tom de alerta; CTA junto do recap no fim; em vez de quiz, recap num cartão único e "uma coisa para fazer hoje à noite".
 
 ## Cenas
 
 | linha | tipo | tela/cartão | o que aparece e o que acontece | legenda |
 |---|---|---|---|---|
-| 1 | WALT câmera | — | Walt fala (fala-285: "You squint at a text from your bank. The…") |  |
-| 2 | WALT câmera | — | Walt fala (fala-286: "Or your reading glasses are in the other room,…") |  |
-| 3 | WALT câmera | — | Walt fala (fala-287: "Your iPhone can fix all of that. Apple built…") |  |
-| 4 | WALT câmera | — | Walt fala (fala-288: "Today we turn on five things that make the…") |  |
-| 5 | TELA | settings | abre a tela `settings`. Narração ("Number one. Open Settings. That's the gray icon with…") | #1  Larger Text and Bold Text → ON |
+| 1 | WALT câmera | — | Walt fala (fala-285: "If you hold your phone at arm's length to…") |  |
+| 2 | WALT câmera | — | Walt fala (fala-286: "Your iPhone has a whole set of reading helpers…") |  |
+| 3 | WALT câmera | — | Walt fala (fala-287: "We'll count down seven of them. Small ones first,…") |  |
+| 4 | WALT câmera | — | Walt fala (fala-288: "Get comfortable, and keep your phone in your hand.…") |  |
+| 5 | TELA | settings | abre a tela `settings`. Narração ("Number seven. Bold Text. Open Settings. That's the gray…") | #7  Bold Text |
 | 6 | TELA | accessibility | abre a tela `accessibility`. Narração ("Scroll down, and tap Accessibility. It's the blue icon…") |  |
-| 7 | TELA | displaytext | abre a tela `displaytext`. Narração ("Now tap Display and Text Size. It's near the…") |  |
-| 8 | TELA | displaytext | destaca "Larger Text". Narração ("Let me say that again. Settings. Accessibility. Display and…") |  |
-| 9 | TELA | displaytext | Narração ("Pause here, if you want to write it down.…") | Settings › Accessibility › Display & Text Size |
-| 10 | TELA | largertext | abre a tela `largertext`; pausa 5 s parado no caminho. Narração ("Tap Larger Text. At the bottom, there's a slider.…") |  |
-| 11 | TELA | largertext | destaca "Larger Accessibility Sizes". Narração ("Still too small? Turn on Larger Accessibility Sizes, at…") |  |
-| 12 | TELA | largertext | destaca "Larger Text". Narração ("And here's the nice part. It works in Messages,…") |  |
-| 13 | WALT câmera | — | Walt fala (fala-289: "Don't be shy with that slider. Nobody gets a…") |  |
-| 14 | TELA | largertext | toca Voltar. Narração ("Now tap Back, to Display and Text Size. Right…") |  |
-| 15 | TELA | largertext | switch "Bold Text" vira verde (ON). Narração ("Turn on Bold Text. Every word on the phone…") |  |
-| 16 | WALT câmera | — | Walt fala (fala-290: "There you go. Already easier on the eyes, isn't…") |  |
-| 17 | QR | qr | QR code ENORME phonesecurityguide.gumroad.com. Walt fala (fala-291: "I put every step from today in a workbook…") |  |
-| 18 | WALT câmera | — | Walt fala (fala-292: "Take your time. The link pops right up. Alright.…") |  |
-| 19 | TELA | settings | volta a Ajustes (`settings`). Narração ("Number two. Go back to Settings. Tap Display and…") | #2  Display Zoom → Larger Text |
-| 20 | TELA | display | abre a tela `display`. Narração ("Scroll down to a section called Display Zoom, and…") |  |
-| 21 | TELA | zoom | abre a tela `zoom`. Narração ("Let me say that again. Settings. Display and Brightness.…") |  |
-| 22 | TELA | zoom | Narração ("Pause here.…") | Settings › Display & Brightness › Display Zoom |
-| 23 | TELA | zoom | marca "Larger Text" com ✓; pausa 5 s parado no caminho. Narração ("You'll see two choices. Default, and Larger Text. Tap…") |  |
-| 24 | TELA | home | tela inicial. Narração ("The screen blinks for a moment. That's normal. Now…") |  |
-| 25 | TELA | home | Narração ("Number one made the letters bigger. This one makes…") |  |
-| 26 | TELA | home | Narração ("Here's a little test. Open your Messages, and hold…") |  |
-| 27 | WALT câmera | — | Walt fala (fala-293: "If something feels too crowded, just go back and…") |  |
-| 28 | TELA | home | Narração ("On some iPhones, a few apps can feel a…") |  |
-| 29 | TELA | home | Narração ("And some apps from other companies don't follow these…") |  |
-| 30 | TELA | accessibility | abre a tela `accessibility`. Narração ("Number three. This one is for the new look…") | #3  Show Borders and Reduce Transparency → ON |
-| 31 | TELA | displaytext | abre a tela `displaytext`. Narração ("On the newest iPhones, a lot of buttons look…") |  |
-| 32 | TELA | displaytext | destaca "Show Borders". Narração ("Find Show Borders. On older iPhones, it's called Button…") |  |
-| 33 | TELA | displaytext | switch "Show Borders" vira verde (ON). Narração ("Now buttons get a clear outline around them. You…") |  |
-| 34 | TELA | displaytext | switch "Reduce Transparency" vira verde (ON). Narração ("A little further down, turn on Reduce Transparency. The…") |  |
-| 35 | TELA | displaytext | switch "Increase Contrast" vira verde (ON). Narração ("Right in the same list, there's Increase Contrast. If…") |  |
-| 36 | TELA | displaytext | Narração ("One more time. Settings. Accessibility. Display and Text Size.…") | Settings › Accessibility › Display & Text Size |
-| 37 | WALT câmera | — | Walt fala (fala-294: "Now the phone looks less fancy. But you can…") |  |
-| 38 | WALT câmera | — | Walt fala (fala-295: "Let me stop here for a second. Your phone…") |  |
-| 39 | WALT câmera | card guide | cartão `guide` entra. Walt fala (fala-296: "These menus change with every update. That's why I…") |  |
-| 40 | WALT quadro | card guide | Walt fala (fala-297: "It's a workbook you print at home, for iPhone…") |  |
-| 41 | WALT quadro | card guide | Walt fala (fala-298: "It has a page called Your Phone May Look…") |  |
-| 42 | WALT quadro | card guide | Walt fala (fala-299: "The link is in the first comment, and at…") |  |
-| 43 | TELA | home | tela inicial. Narração ("Number four. Your iPhone has a magnifying glass inside…") | #4  Magnifier |
-| 44 | TELA | search | abre a tela `search`. Narração ("Type Magnifier, and tap it. It's a black icon…") |  |
-| 45 | TELA | search | destaca "Magnifier". Narração ("Let me say that again. Swipe down. Type Magnifier.…") |  |
-| 46 | TELA | search | Narração ("Pause here.…") | Swipe down › Search › Magnifier |
-| 47 | TELA | magnifier | abre a tela `magnifier`; pausa 5 s parado no caminho. Narração ("It looks like the camera, but it's made for…") |  |
-| 48 | TELA | magnifier | destaca "Zoom". Narração ("Slide the zoom control to make things bigger. If…") |  |
-| 49 | TELA | magnifier | destaca "Capture". Narração ("And here's my favorite part. Tap the big round…") |  |
-| 50 | TELA | magnifier | Narração ("It's quicker than taking a photo with the camera…") |  |
-| 51 | WALT câmera | — | Walt fala (fala-300: "This is the one I use the most. Pill…") |  |
-| 52 | TELA | controlcenter | abre a tela `controlcenter`. Narração ("Want it closer? Open Control Center, tap the plus…") |  |
-| 53 | TELA | actionbutton | abre a tela `actionbutton`. Narração ("On newer iPhones with an Action Button on the…") |  |
-| 54 | TELA | shortcut | abre a tela `shortcut`. Narração ("And there's one more way. Settings, Accessibility, Accessibility Shortcut.…") |  |
-| 55 | TELA | settings | volta a Ajustes (`settings`). Narração ("Number five. When your eyes are tired, let the…") | #5  Speak Screen → ON |
-| 56 | TELA | readspeak | abre a tela `readspeak`. Narração ("On newer iPhones, tap Read and Speak. On older…") |  |
-| 57 | TELA | readspeak | destaca "Speak Selection". Narração ("Let me say that again. Settings. Accessibility. Read and…") |  |
-| 58 | TELA | readspeak | Narração ("Pause here.…") | Settings › Accessibility › Read & Speak |
-| 59 | TELA | readspeak | switch "Speak Selection" vira verde (ON); pausa 5 s parado no caminho. Narração ("Turn on Speak Selection. Now, when you select some…") |  |
-| 60 | TELA | readspeak | Narração ("To select words, press and hold on one word,…") |  |
-| 61 | TELA | readspeak | switch "Speak Screen" vira verde (ON). Narração ("Then turn on Speak Screen. This one reads the…") |  |
-| 62 | TELA | readspeak | demonstração do Speak Screen (ver Telas: speakdemo). Narração ("Here's how you use it. Put two fingers at…") |  |
-| 63 | TELA | readspeak | destaca "Speech Controller". Narração ("A little box appears with buttons. You can pause,…") |  |
-| 64 | WALT câmera | — | Walt fala (fala-301: "Try it on a long email, or a news…") |  |
-| 65 | TELA | home | tela inicial. Narração ("And a bonus. Some days you want big letters,…") | Bonus  Text Size in Control Center |
-| 66 | TELA | controlcenter | abre a tela `controlcenter`. Narração ("If you see Text Size, the little letter A…") |  |
-| 67 | TELA | controlcenter | Narração ("Now you can change the size of the words…") |  |
-| 68 | TELA | home | tela inicial. Narração ("And remember. None of this is cheating, and none…") | These settings are for you |
-| 69 | WALT câmera | card summary | cartão `summary` entra. Walt fala (fala-302: "Let's go over it. One. Larger Text and Bold…") |  |
-| 70 | WALT câmera | card summary | recap revela até o item 5. Walt fala (fala-303: "Four. Magnifier, ready to go. Five. Speak Screen, so…") |  |
-| 71 | WALT câmera | — | Walt fala (fala-304: "Which one made the biggest difference for you? Tell…") |  |
-| 72 | WALT câmera | card summary | fim do vídeo. Walt fala (fala-305: "If this helped, show it to a friend who…") |  |
+| 7 | TELA | displaytext | abre a tela `displaytext`. Narração ("Then tap Display and Text Size. It's near the…") |  |
+| 8 | TELA | displaytext | Narração ("Let me say that again. Settings. Accessibility. Display and…") | Settings › Accessibility › Display & Text Size |
+| 9 | TELA | displaytext | pausa de 5 s, tela parada com a legenda. liga "Bold Text". Narração ("Near the top is Bold Text. Tap the switch,…") |  |
+| 10 | TELA | displaytext | Narração ("Every letter gets a little thicker, and a little…") |  |
+| 11 | TELA | displaytext | Narração ("If your screen looks a little different, that's alright.…") |  |
+| 12 | WALT câmera | — | Walt fala (fala-289: "It's like somebody finally turned on the lamp. A…") |  |
+| 13 | TELA | displaytext | destaca "Show Borders". Narração ("Number six. Stay right on this screen. Scroll down…") | #6  Show Borders |
+| 14 | TELA | displaytext | liga "Show Borders". Narração ("Turn it on. Now buttons get a clear outline…") |  |
+| 15 | TELA | displaytext | Narração ("On the newest iPhones, a lot of buttons look…") |  |
+| 16 | QR | qr (phonesecurityguide.gumroad.com) | Walt fala (fala-290: "This code opens my workbook, to print at home.…") |  |
+| 17 | WALT câmera | — | Walt fala (fala-291: "Point your camera, and the link appears. Whenever you're…") |  |
+| 18 | TELA | displaytext | destaca "Reduce Transparency". Narração ("Number five. Still under Display and Text Size, a…") | #5  Reduce Transparency |
+| 19 | TELA | displaytext | liga "Reduce Transparency". Narração ("The see-through backgrounds turn solid. So the words stop…") |  |
+| 20 | TELA | displaytext | liga "Increase Contrast". Narração ("Right nearby is Increase Contrast. If gray letters look…") |  |
+| 21 | WALT câmera | — | Walt fala (fala-292: "The phone looks a little plainer now. That's alright.…") |  |
+| 22 | TELA | displaytext | Narração ("Some people find the new glass look lovely. Others…") |  |
+| 23 | TELA | largertext | abre a tela `largertext`. Narração ("Number four. Bigger letters. In Display and Text Size,…") | #4  Larger Text |
+| 24 | TELA | largertext | liga "Larger Accessibility Sizes". Narração ("Want them bigger still? Turn on Larger Accessibility Sizes,…") |  |
+| 25 | WALT câmera | — | Walt fala (fala-293: "Nobody is grading you on reading small print. Go…") |  |
+| 26 | TELA | home | tela inicial. Narração ("And here's a quick shortcut for the same thing.…") | Shortcut  Text Size in Control Center |
+| 27 | TELA | controlcenter | abre a tela `controlcenter`. Narração ("If you see a control with two letter A's,…") |  |
+| 28 | TELA | controlcenter | destaca "Text Size". Narração ("Now touch it, and slide your finger up or…") |  |
+| 29 | TELA | controlcenter | destaca "App Only". Narração ("On some iPhones, there's a little switch at the…") |  |
+| 30 | TELA | controlcenter | Narração ("Bigger in the evening, when your eyes are tired.…") |  |
+| 31 | WALT câmera | — | Walt fala (fala-294: "I like having it right there. Some days are…") |  |
+| 32 | WALT câmera | — | Walt fala (fala-295: "We're past the halfway mark now. Three to go,…") |  |
+| 33 | TELA | settings | volta a Settings. Narração ("Number three makes the whole phone bigger, not just…") | #3  Display Zoom |
+| 34 | TELA | display | abre a tela `display`. Narração ("Scroll down to Display Zoom, and tap it. It's…") |  |
+| 35 | TELA | display | Narração ("Let me say that again. Settings. Display and Brightness.…") | Settings › Display & Brightness › Display Zoom |
+| 36 | TELA | zoom | pausa de 5 s, tela parada com a legenda. abre a tela `zoom`. Narração ("You'll see two choices, Default and Larger Text. Tap…") |  |
+| 37 | TELA | home | tela inicial. Narração ("The screen blinks for a moment. That's normal. Now…") |  |
+| 38 | TELA | home | Narração ("Number four made the letters bigger. This one gives…") |  |
+| 39 | TELA | home | Narração ("Try a little test. Open Messages, and hold the…") |  |
+| 40 | WALT câmera | — | Walt fala (fala-296: "And if it feels too crowded, go back and…") |  |
+| 41 | TELA | home | Narração ("Some apps from other companies don't follow these settings.…") |  |
+| 42 | TELA | settings | volta a Settings. Narração ("Number two. For tired eyes, let the phone do…") | #2  Speak Screen |
+| 43 | TELA | readspeak | abre a tela `readspeak`. Narração ("On newer iPhones, tap Read and Speak. On older…") |  |
+| 44 | TELA | readspeak | Narração ("Settings. Accessibility. Read and Speak. That's the one to…") | Settings › Accessibility › Read & Speak |
+| 45 | TELA | readspeak | pausa de 5 s, tela parada com a legenda. liga "Speak Selection". Narração ("Turn on Speak Selection. Now, when you select some…") |  |
+| 46 | TELA | readspeak | Narração ("To select words, press and hold on one word,…") |  |
+| 47 | TELA | readspeak | liga "Speak Screen". Narração ("Then turn on Speak Screen. This one reads the…") |  |
+| 48 | TELA | speakdemo | demo Speak Screen. Narração ("To use it, put two fingers at the very…") |  |
+| 49 | TELA | speakdemo | destaca "Speech Controller". Narração ("A little box appears. You can pause, go back,…") |  |
+| 50 | TELA | speakdemo | destaca "Speaking Rate". Narração ("Too fast? In Read and Speak, there's a Speaking…") |  |
+| 51 | WALT câmera | — | Walt fala (fala-297: "Try it with a long email and a cup…") |  |
+| 52 | WALT câmera | — | Walt fala (fala-298: "And now, number one. The one I'd keep, if…") |  |
+| 53 | TELA | home | tela inicial. Narração ("Your iPhone has a magnifying glass built in. From…") | #1  Magnifier |
+| 54 | TELA | search | abre a tela `search`. Narração ("Tap it. It's a black icon with a little…") |  |
+| 55 | TELA | search | Narração ("Swipe down. Type Magnifier. Tap it. Note that one…") | Swipe down › Search › Magnifier |
+| 56 | TELA | magnifier | pausa de 5 s, tela parada com a legenda. abre a tela `magnifier`. Narração ("It looks like the camera, but it's made for…") |  |
+| 57 | TELA | magnifier | destaca "Zoom". Narração ("Slide the zoom control, and the letters grow. In…") |  |
+| 58 | TELA | magnifier | destaca "Capture". Narração ("And here's the best part. Tap the big round…") |  |
+| 59 | TELA | magnifier | Narração ("It doesn't fill up your photo album, either. No…") |  |
+| 60 | TELA | magnifier | Narração ("Next time someone at the pharmacy counter asks you…") |  |
+| 61 | TELA | controlcenter | abre a tela `controlcenter`. Narração ("To keep it close, open Control Center, tap the…") |  |
+| 62 | TELA | shortcut | abre a tela `shortcut`. Narração ("Or go to Settings, Accessibility, Accessibility Shortcut, and choose…") |  |
+| 63 | TELA | actionbutton | abre a tela `actionbutton`. Narração ("And on iPhones with an Action Button on the…") |  |
+| 64 | WALT câmera | — | Walt fala (fala-299: "Restaurant menus. The numbers on the back of a…") |  |
+| 65 | WALT câmera + CARTÃO | card summary | cartão `summary`. Walt fala (fala-300: "That's the whole countdown. Here it is, all on…") |  |
+| 66 | TELA | card summary | revela até o item 7. Narração ("Seven, Bold Text. Six, Show Borders. Five, Reduce Transparency.…") |  |
+| 67 | TELA | card summary | Narração ("These aren't only for people with poor eyesight. Plenty…") |  |
+| 68 | WALT câmera + CARTÃO | card guide | cartão `guide`. Walt fala (fala-301: "If you like having steps on paper, I made…") |  |
+| 69 | WALT quadro | card guide | Walt fala (fala-302: "It's for iPhone and for Android. Every path written…") |  |
+| 70 | WALT quadro | card guide | Walt fala (fala-303: "The link is in the first comment, and at…") |  |
+| 71 | WALT câmera | — | Walt fala (fala-304: "And if you only do one thing tonight, make…") |  |
+| 72 | WALT câmera | — | Walt fala (fala-305: "Then let me know in the comments. Which number…") |  |
+| 73 | WALT câmera | — | Walt fala (fala-306: "Enjoy reading again, without the squinting. I'll see you…"). fim do vídeo |  |
 
 ## Telas
 
-Estilo iOS 26 (Liquid Glass), iPhone 17, texto em tamanho real (e maior depois dos ajustes, para mostrar o efeito).
+Estilo iOS 26 (Liquid Glass), iPhone 17, texto em tamanho real e maior depois de cada ajuste, para o efeito ficar visível. Tom calmo: transições suaves, sem alarmes nem vermelho. Em cada número da contagem, um selo azul-claro no canto "#7", "#6"… desce até "#1".
 
 - **settings** — "Settings": busca; cartão Apple Account; Wi-Fi, Bluetooth, Cellular, Battery; General, Accessibility, Action Button, Camera, Control Center, Display & Brightness, Home Screen & App Library, Search, Siri, StandBy, Wallpaper; Notifications, Sounds & Haptics, Focus, Screen Time; Face ID & Passcode, Emergency SOS, Privacy & Security; Apps.
 - **accessibility** — "Accessibility": VISION: VoiceOver, Zoom, Display & Text Size, Motion, Read & Speak (em versões antigas "Spoken Content"), Audio Descriptions; PHYSICAL AND MOTOR: Touch, Face ID & Attention, Switch Control, Voice Control, Side Button…; GENERAL: Guided Access, Accessibility Shortcut (Off).
-- **displaytext** — "Display & Text Size": Bold Text (OFF → ON), Larger Text (Off), Show Borders (OFF → ON; em iOS antigos "Button Shapes"), On/Off Labels (OFF), Reduce Transparency (OFF → ON), Increase Contrast (OFF → ON), Differentiate Without Color, Smart Invert, Classic Invert, Color Filters, Reduce White Point, Auto-Brightness. Mudanças visíveis: com Bold Text as letras engrossam; Show Borders põe contorno nos botões; Reduce Transparency deixa as barras de vidro sólidas.
-- **largertext** — "Larger Text": Larger Accessibility Sizes (OFF → ON) no topo; texto de exemplo no meio; slider com "A" pequeno e "A" grande embaixo. O dedo arrasta o ponto para a direita e o texto de exemplo cresce.
-- **display** — "Display & Brightness": APPEARANCE (Light/Dark, Automatic), Text Size, Bold Text, BRIGHTNESS slider, True Tone, Night Shift, Auto-Lock, Raise to Wake, Always On Display, DISPLAY: Display Zoom ("Default"). `go zoom` vem daqui.
-- **zoom** — "Display Zoom": dois quadros de prévia, Default (✓) e Larger Text; botão "Done" no topo; após Done, alerta "Use Zoomed" / Cancel. `check Larger Text` move o ✓. Na linha seguinte a tela inicial aparece maior (ícones e textos maiores).
-- **home** — tela inicial; no passo 2 em versão "zoomed" (ícones maiores).
-- **search** — busca da tela inicial (deslizar para baixo): campo "Search" com "Magnifier" digitado e o app Magnifier como primeiro resultado (destacado).
-- **magnifier** — app Magnifier: imagem de câmera apontada para um frasco de remédio com letras miúdas; embaixo, controle de zoom (slider), botão de lanterna e o botão redondo grande de captura. `hl Zoom`: zoom aumenta e as letras ficam legíveis; `hl Capture`: imagem congela.
-- **controlcenter** — Central de Controle iOS 26 (vidro): botão "+" no canto superior esquerdo → "Add a Control" → galeria com Magnifier e Text Size. No bônus, aparece o controle Text Size (ícone "AA") e o dedo arrasta para cima.
+- **displaytext** — "Display & Text Size": Bold Text (OFF → ON: as letras de toda a tela engrossam na hora), Larger Text (Off), Show Borders (OFF → ON; em iOS antigos "Button Shapes"; botões ganham contorno), On/Off Labels, Reduce Transparency (OFF → ON; barras de vidro ficam sólidas), Increase Contrast (OFF → ON), Differentiate Without Color, Smart Invert, Classic Invert, Color Filters, Reduce White Point, Auto-Brightness.
+- **largertext** — "Larger Text": Larger Accessibility Sizes (OFF → ON) no topo; texto de exemplo no meio; slider com "A" pequeno e "A" grande embaixo. O dedo arrasta o ponto para a direita e o texto cresce; com Larger Accessibility Sizes o slider ganha mais passos.
+- **home** — tela inicial; depois do #3 em versão "zoomed" (ícones e rótulos maiores).
+- **controlcenter** — Central de Controle iOS 26 (vidro): botão "+" no canto superior esquerdo → "Add a Control" → galeria com Text Size e Magnifier. Controle Text Size (ícone "AA") aberto: barra vertical que o dedo arrasta; embaixo, em alguns iPhones, chave "App Only" (`hl App Only`). Na linha do #1, adiciona Magnifier.
+- **display** — "Display & Brightness": APPEARANCE (Light/Dark, Automatic), Text Size, Bold Text, BRIGHTNESS slider, True Tone, Night Shift, Auto-Lock, Raise to Wake, Always On Display, DISPLAY: Display Zoom ("Default").
+- **zoom** — "Display Zoom": prévias Default (✓) e Larger Text; "Done" no topo; alerta "Use Zoomed" / Cancel. A escolha passa para Larger Text.
+- **readspeak** — "Read & Speak" (iOS antigos: "Spoken Content"): Speak Selection (OFF → ON), Speak Screen (OFF → ON), Speech Controller, Highlight Content, Typing Feedback, Voices, Default Language, Speaking Rate (slider com tartaruga à esquerda e lebre à direita; `hl Speaking Rate` move o ponto para a tartaruga), Pronunciations.
+- **speakdemo** — um e-mail longo aberto ("Letter from Ruth"); dois dedos deslizam do topo para baixo; aparece o Speech Controller (caixinha flutuante com voltar, pausar, avançar e velocidade) (`hl Speech Controller`) e as palavras lidas ficam destacadas.
+- **search** — busca da tela inicial: campo "Search" com "Magnifier" digitado; o app Magnifier é o primeiro resultado.
+- **magnifier** — app Magnifier apontado para um frasco de remédio com letras miúdas; controle de zoom (`hl Zoom`: letras crescem), botão de lanterna, botão redondo grande de captura (`hl Capture`: imagem congela).
+- **shortcut** — "Accessibility Shortcut": "Triple-click the side button for:" Assistive Access, AssistiveTouch, Classic Invert, Color Filters, Magnifier (✓), Smart Invert, VoiceOver, Zoom…
 - **actionbutton** — "Action Button": prévia do iPhone com o botão lateral; deslizando entre opções (Silent Mode, Focus, Camera, Flashlight, Voice Memo, Recognize Music, Translate, Magnifier ← para aqui, Controls, Shortcut, Accessibility, No Action).
-- **shortcut** — "Accessibility Shortcut": "Triple-click the side button for:" lista com Assistive Access, AssistiveTouch, Classic Invert, Color Filters, Magnifier (✓), Smart Invert, VoiceOver, Zoom…
-- **readspeak** — "Read & Speak" (iOS antigos: "Spoken Content"): Speak Selection (OFF → ON), Speak Screen (OFF → ON), Speech Controller, Highlight Content, Typing Feedback, Voices, Default Language, Speaking Rate (slider), Pronunciations.
-- **speakdemo** — um e-mail longo aberto; dois dedos deslizam do topo para baixo; o Speech Controller (caixinha flutuante com voltar, pausar, avançar e velocidade) aparece e as palavras são lidas (`hl Speech Controller`).
 
 ## Cartões
 
-- **guide** — capa da apostila "The Phone Security Guide" (workbook print-at-home), selos "iPhone + Android", "38 pages", "Print at home", e a página "Your Phone May Look Different" em miniatura (fala-298). Rodapé: "Link in the first comment".
-- **summary** — "Turn these ON": 1 Larger Text + Bold Text → ON; 2 Display Zoom → LARGER TEXT; 3 Show Borders + Reduce Transparency → ON; 4 Magnifier → READY; 5 Speak Screen → ON. Aparecem com `reveal`.
+- **summary** — "The countdown", fundo azul-claro, 7 linhas de baixo para cima, todas reveladas juntas com `reveal 7`: 7 Bold Text → ON; 6 Show Borders → ON; 5 Reduce Transparency → ON; 4 Larger Text (+ Text Size in Control Center) → BIGGER; 3 Display Zoom → LARGER TEXT; 2 Speak Screen → ON; 1 Magnifier → READY.
+- **guide** — capa da apostila "The Phone Security Guide" (workbook print-at-home), selos "iPhone + Android", "38 pages", "Print at home", miniatura da página "Your Phone May Look Different". Rodapé: "Link in the first comment". Aparece logo depois do cartão summary (CTA junto do recap, no fim).
 
 ## Walt
 
-- **fala-285** — "You squint at a text from your bank. The letters are tiny. So you guess, and you tap the wrong button." — aperta os olhos (imita quem força a vista), tom sério
-- **fala-286** — "Or your reading glasses are in the other room, and the pharmacy is on the line, asking you to read a number." — gesto de procurar os óculos no bolso, humor leve
-- **fala-287** — "Your iPhone can fix all of that. Apple built it in, for free. And most people never turn it on." — abre as mãos, caloroso, sorriso
-- **fala-288** — "Today we turn on five things that make the whole screen easier to see. Stay for number four. It's a magnifying glass." — promessa, levanta o indicador no "number four"
-- **fala-289** — "Don't be shy with that slider. Nobody gets a prize for reading tiny letters." — brincalhão, sorriso largo
-- **fala-290** — "There you go. Already easier on the eyes, isn't it? That one surprises a lot of people." — satisfeito, aceno, sobrancelhas erguidas
-- **fala-291** — "I put every step from today in a workbook you print at home. Point your camera at the code on the screen." — sorriso, aponta para o lado do QR
-- **fala-292** — "Take your time. The link pops right up. Alright. Number two." — paciente, pausa, aceno
-- **fala-293** — "If something feels too crowded, just go back and pick Default. You can't break anything here." — tranquilizador, mão aberta (calma)
-- **fala-294** — "Now the phone looks less fancy. But you can read it. I'll take that deal every time." — ri de leve, dá de ombros
-- **fala-295** — "Let me stop here for a second. Your phone already looks different than it did ten minutes ago." — relaxado, elogio sincero
-- **fala-296** — "These menus change with every update. That's why I made The Phone Security Guide." — explicativo, gesto para o cartão
-- **fala-297** — "It's a workbook you print at home, for iPhone and Android. Every step, with the full path, and a box to tick." — simples e orgulhoso, mão mostrando "uma folha"
-- **fala-298** — "It has a page called Your Phone May Look Different, for when the menus move around on you." — cúmplice, sorriso
-- **fala-299** — "The link is in the first comment, and at the top of the description. Okay. Number four." — convite calmo, depois energia no "Number four"
-- **fala-300** — "This is the one I use the most. Pill bottles, restaurant menus, the tiny numbers on the back of a card." — entusiasmado, conta nos dedos
-- **fala-301** — "Try it on a long email, or a news story. Then sit back, and just listen." — tranquilo, recosta e sorri
-- **fala-302** — "Let's go over it. One. Larger Text and Bold Text, on. Two. Display Zoom, Larger Text. Three. Show Borders, and Reduce Transparency." — didático, conta nos dedos 1, 2, 3
-- **fala-303** — "Four. Magnifier, ready to go. Five. Speak Screen, so your phone can read to you." — didático, conta nos dedos 4 e 5
-- **fala-304** — "Which one made the biggest difference for you? Tell me below. I read every comment." — curioso, aponta para baixo (comentários)
-- **fala-305** — "If this helped, show it to a friend who keeps squinting at their phone. I'm Walt. Take care of yourself." — caloroso, aceno de despedida
+- **fala-285** — "If you hold your phone at arm's length to read a text, or tilt it toward the window, this one's for you." — sorriso cúmplice, estica o braço como quem afasta o celular para ler
+- **fala-286** — "Your iPhone has a whole set of reading helpers built in. Free. Already on your phone. Just switched off." — calmo e caloroso, conta nos dedos 'Free. Already on your phone.'
+- **fala-287** — "We'll count down seven of them. Small ones first, and my favorite last. Each one takes about a minute." — tranquilo, mostra sete dedos e depois aponta para cima ('my favorite last')
+- **fala-288** — "Get comfortable, and keep your phone in your hand. We start at number seven." — relaxa na cadeira, gesto de 'fique à vontade'
+- **fala-289** — "It's like somebody finally turned on the lamp. A small change, and you'll notice it all day." — rosto se ilumina, gesto de acender um abajur
+- **fala-290** — "This code opens my workbook, to print at home. Steps like these, written out one by one." — sorriso, aponta para o lado do QR
+- **fala-291** — "Point your camera, and the link appears. Whenever you're ready, we keep counting. Number five." — paciente, aceno, 'Number five' com leveza
+- **fala-292** — "The phone looks a little plainer now. That's alright. Plain and readable beats fancy and blurry." — dá de ombros com bom humor, sorriso
+- **fala-293** — "Nobody is grading you on reading small print. Go as big as feels good." — brincalhão e gentil, mão aberta 'vá em frente'
+- **fala-294** — "I like having it right there. Some days are big letter days. That's just life." — risada curta, tom de quem aceita a vida
+- **fala-295** — "We're past the halfway mark now. Three to go, and they get better from here." — animado, mostra três dedos
+- **fala-296** — "And if it feels too crowded, go back and pick Default. You can't break anything here. I promise." — tranquilizador, mãos abertas, 'I promise' com a mão no peito
+- **fala-297** — "Try it with a long email and a cup of coffee. It's a little like being read to again." — aconchegante, segura uma xícara imaginária
+- **fala-298** — "And now, number one. The one I'd keep, if I could only keep one." — pausa, sorriso de quem guarda o melhor, levanta um dedo
+- **fala-299** — "Restaurant menus. The numbers on the back of a card. This one earns its spot at the top." — satisfeito, aceno firme
+- **fala-300** — "That's the whole countdown. Here it is, all on one card." — calmo, gesto para o cartão da contagem
+- **fala-301** — "If you like having steps on paper, I made The Phone Security Guide. It's a workbook you print at home." — gesto para o cartão da apostila, sorriso simples
+- **fala-302** — "It's for iPhone and for Android. Every path written out, a box to tick, and a page for when menus move." — orgulhoso e simples, mão mostrando 'uma folha'
+- **fala-303** — "The link is in the first comment, and at the top of the description." — convite calmo, aceno
+- **fala-304** — "And if you only do one thing tonight, make it number seven. Bold Text. Ten seconds, and you'll feel it right away." — caloroso, levanta um dedo ('one thing'), sorri
+- **fala-305** — "Then let me know in the comments. Which number from this countdown would you put at the top?" — curioso, aponta para baixo (comentários)
+- **fala-306** — "Enjoy reading again, without the squinting. I'll see you in the next one." — sereno, sorriso largo, aceno de despedida

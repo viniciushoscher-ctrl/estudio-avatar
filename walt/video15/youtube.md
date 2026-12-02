@@ -1,18 +1,35 @@
 # Vídeo 15 — YouTube
 
+Formato: tutorial calmo de LIGAR, contagem regressiva de 7 ajustes de leitura. Molde do título: benefício + tempo.
+
 ## Título principal
-iPhone Users: Turn This ON If You Wear Glasses! (stop squinting at tiny text)
+Tiny Letters on Your iPhone? Make Them Bigger in One Minute
 
 ## Títulos alternativos (teste A/B)
-1. Can't Read Your iPhone? Turn On These 5 Hidden Settings!
-2. Apple Hid a Magnifying Glass Inside Your iPhone (turn it on)
+1. 7 Free iPhone Settings That Make Everything Easier to Read
+2. Your iPhone Has a Magnifying Glass Built In (here's where it hides)
+
+(Moldes diferentes: o 1 é número + benefício; o 2 é curiosidade sobre um recurso escondido.)
 
 ## Thumbnail
-- Texto (vermelho, enorme): **TURN ON**
-- Tela circulada: metade esquerda do iPhone com texto minúsculo e apagado, metade direita com o mesmo texto grande e em negrito; círculo vermelho no switch "Bold Text" e no slider de Larger Text. Walt à direita, segurando um par de óculos de leitura, sorrindo.
+- Conceito: "Aa + lupa", clima leve e positivo. Fundo azul-claro (céu de manhã), liso.
+- No centro-esquerda, as letras **"Aa"** gigantes, pretas e em negrito, ocupando quase metade da altura; uma lupa de verdade (aro dourado) na frente do "a" pequeno, que aparece ampliado e nítido dentro da lente.
+- Walt à direita, sorrindo de verdade (dentes à mostra, olhos relaxados), de óculos de leitura, segurando o iPhone com a tela virada para a câmera mostrando texto grande e em negrito.
+- Texto extra: nenhum, ou no máximo "EASY" pequeno em branco no canto superior. Sem vermelho, sem setas, sem círculos.
 
 ## Descrição
-Squinting at your iPhone, or hunting for your reading glasses every time a text comes in? Your iPhone has free settings that make the whole screen easier to see, and most people never turn them on. In this video, Walt shows you, slowly and step by step, how to turn on Larger Text and Bold Text, Display Zoom, Show Borders (Button Shapes) and Reduce Transparency for the new glass look, the built-in Magnifier, and Speak Screen so your phone reads to you. Plus a bonus: a Text Size control in Control Center.
+If you hold your iPhone at arm's length to read it, this one's for you. Your iPhone has free reading helpers already built in, and they're simply switched off. Walt counts down seven of them, calmly and one at a time, from the quickest little change to his favorite.
+
+The countdown:
+7. Bold Text: every word a little darker
+6. Show Borders (Button Shapes on older iPhones): see exactly where to tap
+5. Reduce Transparency and Increase Contrast: calmer menus with the new glass look
+4. Larger Text, plus a Text Size shortcut in Control Center
+3. Display Zoom: the whole phone gets bigger, not just the words
+2. Speak Screen and Speak Selection: let your iPhone read to you
+1. Magnifier: the magnifying glass inside your phone
+
+Only have time for one tonight? Turn on Bold Text. It takes about ten seconds.
 
 🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
 (Link also on my channel page, under About.)
@@ -20,15 +37,16 @@ Squinting at your iPhone, or hunting for your reading glasses every time a text 
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
 ⏱️ Chapters
-0:00 Can't read your screen?
-0:37 #1 Larger Text and Bold Text
-2:23 #2 Display Zoom
-4:01 #3 Show Borders and Reduce Transparency
-5:29 The Phone Security Guide
-6:00 #4 Magnifier, the hidden magnifying glass
-8:03 #5 Speak Screen and Speak Selection
-9:40 Bonus: Text Size in Control Center
-10:36 Recap
+0:00 Holding your phone at arm's length?
+0:32 #7 Bold Text
+1:41 #6 Show Borders
+2:27 #5 Reduce Transparency and Increase Contrast
+3:12 #4 Larger Text and the Control Center shortcut
+4:46 #3 Display Zoom
+6:09 #2 Speak Screen and Speak Selection
+7:58 #1 Magnifier
+9:56 The whole countdown on one card
+10:20 The Phone Security Guide
 
 📚 Sources
 - Make text easier to read on iPhone (Larger Text, Bold Text, Show Borders, Text Size in Control Center): https://support.apple.com/guide/iphone/make-text-easier-to-read-iph3c076905a/ios
@@ -38,8 +56,8 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 - Hear iPhone speak the screen, selected text and typing feedback (Read & Speak): https://support.apple.com/guide/iphone/hear-iphone-speak-the-screen-iph96b214f0/ios
 
 ## Primeiro comentário (fixar)
-🖨️ The Phone Security Guide — every step from this video, with the full path and a box to tick, printed at home: phonesecurityguide.gumroad.com (coupon WALT10)
-Which one made the biggest difference for you? Tell me below. I read every comment. — Walt
+Little poll for you 📖 Which one from the countdown would YOU put at number one? Bold Text, Display Zoom, Speak Screen, the Magnifier...? I'm curious if anyone agrees with my pick. — Walt
+Like having steps on paper? The Phone Security Guide, printed at home: phonesecurityguide.gumroad.com (coupon WALT10)
 
 ## Tags
-iphone text size, make text bigger iphone, bold text iphone, iphone for seniors, iphone magnifier, display zoom iphone, speak screen iphone, iphone accessibility settings, reduce transparency ios 26, liquid glass hard to read, iphone tips for seniors, iphone settings to turn on, button shapes iphone, ios 26 tips, walter harper tips
+iphone text too small, make text bigger iphone, bold text iphone, iphone magnifier, display zoom iphone, speak screen iphone, larger text iphone, show borders ios 26, reduce transparency ios 26, liquid glass hard to read, iphone accessibility settings, iphone for seniors, iphone tips for seniors, ios 26 tips, walter harper tips

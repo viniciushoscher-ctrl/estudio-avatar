@@ -1,18 +1,34 @@
 # Vídeo 12 — YouTube
 
-## Título principal
-iPhone Users: Turn This OFF If Your Battery Dies Early! (it runs all day)
+Formato: Mitos x verdade — 6 mitos de bateria, cada um com "the truth" e o ajuste certo.
 
-## Títulos alternativos (teste A/B)
-1. Your iPhone Battery Isn't Dying. These 5 Settings Are Draining It
-2. Stop Closing Your Apps! 5 iPhone Battery Settings That Actually Work
+## Título principal (molde: número + mito)
+6 Battery Myths That Keep Your iPhone Dying Before Dinner
+
+## Títulos alternativos (teste A/B, moldes diferentes)
+1. (afirmação do contra) Closing Your Apps Doesn't Save Battery. Here's What Does
+2. (pergunta de dor) Why Is Your iPhone Battery Already Dead by Lunchtime?
 
 ## Thumbnail
-- Texto (vermelho, enorme): **STOP THIS**
-- Tela circulada: Settings › General › Background App Refresh com a lista de apps e todos os switches verdes, circulada em vermelho; ícone de bateria vermelho em 10% no canto. Walt ao lado, segurando o iPhone, expressão de "eu sei".
+- Conceito: **mito contra verdade, tela dividida**. Sem amarelo e sem vermelho de fundo inteiro.
+- Metade esquerda com fundo vermelho-tijolo e um X branco enorme; metade direita com fundo verde e um ✓ branco enorme. A divisão é uma linha diagonal.
+- No centro, em cima da divisão, um ícone de bateria grande, quase vazio, com **5%** em vermelho (o número é só visual, não é dito no vídeo).
+- Walt à direita, de braços CRUZADOS, cético: uma sobrancelha levantada, boca de lado ("hmm, será?").
+- Texto branco curto em cima do lado do X: **MYTH**; do lado do ✓: **TRUTH**. Nada mais.
 
 ## Descrição
-If your iPhone is down to ten percent by the afternoon, it's often not the battery. It's a few settings working all day behind your back. In this video, Walt shows you, slowly and step by step, how to find which apps use your battery, how to tame Background App Refresh, how to set the brightness and Auto-Brightness, when to turn off Always On Display, and how to use Low Power Mode and the new Adaptive Power on the iPhone 17. Plus a bonus: the habit almost everybody has that doesn't save battery at all.
+"Close your apps every night." "Low Power Mode is bad for the phone." "Your battery's old, just buy a new one." Sound familiar? Some of the most common iPhone battery tips are simply wrong, and following them can cost you hours of battery a day.
+
+Walt takes six myths, one at a time, and gives you the truth plus the one setting that actually helps:
+
+MYTH 1 — An early dying battery means you need a new phone → TRUTH: check Settings › Battery first
+MYTH 2 — Apps only use battery when they're open → TRUTH: Background App Refresh (Wi-Fi only, fewer apps)
+MYTH 3 — Brightness doesn't matter → TRUTH: a little dimmer, and Auto-Brightness on
+MYTH 4 — Low Power Mode hurts your phone → TRUTH: it's safe, and turns itself off at 80%; Adaptive Power on iPhone 17
+MYTH 5 — A locked screen uses no power → TRUTH: Always On Display keeps glowing
+MYTH 6 — Swiping away your apps saves battery → TRUTH: Apple says close an app only if it stops responding
+
+Stay for the 30-second true-or-false quiz at the end.
 
 🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
 (Link also on my channel page, under About.)
@@ -20,15 +36,15 @@ If your iPhone is down to ten percent by the afternoon, it's often not the batte
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
 ⏱️ Chapters
-0:00 Dead by four in the afternoon?
-0:33 #1 See what's eating your battery
-2:32 #2 Background App Refresh
-4:19 #3 Brightness and Auto-Brightness
-5:47 The Phone Security Guide
-6:14 #4 Always On Display
-7:37 #5 Low Power Mode and Adaptive Power
-9:24 Bonus: stop closing your apps
-10:48 Recap
+0:00 Dead by lunchtime?
+0:36 Myth 1: "I need a new phone"
+2:30 Myth 2: "Apps sleep when I close them"
+4:08 Myth 3: "Brightness doesn't matter"
+5:15 Myth 4: "Low Power Mode is bad for my phone"
+7:19 Myth 5: "A locked screen uses no power"
+8:39 Myth 6: the one almost everyone believes
+9:57 True or false quiz
+10:23 The Phone Security Guide
 
 📚 Sources
 - If the battery in your iPhone or iPad drains too quickly (Settings › Battery, Daily Usage, View All Battery Usage, Insights, after updates): https://support.apple.com/120745
@@ -38,8 +54,7 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 - Close an app on your iPhone ("close an app only if it's unresponsive"): https://support.apple.com/109359
 
 ## Primeiro comentário (fixado)
-📌 The Phone Security Guide — every step from this video, with the full path and a box to tick, in a workbook you print at home (iPhone and Android): phonesecurityguide.gumroad.com — coupon WALT10.
-Which app was at the top of your battery list? Tell me below. I read every comment. — Walt
+📌 Quiz score check: how many of the six did you get right? Be honest, I didn't get all six the first time either. 😄 Every fix from this video is also in The Phone Security Guide, a workbook you print at home, with the full path and a box to tick (iPhone and Android): phonesecurityguide.gumroad.com — coupon WALT10. — Walt
 
 ## Tags
-iphone battery draining fast, iphone battery tips, background app refresh, low power mode iphone, adaptive power ios 26, always on display iphone 17, auto brightness iphone, stop closing apps iphone, iphone battery life, ios 26 battery, iphone 17 settings, iphone for seniors, iphone tips for beginners, iphone settings to turn off, walter harper tips
+iphone battery myths, iphone battery draining fast, does closing apps save battery, low power mode safe, background app refresh, auto brightness iphone, always on display battery, adaptive power ios 26, iphone battery life tips, ios 26 battery, iphone 17 battery, iphone for seniors, iphone tips for beginners, battery myths debunked, walter harper tips

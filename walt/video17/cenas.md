@@ -1,146 +1,143 @@
-# Vídeo 17 — Cenas (Safari: sites falsos e rastreamento)
+Formato: Quiz interativo "Real or fake?": 4 telas (2 sites, 1 pop-up, 1 aviso do Safari), o espectador adivinha; depois 4 "guards" do Safari + 1 "sweep"; CTA antes do último bloco; recap = pop quiz.
 
-Falas do Walt: fala-345 a fala-367 (23 falas). Roteiro: 74 linhas, ~1500 palavras (~11,5 min).
+# Vídeo 17 — Cenas (quiz Real or fake? + ajustes do Safari)
+
+Falas do Walt: fala-345 a fala-366 (22 falas). Roteiro: 60 linhas, 1526 palavras (~11,3 min).
+Banco fictício nos exemplos: "Willow Creek Bank" (não usar marca real). Carimbos: REAL verde / FAKE vermelho.
 
 ## Cenas
 
 | linha | tipo | tela/cartão | o que aparece e o que acontece | legenda |
 |---|---|---|---|---|
-| 1 | WALT câmera | — | Walt sério, segura um iPhone imaginário, olhar preocupado | — |
-| 2 | WALT câmera | — | Walt explica, mão percorre o ar da esquerda para a direita ("de site em site") | — |
-| 3 | WALT câmera | — | Walt calmo, aceno de confiança | — |
-| 4 | WALT câmera | — | Walt dedo levantado, meio sorriso | — |
-| 5 | TELA | settings | Ajustes; dedo toca o ícone de engrenagem | #1  Fraudulent Website Warning → ON |
-| 6 | TELA | settings | Rolagem até o fim; toque em Apps | #1  Fraudulent Website Warning → ON |
-| 7 | TELA | apps | Lista de apps; rolagem até S; toque em Safari | #1  Fraudulent Website Warning → ON |
-| 8 | TELA | safari | Tela Safari; destaque em Fraudulent Website Warning | #1  Fraudulent Website Warning → ON |
-| 9 | TELA | safari | Tela parada | Settings › Apps › Safari |
-| 10 | TELA | safari | 5 s parado; destaque no cabeçalho PRIVACY & SECURITY | Settings › Apps › Safari |
-| 11 | TELA | safari | Fraudulent Website Warning: switch cinza → verde | Settings › Apps › Safari |
-| 12 | TELA | safari | Destaque em Fraudulent Website Warning | — |
-| 13 | WALT câmera | — | Walt, mão em concha na boca ("hey!"), depois sorri | — |
-| 14 | TELA | safari | Igual, switch verde | — |
-| 15 | TELA | safari | Igual | — |
-| 16 | QR | qr | Cartão do QR enorme (phonesecurityguide.gumroad.com); Walt pequeno no canto | — |
-| 17 | WALT câmera | — | Walt paciente, sorriso | — |
-| 18 | TELA | safari | Destaque em Prevent Cross-Site Tracking | #2  Cross-Site Tracking → ON |
-| 19 | TELA | safari | Switch Prevent Cross-Site Tracking fica/está verde (animação de toque se cinza) | #2  Cross-Site Tracking → ON |
-| 20 | TELA | safari | Tela parada | Settings › Apps › Safari › Prevent Cross-Site Tracking |
-| 21 | TELA | safari | 5 s parado; destaque em Prevent Cross-Site Tracking | — |
-| 22 | TELA | safari | Igual | — |
-| 23 | WALT câmera | — | Walt, ombros sobem levemente ("é isso que assusta") | — |
-| 24 | TELA | safari | Igual | — |
-| 25 | TELA | hideip | Toque em Hide IP Address; abre a tela | — |
-| 26 | TELA | hideip | Check em From Trackers | — |
-| 27 | TELA | hideip | Igual | — |
-| 28 | TELA | safari | Back; destaque em Hide IP Address (valor "From Trackers") | Settings › Apps › Safari › Hide IP Address |
-| 29 | WALT câmera | — | Walt satisfeito, depois baixa a voz ("o escondido") | — |
-| 30 | TELA | safari | Rolagem até o fim; toque em Advanced | #3  Fingerprinting Protection → All Browsing |
-| 31 | TELA | safariadv | Tela Advanced; toque em Advanced Tracking and Fingerprinting Protection | #3  Fingerprinting Protection → All Browsing |
-| 32 | TELA | safariadv | Destaque no item | #3  Fingerprinting Protection → All Browsing |
-| 33 | TELA | safariadv | Tela parada | Settings › Apps › Safari › Advanced › Advanced Tracking and Fingerprinting Protection |
-| 34 | TELA | fingerprint | 5 s parado; abre a tela com 3 opções | — |
-| 35 | TELA | fingerprint | Check passa de Private Browsing para All Browsing | — |
-| 36 | TELA | fingerprint | All Browsing marcado | — |
-| 37 | WALT câmera | — | Walt mostra a ponta do dedo (impressão digital) | — |
-| 38 | TELA | fingerprint | Destaque em All Browsing | — |
-| 39 | TELA | fingerprint | Igual | — |
-| 40 | WALT câmera | — | Walt orgulhoso, aceno | — |
-| 41 | CARTÃO | guide | Cartão da apostila; Walt em tela cheia | — |
-| 42 | WALT quadro | guide | Walt em quadro menor ao lado do cartão | — |
-| 43 | WALT quadro | guide | Igual; seta para "first comment" | — |
-| 44 | TELA | safari | Volta ao topo da tela Safari, seção GENERAL | #4  Block Pop-ups → ON |
-| 45 | TELA | safari | Destaque em Block Pop-ups | #4  Block Pop-ups → ON |
-| 46 | TELA | safari | Switch Block Pop-ups verde | #4  Block Pop-ups → ON |
-| 47 | TELA | safari | Tela parada | Settings › Apps › Safari › Block Pop-ups |
-| 48 | TELA | safari | 5 s parado; destaque em Block Pop-ups | — |
-| 49 | TELA | safari | Igual | — |
-| 50 | WALT câmera | — | Walt balança a cabeça, sério ("golpe") | — |
-| 51 | CARTÃO | popup | Exemplo de pop-up falso ("Your iPhone has a virus! Call now") com um X vermelho por cima | — |
-| 52 | CARTÃO | popup | Igual, carimbo "SCAM" | — |
-| 53 | TELA | home | Animação: deslizar para cima, seletor de apps, Safari jogado para cima | — |
-| 54 | TELA | safari | Rolagem; destaque em Clear History and Website Data | #5  Clear History and Website Data |
-| 55 | TELA | clearhist | Toque; abre a folha de opções | #5  Clear History and Website Data |
-| 56 | TELA | clearhist | Tela parada | Settings › Apps › Safari › Clear History and Website Data |
-| 57 | TELA | clearhist | 5 s parado; check em All History; destaque no botão Clear History | — |
-| 58 | TELA | clearhist | Destaques rápidos em Today e Last Hour | — |
-| 59 | TELA | clearhist | Toque em Clear History (botão vermelho) | — |
-| 60 | TELA | clearhist | Folha fecha; volta à tela Safari | — |
-| 61 | WALT câmera | — | Walt conselho, dedo levantado | — |
-| 62 | TELA | clearhist | Destaque em Clear History | — |
-| 63 | WALT câmera | — | Walt inclina-se, tom de segredo; "write this down" | — |
-| 64 | CARTÃO | fakesite | Item 1: Safari com a barra de endereço embaixo, circulada | Bonus  Spot a fake website |
-| 65 | CARTÃO | fakesite | Exemplo: "yourbank.com" (verde) vs "yourbank-secure.co" (vermelho) | Bonus  Spot a fake website |
-| 66 | CARTÃO | fakesite | Igual, diferença circulada | — |
-| 67 | CARTÃO | fakesite | Item 2: cadeado com legenda "Lock ≠ honest" | — |
-| 68 | WALT câmera | — | Walt firme, três dedos | — |
-| 69 | WALT câmera | — | Walt, mão abaixando devagar ("calma") | — |
-| 70 | CARTÃO | fakesite | Item 4: "Typed it already? Change password + call the number on your card" | — |
-| 71 | CARTÃO + WALT | summary | Cartão summary revela itens 1 e 2 | — |
-| 72 | CARTÃO + WALT | summary | Revela até o item 5 | — |
-| 73 | WALT câmera | — | Walt curioso, mão no queixo | — |
-| 74 | WALT câmera | — | Walt sorri, aceno de despedida | — |
+| 1 | WALT câmera | — | Walt sentado, segura dois papéis impressos de sites quase iguais, um em cada mão | — |
+| 2 | WALT câmera | — | Walt olha de um papel para o outro, mão no queixo | — |
+| 3 | WALT câmera | — | Walt deixa os papéis, sorriso de desafio | — |
+| 4 | WALT câmera | — | Walt levanta a mão contando nos dedos; quatro dedos | — |
+| 5 | TELA | home | Tela inicial; toque no Safari; abre um site de notícias genérico | Before we play  ·  find the address bar |
+| 6 | TELA | safaribar | Safari com barra de endereço embaixo; destaque amarelo na barra | — |
+| 7 | TELA | safaribar | Toque na barra; endereço completo aparece; lupa sobre ele | — |
+| 8 | CARTÃO | round1 | Cartão Rodada 1: página de login 'Willow Creek Bank' (banco fictício), logo verde, campos de usuário e senha | Round 1  ·  Real or fake? |
+| 9 | CARTÃO | round1 | Zoom na barra: 'willowcreekbank.com' + cadeado; placar 'REAL? FAKE?' piscando; relógio de 4 s | — |
+| 10 | CARTÃO | round1 | 4 s de espera; carimbo verde 'REAL' bate na tela; endereço sublinhado | — |
+| 11 | CARTÃO | round1 | Ilustração de extrato em papel com o endereço do banco e post-it ao lado do telefone | — |
+| 12 | WALT câmera | — | Walt dedo levantado, tom de segredo | — |
+| 13 | QR | qr | Cartão do QR enorme (phonesecurityguide.gumroad.com); Walt pequeno no canto | — |
+| 14 | WALT câmera | — | Walt paciente, mostra os dedos 'placar' | — |
+| 15 | CARTÃO | round2 | Cartão Rodada 2: mesma página, mesmo logo e cadeado; balão de SMS 'Your account is locked' acima | Round 2  ·  Real or fake? |
+| 16 | CARTÃO | round2 | Zoom na barra: 'willowcreekbank-secure-login.co' ; relógio de 4 s | — |
+| 17 | CARTÃO | round2 | Carimbo vermelho 'FAKE'; palavras 'secure' e 'login' e o final '.co' circulados; exemplo 'wi11owcreek' com zero | — |
+| 18 | WALT câmera | — | Walt sério, aponta para o cadeado imaginário | — |
+| 19 | CARTÃO | round2 | SMS 'Hurry! Your account is locked' riscado; ícone 'type it yourself' e ícone do app do banco | — |
+| 20 | CARTÃO | round3 | Cartão Rodada 3: página vermelha falsa 'Your iPhone has a virus! Call Apple support 1-800-...' com triângulo de alerta; relógio de 4 s | Round 3  ·  Real or fake? |
+| 21 | CARTÃO | round3 | Carimbo vermelho 'FAKE'; número de telefone riscado | — |
+| 22 | WALT câmera | — | Walt calmo, mão abanando 'deixa pra lá' | — |
+| 23 | TELA | appswitch | Alternador de apps: cartões de apps; o cartão do Safari é empurrado para cima e some; Safari reabre limpo | — |
+| 24 | CARTÃO | round4 | Cartão Rodada 4: aviso vermelho de página inteira do próprio Safari ('This website may be deceptive' estilizado, botão 'Go Back'); relógio de 4 s | Round 4  ·  Real or fake? |
+| 25 | CARTÃO | round4 | Carimbo verde 'REAL' (surpresa); destaque no botão Go Back | — |
+| 26 | WALT câmera | — | Walt sorri, gesto de 'uma mão, outra mão' | — |
+| 27 | WALT câmera | — | Walt animado, polegar para cima | — |
+| 28 | TELA | settings | Ajustes; rolagem até o fim; toque em Apps | Settings › Apps › Safari |
+| 29 | TELA | apps | Lista alfabética; índice de letras; toque em Safari | — |
+| 30 | TELA | safari | Tela Safari aberta; legenda grande com o caminho | — |
+| 31 | TELA | safari | 5 s parado; depois destaque na seção PRIVACY & SECURITY | — |
+| 32 | TELA | safari | Switch Fraudulent Website Warning (cinza) vai para verde; selo 'GUARD' com escudo | Guard  ·  Fraudulent Website Warning → ON |
+| 33 | WALT câmera | — | Walt sério e seguro, aceno | — |
+| 34 | TELA | safari | Destaque mantido; switch verde | — |
+| 35 | TELA | safari | Rolagem até GENERAL; Block Pop-ups confirmado verde | Guard  ·  Block Pop-ups → ON |
+| 36 | TELA | safari | Ilustração de janela pop-up saltando e sendo barrada pelo escudo | — |
+| 37 | TELA | safari | Destaque em Block Pop-ups; mini-animação off → on | — |
+| 38 | TELA | safari | Rolagem até PRIVACY & SECURITY; destaque em Prevent Cross-Site Tracking (verde) | Guard  ·  Prevent Cross-Site Tracking → ON |
+| 39 | TELA | safari | Ilustração de sapatos 'seguindo' de um site para outro, cortada pelo escudo | — |
+| 40 | TELA | hideip | Toque em Hide IP Address; tela de opções | — |
+| 41 | TELA | hideip | Check em From Trackers; Trackers and Websites com selo 'iCloud+' | — |
+| 42 | WALT câmera | — | Walt tranquilo, mãos abertas | — |
+| 43 | TELA | safariadv | Volta; rolagem até o fim; toque em Advanced; destaque em Advanced Tracking and Fingerprinting Protection | Settings › Apps › Safari › Advanced |
+| 44 | TELA | fingerprint | Tela Off / Private Browsing (check) / All Browsing | — |
+| 45 | TELA | fingerprint | Check passa para All Browsing; ilustração de impressão digital ficando borrada | — |
+| 46 | TELA | fingerprint | Ilustração de link com '?tracking=...' sendo cortado | — |
+| 47 | CARTÃO + WALT | guide | Cartão da apostila entra; Walt em tela cheia falando | — |
+| 48 | WALT quadro | guide | Walt em quadro menor ao lado do cartão da apostila | — |
+| 49 | WALT quadro | guide | Igual; seta para 'first comment' | — |
+| 50 | TELA | safari | Tela Safari; destaque em Clear History and Website Data (azul) | Settings › Apps › Safari › Clear History and Website Data |
+| 51 | TELA | clearhist | Folha Clear History: check em All History; toque em Clear History | — |
+| 52 | TELA | clearhist | Animação de vassoura; lista de histórico vazia | — |
+| 53 | TELA | clearhist | Ícone de chave (senhas) intacto; iPhone + iPad lado a lado limpando juntos | — |
+| 54 | WALT câmera | — | Walt calmo, mão no peito 'sem pânico' | — |
+| 55 | CARTÃO | bankcall | Cartão: verso de cartão de banco com o número destacado; SMS e pop-up riscados | — |
+| 56 | CARTÃO + WALT | summary | Cartão 'Pop quiz' com a pergunta 1 e a resposta revelada; Walt em quadro | — |
+| 57 | CARTÃO + WALT | summary | Revela até a resposta 3 | — |
+| 58 | CARTÃO + WALT | summary | Revela até a 5; selo 'FULL MARKS' | — |
+| 59 | WALT câmera | — | Walt curioso, mostra os dedos 'placar' | — |
+| 60 | WALT câmera | — | Walt aceno de despedida, sorriso | — |
 
 ## Telas
 
 Todas em iOS 26, estilo "Liquid Glass", texto no tamanho real.
 
+### home
+Tela inicial iOS 26, dock com Phone, Safari, Messages, Camera.
+
+### safaribar
+Safari aberto num site de notícias genérico; barra de endereço de vidro embaixo (layout Compact/Bottom). Muda: toque na barra mostra o endereço completo.
+
+### appswitch
+Alternador de apps (cartões lado a lado). Muda: cartão do Safari empurrado para cima; reabre o Safari na página inicial.
+
 ### settings
-Título "Settings". Barra de busca; cartão da conta Apple; Wi-Fi, Bluetooth, Cellular, Battery; General, Accessibility, Camera, Control Center, Display & Brightness...; Notifications, Sounds & Haptics, Focus, Screen Time; Face ID & Passcode, Emergency SOS, Privacy & Security; App Store, iCloud, Wallet & Apple Pay; no fim, Apps. Muda: só toques.
+Título "Settings". Barra de busca; cartão da conta Apple; Wi-Fi, Bluetooth, Cellular, Battery; General, Accessibility, Camera...; Notifications, Sounds & Haptics, Focus, Screen Time; Face ID & Passcode, Emergency SOS, Privacy & Security; App Store, iCloud, Wallet & Apple Pay; no fim, Apps. Muda: só toques.
 
 ### apps
-Título "Apps". Lista alfabética com índice de letras à direita: App Store, Books, Calendar, Camera, Clock, Contacts, FaceTime, Files, Find My, Health, Mail, Maps, Messages, Music, Notes, Phone, Photos, Reminders, Safari, Shortcuts, Translate, Wallet, Weather... Muda: toque em Safari.
+Título "Apps". Lista alfabética com índice de letras: App Store, Books, Calendar, Camera, Clock, Contacts, FaceTime, Files, Find My, Health, Mail, Maps, Messages, Music, Notes, Phone, Photos, Reminders, Safari, Shortcuts, Wallet, Weather... Muda: toque em Safari.
 
 ### safari
-Título "Safari". Seção "SEARCH": Search Engine (Google), Search Engine Suggestions (ON), Safari Suggestions (ON), Quick Website Search, Preload Top Hit. Seção "GENERAL": AutoFill, Favorites, Block Pop-ups (switch ON), Extensions, Downloads. Seção "TABS": layout (Compact/Bottom/Top), Open Links, Close Tabs... Seção "PRIVACY & SECURITY": Prevent Cross-Site Tracking (ON), Hide IP Address ("From Trackers"), Require Face ID to Unlock Private Browsing, Fraudulent Website Warning (estado inicial OFF para a demonstração), Not Secure Connection Warning. Seção "SETTINGS FOR WEBSITES": Page Zoom, Request Desktop Website, Reader, Camera, Microphone, Location. Depois: "Clear History and Website Data" (azul). No fim: Advanced. Muda: Fraudulent Website Warning → ON (linha 11).
+Título "Safari". "SEARCH": Search Engine, Search Engine Suggestions, Safari Suggestions... "GENERAL": AutoFill, Favorites, Block Pop-ups (estado inicial OFF para a demonstração), Extensions, Downloads. "TABS". "PRIVACY & SECURITY": Prevent Cross-Site Tracking (ON), Hide IP Address ("From Trackers"), Require Face ID to Unlock Private Browsing, Fraudulent Website Warning (estado inicial OFF), Not Secure Connection Warning. "SETTINGS FOR WEBSITES". "Clear History and Website Data" (azul). No fim: Advanced. Muda: Fraudulent Website Warning → ON (linha 32); Block Pop-ups → ON (linha 35).
 
 ### hideip
-Título "Hide IP Address". Opções: Trackers and Websites (só com iCloud+), From Trackers (check), Off. Texto explicativo abaixo. Muda: nada (confirma From Trackers).
+Título "Hide IP Address". Trackers and Websites (iCloud+), From Trackers (check), Off. Muda: nada (confirma From Trackers).
 
 ### safariadv
-Título "Advanced". Itens: Website Data; Advanced Tracking and Fingerprinting Protection (valor "Private Browsing"); Block All Cookies (OFF); Privacy Preserving Ad Measurement; Check for Apple Pay; JavaScript (ON); Web Inspector; Feature Flags. Muda: valor passa para "All Browsing" depois da linha 35.
+Título "Advanced". Website Data; Advanced Tracking and Fingerprinting Protection (valor "Private Browsing"); Block All Cookies (OFF); Privacy Preserving Ad Measurement; Check for Apple Pay; JavaScript (ON); Web Inspector; Feature Flags.
 
 ### fingerprint
-Título "Advanced Tracking and Fingerprinting Protection". Opções: Off, Private Browsing (check inicial), All Browsing. Texto de rodapé explicando a proteção. Muda: check → All Browsing.
+Título "Advanced Tracking and Fingerprinting Protection". Off, Private Browsing (check inicial), All Browsing. Muda: check → All Browsing (linha 45).
 
 ### clearhist
-Folha de baixo (sheet de vidro) "Clear History": "Clear timeframe": Last Hour, Today, Today and Yesterday, All History (check após a linha 57); opção "Close All Tabs"; botão vermelho "Clear History"; Cancel. Muda: check → All History; toque em Clear History.
-
-### home
-Tela inicial iOS 26; animação do seletor de apps (cartões de apps), Safari jogado para cima.
+Folha de vidro "Clear History": Last Hour, Today, Today and Yesterday, All History; "Close All Tabs"; botão vermelho "Clear History". Muda: check → All History; toque em Clear History.
 
 ## Cartões
 
-- **guide**: capa de "The Phone Security Guide" (apostila para imprimir em casa). "Print-at-home workbook · iPhone & Android · 38 pages · 45 methods · full path + checkbox for every step". Rodapé: "Link in the first comment and at the top of the description".
-- **popup**: falso alerta de navegador estilizado (vermelho, "⚠ Your iPhone has a virus! Call 1-800-... now") com X grande e carimbo "SCAM". Texto: "Apple never asks you to call from a web page. Close the tab."
-- **fakesite**: título "Spot a fake website". 1) Read the address bar slowly. 2) The lock ≠ honest. 3) Bank? Never from a link: type it or use the app. 4) Rushed? Slow down. 5) Typed a password? Change it + call the number on your card. Exemplo visual: yourbank.com ✔ vs yourbank-secure.co ✘.
-- **summary**: título "Today's 5 settings". 1) Fraudulent Website Warning → ON. 2) Prevent Cross-Site Tracking + Hide IP Address → ON. 3) Fingerprinting Protection → All Browsing. 4) Block Pop-ups → ON. 5) Clear History → now and then. (resumo.json; reveal 5.)
+- **round1**: login do "Willow Creek Bank" (fictício), barra "willowcreekbank.com" com cadeado. Pergunta "REAL? or FAKE?". Resposta: carimbo verde REAL.
+- **round2**: mesma página; SMS "Your account is locked. Tap here"; barra "willowcreekbank-secure-login.co" com cadeado. Resposta: carimbo vermelho FAKE; extras circulados; exemplo de letra trocada (zero no lugar de O). Linha 19: SMS riscado + "Type it yourself / use the bank's app".
+- **round3**: pop-up falso vermelho "Your iPhone has a virus! Call Apple support now" com número genérico 1-800-000-0000. Resposta: FAKE, número riscado.
+- **round4**: aviso vermelho de página inteira do próprio Safari (aparência estilizada do aviso de site enganoso, botão "Go Back"). Resposta: REAL, "Safari is warning YOU".
 - **qr**: QR code enorme de phonesecurityguide.gumroad.com com "The Phone Security Guide".
+- **guide**: capa de "The Phone Security Guide". "Print-at-home workbook · iPhone & Android · 38 pages · 45 methods · full path + checkbox for every step". Rodapé: "Link in the first comment and at the top of the description".
+- **bankcall**: verso de um cartão de banco com o número de telefone destacado; "Not from a text. Not from a pop-up."
+- **summary**: título "Pop quiz" (perguntas com respostas reveladas). 1) Red warning page? → Fraudulent Website Warning ON. 2) Fake virus windows? → Block Pop-ups ON. 3) Followed from site to site? → Prevent Cross-Site Tracking + Hide IP Address. 4) Fingerprinting? → All Browsing. 5) The sweep → Clear History now and then. (resumo.json; reveal 3, depois reveal 5.)
 
 ## Walt
 
 | fala | texto | emoção/gesto |
 |---|---|---|
-| fala-345 | You tap a link in a text. A page opens that looks just like your bank. Same logo, same colors. It's fake. | sério, pausa antes de "It's fake" |
-| fala-346 | And while you read the news, dozens of companies you've never heard of can follow you from website to website. | preocupado, gesto de "de um lado para o outro" |
-| fala-347 | Your iPhone has switches that fight both of these. Today we check five of them, all inside Safari. | confiante, aceno |
-| fala-348 | And stay to the end. I'll show you how to spot a fake website in about five seconds. No settings needed. | dedo levantado, meio sorriso |
-| fala-349 | Think of it like a neighbor who yells, hey, don't open that door. It doesn't catch everything, but it catches a lot. | bem-humorado, mão em concha |
-| fala-350 | I put every one of these steps in a workbook you print at home. Point your camera at this code. | caloroso, aponta para o QR |
-| fala-351 | Take your time. The link pops right up. Alright. Number two. | paciente |
-| fala-352 | It won't stop every ad. But it stops a lot of the following. And that's the part that feels creepy. | honesto, leve careta |
-| fala-353 | There you go. Two switches, and a lot of strangers just lost track of you. Now, number three is the hidden one. | satisfeito, depois misterioso |
-| fala-354 | Here's the idea. Even without cookies, some websites can recognize your phone by tiny details. Like a fingerprint. | explicando, mostra a ponta do dedo |
-| fala-355 | Let me stop here for a second. You just made it a whole lot harder to follow you online. | orgulhoso, aceno |
-| fala-356 | These Safari menus move with every update. That's why I made The Phone Security Guide. A workbook you print at home. | sincero |
-| fala-357 | It's for iPhone and for Android. Every switch from today is in there, with the full path and a box to tick. | animado, gesto de marcar |
-| fala-358 | The link is in the first comment, and at the top of the description. Okay. Number four. | aponta para baixo |
-| fala-359 | You've probably seen one. Your iPhone has a virus. Call this number right away. That's a scam. Every time. | imita voz alarmada, depois firme |
-| fala-360 | One heads up. You'll be signed out of some websites. So have your passwords handy before you do it. | conselho, dedo levantado |
-| fala-361 | Now, what I promised you. How to spot a fake website in about five seconds. Write this down. | inclina-se, tom de segredo |
-| fala-362 | Third. Never sign in to your bank from a link in a text. Type it yourself, or use the bank's app. | firme, três dedos |
-| fala-363 | And if a page rushes you, act now, your account is locked, that's your signal to slow down. | calmo, mão abaixando |
-| fala-364 | Let's go over it. One. Fraudulent Website Warning. On. Two. Prevent Cross-Site Tracking. On. And hide your IP address. | conta nos dedos |
-| fala-365 | Three. Fingerprinting protection on All Browsing. Four. Block Pop-ups. On. And five. Clear your history now and then. | conta nos dedos, satisfeito |
-| fala-366 | Have you ever landed on a website that looked real, but wasn't? Tell me below. I read every comment. | curioso |
-| fala-367 | If this helped, send it to someone who does their banking on the phone. I'm Walt. Take care of yourself. | sorriso, aceno de despedida |
+| fala-345 | Two bank websites. Same logo, same blue, same little lock. One of them wants your password so it can empty your account. | sério, um papel em cada mão |
+| fala-346 | Could you tell which one is which? At first glance, most of us can't. That's exactly why the fakes work. | mão no queixo, intrigado |
+| fala-347 | So let's play a game. Real or fake. Four screens. You guess, I answer, then we set Safari to guard you. | sorriso de desafio |
+| fala-348 | Keep score on your fingers. And stay to the end. Screen number four surprises a lot of people. | quatro dedos, olhar maroto |
+| fala-349 | Hold on to that picture. Plain name, dot com. Because round two is going to look almost the same. | dedo levantado, tom de segredo |
+| fala-350 | And while you're keeping score, every tip from today is in a workbook you print at home. Point your camera here. | caloroso, aponta para o lado (QR) |
+| fala-351 | Take all the time you need. Then grab your fingers again. Round two is a sneaky one. | paciente, mostra os dedos |
+| fala-352 | And that little lock? Fakes can have one too. It only means the line is private. Not that the owner is honest. | sério, aponta o cadeado |
+| fala-353 | Don't call. Don't tap anything on that page. You just close it and walk away. Here's how. | calmo, mão abanando |
+| fala-354 | So the scary red page in round three was the liar, and the scary red page in round four was your friend. | sorriso, 'uma mão, outra mão' |
+| fala-355 | How did you do? Four out of four? Wonderful. Two? That's fine. Now let's make Safari catch what our eyes miss. | animado, polegar para cima |
+| fala-356 | Without this switch, the red warning from round four may never show up. It won't catch every fake, but it catches plenty. | seguro, aceno |
+| fala-357 | And none of this changes how your websites look. Recipes, news, the grandkids' photos. Everything opens just like before. | tranquilo, mãos abertas |
+| fala-358 | Now, before the last one. Safari's menus have moved around a lot over the years, and they'll move again. | sincero, mostra o cartão |
+| fala-359 | That's why I made The Phone Security Guide. A workbook you print at home, for iPhone and for Android. | aponta para o cartão |
+| fala-360 | Every switch from today, with the full path and a box to tick. Link's in the first comment. | aponta para baixo |
+| fala-361 | And if you ever did type a password on a page that felt wrong, don't panic. Change it, on the real site. | calmo, mão no peito |
+| fala-362 | Now, a pop quiz to finish. Which switch shows the red warning page? Fraudulent Website Warning. Make sure it's on. | professor de quiz, dedo levantado |
+| fala-363 | Which one stops the fake virus windows? Block Pop-ups. And what keeps strangers from following you? Cross-Site Tracking, and Hide IP Address. | conta nos dedos |
+| fala-364 | And for the nosy fingerprinters? All Browsing. Plus a sweep of your history now and then. Full marks. | satisfeito, 'nota dez' |
+| fala-365 | So, how many of the four screens did you get right? Put your score in the comments. Honest scores only. | curioso, mostra os dedos |
+| fala-366 | And next time a website rushes you, slow right down. Keep your eyes sharp, and I'll see you next week. | aceno de despedida |

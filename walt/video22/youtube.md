@@ -1,41 +1,47 @@
 # YouTube — Vídeo 22
 
-## Título principal
-iPhone Users: Stop Paying for Copies! (apple hid a scanner in your phone)
+Formato: contagem regressiva de 7 ferramentas grátis (do #7 ao #1), CTA antes do #1, recap em forma de recibo.
 
-## Títulos alternativos (teste A/B)
-1. Your iPhone Has a Free Scanner (and 4 more hidden tools nobody told you about)
-2. Seniors: Never Pay for a Copy Again! (your iPhone does it for free)
+## Título principal
+7 Things You Keep Paying For That Your iPhone Does Free
+
+## Títulos alternativos (teste A/B, moldes diferentes)
+1. Still Paying the Copy Shop? Your iPhone Has a Scanner Inside (pergunta de dinheiro)
+2. Apple Put a Scanner, a Translator and a Filing Cabinet in Your iPhone (afirmação de descoberta)
 
 ## Thumbnail
-- Texto (vermelho, enorme): **FREE SCANNER**
-- Imagem: Walt surpreso, segurando um iPhone sobre uma folha de papel; na tela do iPhone, circulado em vermelho, o menu do clipe de papel do Notes com **Scan Documents** em destaque, e a moldura amarela da digitalização em volta da página.
+- Conceito: "nota fiscal zerada". Fundo BRANCO liso, sem tela de Ajustes.
+- À esquerda (2/3 da imagem): grade de 7 ícones grandes em 2 fileiras (flor com lupa = Look Up, dois balões = Translate, cardápio com câmera = tradução, linhas de texto num quadro = Detect Text, folha com moldura amarela = scanner, caneta assinando = assinatura, pasta azul = Files). Cada ícone tem uma etiqueta de preço verde pendurada escrita **$0**.
+- À direita (1/3): Walt de suéter, sorriso de quem descobriu um desconto, segurando uma nota de um dólar e guardando-a de volta na carteira.
+- Texto: no topo, preto, grosso, **STOP PAYING** (2 palavras). Nada de vermelho, nada de círculo vermelho.
 
 ## Descrição
-Your iPhone has a real document scanner built in, and it's free. In this video I show you, step by step, how to scan any paper into a clean P D F with the Notes app and the Files app, how to copy the words out of a photo, how to translate a sign or a menu with your camera, and how to find out what flower, dog or building is in your picture. Plus a bonus: sign a form without a printer.
+How many of these are you still paying for? A copy shop for one form, a translator gadget for a trip, an app that names the plants in your yard, a trip to the print shop just to sign something. Your iPhone already does all seven, free, with apps that came on it. I count them down from seven to one, slowly, with every tap on the screen.
 
 🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
 (Link also on my channel page, under About.)
 
-What you'll learn:
-1. Notes › New Note › Attachments (paper clip) › Scan Documents
-2. Files › Browse › More (•••) › Scan Documents
-3. Photos › open a picture › Detect Text button (Live Text on older iPhones) › Copy
-4. Translate app › Camera
-5. Photos › open a picture › Info (i with a star) › Look Up
-Bonus: Markup › + › Add Signature
+The countdown:
+#7 The flower guesser: Photos › open a picture › Info (i with a star) › Look Up
+#6 The pocket interpreter: Translate › Conversation
+#5 The camera translator: Translate › Camera (or Detect Text › Translate in the Camera)
+#4 The typist: Photos › open a picture › Detect Text button (Live Text on older iPhones) › Copy
+#3 The copy shop: Notes › New Note › Attachments (paper clip) › Scan Documents
+#2 The print shop: open your scan › Markup › + › Add Signature
+#1 The filing cabinet: Files › Browse › More (•••) › Scan Documents, then New Folder and Rename
 
 ⏱️ Chapters
-0:00 Stop paying for copies
-0:35 #1 The free scanner in Notes
-2:16 Free printable workbook
-3:29 #2 Scan straight into the Files app
-4:55 #3 Copy text from any photo
-7:16 The Phone Security Guide
-7:46 #4 Translate with your camera
-9:04 #5 Visual Look Up (what is this flower?)
-10:28 Bonus: sign a form without a printer
-11:11 Recap
+0:00 The drawer full of papers
+0:35 #7 Name that flower (Look Up)
+1:54 Free printable workbook
+2:08 #6 A pocket interpreter
+3:13 #5 Translate with the camera
+4:04 #4 Copy words out of a picture
+5:34 #3 A scanner in Notes
+7:28 #2 Sign without a printer
+8:29 The Phone Security Guide
+8:55 #1 A filing cabinet in your pocket
+10:24 Your receipt: zero dollars
 
 📚 Sources
 - Scan text and documents in Notes on iPhone (Apple iPhone User Guide): https://support.apple.com/guide/iphone/scan-text-and-documents-iph653f28965/ios
@@ -48,8 +54,8 @@ Bonus: Markup › + › Add Signature
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
 ## Primeiro comentário (fixado)
-🖨️ Every step from today, on paper: The Phone Security Guide, the print-at-home workbook for iPhone and Android, with the full path and a little box to tick for each step → phonesecurityguide.gumroad.com (coupon WALT10)
-Which tool are you trying first: the scanner, copying text, or the little star? Tell me below. I read every comment. — Walt
+Your receipt from today: seven tools, zero dollars. 🧾 If you'd rather keep every path on paper, The Phone Security Guide is the workbook you print at home, for iPhone and Android, with a little box to tick by each step → phonesecurityguide.gumroad.com (coupon WALT10)
+Now your turn: what's one thing you used to pay for that your phone does now? I'll read them all. — Walt
 
 ## Tags
-iphone scanner, scan documents iphone, iphone notes scan, iphone files app, live text iphone, copy text from photo iphone, iphone translate camera, visual look up, iphone tips for seniors, iphone for beginners, ios 26 tips, iphone hidden features, sign pdf on iphone, walter harper tips, iphone 17 tips
+free iphone features, iphone scanner, scan documents iphone, sign pdf on iphone, iphone files app, live text iphone, copy text from photo iphone, iphone translate conversation, iphone translate camera, visual look up, save money iphone, iphone tips for seniors, iphone for beginners, ios 26 tips, walter harper tips

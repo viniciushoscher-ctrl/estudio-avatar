@@ -1,18 +1,30 @@
 # Vídeo 27: YouTube
 
-## Título principal
-iPhone Users: Don't Charge Overnight Until You Change This! (battery wears out)
+## Título principal (molde: erro)
+The Bedtime Charging Mistake That's Quietly Aging Your iPhone
 
-## Títulos alternativos (teste A/B)
-1. Your iPhone Battery Is Wearing Out Every Night (change this one setting)
-2. Do NOT Charge Your iPhone in Bed Before Watching This!
+## Títulos alternativos (teste A/B, moldes diferentes)
+1. (pergunta) Is Your iPhone Battery Wearing Out While You Sleep?
+2. (número + benefício) 4 Charging Habits That Keep an iPhone Battery Healthy for Years
 
-## Thumbnail
-- Texto (vermelho, enorme): **STOP AT 80**
-- Tela circulada: Settings › Battery › Charging, com o slider "Charge Limit" em 80% circulado em vermelho. Ao lado, um iPhone carregando debaixo de um travesseiro com um X vermelho. Walt à direita, sério.
+## Thumbnail (conceito: 3 da manhã, bateria inchando)
+- Fundo vermelho-escuro (vinho), com leve vinheta.
+- Tomada na parede à esquerda com o carregador plugado; o cabo desce até um iPhone meio escondido debaixo de um travesseiro branco.
+- Ao lado, um relógio de cabeceira digital mostrando **3:00 AM** em verde.
+- Acima do travesseiro, uma bateria desenhada (traço branco grosso, estilo ícone) estufada/inchando, com 3 linhas curvas de calor saindo dela.
+- Texto curto em amarelo-creme no topo: **WRONG ALL NIGHT**.
+- Walt no canto direito, de pijama/roupão, segurando uma xícara, com expressão de "ops" (dentes cerrados, sobrancelhas para cima).
+- Sem tela de Ajustes, sem slider de 80%.
 
 ## Descrição
-Plugging your iPhone in at bedtime and leaving it at 100% all night, with a little heat, wears the battery out faster. In this video, Walt shows you, slowly and step by step, how to set Charge Limit on iPhone 15 and newer (including iPhone 17), how Optimized Battery Charging works on every iPhone, how to read Battery Health and Maximum Capacity, the heat habits most people miss, and how to pick a safe cable and charger. Bonus: what to tap when a public USB port asks "Trust This Computer?".
+The mistake: plugging your iPhone in at bedtime, tucking it under the pillow, and letting it sit at 100% in trapped heat for hours. Your iPhone doesn't overcharge, but those hours at full, plus heat, wear the battery out sooner.
+
+The fix is four simple habits, and Walt explains the "why" behind each one:
+1) Stop short of full: Charge Limit on iPhone 15 and newer (including iPhone 17), or Optimized Battery Charging on any iPhone
+2) Charge in open air: beside the bed, not in it (and what "Charging On Hold" means)
+3) A cable and wall plug you trust: USB-C or Lightning, no frayed cables
+4) Check Battery Health twice a year: what Maximum Capacity tells you
+Plus one travel tip: what to tap when an airport USB port asks "Trust This Computer?"
 
 🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
 (Link also on my channel page, under About.)
@@ -20,16 +32,16 @@ Plugging your iPhone in at bedtime and leaving it at 100% all night, with a litt
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
 ⏱️ Chapters
-0:00 Why charging all night wears your battery
-0:34 #1 Charge Limit (iPhone 15 and newer)
-2:10 The printable workbook (QR code)
-2:24 #2 Optimized Battery Charging
-4:07 #3 Battery Health and Maximum Capacity
-6:27 The Phone Security Guide
-6:57 #4 Heat (the one most people miss)
-8:35 #5 The right cable and charger
-9:57 Bonus: USB ports in airports and hotels
-10:46 Recap
+0:00 The mistake almost everybody makes
+0:37 Habit 1: Charge Limit
+2:20 Printable workbook (QR code)
+2:34 Habit 1, part two: Optimized Battery Charging
+4:13 Habit 2: Charge in open air
+5:55 Habit 3: A charger you trust
+7:29 Habit 4: Battery Health twice a year
+9:13 Travel tip: Don't Trust
+9:48 The four habits and the workbook
+10:26 One thing to do tonight
 
 📚 Sources
 - About Charge Limit and Optimized Battery Charging on iPhone (Settings › Battery › Charging on iPhone 15 and later; Settings › Battery › Battery Health & Charging on iPhone 14 and earlier): https://support.apple.com/108055
@@ -40,7 +52,7 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 - About Apple USB power adapters (adapters that don't meet safety standards): https://support.apple.com/120548
 
 ## Primeiro comentário (fixar)
-🖨️ Every step from this video, with the full path and a box to tick, is in The Phone Security Guide, a workbook you print at home, for iPhone and for Android: phonesecurityguide.gumroad.com (coupon WALT10). What does your Maximum Capacity say right now? Tell me below. I read every comment. — Walt
+Be honest: where does your phone sleep at night? Nightstand, pillow, or somewhere stranger? 😄 And if you checked Battery Health, what number did you get? The four habits are written out, with a box to tick, in The Phone Security Guide, a workbook you print at home, for iPhone and for Android: phonesecurityguide.gumroad.com (coupon WALT10). — Walt
 
 ## Tags
-iphone charge limit, optimized battery charging, iphone battery health, charging iphone overnight, iphone 80 percent limit, iphone battery tips, iphone battery dying fast, maximum capacity iphone, iphone 17 battery, iphone charging tips, iphone tips for seniors, iphone for beginners, ios 26 settings, seniors technology help, walter harper tips
+iphone charging mistake, charging iphone overnight, iphone charge limit, optimized battery charging, iphone battery health, maximum capacity iphone, iphone battery wearing out, charging iphone under pillow, iphone 80 percent limit, iphone 17 battery, iphone charging tips, iphone tips for seniors, ios 26 settings, seniors technology help, walter harper tips

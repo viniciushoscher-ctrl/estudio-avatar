@@ -1,47 +1,57 @@
 # Vídeo 29 — YouTube
 
 ## Título principal
-iPhone Users: Check This Before Your Phone Breaks! (your photos vanish)
+Quick Test: What Date Does Your iPhone Show Under Back Up Now?
 
-(71 caracteres)
+(62 caracteres · molde: teste)
 
 ## Títulos alternativos (teste A/B)
-1. If Your iPhone Broke Tomorrow, Would Your Photos Be Gone?
-2. Your iPhone May Have Stopped Backing Up! (check this date)
+1. If Your iPhone Fell in the Sink Tonight, Would Your Photos Survive? (cenário + pergunta)
+2. Your iPhone Might Not Have Backed Up in Months. Here's the Fix (afirmação + solução)
 
 ## Thumbnail
-- Texto (vermelho, enorme): **GONE?**
-- Tela circulada: Settings › iCloud › iCloud Backup, com a data "Last successful backup" circulada em vermelho mostrando uma data antiga; ao lado, um iPhone com a tela rachada.
+- Conceito: fundo AMARELO forte e liso. Ocupando 2/3 da imagem, um recorte enorme da tela iCloud Backup com a linha "Last successful backup: 2 years ago" ampliada (texto escuro, fonte do iOS), com marca-texto laranja passando por cima da data.
+- Walt no terço direito, do peito para cima, olhando para a tela com expressão preocupada (testa franzida, mão no queixo), óculos na mão.
+- Texto extra: só "CHECK YOURS" em preto, pequeno, embaixo. Sem vermelho, sem iPhone rachado, sem seta.
 
 ## Descrição
-If your iPhone broke tomorrow, would your photos, your videos, and your phone numbers be gone with it? In this video, Walt walks you through five checks, step by step: make sure iCloud Backup is on and see the date of your last backup, turn on iCloud Photos (Sync this iPhone), choose Optimize iPhone Storage, put your Contacts in iCloud (the one most people miss), and make a second copy on a Mac or Windows computer. Plus a bonus: how to see your photos at icloud.com from any computer.
+Grab your iPhone and take a 2-minute test with Walt. There's one date hidden in your settings that tells you whether your photos, videos and phone numbers would survive if this phone broke tonight. Walt shows you where to find it, how to read it, and what to fix if it's old.
 
-🖨️ The Phone Security Guide — the print-at-home phone workbook: phonesecurityguide.gumroad.com (coupon WALT10)
-(Link also on my channel page, under About.)
+In this video:
+→ The test: Settings › your name › iCloud › iCloud Backup, and the "Last successful backup" date
+→ What your date means (pass, stopped, or no copy at all)
+→ Three fixes: turn on Back Up This iPhone, Back Up Now (and the three conditions for automatic backups), and running out of iCloud storage
+→ Check 2: are your photos syncing to iCloud? (and why it isn't a spare copy)
+→ Check 3: are your contacts saved? The one that catches the most people
+→ Extra: a second copy on your Mac or Windows computer, and peeking at icloud.com
+→ Score your phone at the end
 
 Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPhone model and iOS version: if you can't find a setting, type its name in the Settings search bar.
 
+🖨️ The Phone Security Guide — the print-at-home phone workbook (the scorecard from this video is in there): phonesecurityguide.gumroad.com (coupon WALT10)
+(Link also on my channel page, under About.)
+
 ⏱️ Chapters
-0:00 What if your iPhone broke tomorrow?
-0:41 #1 iCloud Backup and the date of your last backup
-3:40 #2 iCloud Photos (Sync this iPhone)
-5:05 #3 Optimize iPhone Storage
-6:14 The Phone Security Guide
-6:41 #4 Contacts in iCloud
-8:14 #5 A second copy on your computer
-10:01 Bonus: see your photos at icloud.com
-10:44 Recap
+0:00 Grab your phone: one date to check
+0:29 The test: find your last backup date
+1:24 What your date means
+2:20 Fixes 1 to 3: switch, Back Up Now, iCloud storage
+4:33 Check 2: are your photos syncing?
+6:28 Check 3: are your contacts saved?
+7:45 Extra: a copy on your computer
+9:19 Extra: see your photos at icloud.com
+10:02 Score your phone
 
 📚 Sources
-- How to back up your iPhone with iCloud (Settings › your name › iCloud › iCloud Backup; Back Up This iPhone; Back Up Now; last backup date; automatic backup needs power, Wi-Fi and a locked screen): https://support.apple.com/en-us/108366
+- How to back up your iPhone with iCloud (Settings › your name › iCloud › iCloud Backup; Back Up This iPhone; Back Up Now; last backup date; automatic backup needs power, Wi-Fi and a locked screen; Back Up Over Cellular on some models): https://support.apple.com/en-us/108366
 - What does iCloud back up (with iCloud Photos or Messages in iCloud on, they sync instead of going into the backup): https://support.apple.com/en-us/108770
-- Set up and use iCloud Photos (Sync this iPhone, Optimize Storage, deleting removes from all devices, Recently Deleted for 30 days): https://support.apple.com/en-us/108782
+- Set up and use iCloud Photos (Sync this iPhone, Optimize iPhone Storage, deleting removes from all devices, Recently Deleted for 30 days): https://support.apple.com/en-us/108782
 - How to back up your iPhone using your Mac (Finder, Trust This Computer, Encrypt local backup, Back Up Now): https://support.apple.com/en-us/108796
 - How to back up your iPhone with Windows (Apple Devices app from the Microsoft Store): https://support.apple.com/en-us/108967
 
 ## Primeiro comentário (fixar)
-🖨️ The Phone Security Guide — every check from this video, with the full path and a box to tick: phonesecurityguide.gumroad.com (coupon WALT10)
-Homework: open Settings, tap your name, iCloud, iCloud Backup, and look at the date under Back Up Now. Tell me what it says below. I read every comment. — Walt
+📅 Did you pass? Reply with the date your phone showed under Back Up Now, and your score out of three. I'll start: last night, three out of three, plus the bonus point.
+The whole test and every fix, on paper with a box to tick: The Phone Security Guide → phonesecurityguide.gumroad.com (coupon WALT10) — Walt
 
 ## Tags
-iphone backup, icloud backup, back up iphone, icloud photos, save iphone photos, iphone photos lost, optimize iphone storage, iphone contacts icloud, back up iphone to computer, iphone tips for seniors, iphone for beginners, ios 26 tips, iphone 17 tips, broken iphone photos, walter harper tips
+iphone backup date, icloud backup, last successful backup, back up iphone, icloud photos sync, iphone contacts icloud, iphone backup not working, icloud storage full, back up iphone to computer, save iphone photos, iphone tips for seniors, iphone for beginners, ios 26 tips, iphone 17 tips, walter harper tips
