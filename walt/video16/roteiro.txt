@@ -1,0 +1,71 @@
+[w: fala-315] You're sitting at the airport gate, and a picture pops up on your iPhone. From somebody you've never met.
+[w: fala-316] It comes through a feature called AirDrop. On a lot of phones, that door is open wider than it needs to be.
+[w: fala-317] Today I'll show you how to close it, and four more settings for the Wi-Fi at hotels, airports, and coffee shops.
+[w: fala-318] Stay to the end. Number four is the one most people miss. Your phone has been doing it quietly for years.
+[a: go settings] [p: #1  AirDrop → Contacts Only] Number one. Open Settings. That's the gray icon with the gear. If your screen looks a little different from mine, that's alright. The words are the same.
+[a: go general] Scroll down a little, and tap General. That's the one with the small gray gear.
+[a: go airdrop] Now tap AirDrop. It's near the top of the list, right under About and Software Update.
+[a: hl Contacts Only] Let me say that again. Settings. General. AirDrop.
+[p: Settings › General › AirDrop] Pause here, if you want to write it down.
+[pausa: 5] [a: check Contacts Only] You'll see three choices. Receiving Off. Contacts Only. And Everyone for 10 Minutes. Tap Contacts Only, so the check mark moves next to it.
+[a: hl Everyone for 10 Minutes] Here's what they mean. AirDrop lets a nearby iPhone send you a photo, a video, or a file, right through the air. No phone number needed. No email. Just being close by.
+With Contacts Only, only people saved in your Contacts can send you anything. A stranger on the bus won't even see your phone in his list.
+If you choose Receiving Off, nobody can AirDrop you at all. Not even your grandkids. That's fine too, if you never use it.
+[a: hl Everyone for 10 Minutes] Everyone for 10 Minutes is for the rare time a stranger really needs to send you something, like a photo at a wedding. After ten minutes, it goes back to Contacts Only by itself.
+[w: fala-319] [qr] I put every one of these steps in a workbook you print at home. Point your camera at this code.
+[w: fala-320] Take your time. The link pops right up. Alright. One more thing about AirDrop, then number two.
+[a: hl Contacts Only] On newer iPhones, with the latest update, a person who isn't in your contacts has to use a special AirDrop code before anything comes through. That's another lock on the door.
+On older iPhones, that code doesn't exist. So Contacts Only is your best protection. And even when something arrives, you see a preview first, and you can tap Decline.
+[w: fala-321] There you go. Strangers can't toss things onto your phone anymore. That's a good start.
+[a: back] [p: #2  NameDrop → your choice] Number two. Stay on the same AirDrop screen, and look a little lower, under a heading called Start Sharing By.
+[a: hl Bringing Devices Together] You'll see a switch called Bringing Devices Together. This is the switch for something called NameDrop.
+NameDrop lets two iPhones swap phone numbers when you hold the tops of the phones very close together. Your contact card pops up on the other person's screen, with a little glow.
+[w: fala-322] Now, this one isn't dangerous by itself. Both phones have to be unlocked, and almost touching.
+[a: hl Bringing Devices Together] And you still choose what to share. You can tap Receive Only, so you get their number, but they don't get yours. Nothing is sent until you tap.
+NameDrop shares your contact card, and only the details you pick. It doesn't hand over your photos, your messages, or your passwords.
+But if you never use it, and you'd rather your phone didn't offer your card to anybody by accident, you can turn the switch off. It won't break anything else.
+[a: off Bringing Devices Together] Again. Settings. General. AirDrop. Bringing Devices Together.
+[p: Settings › General › AirDrop › Bringing Devices Together] Pause here, and decide what feels right for you.
+[pausa: 5] [w: fala-323] My rule is simple. If you don't know what a switch does, and you never use it, it can stay off.
+[a: root] [p: #3  Ask to Join Networks] Number three. This one is about Wi-Fi. Go back to the main Settings screen, and tap Wi-Fi, near the very top.
+[a: go wifi] Scroll all the way down to the bottom of this screen. Past your home network, and past the list of other networks. You'll see Ask to Join Networks.
+[a: hl Ask to Join Networks] Let me say that again. Settings. Wi-Fi. Ask to Join Networks.
+[p: Settings › Wi-Fi › Ask to Join Networks] Pause here.
+[pausa: 5] [a: go askjoin] Tap it. You'll see three choices. Off. Notify. And Ask. Choose Ask.
+[a: check Ask] Now, when you're somewhere new and there's no Wi-Fi you've used before, your phone asks you before it joins anything. Nothing happens behind your back.
+Notify just puts a little message on the screen when free Wi-Fi is around. Off means the phone stays quiet. Ask is the one where you stay in charge, every time.
+[a: back] [a: hl Auto-Join Hotspot] Right below, there's Auto-Join Hotspot. That's for borrowing Internet from a family member's phone. Set it to Ask to Join, so you always decide.
+[w: fala-324] Here's why this matters. Free Wi-Fi at the airport is handy. But anyone can make a network with that name.
+[w: fala-325] It's a little like a stranger in a uniform. It looks official, but it might not be.
+[w: fala-326] [a: card guide] These Wi-Fi menus change with every update. That's why I made The Phone Security Guide. It's a workbook you print at home.
+[w: fala-327] [quadro] It's for iPhone and for Android. Every switch from today is in there, with the full path and a box to tick.
+[w: fala-328] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: go wifi] [p: #4  Old networks → Forget] Number four. This is the one most people miss. Stay on the Wi-Fi screen, and tap Edit, up at the top right corner.
+[a: go knownnet] Your phone may ask for your face or your passcode. That's normal. Then you'll see a list called Known Networks.
+[a: hl Known Networks] That's every Wi-Fi your phone has ever joined. The hotel from your last trip. The hospital waiting room. The coffee shop. The airport from three years ago.
+[w: fala-329] Your phone remembers all of them. And when it sees that name again, it can join all by itself.
+[a: hl Known Networks] And here's the trick. A scammer can set up a fake network with the very same name as one your phone already knows, especially an open one with no password. Your phone may hop right on.
+[a: go netinfo] So tap the little letter i in a circle, next to any public network you don't need anymore. Then tap Forget This Network, and confirm.
+How do you know which ones are public? If it has the name of a hotel, an airport, a store, or a restaurant, it's public. If it's your home, or your daughter's house, keep it.
+[a: tap Forget This Network] Let me say that again. Settings. Wi-Fi. Edit. Then the little i. Forget This Network.
+[p: Settings › Wi-Fi › Edit › ⓘ › Forget This Network] Pause here.
+[pausa: 5] [a: off Auto-Join] For a public network you do use often, like your library, you can keep it, and just turn off the Auto-Join switch on that same screen. Then it only joins when you tap it.
+[w: fala-330] Keep your home Wi-Fi, of course. Just clear out the hotels and airports. It's like cleaning out the junk drawer.
+[a: go netinfo] [p: #5  Private Wi-Fi Address] Number five. Stay on that same screen, for a public network. Find Private Wi-Fi Address, and tap it.
+[a: go privaddr] On newer iPhones, you'll see three choices. Off. Fixed. And Rotating. For a public network, choose Rotating.
+[a: check Rotating] Again. Settings. Wi-Fi. The little i. Private Wi-Fi Address.
+[p: Settings › Wi-Fi › ⓘ › Private Wi-Fi Address] Pause here.
+[pausa: 5] [a: hl Rotating] Every phone has a kind of name tag it shows to each Wi-Fi network. With Rotating, your phone shows a made-up name tag, and swaps it for a new one every couple of weeks.
+So the coffee shop network can't easily recognize the same phone from visit to visit. On older iPhones, this is one switch called Private Address, or Private Wi-Fi Address. Make sure it's on.
+Your home network can stay on Fixed. That's usually what your phone already picked for it, and it works fine with your printer and your TV.
+[w: fala-331] One thing. If your home Wi-Fi ever acts up after this, set it back to Fixed, for your home network only.
+[a: home] [p: Bonus  Hotel and airport habits] And a bonus. A few habits for when you travel. No settings this time, just good sense.
+[w: fala-332] First. Ask the front desk for the exact name of their Wi-Fi. Don't just pick the one that sounds right.
+[a: card travel] Second. For your bank, or anything with a password, turn off Wi-Fi and use your phone's own cell signal. For money matters, that's usually the safer road.
+Third. If a hotel or airport Wi-Fi page asks for your credit card, or wants you to download an app, stop right there. Walk over and ask a real person at the desk.
+And one more. In the Wi-Fi list, a little lock next to a name means it needs a password. Open networks with no lock are the ones to be careful with.
+[w: fala-333] And when you get home, take thirty seconds and forget the hotel network. Just like we did in number four.
+[a: card summary] [w: fala-334] Let's go over it. One. AirDrop. Set to Contacts Only. Two. Bringing Devices Together. Your choice.
+[a: reveal 5] [w: fala-335] Three. Ask to Join Networks. Set to Ask. Four. Forget old public networks. Five. A rotating private address.
+[w: fala-336] Has a stranger ever sent you something through AirDrop? Tell me below. I read every comment.
+[w: fala-337] [end] If this helped, show it to someone who travels a lot. I'm Walt. Take care of yourself.

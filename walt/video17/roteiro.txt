@@ -1,0 +1,74 @@
+[w: fala-345] You tap a link in a text. A page opens that looks just like your bank. Same logo, same colors. It's fake.
+[w: fala-346] And while you read the news, dozens of companies you've never heard of can follow you from website to website.
+[w: fala-347] Your iPhone has switches that fight both of these. Today we check five of them, all inside Safari.
+[w: fala-348] And stay to the end. I'll show you how to spot a fake website in about five seconds. No settings needed.
+[a: go settings] [p: #1  Fraudulent Website Warning → ON] Number one. Open Settings. That's the gray icon with the gear. If your screen looks a little different from mine, that's alright.
+[a: go apps] Scroll all the way down to the bottom, and tap Apps. You'll see a list of every app on your phone, in alphabetical order.
+[a: go safari] Scroll down to the letter S, and tap Safari. That's the blue compass.
+[a: hl Fraudulent Website Warning] Let me say that again. Settings. Apps. Safari.
+[p: Settings › Apps › Safari] Pause here, if you want to write it down.
+[pausa: 5] [a: hl Privacy & Security] On older iPhones, there's no Apps button. Safari sits right in the main Settings list. Same switches, same names.
+[a: on Fraudulent Website Warning] Now scroll down to a section called Privacy and Security. Find Fraudulent Website Warning. Make sure the switch is green. If it's gray, tap it.
+[a: hl Fraudulent Website Warning] Here's what it does. When you open a page that's known for stealing passwords, Safari stops you with a big warning before the page loads. You can turn back.
+[w: fala-349] Think of it like a neighbor who yells, hey, don't open that door. It doesn't catch everything, but it catches a lot.
+If you ever see that warning, believe it. Tap the button to go back, and don't type anything on that page.
+Most phones have it on already. But I've seen it turned off by accident, or by a helpful grandson cleaning up settings. So it's worth one look.
+[w: fala-350] [qr] I put every one of these steps in a workbook you print at home. Point your camera at this code.
+[w: fala-351] Take your time. The link pops right up. Alright. Number two.
+[a: hl Prevent Cross-Site Tracking] [p: #2  Cross-Site Tracking → ON] Number two. Stay on this same Safari screen, in the same section. Right near the top of it, you'll find Prevent Cross-Site Tracking.
+[a: on Prevent Cross-Site Tracking] Again. Settings. Apps. Safari. Prevent Cross-Site Tracking. Make sure it's green.
+[p: Settings › Apps › Safari › Prevent Cross-Site Tracking] Pause here.
+[pausa: 5] [a: hl Prevent Cross-Site Tracking] Here's what this means. You look at walking shoes on one website. Then you open a news site, and there they are, following you around.
+That happens because hidden trackers ride along from site to site. This switch makes it much harder for them to connect what you did on one site with what you do on the next.
+[w: fala-352] It won't stop every ad. But it stops a lot of the following. And that's the part that feels creepy.
+And none of this changes how websites look. Your news, your recipes, your grandkids' photos. Everything opens just like before.
+[a: go hideip] Now, right below, tap Hide IP Address. Your IP address is a little like your home address on the Internet. It can hint at roughly where you are.
+[a: check From Trackers] Make sure it says From Trackers. If you pay for iCloud Plus, you may also see Trackers and Websites, which hides it from websites too.
+Don't worry, this doesn't slow anything down. Your email, your bank app, and your video calls all work just the same.
+[a: back] Let me say that again. Settings. Apps. Safari. Hide IP Address. Pick anything but Off.
+[w: fala-353] There you go. Two switches, and a lot of strangers just lost track of you. Now, number three is the hidden one.
+[a: go safari] [p: #3  Fingerprinting Protection → All Browsing] Number three. This one most people never find, because it's tucked away at the very bottom. Scroll all the way down, and tap Advanced.
+[a: go safariadv] Now tap Advanced Tracking and Fingerprinting Protection. It's a long name, I know.
+[a: hl Advanced Tracking and Fingerprinting Protection] Let me say that again. Settings. Apps. Safari. Advanced. Advanced Tracking and Fingerprinting Protection.
+[p: Settings › Apps › Safari › Advanced › Advanced Tracking and Fingerprinting Protection] Pause here.
+[pausa: 5] [a: go fingerprint] You'll see three choices. Off. Private Browsing. And All Browsing. Choose All Browsing.
+[a: check All Browsing] On newer iPhones, it may already say All Browsing. Good. On older iPhones, it's often set to Private Browsing only. That means it only works when you browse in private.
+Private Browsing, by the way, is a mode where Safari doesn't remember the pages you visit. Most people never use it. So All Browsing is the one that really protects you.
+[w: fala-354] Here's the idea. Even without cookies, some websites can recognize your phone by tiny details. Like a fingerprint.
+[a: hl All Browsing] The size of your screen, your fonts, little settings like that. Put together, they can pick your phone out of a crowd. This switch blurs those details.
+[a: hl All Browsing] And it also strips some tracking codes that get tacked onto the end of web links. If a website ever acts strange, you can come back and change it.
+[w: fala-355] Let me stop here for a second. You just made it a whole lot harder to follow you online.
+[w: fala-356] [a: card guide] These Safari menus move with every update. That's why I made The Phone Security Guide. A workbook you print at home.
+[w: fala-357] [quadro] It's for iPhone and for Android. Every switch from today is in there, with the full path and a box to tick.
+[w: fala-358] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: go safari] [p: #4  Block Pop-ups → ON] Number four. Go back to the main Safari screen, and scroll up to a section called General.
+[a: hl Block Pop-ups] There, you'll see Block Pop-ups.
+[a: on Block Pop-ups] Again. Settings. Apps. Safari. Block Pop-ups. Make sure it's green.
+[p: Settings › Apps › Safari › Block Pop-ups] Pause here.
+[pausa: 5] [a: hl Block Pop-ups] Pop-ups are those extra windows that jump up on top of the page you were reading. Some just sell things. Some are much worse.
+If a website you trust ever really needs a pop-up, like a form from your pharmacy, you can turn this off for a minute, finish, and then turn it right back on.
+[w: fala-359] You've probably seen one. Your iPhone has a virus. Call this number right away. That's a scam. Every time.
+[a: card popup] Your iPhone does not talk to you through a web page. Apple will not pop up a phone number and ask you to call. Close the tab, and walk away.
+Scammers make these look scary on purpose, with loud beeps and flashing red. The scarier it looks, the more sure you can be that it's fake.
+If a page won't let you leave, close Safari. Swipe up from the bottom of the screen, and push the Safari window up and off the top. Then open it again.
+[a: go safari] [p: #5  Clear History and Website Data] Number five. On the Safari screen, scroll down a little, and tap Clear History and Website Data.
+[a: go clearhist] Again. Settings. Apps. Safari. Clear History and Website Data.
+[p: Settings › Apps › Safari › Clear History and Website Data] Pause here.
+[pausa: 5] [a: check All History] It asks how far back to go. Last Hour, Today, Today and Yesterday, or All History. If you've never done this, choose All History, then tap Clear History.
+If you'd rather not lose everything, choose Today, or Last Hour. That's handy right after you tapped something you shouldn't have.
+[a: hl Clear History] This wipes out the list of pages you visited, and the little files websites leave behind. Including the leftovers from that strange page you tapped last month.
+Your saved passwords stay right where they are. Clearing history doesn't erase the passwords your iPhone remembers for you.
+[w: fala-360] One heads up. You'll be signed out of some websites. So have your passwords handy before you do it.
+[a: hl Clear History] And if your iPhone, iPad, and Mac share Safari through the same Apple account, the history goes away on all of them. Doing it once every few months is plenty.
+[w: fala-361] Now, what I promised you. How to spot a fake website in about five seconds. Write this down.
+[a: card fakesite] [p: Bonus  Spot a fake website] First. Look at the address bar. On newer iPhones, it's at the bottom of Safari. On some, it's at the top.
+Read the name slowly. A fake bank site might say your bank's name with an extra word, like secure, or login, or a number. Or one letter swapped. That's the giveaway.
+Here's an example. A real address might be your bank's name, dot com. A fake one might be your bank's name, dash, secure, dot, something else entirely. Close, but not the same.
+[a: hl address] Second. The little lock doesn't mean the site is honest. Fake sites can have the lock too. It only means the connection is private.
+[w: fala-362] Third. Never sign in to your bank from a link in a text. Type it yourself, or use the bank's app.
+[w: fala-363] And if a page rushes you, act now, your account is locked, that's your signal to slow down.
+And if you already typed a password into a page that felt wrong, don't panic. Change that password right away, on the real website or app. Then call your bank, using the number on your card.
+[a: card summary] [w: fala-364] Let's go over it. One. Fraudulent Website Warning. On. Two. Prevent Cross-Site Tracking. On. And hide your IP address.
+[a: reveal 5] [w: fala-365] Three. Fingerprinting protection on All Browsing. Four. Block Pop-ups. On. And five. Clear your history now and then.
+[w: fala-366] Have you ever landed on a website that looked real, but wasn't? Tell me below. I read every comment.
+[w: fala-367] [end] If this helped, send it to someone who does their banking on the phone. I'm Walt. Take care of yourself.
