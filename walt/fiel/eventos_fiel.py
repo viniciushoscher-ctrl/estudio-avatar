@@ -76,6 +76,8 @@ card = None
 for i, A in enumerate(acoes):
     t = A["t"]; a = A.get("a") or ""; p = A.get("p")
     prox = acoes[i + 1]["t"] if i + 1 < len(acoes) else fim_total
+    if p and not a and card and "›" not in p:  # painel novo sem ação: o cartão sai e o celular volta
+        ev(t, "card", c=None); card = None
     if p:
         if "›" in p: ev(t, "crumb", c=p.replace("&", "&amp;"))
         else:
