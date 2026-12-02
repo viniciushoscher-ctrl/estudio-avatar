@@ -1,7 +1,7 @@
 # Vídeo 25: YouTube
 
 ## Título principal
-iPhone Users: Check This List Tonight! (apps are copying your contacts)
+iPhone Users: Turn This OFF in Your Privacy List! (apps are copying your contacts)
 
 ## Títulos alternativos (teste A/B)
 1. Your Apps Can See Every Photo and Contact on Your iPhone (unless you change this)
