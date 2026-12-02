@@ -40,6 +40,8 @@ vis = False
 for i, b in enumerate(blocos):
     if b["ini"] > (blocos[i - 1]["fim"] if i else 0.0) + 0.05: vis = True
     if b["modo"] == "walt": b["modo"] = "pip" if vis else "cheio"
+# encerramento: o último bloco do Walt (despedida) volta à tela cheia
+if blocos and blocos[-1]["modo"] == "pip": blocos[-1]["modo"] = "cheio"
 
 # 2) pedaços na ordem: palco entre os blocos
 total = q(L["duracao"]); pecas, t = [], 0.0
