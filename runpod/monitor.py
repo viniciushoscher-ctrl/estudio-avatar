@@ -2,7 +2,7 @@
 do Walt assim que fica pronto, e APAGA o pod quando todos os blocos do vídeo dele estiverem baixados.
 Imprime uma linha por novidade (para o Monitor). Uso: python monitor.py lote-pods.json ../producao/lote
 """
-import json, shutil, sys, time, urllib.parse
+import json, shutil, subprocess, sys, time, urllib.parse
 from pathlib import Path
 import comfy
 from pod import api
@@ -33,9 +33,13 @@ while len(feito) < len(pods):
             continue
         if not est.startswith("walt"): continue
         for nome in ("pecas.json", "trilha.wav", "relatorio.md"):
-            if not (d / nome).exists():
+            if not (d / nome).exists() and not (nome == "trilha.wav" and (d / "trilha.flac").exists()):
                 try: (d / nome).write_bytes(view(pid, nome, f"v{v}"))
-                except Exception: pass
+                except Exception: continue
+                if nome == "trilha.wav":   # FLAC sem perda: metade do espaço (o disco está quase cheio)
+                    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(d / nome), str(d / "trilha.flac")])
+                    if r.returncode == 0: (d / nome).unlink()
+                    diz(f"v{v}: voz baixada")
         if not (d / "pecas.json").exists(): continue
         P = json.load(open(d / "pecas.json")); gen = [p["arquivo"] for p in P["pecas"] if p["tipo"] == "gen"]
         try: h = json.loads(comfy.pedir(f"https://{pid}-8188.proxy.runpod.net/history?max_items=200"))

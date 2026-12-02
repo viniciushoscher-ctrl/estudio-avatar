@@ -23,6 +23,7 @@ pip install -q uv && { [ -d venv-re ] || uv venv -q -p 3.10 venv-re; } || falha 
 VIRTUAL_ENV=$W/venv-re uv pip install -q torch==2.1.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu121 || falha "torch re"
 VIRTUAL_ENV=$W/venv-re DS_BUILD_OPS=0 uv pip install -q resemble-enhance || falha "resemble"
 sed -i 's/device_map="cpu"/device_map="cuda:0"/' repo/motor/voz_hiroshi.py
+curl -fsSL $RAW/runpod/voz_lote.py -o $W/voz_lote.py && python3 $W/voz_lote.py repo/motor/voz_hiroshi.py || falha "voz em lote"
 venv-voz/bin/python -c "
 from PIL import Image; im=Image.open('$W/walt-rosto.png').convert('RGB'); w,h=im.size; cw=round(h*512/576); x=(w-cw)//2
 im.crop((x,0,x+cw,h)).resize((512,576),Image.LANCZOS).save('$W/walt-retrato.png')" || falha "retrato"
