@@ -1,0 +1,69 @@
+[w: fala-645] You plug your iPhone in at bedtime, and it sits at one hundred percent all night long. Every single night.
+[w: fala-646] Your battery doesn't love that. A full charge for hours, plus a little heat, wears it out faster.
+[w: fala-647] Then one day it's dead by lunchtime, and somebody tells you it's time to buy a new phone.
+[w: fala-648] Today, five changes that keep your battery healthy for years. Stay to the end. Number four is the one most people miss.
+[a: go settings] [p: #1  Charge Limit] Number one. Open Settings. That's the gray icon with the gear.
+[a: go battery] Scroll down a little, and tap Battery. It has a green battery next to it.
+[a: go charging] Now tap Charging.
+[a: hl Charge Limit] Let me say that again. Settings. Battery. Charging.
+[p: Settings › Battery › Charging] Pause here, if you want to write it down.
+[pausa: 5] This screen is on iPhone fifteen and newer. That includes the iPhone seventeen. You'll see Charge Limit, with a slider from eighty to one hundred percent. No Charging here? Your iPhone is older. Stay with me. Number two is for you.
+[a: check 80%] Slide it to eighty, and your iPhone stops charging at about eighty percent. It won't sit at full all night anymore. Less time at full means less wear.
+[w: fala-649] Now, eighty percent isn't for everybody. If your phone barely makes it to dinner, you need every drop.
+[a: check 90%] So here's an easy rule. If you end most days with plenty of battery left, choose eighty or eighty-five. If it's tight, try ninety, or leave it at one hundred.
+Once in a while, your iPhone will still charge all the way to one hundred. That's on purpose. It helps the phone keep its battery reading accurate. Your iPhone may even suggest a limit for you, based on how you use it.
+[w: fala-650] [qr] I put every one of these steps in a workbook you print at home. Point your camera at the code.
+[w: fala-651] Take your time. The link pops right up. Alright. Number two.
+[a: check 100%] [p: #2  Optimized Battery Charging → ON] Number two. If you left the limit at one hundred, look right below the slider.
+[a: on Optimized Battery Charging] You'll see Optimized Battery Charging. Make sure the switch is green. It only shows up when the limit is at one hundred.
+On older iPhones, it lives in a different spot. Settings. Battery. Battery Health and Charging. The switch has the same name, Optimized Battery Charging.
+[p: Older iPhones: Settings › Battery › Battery Health & Charging] Let me say that again. Settings. Battery. Battery Health and Charging. Pause here.
+[pausa: 5] Here's what it does. Your iPhone learns your routine. On a long night on the charger, it can hold at eighty percent, and finish charging closer to the time you usually unplug.
+It needs about two weeks to learn your habits. And it works best when you charge in the same spot, for several hours at a time, like on your nightstand.
+[a: card lockcharge] When it's holding, you'll see a note on the lock screen that says when charging will finish. Need it full right now? Touch and hold that note, and tap Charge Now. Planning an early trip? That's when Charge Now comes in handy.
+People ask me, which is better, the limit or this switch? Both help. The limit is stronger. This switch is easier, because you never notice it.
+[w: fala-652] There you go. Your phone still wakes up ready. It just doesn't sit at full all night.
+[a: back] [p: #3  Check Battery Health] Number three. Tap Back, to Battery. Then tap Battery Health.
+[a: go batthealth] Again. Settings. Battery. Battery Health. On older iPhones, it's inside Battery Health and Charging.
+[p: Settings › Battery › Battery Health] Pause here.
+[pausa: 5] [a: hl Maximum Capacity] Look for Maximum Capacity. That's how much your battery holds today, compared to when it was brand new. Don't panic if it's not one hundred. After a year or two, almost nobody's is.
+Apple says the batteries in iPhone fifteen and newer are built to keep eighty percent after about one thousand full charges. Older models, about five hundred. That's in ideal conditions.
+A battery is a little like a good pair of shoes. It wears a bit every day, no matter how careful you are. That's normal.
+[w: fala-653] So here's the number to remember. Eighty. Above it, you're doing fine. Below it, it's time to think about a new battery.
+[a: hl Maximum Capacity] A new battery costs a lot less than a new phone. And if you ever see a message on this screen about service, that's your iPhone telling you it's time.
+You can get the battery replaced at an Apple Store, or at an Apple Authorized Service Provider.
+On some newer iPhones, you'll also find a Cycle Count, either here, or in Settings, General, About. That's how many full charges your battery has done so far.
+Now, two things you don't need to worry about. You don't have to run it down to zero before charging. That's an old myth from old batteries. Charge whenever you like.
+And your iPhone is smart enough to stop when it's full. The only problem is sitting at full for hours. That's exactly what numbers one and two fix.
+If your screen looks a little different, that's alright. The words are the same.
+[w: fala-654] Let me stop here a second. You just did more for your battery than most people do in years.
+[w: fala-655] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide.
+[w: fala-656] [quadro] It's a workbook you print at home, for iPhone and for Android, with the full path and a box to tick.
+[w: fala-657] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[w: fala-658] Number four is the one most people miss. It isn't a switch at all. It's heat.
+[a: card heat] [p: #4  Keep it cool while it charges] Heat is your battery's worst enemy. Apple says it plainly. Very hot temperatures can permanently shorten your battery's life. And charging makes a little heat of its own.
+So, three habits. First. Don't charge your phone under your pillow, or under the blankets. The heat has nowhere to go.
+A lot of us keep the phone in bed, to check the time at night. Put it on the nightstand instead.
+Second. If your phone gets hot while it's charging, take it out of its case. Apple suggests that one too.
+Third. Never leave it charging in a hot car, or in the sun on a windowsill. A phone on a sunny dashboard gets hot fast. Keep it out of the sun if you can.
+Cold is different. Cold can make the battery run down faster for a while, but it comes back once the phone warms up.
+[a: card lockhold] If it ever gets too warm, your iPhone protects itself. You may see Charging On Hold on the lock screen. That's alright. Let it cool down, and charging starts again by itself.
+Don't put it in the freezer, or in the fridge. Just set it somewhere cool and shady, take it out of its case, and wait. It sorts itself out.
+[w: fala-659] Nightstand, open air, nothing on top of it. That's the whole secret.
+[a: card charger] [p: #5  The right cable and charger] Number five. The cable and the charger.
+The iPhone fifteen and newer, including the seventeen, use a USB-C cable. That's the small, rounded plug that goes in either way. Not sure which plug you have? Look at the bottom of your phone.
+Use the cable that came with your phone, or one from Apple, or from a well-known brand. For older iPhones with the thin Lightning plug, look for the words Made for iPhone on the box.
+A good cable doesn't have to be expensive. Just buy it from a name you recognize, at a real store. Same with the plug that goes in the wall.
+Apple warns that power adapters that don't meet safety standards can be dangerous. So skip the three dollar charger from the gas station counter.
+And look at your cable. If it's frayed, bent, or the rubber is peeling near the plug, throw it away. Don't tape it. A damaged cable can get hot, and that's not worth the risk.
+[w: fala-660] A good cable costs a little more. But it's a lot cheaper than a burned nightstand, or a new phone.
+[a: card trust] [p: Bonus  USB ports in airports and hotels] And a bonus, for when you travel. Airports and hotels have USB ports right in the wall.
+If you plug in, and your iPhone asks, Trust This Computer? tap Don't Trust. Your phone still charges.
+A charging port only needs to give you power. It never needs your photos, or your files. Don't Trust keeps it that way.
+Better yet, bring your own charger, and plug it into a regular outlet. Then there's nothing to worry about.
+A small wall plug fits in any purse or carry-on. And if a strange port ever asks that question, Don't Trust is always the right answer. You lose nothing by saying no.
+[a: card summary] [w: fala-661] Let's go over it. One. Charge Limit, eighty or ninety, if your day allows it.
+[w: fala-662] Two. Or leave it at one hundred, with Optimized Battery Charging on. Three. Check Battery Health.
+[a: reveal 5] [w: fala-663] Four. Keep it cool, never under the pillow. And five. A good cable and charger.
+[w: fala-664] What does your Maximum Capacity say right now? Tell me below. I read every comment.
+[w: fala-665] [end] Plug it in tonight with a little more peace of mind. I'm Walt. Take care of yourself.

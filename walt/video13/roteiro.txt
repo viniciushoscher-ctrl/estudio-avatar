@@ -1,0 +1,74 @@
+[w: fala-225] Look at your bank statement. See a small charge from Apple, every month? Most people have no idea what it is.
+[w: fala-226] Most of the time, it's a subscription. An app you tried once. A free trial you forgot. And it keeps charging, quietly.
+[w: fala-227] Your iPhone has one screen that shows every single one of them. Most people have never even opened it.
+[w: fala-228] I'll show you that screen, plus four ways to stop paying for things you don't use. Number four can get money back.
+[a: go settings] [p: #1  Find every subscription] Number one. Open Settings. That's the gray icon with the gear.
+[a: go appleacct] At the very top, tap your name. Your picture is right there next to it.
+[a: go subs] Now tap Subscriptions. It may take a second or two to load. That's normal.
+[a: hl Subscriptions] Let me say that again. Settings. Your name. Subscriptions.
+[p: Settings › Your Name › Subscriptions] Pause here, if you want to write it down.
+[pausa: 5] [a: hl Active] At the top, under Active, is everything you're paying for right now. Each line shows the name, the price, and the date it renews.
+[w: fala-229] Read that list slowly. And for each line, ask yourself one simple question. Did I use this last month?
+[a: go subdetail] If the answer is no, tap it. You'll see the plan, the price, and exactly when the next charge comes.
+[a: hl Cancel Subscription] Scroll down a little, and tap Cancel Subscription. If it asks you to confirm, tap Confirm.
+[a: tap Cancel Subscription] Don't worry about losing it today. You can usually keep using it until the end of the time you already paid for.
+[a: hl Expires] And if you don't see a Cancel button, or you see a date in red that says Expires, it's already canceled. Nothing more to do there.
+[w: fala-230] [qr] I put every step from today in a workbook you print at home. Point your camera at the code on the screen.
+[w: fala-231] Take your time. The link pops right up. Alright. Number two.
+[a: home] [p: #2  Purchase history] Number two. Now let's see what you've actually paid for. Go home, and open the App Store. That's the blue icon with the letter A.
+[a: go appstore] Tap your picture, or your initials, up in the top right corner. It's a little circle, and it's easy to miss.
+[a: go account] Then tap Purchase History. On some iPhones, you tap Apps and Purchase History first, and then Purchase History.
+[a: hl Purchase History] Let me say that again. App Store. Your picture. Purchase History.
+[p: App Store › Your Picture › Purchase History] Pause here.
+[pausa: 5] [a: go history] This is a list of every charge, with the date and the price. Subscriptions, apps, movies, music, books. Everything Apple charged you for.
+[a: hl Last 90 Days] At the top, it says Last Ninety Days. Tap that, and you can look further back, a whole year or more.
+Look for the same price, on the same day, month after month. That's the clue. Almost always, that's a subscription you can find in step one.
+[w: fala-232] Here's a little trick. If your bank shows a strange amount, type that amount in the search box.
+[a: hl Search] The charge pops right up, with the name of the app that made it. No more guessing.
+And if the charge isn't on this list at all, it may be on a different Apple account, like your spouse's. Or it may not be from Apple at all. Then call your bank.
+If you find an app you don't recognize, don't panic. Tap it. It shows you the name and the date. Sometimes it's just a game a grandchild downloaded on your phone, last Christmas.
+[a: go subs] One word of caution, before you cancel anything. If you see iCloud on your subscriptions list, think twice. That's often where your photos are backed up. Keep that one, unless you're sure.
+[w: fala-233] There you go. Now you know where every dollar went. Let's keep going.
+[a: go subs] [p: #3  Free trials, two days early] Number three. Free trials. This is how most of those monthly charges get started.
+An app says, try it free for a week. You tap yes. And on day eight, it starts charging you. Every month. Or one big charge for the whole year.
+[w: fala-234] The free trial isn't the problem. Forgetting about it is the problem.
+[a: hl Free Trial] So right after you start a trial, go back to Settings. Your name. Subscriptions. Find the trial, and look at the date it ends.
+[p: Settings › Your Name › Subscriptions] Pause here.
+[pausa: 5] [a: hl Cancel Subscription] Apple says to cancel at least twenty-four hours before the trial ends, if you don't want it to renew.
+I give myself more room than that. I put a reminder on my calendar, two days before the end. If I love the app, I keep it. If not, I cancel.
+And read the screen before you tap yes on any trial. It tells you the price after the free part ends, and if it's monthly or yearly. That small print matters.
+[w: fala-235] Two days early. That's the rule. Write it on the fridge if you have to.
+[w: fala-236] Let me stop here for a second. I bet you already found a charge or two you don't need.
+[w: fala-237] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide.
+[w: fala-238] [quadro] It's a workbook you print at home, for iPhone and Android. Every step has the full path, and a box to tick.
+[w: fala-239] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four. Money back.
+[a: card refund] [p: #4  Ask for a refund] Number four. If Apple charged you for something you didn't mean to buy, you can ask for your money back.
+A lot of people never try. They think it's too late, or too complicated. It's really just a short form.
+[a: go mail] Before you start, look in your email for the receipt from Apple. It shows the exact amount, and which Apple account was charged. That helps a lot.
+[a: go safari] Now open Safari. That's the blue compass. Tap the address bar, and type report a problem dot apple dot com.
+[a: hl reportaproblem.apple.com] Let me say that again. Report a problem. All one word. Dot apple dot com.
+[p: reportaproblem.apple.com] Pause here, and write it down.
+[pausa: 5] [a: go reportproblem] Sign in with your Apple account. The same one you use on your iPhone. If it sends a code to your phone, just type it in.
+[a: hl Request a refund] You'll see a box that says I'd like to. Tap it, and choose Request a refund.
+[a: hl Choose reason] Then pick the reason. Something like, I didn't mean to buy this, or a child bought it without permission. Tap Next.
+[a: hl Submit] Choose the subscription or the app from the list, and tap Submit. That's it.
+If you don't see the charge there yet, it may still be pending. Wait a day or two, and try again.
+[w: fala-240] Now, Apple doesn't say yes to every request. But it costs you nothing to ask.
+Apple says to check back in a day or two to see the answer. If it's a yes, the money goes back to your card. Sometimes it takes a few more days to show up.
+And please, don't wait for months. The day you spot a charge you don't want, ask right away. A fresh charge is a lot easier to explain.
+[a: root] [p: #5  Face ID for every purchase] Number five. Let's make sure nobody buys anything on your phone without you. Go back to Settings.
+[a: go facepass] Scroll down, and tap Face ID and Passcode. Type your passcode when it asks. On iPhones with a Home button, it's called Touch ID and Passcode. Same idea.
+[a: hl iTunes & App Store] Near the top, under Use Face ID For, find the switch called iTunes and App Store.
+[p: Settings › Face ID & Passcode › iTunes & App Store] Pause here.
+[pausa: 5] [a: on iTunes & App Store] Make sure it's green. Now every purchase needs a double click of the side button, and your face. Even free apps.
+[w: fala-241] I like that one. A grandchild can borrow your phone for a game, without borrowing your credit card.
+[a: go mediapurch] If you'd rather type a password instead, turn that switch off. Then go to Settings, your name, Media and Purchases, Password Settings, and choose Always Require.
+Either way is fine. The point is simple. Nothing gets bought unless you say so. And that includes the little extras inside games.
+[a: home] [p: Bonus  Fake renewal emails] And a bonus. Watch out for fake renewal emails. They say something like, your subscription renewed for three hundred ninety-nine dollars. Call this number to cancel.
+That's a scam. There's usually no real charge at all. They want you to call, so they can talk you into giving them your bank details, or control of your computer. They may sound very kind, and very official.
+[w: fala-242] So here's my rule. Never call the number in that email. And never tap the link.
+[a: go subs] Instead, open Settings yourself. Tap your name, then Subscriptions. If it's not on that list, it's not an App Store subscription. If you're still worried, call your bank, using the number on the back of your card.
+[a: card summary] [w: fala-243] Let's go over it. One. Settings, your name, Subscriptions. Cancel what you don't use. Two. Check your purchase history.
+[a: reveal 5] [w: fala-244] Three. Cancel trials two days early. Four. Report a problem dot apple dot com, for refunds. Five. Face ID for every purchase.
+[w: fala-245] How many subscriptions did you find on your phone today? Tell me below. I read every comment.
+[w: fala-246] [end] If this saved you a few dollars, share it with a friend who needs it. I'm Walt. Take care of yourself.

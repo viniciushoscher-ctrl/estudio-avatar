@@ -1,0 +1,74 @@
+[w: fala-165] You send a picture of your grandbaby. Hidden inside that photo is the exact spot where it was taken. Your living room.
+[w: fala-166] If your camera is allowed to use your location, it writes that spot into almost every picture. And it can travel along.
+[w: fala-167] Most of us said yes to that, years ago. Today, I'll show you how to see it, remove it, and stop it.
+[w: fala-168] Five steps, nice and slow. And stay to the end. The bonus is a mistake no switch on your phone can fix.
+[a: go settings] [p: #1  Camera location → Never] Number one. Open Settings. That's the gray icon with the gear.
+[a: go privacy] Scroll down, and tap Privacy and Security. It has a blue hand on it.
+[a: go locservices] At the very top, tap Location Services. Leave the main switch alone. We only want to change the camera.
+[a: go loc-camera] Now scroll down the list of apps, and tap Camera. The list is in alphabetical order, so it's near the top.
+[a: hl Camera] Let me say that again. Settings. Privacy and Security. Location Services. Camera.
+[p: Settings › Privacy & Security › Location Services › Camera] Pause here, if you want to write it down.
+[pausa: 5] [a: check Never] You'll see a few choices. Tap Never. From now on, new photos won't have your location written inside them.
+[a: hl Never] If your screen looks a little different, that's alright. Some phones show the choices as Never, Ask Next Time, and While Using the App.
+[w: fala-169] Here's the trade. Your photos won't show up on a map anymore. For most of us, that's a very small price.
+[a: check While Using the App] If you really love seeing your trips on a map, there's a middle road. Choose While Using the App, and then turn off Precise Location, right below.
+[a: off Precise Location] Then the camera saves only the general area, not your front door. That's a lot better than an exact address.
+[a: hl Never] One thing to know. This switch only changes the photos you take from now on. The ones already on your phone still have their location. We'll fix those in a minute.
+[w: fala-170] [qr] I put every one of these steps in a workbook you print at home. Point your camera at this code.
+[w: fala-171] Take your time. The link pops right up. Alright. Number two.
+[a: home] [p: #2  See where a photo was taken] Number two. Let's see what your photos are telling people. Open the Photos app. The white icon with the colored flower.
+[a: go photo] Tap any picture you took at home, so it fills the screen. Any picture at all will do.
+[a: go photoinfo] Now swipe up on the picture. Or tap the little letter i, in a circle, at the bottom. That's the Info button. Either one works.
+[a: hl Map] Let me say that again. Open the photo. Swipe up, or tap the Info button.
+[p: Photos › open a photo › swipe up or tap Info] Pause here.
+[pausa: 5] [a: hl Map] See that little map? That's where the picture was taken. Zoom in with two fingers, and you may see your own street, and your own house.
+[a: hl Map] This hidden information has a name. People call it metadata. It's like a little note stuck on the back of your photos. The date, the time, and the place.
+[w: fala-172] I know. The first time you see that, it gives you a little chill.
+[a: go collections] Now tap Back, and tap Collections. Look for a collection called Map. On some iPhones, it's under Pinned, near the top. On others, scroll down to Utilities.
+[a: go photomap] Every little picture on this map is a place you took a photo. Your home. Your church. Your grandkids' school. All in one place. It's like a diary of everywhere you've been.
+[a: go photomap] Now, this map is only on your phone. Nobody else sees it. But each photo you send can carry its own little pin along with it.
+[w: fala-173] Now you know what's hiding in there. Let's clean it up.
+[a: go photo] [p: #3  Remove the location from a photo] Number three. Open a photo you'd like to clean. Maybe one of the outside of your house. Or your front porch, with the house number.
+[a: tap More] Tap the More button. That's the circle with three little dots.
+[a: go adjustloc] Tap Adjust Location. On some iPhones, you tap Adjust Info first, and then the location.
+[a: hl No Location] Let me say that again. Open the photo. More. Adjust Location. No Location.
+[p: Photos › More › Adjust Location › No Location] Pause here.
+[pausa: 5] [a: tap No Location] Tap No Location. The little map disappears. That picture no longer tells anybody where it was taken. Not a website, and not a stranger.
+[a: hl No Location] Don't worry. This doesn't hurt the picture at all. Same colors, same faces. It only removes the place. And you can type a place back in later, if you change your mind.
+[a: hl No Location] Do this for the photos that matter most. Your house, your car in the driveway, and anything with the grandkids at home or at school. You don't have to do all of them.
+[w: fala-174] There you go. It takes a few seconds per photo. And it's worth every one of them.
+[w: fala-175] Let me stop here for a second. You just learned something most people never find out.
+[w: fala-176] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide. A workbook you print at home.
+[w: fala-177] [quadro] It's for iPhone and for Android. Every step from today is in there, with the full path and a box to tick.
+[w: fala-178] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: go photo] [p: #4  Share without your location] Number four. This is the one to use every single time you send a picture. Open the photo in the Photos app.
+[a: go sharesheet] Tap the Share button. That's the square with the arrow pointing up. It's usually at the bottom of the screen.
+[a: hl Options] Look at the very top of this screen. Under the picture, you'll see the word Options. It's small, so look closely. Tap it.
+[a: go shareoptions] Let me say that again. Share. Options. Location.
+[p: Photos › Share › Options › Location → OFF] Pause here.
+[pausa: 5] [a: off Location] Now turn off the switch called Location, and tap Done. At the top, it now says Location Not Included.
+[a: hl Location Not Included] Now pick how you want to send it. Messages, Mail, whatever you like. The person gets the picture, but not the place.
+[a: hl All Photos Data] While you're on that Options screen, leave All Photos Data turned off too. That one sends the full original file, with all its hidden notes.
+[a: hl Location Not Included] Here's the catch. The phone doesn't remember this choice. You do it each time you share. That's why turning off the camera location in step one helps so much.
+[a: hl Options] And a little tip. To send a picture without its location, start in the Photos app, and share from there. That's where the Options button lives.
+[w: fala-179] Some websites remove this hidden information for you, and some don't. So don't count on them. Do it yourself.
+[w: fala-180] I do this every time now. Share. Options. Location off. After a week, it becomes a habit.
+[a: go collections] [p: #5  Check your Shared Albums] Number five. Go back to the Photos app, and tap Collections. Scroll down to Shared Albums.
+[a: hl Shared Albums] If you don't see Shared Albums at all, that's fine. It means you're not using them, and there's nothing to check.
+[a: go sharedalbum] Tap an album that you made. Then tap the More button, the three dots, and tap the album's name, or Shared Album Details.
+[a: hl Subscribers] Let me say that again. Photos. Collections. Shared Albums. Your album. More.
+[p: Photos › Collections › Shared Albums › More] Pause here.
+[pausa: 5] [a: hl Subscribers] Here you'll see everyone who can see this album. Is there someone on that list you don't know anymore? An old neighbor? Someone from a club years ago?
+[a: tap Remove Subscriber] Tap their name, and tap Remove Subscriber, at the bottom. They can't see that album anymore. And you can always invite them back later.
+[a: off Public Website] Now look for a switch called Public Website. If it's green, anybody with the link can see that album, in any web browser. If you didn't mean to do that, turn it off.
+[a: hl Public Website] And if a grandchild set up the album for you, ask them to sit with you and look at it together. It's a nice excuse for a visit.
+[w: fala-181] Family albums are wonderful. Just make sure the people looking are still family.
+[a: home] [p: Bonus  Look at the background] And now the bonus. The one I promised. No switch on your phone can fix this one. Only your eyes can. And it's the one people miss the most.
+[a: card background] Before you post or send a picture, look at the background. Is your house number showing? Your license plate? A letter on the table with your address on it?
+[a: card background] What about a boarding pass, a calendar on the fridge, or a sign that says when you're away on vacation? A stranger can read all of that, just like you can.
+[w: fala-182] Zoom in on your own picture before you send it. Pretend you're a stranger looking for clues.
+[w: fala-183] Move it, or crop it out. And post vacation pictures after you get home, not while you're away.
+[a: card summary] [w: fala-184] Let's go over it. One. Camera location. Never. Two. Swipe up on a photo to see where it was taken.
+[a: reveal 5] [w: fala-185] Three. No Location for your home photos. Four. Options, Location off, when you share. Five. Check your shared albums.
+[w: fala-186] Did you know your photos carried your address? Tell me below. I read every comment.
+[w: fala-187] [end] If this helped, send it to the friend who posts the most pictures. I'm Walt. Take care of yourself.

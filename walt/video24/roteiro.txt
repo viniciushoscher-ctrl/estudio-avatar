@@ -53,7 +53,7 @@ Turn on Mono Audio, and both ears get the very same sound. It's also perfect if 
 [a: home] [p: #5  Hearing Aid on AirPods Pro] Number five. The one I promised you. This is only for AirPods Pro 2, or AirPods Pro 3. Put them in your ears, and open Settings.
 [a: go airpods] Right near the top, under your name, you'll see the name of your AirPods. Tap it.
 [a: hl Hearing Assistance] Scroll down to the Hearing Health section, and tap Hearing Assistance.
-[p: Settings › [your AirPods] › Hearing Assistance] Again. Settings. Your AirPods. Hearing Assistance. Pause here.
+[p: Settings › (your AirPods) › Hearing Assistance] Again. Settings. Your AirPods. Hearing Assistance. Pause here.
 [pausa: 5] [a: go hearingtest] Your phone first offers a hearing test. Sit in a quiet room. You hear beeps, and you tap the screen each time you hear one. It only takes a few minutes.
 [a: hl Take a Hearing Test] Make sure your AirPods are charged first. It's no fun when one dies halfway through.
 [a: hl Turn On Hearing Aid] If the test shows mild to moderate hearing loss, your iPhone offers to turn your AirPods Pro into a hearing aid. Follow the steps, and tap Turn On Hearing Aid.

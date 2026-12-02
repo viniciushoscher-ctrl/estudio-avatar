@@ -1,0 +1,74 @@
+[w: fala-135] Every text you send, every app you open, your iPhone is quietly taking notes. Who you message, when, and how often.
+[w: fala-136] Apple calls it learning. There's a switch for it in almost every app. It was on before you ever touched it.
+[w: fala-137] And with the new Apple Intelligence, some of your questions can even leave your phone and go to ChatGPT.
+[w: fala-138] Today, five switches to take back control. Stay to the end. Number four sometimes tells you things that never happened.
+[a: go settings] [p: #1  Learn from this App → OFF] Number one. Open Settings. That's the gray icon with the gear.
+[a: go aisiri] Scroll down a little, and tap Apple Intelligence and Siri. On some iPhones, it just says Siri. That's alright, it's the same place.
+[a: go siriapps] Now scroll all the way down to the bottom, and tap Apps.
+[a: go siriapp-messages] You'll see a long list of every app on your phone. Let's start with the one that matters most. Tap Messages.
+[a: hl Learn from this App] Let me say that again. Settings. Apple Intelligence and Siri. Apps. Messages.
+[p: Settings › Apple Intelligence & Siri › Apps › Messages] Pause here, if you want to write it down.
+[pausa: 5] [a: off Learn from this App] At the top, there's a switch called Learn from this App. Tap it, so it turns gray.
+[w: fala-139] Here's what that switch does. It lets Siri study how you use the app, so it can guess what you'll do next.
+[a: hl Learn from this App] Apple says this learning happens on your phone, not on some computer far away. That's true, and that's good. But you never chose it. It was simply on.
+[a: back] Now do the same for the apps that hold your private life. Mail. Phone. Your bank. Your pharmacy. Tap each one, and turn off Learn from this App.
+Sadly, there's no single switch that does all of them at once. You go one by one. Do the five or six apps that matter to you, and you're in good shape.
+[w: fala-140] [qr] I put every one of these steps in a workbook you print at home. Point your camera at this code.
+[w: fala-141] Take your time. The link pops right up. Alright. Number two.
+[a: back] [p: #2  Siri suggestions on the Lock Screen] Number two. Tap Back, to Apple Intelligence and Siri.
+[a: go siri-suggest] Scroll down to a section called Suggestions. You'll see a few switches here. Take a good look at each one.
+[a: hl Suggestion Notifications] The one to look at is Suggestion Notifications. This is how Siri puts little hints on your lock screen. Call your daughter. Open your banking app. Text your son.
+[w: fala-142] Now think about that. Anybody who picks up your phone can see those hints, without your passcode.
+[a: hl Suggestion Notifications] Your lock screen is like the front porch of your house. Anybody walking by can see what's sitting on it. So let's keep the porch tidy.
+[a: off Suggestion Notifications] So turn off Suggestion Notifications. Tap it, so it's gray.
+[a: hl Suggestion Notifications] Don't worry. Your real notifications, your texts and your calls, still show up just like before. This only stops Siri's guesses.
+[a: hl Suggest App] Right next to it, you'll see Suggest App, and Show on Home Screen. Those are yours to decide. If you never use those suggestions, turn them off too.
+On older iPhones, these switches may have slightly different names, like Allow Notifications. If your screen looks a little different, that's alright. Look for the word notifications in this section.
+[p: Settings › Apple Intelligence & Siri › Suggestions] Once more. Settings. Apple Intelligence and Siri. Suggestions.
+[w: fala-143] There you go. Your lock screen just got a lot quieter. And a lot more private.
+[a: go chatgpt] [p: #3  ChatGPT → OFF or ask first] Number three. Stay on this same screen, and look for ChatGPT. On some newer versions, it's inside a section called Extensions.
+[a: hl Use ChatGPT] Again. Settings. Apple Intelligence and Siri. ChatGPT.
+[p: Settings › Apple Intelligence & Siri › ChatGPT] Pause here. This one is worth a careful look.
+[pausa: 5] [a: hl Use ChatGPT] Here's the story. When Siri can't answer something, it can hand your question to ChatGPT. That's made by a different company, called OpenAI.
+[a: off Use ChatGPT] Apple keeps this off unless you turn it on. But some people tapped yes once, in a pop-up, without reading it. If you see Use ChatGPT turned on, and you don't use it, turn it off.
+[a: hl Use ChatGPT] When it's off, Siri still works. It answers what it can by itself. And for the rest, you can always open Safari and search, like you always have.
+[a: on Confirm ChatGPT Requests] If you do like it, that's fine. Just keep Confirm ChatGPT Requests turned on. Then Siri asks you, every single time, before it sends anything. That little question is your safety latch. Leave it on.
+[a: hl Confirm ChatGPT Requests] And if you signed in with your own ChatGPT account, OpenAI's own rules apply to what you send. So never ask it about your bank, your medicines, or your passwords.
+[a: hl ChatGPT] ChatGPT can also pop up when you ask the phone to help you write a letter, or tell you about a picture. This same switch covers all of that.
+[w: fala-144] Simple rule. Nothing leaves your phone without you saying yes first.
+[w: fala-145] Let me stop here for a second. You've already done more than most people ever do with these settings.
+[w: fala-146] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide. A workbook you print at home.
+[w: fala-147] [quadro] It's for iPhone and for Android. Every switch from today is in there, with the full path and a box to tick.
+[w: fala-148] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: root] [p: #4  Notification summaries] Number four. The one I promised you. Go back to Settings, and tap Notifications.
+[a: go notifs] Near the top, you will see Summarize Notifications. Tap it.
+[a: go summarize] Let me say that again. Settings. Notifications. Summarize Notifications.
+[p: Settings › Notifications › Summarize Notifications] Pause here. Grab your pencil.
+[pausa: 5] [a: hl Summarize Notifications] This is the phone's artificial intelligence reading your messages and your news alerts, and squeezing them into one short line on the lock screen.
+[w: fala-149] Sounds handy, doesn't it? But sometimes it gets it wrong. And I mean really wrong.
+[a: card summarywrong] Early on, these summaries made up news headlines that were simply not true. News outlets complained, and Apple paused summaries for news apps while it worked on them.
+[a: card summarywrong] And it's not only the news. A summary can mix up who said what in a group chat, or make a little joke sound serious.
+Apple itself puts a note on these summaries. It says the results may vary, so check important information. Now imagine a summary of a text from your doctor, or your grandson, that gets one word wrong.
+[a: off Summarize Notifications] My advice. Turn it off, right here. Or tap Choose Notifications to Summarize, and keep it only for apps that don't matter much.
+[a: hl Choose Notifications to Summarize] If you turn it off, nothing is lost. Your messages still arrive, just like before. You simply read them the old fashioned way, in the person's own words.
+[w: fala-150] Read the real message. It takes one second longer, and it's always what the person actually said.
+[w: fala-151] And here's a good habit. If a summary ever scares you, stop. Open the real message before you do anything.
+[a: root] [p: #5  Share iPhone Analytics → OFF] Number five. Go back to Settings. Scroll down, and tap Privacy and Security.
+[a: go privacy] Then scroll down near the bottom, and tap Analytics and Improvements. It's near the end of the list, so keep on scrolling.
+[a: go analytics] Again. Settings. Privacy and Security. Analytics and Improvements.
+[p: Settings › Privacy & Security › Analytics & Improvements] Pause here. This is the last path you need to write down today.
+[pausa: 5] [a: off Share iPhone Analytics] At the top is Share iPhone Analytics. This sends Apple reports about how your phone is used, and how it's working. Tap it, so it turns gray.
+[a: hl Share With App Developers] When you turn that off, the switch below it, Share With App Developers, turns off too. That one shares crash reports and usage numbers with the companies that make your apps.
+[a: hl Improve Siri & Dictation] You'll see other switches on this screen too. I covered Improve Siri and Dictation in my earlier video about your phone listening. If you turned it off then, it's still off. Good.
+[w: fala-152] Apple says these reports don't identify you. Fine. But your phone works just as well without sending them.
+[a: back] [p: Bonus  Apple Intelligence Report] And a bonus. Tap Back, to Privacy and Security. Scroll near the bottom, and look for Apple Intelligence Report.
+[a: go aireport] Tap it. This can keep a list of the requests your phone sent to Apple's own computers when it needed extra help. Most requests stay right on your phone. This shows the ones that didn't.
+[a: hl Report Duration] Tap Report Duration. Instead of the last fifteen minutes, pick the last seven days. Later, you can come back, tap Export Activity, and see the list for yourself.
+[a: hl Export Activity] If you don't see this screen at all, your phone may not have Apple Intelligence. That's alright too.
+[w: fala-153] I really like this one. Trust is good. Being able to check is even better.
+[w: fala-154] One more thing. After every big update, come back and look at these screens. Updates sometimes add brand new switches.
+[w: fala-155] It takes five minutes, with a cup of coffee. And now you know exactly where to look.
+[a: card summary] [w: fala-156] Let's go over it. One. Learn from this App. Off, for your private apps. Two. Lock screen suggestions. Off.
+[a: reveal 5] [w: fala-157] Three. ChatGPT. Off, or ask first. Four. Notification summaries. Off. And five. Share iPhone Analytics. Off.
+[w: fala-158] Did you know Siri was learning from your messages? Tell me below. I read every comment.
+[w: fala-159] [end] If this helped, share it with a friend who just got a new iPhone. I'm Walt. Take care of yourself.

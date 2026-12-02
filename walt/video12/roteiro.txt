@@ -1,0 +1,75 @@
+[w: fala-195] It's four in the afternoon, and your iPhone is already down to ten percent. And you barely used it today.
+[w: fala-196] So you think the phone is getting old. You start looking at new ones. Hundreds of dollars.
+[w: fala-197] But very often, it's not the battery. It's a few settings working all day long, behind your back.
+[w: fala-198] Today, five of them. And stay to the end. The bonus is a habit almost everybody has, and it doesn't help.
+[a: go settings] [p: #1  See what's eating your battery] Number one. Open Settings. That's the gray icon with the gear.
+[a: go battery] Scroll down a little, and tap Battery. It has a green battery on it.
+[a: hl Battery] Let me say that again. Settings. Battery. Just two taps.
+[p: Settings › Battery] Pause here, if you want to write it down. This screen is the best place to start.
+[pausa: 5] [a: hl Daily Usage] Before we change anything, let's look. On newer iPhones, you'll see a chart of your battery use, day by day, for the last week.
+[a: tap View All Battery Usage] Now tap View All Battery Usage. Here's the list of apps, with the ones that used the most power at the top.
+[a: hl Battery Usage] You can also tap on any day's bar, and see what used the battery on that day.
+[w: fala-199] This is like reading the electric bill. You can't fix it until you know who's using it.
+[a: hl Facebook] Look at the top of that list. Is it an app you use all day? Fair enough. But is it an app you barely opened? That's the one to watch. Often it's a game, or a shopping app, busy all day.
+[a: hl Insights] Above the chart, your phone may also show a tip or two, like turning on auto-brightness. Those tips come from Apple, and they're worth reading.
+On older iPhones, this screen looks a bit different, but the list of apps is still there. If your screen looks a little different, that's alright.
+[w: fala-200] [qr] I put every one of these steps in a workbook you print at home. Point your camera at this code.
+[w: fala-201] Take your time. The link pops right up. Alright. Number two.
+[a: root] [p: #2  Background App Refresh] Number two. Go back to Settings. Scroll down, and tap General.
+[a: go general] Then tap Background App Refresh. It's about halfway down the list.
+[a: go bgrefresh] Let me say that again. Settings. General. Background App Refresh.
+[p: Settings › General › Background App Refresh] Pause here.
+[pausa: 5] [a: hl Background App Refresh] This lets apps wake up and work in the background, even when you're not using them. Checking for news, loading new posts, updating things you never look at.
+[w: fala-202] Imagine leaving every light on in the house, all day, just in case you walk into a room.
+[a: tap Background App Refresh] At the top, tap Background App Refresh again. You'll see three choices. Off. Wi-Fi. And Wi-Fi and Cellular Data.
+[a: check Wi-Fi] A good middle road is Wi-Fi. Then apps only refresh when you're home on your Wi-Fi, not on the cell signal. Most homes have Wi-Fi, so this still keeps things fresh.
+[a: back] Then go back, and look at the list of apps below. Turn off the ones that don't need to be fresh the second you open them. Games. Shopping apps. Social media. Be brave. You can always turn one back on.
+[a: off Facebook] Leave on the ones you rely on, like your weather app, or your messaging apps. Nothing breaks. An app with its switch off simply updates when you open it.
+[a: hl Background App Refresh] And when Low Power Mode is on, the phone turns this off for you anyway. We'll get there in number five.
+[w: fala-203] There you go. Half of those apps were working for nobody.
+[a: root] [p: #3  Brightness] Number three. The screen. This is one of the biggest power users on any phone.
+[a: go controlcenter] Swipe down from the top right corner of your screen. You'll see a tall slider with a little sun. That's brightness.
+[a: hl Brightness] Slide it down a little. Not dark. Just comfortable. Most of us keep it much brighter than we need indoors.
+[a: hl Brightness] Here's a little test. Lower it a bit today. If you don't even notice tomorrow, leave it there.
+[a: go displaytext] Now let's make sure the phone can adjust it for you. Go to Settings. Tap Accessibility. Then tap Display and Text Size.
+[a: hl Auto-Brightness] Scroll all the way to the bottom, and you'll find Auto-Brightness.
+[a: hl Auto-Brightness] Let me say that again. Settings. Accessibility. Display and Text Size. Auto-Brightness.
+[p: Settings › Accessibility › Display & Text Size › Auto-Brightness] Pause here.
+[pausa: 5] [a: on Auto-Brightness] Make sure the switch is green. Your phone dims the screen in a dark room, and brightens it outside in the sun. Apple says this helps your battery.
+[a: hl Auto-Brightness] Some people turned this off years ago, because the screen kept changing on them. If that's you, give it another try.
+[w: fala-204] Let me stop here for a second. Three steps in, and your phone is already working less.
+[w: fala-205] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide. A workbook you print at home.
+[w: fala-206] [quadro] It's for iPhone and for Android. Every step from today is in there, with the full path and a box to tick.
+[w: fala-207] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: root] [p: #4  Always On Display] Number four. This one is only on newer iPhones, like the iPhone 17, the iPhone Air, and recent Pro models. Go to Settings, and tap Display and Brightness.
+[a: go display] Scroll down, and tap Always On Display. It's a little below the brightness slider.
+[a: go alwayson] Let me say that again. Settings. Display and Brightness. Always On Display.
+[p: Settings › Display & Brightness › Always On Display] Pause here.
+[pausa: 5] [a: hl Always On Display] This keeps your lock screen softly lit, even when you're not touching the phone. The time, your picture, your notifications. All day, and all night.
+[a: off Always On Display] It's pretty. But if your battery runs out early, turn it off. Tap the switch, so it's gray. You can always turn it back on.
+[a: hl Always On Display] Now your screen goes fully dark when you lock it, or set it down. Just tap it, or pick it up, and it wakes right up.
+[a: hl Always On Display] Apple already darkens it when the phone is in your pocket, or face down. But face up on a table, it keeps on glowing.
+[w: fala-208] If you don't see this setting at all, good news. Your iPhone doesn't have it, so it's not using any power.
+[a: root] [p: #5  Low Power Mode] Number five. Your emergency switch. Think of it as your spare tank. Go back to Settings, and tap Battery again.
+[a: go battery] On iPhone 15 and newer, tap Power Mode. On older iPhones, the switch is right there on the Battery screen.
+[a: go powermode] Let me say that again. Settings. Battery. Power Mode. Low Power Mode.
+[p: Settings › Battery › Power Mode › Low Power Mode] Pause here.
+[pausa: 5] [a: on Low Power Mode] Turn on Low Power Mode. The battery icon at the top turns yellow. The phone dims the screen a bit, locks sooner, and stops a lot of background work.
+[a: hl Low Power Mode] When you charge back up to eighty percent or more, it turns itself off. So you don't have to remember.
+[a: hl Adaptive Power] On the iPhone 17 family and the iPhone Air, you'll also see Adaptive Power, right on this screen. It's already on. It learns your habits, saves power quietly, and turns on Low Power Mode at twenty percent.
+[a: hl Adaptive Power] On the iPhone 16 models and the iPhone 15 Pro, Adaptive Power is here too, but it starts off. You can turn it on.
+[a: go controlcenter] And a shortcut. Swipe down from the top right corner. Tap the little battery button, if it's there. That's Low Power Mode, in one tap.
+[w: fala-209] And don't worry about the yellow battery. It's not a warning. It just means the phone is saving power for you.
+[w: fala-210] On a long day out, like a trip, turn it on in the morning. It really stretches your battery.
+[a: home] [p: Bonus  Stop closing your apps] And now the bonus. The habit I promised. Swipe up from the bottom, and stop in the middle. Here are all your open apps.
+[a: hl App Switcher] A lot of people swipe every one of these away, every night, to save battery. I understand. It feels tidy. Maybe you do it too.
+[w: fala-211] But here's the truth. Apple says you should only close an app if it stops responding.
+[a: hl App Switcher] Most of those apps are just resting, paused right where you left them. When you close them, the phone has to start them from scratch next time. So closing them doesn't save you anything.
+[w: fala-212] So leave your apps alone, and stop worrying about them. You just got a little bit of your evening back.
+[a: home] And one more thing that worries people. Right after a big update, the battery often drains faster for a few days. Apple says that's normal. The phone is busy sorting things in the background.
+So give it a few days. If it's still bad after a week, then it's time to look closer.
+[w: fala-213] None of this costs a penny. And your phone will feel like it got a second wind.
+[a: card summary] [w: fala-214] Let's go over it. One. Check the Battery screen. Two. Background App Refresh. Wi-Fi only, and fewer apps.
+[a: reveal 5] [w: fala-215] Three. Auto-Brightness on, and a dimmer screen. Four. Always On Display off. And five. Low Power Mode when you need it.
+[w: fala-216] Which app was at the top of your battery list? Tell me below. I read every comment.
+[w: fala-217] [end] If this helped, show it to someone whose phone always dies by dinner. I'm Walt. Take care of yourself.

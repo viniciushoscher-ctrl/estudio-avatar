@@ -1,0 +1,72 @@
+[w: fala-285] You squint at a text from your bank. The letters are tiny. So you guess, and you tap the wrong button.
+[w: fala-286] Or your reading glasses are in the other room, and the pharmacy is on the line, asking you to read a number.
+[w: fala-287] Your iPhone can fix all of that. Apple built it in, for free. And most people never turn it on.
+[w: fala-288] Today we turn on five things that make the whole screen easier to see. Stay for number four. It's a magnifying glass.
+[a: go settings] [p: #1  Larger Text and Bold Text → ON] Number one. Open Settings. That's the gray icon with the gear.
+[a: go accessibility] Scroll down, and tap Accessibility. It's the blue icon with a little person in a circle.
+[a: go displaytext] Now tap Display and Text Size. It's near the top, under the word Vision.
+[a: hl Larger Text] Let me say that again. Settings. Accessibility. Display and Text Size.
+[p: Settings › Accessibility › Display & Text Size] Pause here, if you want to write it down.
+[pausa: 5] [a: go largertext] Tap Larger Text. At the bottom, there's a slider. Drag the little dot to the right, and watch the words on the screen grow as you go.
+[a: hl Larger Accessibility Sizes] Still too small? Turn on Larger Accessibility Sizes, at the top. Now the slider goes even bigger. Stop when you can read it comfortably, without your glasses.
+[a: hl Larger Text] And here's the nice part. It works in Messages, Mail, Settings, and most of the apps you use every day.
+[w: fala-289] Don't be shy with that slider. Nobody gets a prize for reading tiny letters.
+[a: back] Now tap Back, to Display and Text Size. Right near the top, you'll see Bold Text.
+[a: on Bold Text] Turn on Bold Text. Every word on the phone gets a little thicker, and a little darker. Messages, Settings, Mail, all of it.
+[w: fala-290] There you go. Already easier on the eyes, isn't it? That one surprises a lot of people.
+[w: fala-291] [qr] I put every step from today in a workbook you print at home. Point your camera at the code on the screen.
+[w: fala-292] Take your time. The link pops right up. Alright. Number two.
+[a: root] [p: #2  Display Zoom → Larger Text] Number two. Go back to Settings. Tap Display and Brightness. It's the blue icon with a little sun.
+[a: go display] Scroll down to a section called Display Zoom, and tap it. It's below the brightness slider.
+[a: go zoom] Let me say that again. Settings. Display and Brightness. Display Zoom.
+[p: Settings › Display & Brightness › Display Zoom] Pause here.
+[pausa: 5] [a: check Larger Text] You'll see two choices. Default, and Larger Text. Tap Larger Text. Then tap Done, at the top, and tap Use Zoomed.
+[a: home] The screen blinks for a moment. That's normal. Now look. The icons are bigger. The buttons are bigger. The keyboard is bigger. Not just the words. Everything.
+Number one made the letters bigger. This one makes the whole phone bigger. Together, they make a real difference.
+Here's a little test. Open your Messages, and hold the phone where you normally hold it. Can you read it without leaning in? That's what we want.
+[w: fala-293] If something feels too crowded, just go back and pick Default. You can't break anything here.
+On some iPhones, a few apps can feel a little tight with this on. Try it for a day. Your eyes will tell you if you like it.
+And some apps from other companies don't follow these settings. If one stays small, look inside that app for its own text size.
+[a: go accessibility] [p: #3  Show Borders and Reduce Transparency → ON] Number three. This one is for the new look on iPhones. Go back to Settings, Accessibility, Display and Text Size.
+[a: go displaytext] On the newest iPhones, a lot of buttons look like see-through glass. It's pretty. But it can be hard to tell what's a button, and what's just a picture. Apple calls this new look Liquid Glass.
+[a: hl Show Borders] Find Show Borders. On older iPhones, it's called Button Shapes. It's a little further down the list, so scroll slowly. Turn it on.
+[a: on Show Borders] Now buttons get a clear outline around them. You can see exactly where to tap. No more guessing.
+[a: on Reduce Transparency] A little further down, turn on Reduce Transparency. The see-through backgrounds become solid, so the words don't blend into the picture behind them.
+[a: on Increase Contrast] Right in the same list, there's Increase Contrast. If gray letters look faded to you, turn that on too. It makes the colors and the edges stand out more.
+[p: Settings › Accessibility › Display & Text Size] One more time. Settings. Accessibility. Display and Text Size. Show Borders, and Reduce Transparency.
+[w: fala-294] Now the phone looks less fancy. But you can read it. I'll take that deal every time.
+[w: fala-295] Let me stop here for a second. Your phone already looks different than it did ten minutes ago.
+[w: fala-296] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide.
+[w: fala-297] [quadro] It's a workbook you print at home, for iPhone and Android. Every step, with the full path, and a box to tick.
+[w: fala-298] [quadro] It has a page called Your Phone May Look Different, for when the menus move around on you.
+[w: fala-299] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: home] [p: #4  Magnifier] Number four. Your iPhone has a magnifying glass inside it. Go to your home screen, and swipe down in the middle.
+[a: go search] Type Magnifier, and tap it. It's a black icon with a little magnifying glass. If it doesn't show up on your home screen, it may be in the Utilities folder, in your App Library.
+[a: hl Magnifier] Let me say that again. Swipe down. Type Magnifier. Tap it.
+[p: Swipe down › Search › Magnifier] Pause here.
+[pausa: 5] [a: go magnifier] It looks like the camera, but it's made for reading. Point it at a pill bottle, a menu, or the fine print on a bill.
+[a: hl Zoom] Slide the zoom control to make things bigger. If the room is dark, tap the flashlight button, and it lights up what you're reading. Tap it again to turn it off.
+[a: hl Capture] And here's my favorite part. Tap the big round button, and the picture freezes. Now you can hold the phone close, and read it at your own pace.
+It's quicker than taking a photo with the camera and zooming in. And it doesn't fill up your photo album with pictures of pill bottles.
+[w: fala-300] This is the one I use the most. Pill bottles, restaurant menus, the tiny numbers on the back of a card.
+[a: go controlcenter] Want it closer? Open Control Center, tap the plus at the top left, tap Add a Control, and pick Magnifier. Now it's one swipe away.
+[a: go actionbutton] On newer iPhones with an Action Button on the side, you can set that button to open Magnifier. Go to Settings, then Action Button, and swipe until you find it.
+[a: go shortcut] And there's one more way. Settings, Accessibility, Accessibility Shortcut. Choose Magnifier. Now three quick clicks of the side button open it, from anywhere.
+[a: root] [p: #5  Speak Screen → ON] Number five. When your eyes are tired, let the phone read to you. Go back to Settings. Tap Accessibility.
+[a: go readspeak] On newer iPhones, tap Read and Speak. On older iPhones, it's called Spoken Content.
+[a: hl Speak Selection] Let me say that again. Settings. Accessibility. Read and Speak.
+[p: Settings › Accessibility › Read & Speak] Pause here.
+[pausa: 5] [a: on Speak Selection] Turn on Speak Selection. Now, when you select some words, a little button that says Speak shows up next to them. Tap it, and the phone reads those words out loud.
+To select words, press and hold on one word, then drag the little handles to cover more. If you don't see Speak right away, tap the little arrow in that menu.
+[a: on Speak Screen] Then turn on Speak Screen. This one reads the whole screen for you. Emails, news stories, long texts from your sister. Anything with words on it.
+[a: speakdemo] Here's how you use it. Put two fingers at the very top of the screen, and swipe down. The phone starts reading everything on the page, from top to bottom.
+[a: hl Speech Controller] A little box appears with buttons. You can pause, go back, or make the voice slower. I like it a bit slower. And back in Read and Speak, under Voices, you can pick a voice you like the sound of.
+[w: fala-301] Try it on a long email, or a news story. Then sit back, and just listen.
+[a: home] [p: Bonus  Text Size in Control Center] And a bonus. Some days you want big letters, some days you don't. Swipe down from the top right corner, to open Control Center.
+[a: go controlcenter] If you see Text Size, the little letter A A, drag it up or down. If it's not there, tap the plus at the top left, tap Add a Control, then tap Text Size.
+Now you can change the size of the words in a second, without digging through Settings every time. Bigger in the evening, when your eyes are tired. Smaller when you want to see more at once.
+[a: home] [p: These settings are for you] And remember. None of this is cheating, and none of it is just for people with bad eyes. Apple put these switches here so everyone can use the phone comfortably. Use them.
+[a: card summary] [w: fala-302] Let's go over it. One. Larger Text and Bold Text, on. Two. Display Zoom, Larger Text. Three. Show Borders, and Reduce Transparency.
+[a: reveal 5] [w: fala-303] Four. Magnifier, ready to go. Five. Speak Screen, so your phone can read to you.
+[w: fala-304] Which one made the biggest difference for you? Tell me below. I read every comment.
+[w: fala-305] [end] If this helped, show it to a friend who keeps squinting at their phone. I'm Walt. Take care of yourself.

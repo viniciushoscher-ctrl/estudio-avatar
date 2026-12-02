@@ -35,7 +35,7 @@
 [a: hl Detect Text] On newer iPhones, it's called the Detect Text button. On older iPhones, it's called the Live Text button. Same button, same job. Tap it.
 [a: hl Copy] Now all the words in the picture light up. Touch and hold a word, and drag the little handles to pick what you want. Then tap Copy.
 [a: hl Copy] Again. Photos. Open a picture. The button at the bottom right. Touch and hold. Copy.
-[p: Photos › [a picture] › Detect Text button › Copy] Pause here.
+[p: Photos › (a picture) › Detect Text button › Copy] Pause here.
 [pausa: 5] Now open a text message, or a note, touch and hold where you want it, and tap Paste. The words from the picture show up as real typing. No retyping, and no squinting.
 [a: hl Phone Number] And if the picture has a phone number in it, a little button shows up at the bottom of the screen. Tap it, and your iPhone offers to call it. Same thing with an address. Tap it, and it opens the map.
 [a: hl Detect Text] It works in the Camera too, without even taking the picture. Point the camera at the words, wait for the yellow frame, and tap that same button in the corner.
@@ -58,7 +58,7 @@ This is wonderful on a trip. Or when a medicine came with instructions in anothe
 [a: go photoinfo] Now look at the bottom of the screen for the small letter i, inside a circle. That's the Info button.
 [a: hl Info] If that i has a tiny star on it, your iPhone recognized something in the picture. Tap it.
 [a: hl Look Up] Then tap Look Up. Your phone tells you what kind of flower it is, or what breed the dog is, or the name of the building, with a link to read more.
-[p: Photos › [a picture] › Info (i) › Look Up] Again. Photos. Open a picture. The Info button with the star. Look Up. Pause here.
+[p: Photos › (a picture) › Info (i) › Look Up] Again. Photos. Open a picture. The Info button with the star. Look Up. Pause here.
 [pausa: 5] On newer iPhones, it can even read the little laundry symbols on a clothing tag, and tell you if that sweater can go in the dryer. If you don't see a star, that's alright. It just didn't recognize anything in that picture.
 [w: fala-512] That's what I meant by magic. Point, tap, and your phone tells you what you're looking at.
 [a: go notescan] [p: Bonus  Sign a form without a printer] And a bonus. Go back to the scan you made in Notes, and tap it. Then tap the Markup button. It looks like the tip of a pen.
