@@ -1,0 +1,3 @@
+[w: fala-990] Your iPhone has a setting that shares more than you think. Let's fix it together.
+[a: go settings] [p: #1  Test] Number one. Open Settings. That's the gray icon with the gear.
+[w: fala-991] [end] That's it for today. I'm Walt. Take care of yourself.
