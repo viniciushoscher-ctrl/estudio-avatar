@@ -2,7 +2,7 @@
 
 Uso: python walt/audio/pacote.py walt/videoNN/roteiro.txt hd/ pacote/
 Mede cada linha contra a voz aprovada (ECAPA), transcreve (Whisper) e compara com o roteiro, mede tom,
-rouquidão (fry) e DNSMOS. Escreve pacote/linhas/linha-NNN.wav, pacote/walt/fala-XXX.wav (linhas [w]),
+rouquidão (fry) e DNSMOS. Escreve pacote/linhas/fala-NNN.wav (N = linha do roteiro, igual ao runpod/blocos.py), pacote/walt/fala-XXX.wav (linhas [w]),
 pacote/manifest.json, pacote/relatorio.md e pacote/refazer.txt (linhas reprovadas).
 """
 import difflib, json, re, shutil, subprocess, sys
@@ -50,10 +50,10 @@ for i, l in enumerate(linhas, 1):
     walt = next((t.split(":", 1)[1].strip() for t in tg if t.startswith("w:")), None)
     f = hd / f"fala-{i:03d}.wav"
     it = {"linha": i, "tipo": "walt" if walt else "narracao", "fala": walt, "tags": tg, "texto": texto,
-          "arquivo": f"linhas/linha-{i:03d}.wav"}
+          "arquivo": f"linhas/fala-{i:03d}.wav"}
     if not f.exists():
         it["falta"] = True; itens.append(it); print(f"linha {i}: FALTA"); continue
-    shutil.copy(f, out / "linhas" / f"linha-{i:03d}.wav")
+    shutil.copy(f, out / "linhas" / f"fala-{i:03d}.wav")
     if walt:
         shutil.copy(f, out / "walt" / f"{walt}.wav"); it["arquivo_walt"] = f"walt/{walt}.wav"
     y, _ = librosa.load(str(f), sr=16000)
@@ -108,7 +108,8 @@ for x in itens:
 lst = out / "lista.txt"
 sil = out / "sil.wav"
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", "0.35", str(sil)], check=True)
-lst.write_text("".join(f"file '{(out/'linhas'/f'linha-{x['linha']:03d}.wav').resolve()}'\nfile '{sil.resolve()}'\n" for x in ok))
+arqs = [(out / "linhas" / ("fala-%03d.wav" % x["linha"])).resolve() for x in ok]
+lst.write_text("".join("file '%s'\nfile '%s'\n" % (a, sil.resolve()) for a in arqs))
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-ar", "48000", "-ac", "1",
                 "-b:a", "160k", str(out / "previa.mp3")], check=True)
 lst.unlink(); sil.unlink()

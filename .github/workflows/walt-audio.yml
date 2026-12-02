@@ -160,7 +160,7 @@ jobs:
           mkdir -p hd
           if [ -n "${{ inputs.linhas }}" ] && gh release download "$TAG" -p "walt-video$V-audio.zip" -D antigo --repo "$GITHUB_REPOSITORY"; then
             unzip -q antigo/*.zip -d antigo/x
-            for f in antigo/x/linhas/linha-*.wav; do n=$(basename $f .wav); cp "$f" "hd/fala-${n#linha-}.wav"; done
+            cp antigo/x/linhas/fala-*.wav hd/
           fi
           cp novos/*.wav hd/
           ls hd | wc -l
