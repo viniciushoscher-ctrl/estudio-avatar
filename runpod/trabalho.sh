@@ -46,9 +46,17 @@ fi
 [ $MODO = instalar ] && { est "voz instalada"; exit 0; }
 cd $W/repo; ROT=walt/video$V/roteiro.txt
 gerar(){ # $1 pasta bruta, $2 linhas ('' = todas), $3 takes → grava/atualiza $D/hd/fala-NNN.wav
-  rm -rf $1 $1-re; P=${VOZ_PARTES:-2}; PIDS=""   # P geradores em paralelo na mesma GPU (o TTS sozinho usa ~25% dela)
+  L="$2"
+  if [ -n "${RETOMAR:-}" ] && [ -z "$2" ] && [ -d $1 ]; then   # retomada: mantém as frases brutas já feitas e gera só as que faltam
+    rm -rf $1-re; L=$(python3 -c "
+import re,os,sys; n=len([l for l in open('$ROT',encoding='utf-8').read().splitlines() if l.strip()])
+print(' '.join(str(i) for i in range(1,n+1) if not os.path.exists('$1/fala-%03d.wav'%i)))")
+    echo "retomando: faltam $(echo $L | wc -w) frases"
+  else rm -rf $1 $1-re; fi
+  P=${VOZ_PARTES:-2}; PIDS=""   # P geradores em paralelo na mesma GPU (o TTS sozinho usa ~25% dela)
+  [ -n "${RETOMAR:-}" ] && [ -z "$2" ] && [ -z "$L" ] && P=0   # retomada sem nada faltando
   for k in $(seq 0 $((P-1))); do
-    LINHAS="$2" TAKES=$3 SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
+    LINHAS="$L" TAKES=$3 SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
       PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True $W/venv-voz/bin/python motor/voz_hiroshi.py $ROT $1 --parte $k --partes $P & PIDS="$PIDS $!"
   done
   for p in $PIDS; do wait $p || return 1; done
