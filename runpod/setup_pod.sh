@@ -1,0 +1,91 @@
+#!/usr/bin/env bash
+# Instala ComfyUI (última versão estável) + LongCat-Video-Avatar 1.6 num VOLUME DE REDE montado em /workspace,
+# a partir de um pod SÓ DE CPU (barato). Depois o pod de GPU monta o mesmo volume e roda /workspace/iniciar.sh,
+# que sobe o ComfyUI em ~1-2 min (nada é baixado com a GPU ligada).
+# Uso (no pod de CPU): bash setup_pod.sh   → log em /workspace/setup.log ; fim marcado por /workspace/INSTALADO
+set -euo pipefail
+W=${W:-/workspace}; mkdir -p "$W"; cd "$W"
+log(){ echo "[setup $(date +%H:%M:%S)] $*"; }
+rm -f "$W/INSTALADO"
+python3 --version; python3 -c "import torch;print('torch',torch.__version__,'cuda',torch.version.cuda)"
+
+# 1) venv no volume, reaproveitando o torch da imagem (a GPU usa a mesma imagem)
+[ -d venv ] || python3 -m venv --system-site-packages venv
+. venv/bin/activate
+pip install -q -U pip
+
+# 2) ComfyUI na tag estável mais nova
+[ -d ComfyUI ] || git clone -q https://github.com/comfyanonymous/ComfyUI.git
+cd ComfyUI
+git fetch -q --tags
+ULTIMA=$(git tag --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -1)
+git -c advice.detachedHead=false checkout -q "$ULTIMA"
+log "ComfyUI $ULTIMA"
+grep -viE '^(torch|torchvision|torchaudio)([<>=~ ]|$)' requirements.txt > /tmp/req.txt
+pip install -q -r /tmp/req.txt
+pip install -q -U "huggingface_hub[hf_transfer]" hf_xet
+pip show comfyui-frontend-package | grep -i '^version' | sed 's/^/frontend /'
+
+# 3) Node do LongCat 1.6
+[ -d custom_nodes/ComfyUI-LongCat-Avatar ] || \
+  git clone -q https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar.git custom_nodes/ComfyUI-LongCat-Avatar
+(cd custom_nodes/ComfyUI-LongCat-Avatar && git log --oneline -1)
+
+# 4) Script de início do pod de GPU (sobe o ComfyUI + vigia que para e apaga o pod após OCIOSO_MIN sem fila)
+cat > "$W/iniciar.sh" <<'EOF'
+#!/usr/bin/env bash
+W=/workspace; cd $W/ComfyUI; . $W/venv/bin/activate
+sobe(){ nohup python3 main.py --listen 0.0.0.0 --port 8188 --enable-cors-header '*' "$@" > $W/comfy.log 2>&1 & echo $! > $W/comfy.pid; }
+sobe --use-ck-attention
+sleep 20
+if ! kill -0 "$(cat $W/comfy.pid)" 2>/dev/null; then echo "sem ck attention" >> $W/comfy.log; sobe; fi
+nohup $W/vigia.sh > $W/vigia.log 2>&1 &
+EOF
+cat > "$W/vigia.sh" <<'EOF'
+#!/usr/bin/env bash
+# GPU cobra por tempo: fila do ComfyUI vazia por OCIOSO_MIN (15) min → para e apaga este pod.
+# Só arma depois que a 1ª geração entrar na fila (explorar o ComfyUI e baixar modelos não dispara o vigia).
+LIM=$(( ${OCIOSO_MIN:-15} * 60 )); parado=0; armado=0
+while sleep 30; do
+  q=$(curl -s localhost:8188/queue | python3 -c "import sys,json;d=json.load(sys.stdin);print(len(d['queue_running'])+len(d['queue_pending']))" 2>/dev/null || echo 0)
+  [ "$q" != "0" ] && armado=1
+  [ "$armado" = "1" ] || continue
+  if [ "$q" = "0" ]; then parado=$((parado+30)); else parado=0; fi
+  if [ "$parado" -ge "$LIM" ]; then
+    echo "[vigia $(date +%H:%M)] fila vazia há $((LIM/60)) min: apagando o pod $RUNPOD_POD_ID"
+    runpodctl remove pod "$RUNPOD_POD_ID" || runpodctl pod delete "$RUNPOD_POD_ID" \
+      || runpodctl stop pod "$RUNPOD_POD_ID" || runpodctl pod stop "$RUNPOD_POD_ID"
+    exit
+  fi
+done
+EOF
+chmod +x "$W/iniciar.sh" "$W/vigia.sh"
+command -v runpodctl >/dev/null && log "runpodctl presente" || log "ATENÇÃO: sem runpodctl na imagem"
+
+# Com GPU: já sobe o ComfyUI agora (dá para explorar os menus enquanto os modelos baixam)
+if nvidia-smi >/dev/null 2>&1; then bash "$W/iniciar.sh"; log "ComfyUI subindo (porta 8188)"; fi
+
+# 5) Pesos (~35 GB), em paralelo
+export HF_HUB_ENABLE_HF_TRANSFER=1
+M=models
+baixa(){ local repo=$1 arq=$2 dest=$3
+  if [ -s "$dest" ]; then log "ok $dest"; return; fi
+  log "baixando $arq"
+  hf download "$repo" "$arq" --local-dir "$W/.hf/$repo" >/dev/null
+  mkdir -p "$(dirname "$dest")"; mv "$W/.hf/$repo/$arq" "$dest"; log "pronto $dest"; }
+LC=PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI
+WAN=Comfy-Org/Wan_2.1_ComfyUI_repackaged
+baixa $LC diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors \
+          $M/diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors &
+baixa $LC loras/longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors \
+          $M/loras/longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors &
+baixa $LC loras/longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors \
+          $M/loras/longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors &
+baixa $LC audio_encoders/whisper_large_v3_encoder_fp16.safetensors $M/audio_encoders/whisper_large_v3_encoder_fp16.safetensors &
+baixa $WAN split_files/text_encoders/umt5_xxl_fp16.safetensors $M/text_encoders/umt5_xxl_fp16.safetensors &
+baixa $WAN split_files/vae/wan_2.1_vae.safetensors $M/vae/wan_2.1_vae.safetensors &
+wait
+rm -rf "$W/.hf"
+du -sh $M/*/ 2>/dev/null | sort -h | tail -8
+
+date > "$W/INSTALADO"; log "INSTALADO"
