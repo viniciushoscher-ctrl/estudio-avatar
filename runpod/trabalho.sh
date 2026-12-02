@@ -11,8 +11,23 @@ exec >>$D/log 2>&1
 est(){ echo "$*" > $O/estado-v$V.txt; echo "[$(date +%H:%M:%S)] $*"; }
 falha(){ est "ERRO: $*"; tail -n 40 $D/log > $O/v$V/erro.txt; exit 1; }
 RAW=https://raw.githubusercontent.com/viniciushoscher-ctrl/estudio-avatar/claude/walt-video9
-est "instalando voz"
+MODO=${MODO:-tudo}   # tudo | instalar (só instala a voz) | voz (só a voz: deixa vNN/b.zip) | walt (baixa $VOZ_URL/vNN/b.zip e enfileira)
 cd $W
+retrato(){ P=$W/venv-voz/bin/python; [ -x $P ] || { P=python3; $P -c "import PIL" 2>/dev/null || pip install -q pillow; }; $P -c "
+from PIL import Image; im=Image.open('$W/walt-rosto.png').convert('RGB'); w,h=im.size; cw=round(h*512/576); x=(w-cw)//2
+im.crop((x,0,x+cw,h)).resize((512,576),Image.LANCZOS).save('$W/walt-retrato.png')"; }
+if [ $MODO = walt ]; then
+  est "walt: baixando a voz pronta"
+  for f in comfy.py fila_local.py; do curl -fsSL $RAW/runpod/$f -o $W/$f || falha "baixar $f"; done
+  curl -fsSL $RAW/avatares/walt-rosto.png -o $W/walt-rosto.png && curl -fsSL $RAW/avatares/walt-prompt.txt -o $W/walt-prompt.txt || falha "foto/prompt"
+  retrato || falha "retrato"
+  curl -fsSL -A Mozilla/5.0 "$VOZ_URL/v$V/b.zip" -o $D/b.zip && (cd $D && python3 -m zipfile -e b.zip .) || falha "baixar voz pronta"
+  cp $D/b/trilha.wav $D/b/pecas.json $O/v$V/
+  est "walt: enfileirando"; python3 $W/fila_local.py $V $D/b || falha "fila"
+  est "walt: gerando"; exit 0
+fi
+if [ ! -f $W/.voz-instalada ]; then
+est "instalando voz"
 [ -d repo ] || git clone -q --depth 1 -b claude/project-thread-xbmxc5 https://github.com/viniciushoscher-ctrl/estudio-avatar.git repo || falha "clone"
 for f in igualar_falas.py blocos2.py comfy.py fila_local.py; do curl -fsSL $RAW/runpod/$f -o $W/$f || falha "baixar $f"; done
 curl -fsSL $RAW/avatares/walt-rosto.png -o $W/walt-rosto.png && curl -fsSL $RAW/avatares/walt-prompt.txt -o $W/walt-prompt.txt || falha "foto/prompt"
@@ -24,9 +39,9 @@ VIRTUAL_ENV=$W/venv-re uv pip install -q torch==2.1.1 torchaudio==2.1.1 --index-
 VIRTUAL_ENV=$W/venv-re DS_BUILD_OPS=0 uv pip install -q resemble-enhance || falha "resemble"
 git -C repo checkout -q motor/voz_hiroshi.py; sed -i 's/device_map="cpu"/device_map="cuda:0"/' repo/motor/voz_hiroshi.py
 curl -fsSL $RAW/runpod/voz_lote.py -o $W/voz_lote.py && python3 $W/voz_lote.py repo/motor/voz_hiroshi.py || falha "voz em lote"
-venv-voz/bin/python -c "
-from PIL import Image; im=Image.open('$W/walt-rosto.png').convert('RGB'); w,h=im.size; cw=round(h*512/576); x=(w-cw)//2
-im.crop((x,0,x+cw,h)).resize((512,576),Image.LANCZOS).save('$W/walt-retrato.png')" || falha "retrato"
+touch $W/.voz-instalada
+fi
+[ $MODO = instalar ] && { est "voz instalada"; exit 0; }
 cd $W/repo; ROT=walt/video$V/roteiro.txt
 gerar(){ # $1 pasta bruta, $2 linhas ('' = todas), $3 takes → grava/atualiza $D/hd/fala-NNN.wav
   rm -rf $1 $1-re; P=${VOZ_PARTES:-2}; PIDS=""   # P geradores em paralelo na mesma GPU (o TTS sozinho usa ~25% dela)
@@ -52,6 +67,8 @@ est "voz: timbre e blocos"
 $W/venv-voz/bin/python $W/igualar_falas.py $D/hd $D/hd-eq || falha "timbre"
 $W/venv-voz/bin/python $W/blocos2.py $ROT $D/hd-eq $D/b $V 150 || falha "blocos"
 cp $D/b/trilha.wav $D/b/pecas.json $O/v$V/; (cd $D && zip -qr $O/v$V/voz-hd-eq.zip hd-eq)
+if [ $MODO = voz ]; then (cd $D && rm -f $O/v$V/b.zip && zip -qr $O/v$V/b.zip b) || falha "zip"; est "voz pronta"; exit 0; fi
+retrato || falha "retrato"
 est "walt: enfileirando"
 cd $W && $W/venv-voz/bin/python $W/fila_local.py $V $D/b || falha "fila"
 est "walt: gerando"
