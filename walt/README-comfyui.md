@@ -63,10 +63,14 @@ e a Release é atualizada. Se mudar o número de linhas do roteiro, rode o víde
    `runpod/comfy.py <pod> <imagem> <fala.wav> <saida.mp4>` (branch `claude/walt-video9`).
    Falas do Walt seguidas (gancho, CTA, recap): emendar com troca seca no quadro mais parecido, **nunca fusão**
    (fusão duplica as mãos).
-2. **Telas do iPhone:** `cenas.md` descreve cada tela (`go <tela>`), o item destacado (`hl`), os switches
-   (`on`/`off`/`check`) e os cartões. Fiel ao iOS 26, tamanho real do iPhone, celular ~85% da altura, dedo/círculo
-   de toque, rolagem real, nada parado mais de 6 s fora das pausas. Gerador de telas: `walt/telas/palco.html`
-   + `renderizar.js` (branch `claude/project-thread-2vy3fa`); telas novas precisam ser acrescentadas lá.
+2. **Telas do iPhone:** usar o **motor do iPhone fiel do vídeo 9**, em `walt/motor-iphone/` (leia
+   `README-MOTOR-IPHONE.md`): tela em pixels nativos 1170×2532 escalada inteira, ícones reais recortados da gravação,
+   medidas exatas do iOS 26, dono fictício "Walt Harper". O `cenas.md` de cada vídeo tem a seção **Motor do iPhone**
+   com as telas novas que faltam em `T`, as telas do vídeo 9 reaproveitadas, os ícones que faltam e a tabela
+   "ação do roteiro → evento do motor" (`show/push/pop/scroll/tap/hl/focus/tog/chk/card/reveal/pill/crumb`).
+   Resumo de todos os vídeos: `walt/motor-iphone/TELAS-NOVAS-10-30.md` (gerado por `telas_novas.py`).
+   Para cada vídeo: gravar a tela real, acrescentar as telas novas em `T`, conferir lado a lado com o print real,
+   escrever o `gerar_eventos.py` do vídeo com os tempos do áudio, `node render.js eventos.json ini fim 30 painel.mp4`.
 3. **Montagem:** 0,45 s entre linhas, mais `[pausa: N]` segundos antes da linha marcada. `[qr]` = cartão do QR
    ENORME para phonesecurityguide.gumroad.com (`canal-walt/qr-card-4k.png`), curto, só durante aquela fala e a
    seguinte. `[quadro]` = Walt num quadro menor ao lado do cartão da apostila. `[p: ...]` = legenda grande.

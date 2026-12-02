@@ -127,3 +127,29 @@ Ordem dos itens = ordem aproximada no iOS 26 (iPhone 17). Switches com estado in
 - **fala-155** — "Phone reports to Apple, off. Message summaries, off or limited. And ChatGPT stays off, or asks you first." — _recap, conta nos dedos (3, 4, 5)_
 - **fala-156** — "Which of the five was green on your phone? Write it in the comments. Your answers help me plan the next video." — _curioso, inclina a cabeça, sorriso_
 - **fala-157** — "Now go check one switch for somebody you love. Bye for now, my friend." — _caloroso, aceno de despedida_
+
+## Motor do iPhone
+
+Este vídeo usa o motor do iPhone fiel do vídeo 9 (`walt/motor-iphone/`, ver `README-MOTOR-IPHONE.md`): pixels nativos 1170×2532, ícones reais, medidas da gravação, nada do celular de quem gravou (dono "Walt Harper", dados fictícios).
+
+- Telas novas para acrescentar em `T` (9): `aisiri`, `siriapps`, `siriapp-messages`, `siri-suggest`, `privacy`, `analytics`, `notifs`, `summarize`, `chatgpt`. O conteúdo de cada uma (título, grupos, linhas, interruptores e estado inicial) está na seção Telas acima; confira com a gravação real antes de renderizar.
+- Telas do vídeo 9 reaproveitadas: `settings`.
+- Ícones de apps que faltam: `apps/calendar.png`, `apps/contacts.png`, `apps/facetime.png`, `apps/files.png`, `apps/fitness.png`, `apps/health.png`, `apps/mail.png`, `apps/maps.png`, `apps/phone.png`, `apps/reminders.png`, `apps/settings.png`, `apps/wallet.png`.
+- Ícones de Ajustes que faltam: `icones/actionbutton.png`.
+
+Ação do roteiro → evento do motor (`walt/motor-iphone/palco9.html`, gerado por um `gerar_eventos.py` deste vídeo):
+
+| Roteiro | Motor |
+|---|---|
+| `[a: go <tela>]` | `scroll` até a linha + `tap` + `push` (tela nova em `T.<tela>`); `show` quando é a primeira tela |
+| `[a: root]` / `[a: back]` | `show settings` / `tap` no voltar (110,216) + `pop` |
+| `[a: hl X]` | `hl` (caixa amarela) na linha `l:X` |
+| `[a: on X]` / `[a: off X]` | `scroll` + `hl` + `focus` + `tap tg=1` + `tog` (como `toggle()` do vídeo 9) |
+| `[a: check X]` | `tap` + `chk` (desmarca as outras opções do grupo com `off`) |
+| `[a: tap X]` | `tap` (círculo de toque) |
+| `[a: home]` | `home` (tela inicial montada só com apps do sistema) |
+| `[a: lockdemo]` / `[a: unlock]` | `lock` / `cc` (como no vídeo 9) |
+| `[a: card X]` / `[a: reveal N]` | `card` / `reveal` (cartões novos: ver "Cartões" acima) |
+| `[p: #N ...]` / `[p: Settings › ...]` | `pill` / `crumb` |
+| `[qr]` | `card qr` por ~7 s |
+| `[pausa: N]` | nada muda na tela; o celular continua na deriva lenta |

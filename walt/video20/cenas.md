@@ -142,3 +142,29 @@ Switch **AutoFill Passwords and Passkeys** (vira ON na linha 58); "AutoFill From
 | fala-455 | Tonight, open that Security list and fix one account. Your email. Just one. That's all I ask. | caloroso, levanta um dedo |
 | fala-456 | Which of these five questions were you secretly wondering about? Or do you have a sixth? Leave it underneath this video. | curioso, inclina a cabeça |
 | fala-457 | A good password is like a good lock. You forget it's there, until the day it matters. Goodnight from Walt. | sorriso sereno, despedida com aceno |
+
+## Motor do iPhone
+
+Este vídeo usa o motor do iPhone fiel do vídeo 9 (`walt/motor-iphone/`, ver `README-MOTOR-IPHONE.md`): pixels nativos 1170×2532, ícones reais, medidas da gravação, nada do celular de quem gravou (dono "Walt Harper", dados fictícios).
+
+- Telas novas para acrescentar em `T` (6): `apps`, `passwordsapp`, `pwhome`, `pwsecurity`, `pwaccount`, `autofill`. O conteúdo de cada uma (título, grupos, linhas, interruptores e estado inicial) está na seção Telas acima; confira com a gravação real antes de renderizar.
+- Telas do vídeo 9 reaproveitadas: `settings`.
+- Ícones de apps que faltam: `apps/calendar.png`, `apps/contacts.png`, `apps/facetime.png`, `apps/files.png`, `apps/health.png`, `apps/mail.png`, `apps/maps.png`, `apps/passwords.png`, `apps/phone.png`, `apps/reminders.png`, `apps/settings.png`, `apps/wallet.png`.
+- Ícones de Ajustes que faltam: `icones/actionbutton.png`.
+
+Ação do roteiro → evento do motor (`walt/motor-iphone/palco9.html`, gerado por um `gerar_eventos.py` deste vídeo):
+
+| Roteiro | Motor |
+|---|---|
+| `[a: go <tela>]` | `scroll` até a linha + `tap` + `push` (tela nova em `T.<tela>`); `show` quando é a primeira tela |
+| `[a: root]` / `[a: back]` | `show settings` / `tap` no voltar (110,216) + `pop` |
+| `[a: hl X]` | `hl` (caixa amarela) na linha `l:X` |
+| `[a: on X]` / `[a: off X]` | `scroll` + `hl` + `focus` + `tap tg=1` + `tog` (como `toggle()` do vídeo 9) |
+| `[a: check X]` | `tap` + `chk` (desmarca as outras opções do grupo com `off`) |
+| `[a: tap X]` | `tap` (círculo de toque) |
+| `[a: home]` | `home` (tela inicial montada só com apps do sistema) |
+| `[a: lockdemo]` / `[a: unlock]` | `lock` / `cc` (como no vídeo 9) |
+| `[a: card X]` / `[a: reveal N]` | `card` / `reveal` (cartões novos: ver "Cartões" acima) |
+| `[p: #N ...]` / `[p: Settings › ...]` | `pill` / `crumb` |
+| `[qr]` | `card qr` por ~7 s |
+| `[pausa: N]` | nada muda na tela; o celular continua na deriva lenta |

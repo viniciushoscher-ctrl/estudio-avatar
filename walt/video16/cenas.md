@@ -139,3 +139,29 @@ Título "Private Wi-Fi Address". Off, Fixed (check inicial), Rotating. Rodapé s
 | fala-333 | Old networks cleared out. And at the airport and the hotel, a rotating private address. Check, check, and check. | satisfeito, 'check' no ar |
 | fala-334 | Where are you headed this holiday? Tell me below. I read every comment. | curioso, mão no queixo |
 | fala-335 | Safe travels, hug the grandkids for me, and keep that phone close. I'll see you in the next one. | aceno de despedida |
+
+## Motor do iPhone
+
+Este vídeo usa o motor do iPhone fiel do vídeo 9 (`walt/motor-iphone/`, ver `README-MOTOR-IPHONE.md`): pixels nativos 1170×2532, ícones reais, medidas da gravação, nada do celular de quem gravou (dono "Walt Harper", dados fictícios).
+
+- Telas novas para acrescentar em `T` (7): `general`, `airdrop`, `wifi`, `askjoin`, `knownnet`, `netinfo`, `privaddr`. O conteúdo de cada uma (título, grupos, linhas, interruptores e estado inicial) está na seção Telas acima; confira com a gravação real antes de renderizar.
+- Telas do vídeo 9 reaproveitadas: `settings`.
+- Ícones de apps que faltam: `apps/contacts.png`, `apps/passwords.png`, `apps/phone.png`, `apps/settings.png`, `apps/wallet.png`.
+- Ícones de Ajustes que faltam: `icones/actionbutton.png`.
+
+Ação do roteiro → evento do motor (`walt/motor-iphone/palco9.html`, gerado por um `gerar_eventos.py` deste vídeo):
+
+| Roteiro | Motor |
+|---|---|
+| `[a: go <tela>]` | `scroll` até a linha + `tap` + `push` (tela nova em `T.<tela>`); `show` quando é a primeira tela |
+| `[a: root]` / `[a: back]` | `show settings` / `tap` no voltar (110,216) + `pop` |
+| `[a: hl X]` | `hl` (caixa amarela) na linha `l:X` |
+| `[a: on X]` / `[a: off X]` | `scroll` + `hl` + `focus` + `tap tg=1` + `tog` (como `toggle()` do vídeo 9) |
+| `[a: check X]` | `tap` + `chk` (desmarca as outras opções do grupo com `off`) |
+| `[a: tap X]` | `tap` (círculo de toque) |
+| `[a: home]` | `home` (tela inicial montada só com apps do sistema) |
+| `[a: lockdemo]` / `[a: unlock]` | `lock` / `cc` (como no vídeo 9) |
+| `[a: card X]` / `[a: reveal N]` | `card` / `reveal` (cartões novos: ver "Cartões" acima) |
+| `[p: #N ...]` / `[p: Settings › ...]` | `pill` / `crumb` |
+| `[qr]` | `card qr` por ~7 s |
+| `[pausa: N]` | nada muda na tela; o celular continua na deriva lenta |

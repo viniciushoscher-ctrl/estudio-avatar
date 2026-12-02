@@ -128,3 +128,29 @@ Estilo iOS 26 (Liquid Glass), iPhone 17, texto em tamanho real e maior depois de
 - **fala-304** — "And if you only do one thing tonight, make it number seven. Bold Text. Ten seconds, and you'll feel it right away." — caloroso, levanta um dedo ('one thing'), sorri
 - **fala-305** — "Then let me know in the comments. Which number from this countdown would you put at the top?" — curioso, aponta para baixo (comentários)
 - **fala-306** — "Enjoy reading again, without the squinting. I'll see you in the next one." — sereno, sorriso largo, aceno de despedida
+
+## Motor do iPhone
+
+Este vídeo usa o motor do iPhone fiel do vídeo 9 (`walt/motor-iphone/`, ver `README-MOTOR-IPHONE.md`): pixels nativos 1170×2532, ícones reais, medidas da gravação, nada do celular de quem gravou (dono "Walt Harper", dados fictícios).
+
+- Telas novas para acrescentar em `T` (11): `accessibility`, `displaytext`, `largertext`, `controlcenter`, `display`, `zoom`, `readspeak`, `search`, `magnifier`, `shortcut`, `actionbutton`. O conteúdo de cada uma (título, grupos, linhas, interruptores e estado inicial) está na seção Telas acima; confira com a gravação real antes de renderizar.
+- Telas do vídeo 9 reaproveitadas: `settings`.
+- Ícones de apps que faltam: `apps/magnifier.png`, `apps/mail.png`, `apps/phone.png`, `apps/settings.png`.
+- Ícones de Ajustes que faltam: `icones/actionbutton.png`.
+
+Ação do roteiro → evento do motor (`walt/motor-iphone/palco9.html`, gerado por um `gerar_eventos.py` deste vídeo):
+
+| Roteiro | Motor |
+|---|---|
+| `[a: go <tela>]` | `scroll` até a linha + `tap` + `push` (tela nova em `T.<tela>`); `show` quando é a primeira tela |
+| `[a: root]` / `[a: back]` | `show settings` / `tap` no voltar (110,216) + `pop` |
+| `[a: hl X]` | `hl` (caixa amarela) na linha `l:X` |
+| `[a: on X]` / `[a: off X]` | `scroll` + `hl` + `focus` + `tap tg=1` + `tog` (como `toggle()` do vídeo 9) |
+| `[a: check X]` | `tap` + `chk` (desmarca as outras opções do grupo com `off`) |
+| `[a: tap X]` | `tap` (círculo de toque) |
+| `[a: home]` | `home` (tela inicial montada só com apps do sistema) |
+| `[a: lockdemo]` / `[a: unlock]` | `lock` / `cc` (como no vídeo 9) |
+| `[a: card X]` / `[a: reveal N]` | `card` / `reveal` (cartões novos: ver "Cartões" acima) |
+| `[p: #N ...]` / `[p: Settings › ...]` | `pill` / `crumb` |
+| `[qr]` | `card qr` por ~7 s |
+| `[pausa: N]` | nada muda na tela; o celular continua na deriva lenta |
