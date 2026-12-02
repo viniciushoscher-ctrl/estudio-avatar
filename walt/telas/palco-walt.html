@@ -301,8 +301,10 @@ function executar0(it){
   const v = atual() && atual().el;
   switch(cmd){
     case 'home': { if(atual() && atual().id === 'home') break; em(t, () => { views.innerHTML = ''; pilha = []; }); empurrar(t, 'home'); break; }
-    case 'go': irPara(t + 0.05, arg); break;
-    case 'back': { const el = v.querySelector('.back'); toque(t, el); voltar(t + 0.3, 1); break; }
+    case 'go': { const ant = pilha.length > 1 && pilha[pilha.length-2];
+      if(v && !linhaPara(v, arg) && ant && linhaPara(ant.el, arg)){ toque(t, v.querySelector('.back')); voltar(t + 0.3, 1); em(t + 0.8, () => irPara(t + 0.85, arg)); }
+      else irPara(t + 0.05, arg); break; }
+    case 'back': { const el = v.querySelector('.back'); toque(t, el); voltar(t + 0.3, +arg || 1); break; }
     case 'back3': { const el = v.querySelector('.back'); toque(t, el); voltar(t + 0.3, 3); break; }
     case 'root': { const i = pilha.findIndex(p => p.id === 'settings'); if(i < 0){ irPara(t + 0.05, 'settings'); break; } const n = pilha.length - 1 - i;
       if(n > 0){ const el = v.querySelector('.back'); toque(t, el); voltar(t + 0.3, n); }

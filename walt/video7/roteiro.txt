@@ -36,7 +36,7 @@ Different stories, same trick. Something scary or exciting, and a link, or a req
 [a: go info] [p: Bonus  Block the sender] And if the same sender keeps coming back, block it. Open the message, and tap the number at the very top. Then tap Info.
 [a: hl Block Caller] Scroll down to the bottom, and tap Block Caller. Then confirm.
 [a: tap Block Caller] That number can't text you, or call you, anymore. They'll try a new one, sure. But you've closed one more door.
-[a: back] [p: #3  Never reply STOP] Number three. Never reply to these texts. Not even with the word Stop. A reply tells them your number is real, and the texts get worse.
+[a: back 2] [p: #3  Never reply STOP] Number three. Never reply to these texts. Not even with the word Stop. A reply tells them your number is real, and the texts get worse.
 [a: go msglist] [p: #4  The "wrong number" text] Number four. Watch out for this one, because it looks so friendly. Hi, is this Linda? Are we still on for dinner?
 [a: hl +1 (415)] It looks like an honest mistake. But it's often the start of a long scam. They chat with you for weeks, become your friend, and then ask for money, or talk about an investment.
 If you get a text like this from a number you don't know, don't answer, not even to be polite. Just report it as junk, and delete it.
