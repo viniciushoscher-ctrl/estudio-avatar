@@ -20,7 +20,7 @@
 [a: go display] Scroll down to a section called Display Zoom, and tap it. It's below the brightness slider.
 [a: go zoom] Let me say that again. Settings. Display and Brightness. Display Zoom.
 [p: Settings › Display & Brightness › Display Zoom] Pause here.
-[pausa: 5] [a: check Larger Text] You'll see two choices. Default, and Larger Text. Tap Larger Text. Then tap Done, at the top, and tap Use Zoomed.
+[pausa: 5] [a: check Larger Text] You'll see two choices. Default, and Larger Text. Tap Larger Text. Then tap Done, at the top. If it asks, tap Use Zoomed. On older iPhones, it's called View, and you choose Zoomed.
 [a: home] The screen blinks for a moment. That's normal. Now look. The icons are bigger. The buttons are bigger. The keyboard is bigger. Not just the words. Everything.
 Number one made the letters bigger. This one makes the whole phone bigger. Together, they make a real difference.
 Here's a little test. Open your Messages, and hold the phone where you normally hold it. Can you read it without leaning in? That's what we want.
