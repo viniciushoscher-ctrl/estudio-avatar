@@ -1,0 +1,52 @@
+name: Walt montagem 4K
+run-name: Walt montagem 4K vídeo ${{ inputs.video }}
+
+# Montagem final de um vídeo do Walt (lote 10+) em 4K, de graça. O "Walt painel iPhone" chama esta no fim
+# (ou à mão: Actions → Walt montagem 4K → vídeo). Junta:
+#  - Release walt-videoNN-walt: clipes do Walt (LongCat), trilha da voz e pecas.json (sobem do lote na GPU);
+#  - Release walt-videoNN-painel: painel do iPhone (metade direita);
+#  - walt/montagem/montar_lote.py: Walt cheio na abertura/encerramento, metade Walt/metade iPhone no meio, silêncios parados.
+# Publica walt-videoNN-4k.mp4 + walt-videoNN-en.srt na Release walt-videoNN-final.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "número do vídeo, ex. 10"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Qual vídeo
+        run: echo "V=${{ inputs.video }}" >> "$GITHUB_ENV"
+      - name: Baixa Walt, voz e painel das Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p m/clipes
+          gh release download "walt-video$V-walt" --repo "$GITHUB_REPOSITORY" -D m
+          gh release download "walt-video$V-painel" --repo "$GITHUB_REPOSITORY" -D m -p "painel-v$V.mp4" -p "painel-v$V.json"
+          (cd m && unzip -q "v$V-clipes.zip" -d clipes && rm "v$V-clipes.zip")
+          [ -f m/trilha.wav ] || ffmpeg -loglevel error -y -i m/trilha.flac -c:a pcm_s16le m/trilha.wav
+          cp walt/montagem/logo-canal.png m/logo.png
+          cp "walt/video$V/roteiro.txt" m/roteiro.txt
+          ls -la m m/clipes
+      - name: Monta em 4K
+        run: python3 walt/montagem/montar_lote.py m "$V" "walt-video$V-4k.mp4" --preset veryfast
+      - name: Confere e publica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ffprobe -v error -show_entries stream=width,height:format=duration -of compact "walt-video$V-4k.mp4"
+          mv "walt-video$V-4k.srt" "walt-video$V-en.srt"
+          TAG="walt-video$V-final"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Walt vídeo $V: final 4K" --notes "Vídeo final 4K (Walt + iPhone) e legenda em inglês."
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber "walt-video$V-4k.mp4" "walt-video$V-en.srt"
