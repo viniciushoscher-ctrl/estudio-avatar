@@ -1,0 +1,60 @@
+[w: fala-345] Two bank websites. Same logo, same blue, same little lock. One of them wants your password so it can empty your account.
+[w: fala-346] Could you tell which one is which? At first glance, most of us can't. That's exactly why the fakes work.
+[w: fala-347] So let's play a game. Real or fake. Four screens. You guess, I answer, then we set Safari to guard you.
+[w: fala-348] Keep score on your fingers. And stay to the end. Screen number four surprises a lot of people.
+[a: home] [p: Before we play  ·  find the address bar] First, pick up your iPhone and open Safari. That's the blue compass. Open any website at all, your newspaper, the weather, anything.
+[a: go safaribar] Now find the long box with the name of the website in it. That's called the address bar. On newer iPhones it sits at the bottom of the screen. On some, it's up at the top.
+[a: hl address] Tap it once, and the full name of the website shows up. That little box is the one place a fake website has trouble hiding. Every round today, we'll look right there.
+[a: card round1] [p: Round 1  ·  Real or fake?] Round one. A login page for a bank. Let's call it Willow Creek Bank. Tidy page, green logo, a box for your username and a box for your password.
+In the address bar, it says willow creek bank, dot com. And there's a little lock next to it. So what do you think? Real, or fake? Take a guess. I'll wait.
+[pausa: 4] [a: stamp REAL] This one is real. The address is just the bank's name, dot com, with nothing tacked on. Plain and simple. That's what a real bank address usually looks like.
+Not sure of your own bank's address? Check a paper statement, and keep it on a sticky note by the phone.
+[w: fala-349] Hold on to that picture. Plain name, dot com. Because round two is going to look almost the same.
+[w: fala-350] [qr] And while you're keeping score, every tip from today is in a workbook you print at home. Point your camera here.
+[w: fala-351] Take all the time you need. Then grab your fingers again. Round two is a sneaky one.
+[a: card round2] [p: Round 2  ·  Real or fake?] Round two. The very same page. Same green logo, same boxes, same little lock. You came here by tapping a link in a text that said your account was locked.
+In the address bar, it says willow creek bank, dash, secure, dash, login, and then a different ending you've never seen before. Real, or fake?
+[pausa: 4] [a: stamp FAKE] Fake. The extra words are the giveaway. Secure. Login. Verify. A number. Or one letter swapped, like a zero where an O should be. Real banks don't need to dress up their name.
+[w: fala-352] And that little lock? Fakes can have one too. It only means the line is private. Not that the owner is honest.
+[a: card round2] And notice how we got there. A text that said hurry, your account is locked. That rush is the hook. Never sign in to your bank from a link in a text. Type the address yourself, or open the bank's own app.
+[a: card round3] [p: Round 3  ·  Real or fake?] Round three. You're reading a recipe, and the whole screen goes red. Beeping. A big message. Your iPhone has a virus. Call Apple support at this number right now. Real, or fake?
+[pausa: 4] [a: stamp FAKE] Fake. Every single time. Apple does not pop up a phone number on a web page and ask you to call. The louder and scarier it looks, the more sure you can be.
+[w: fala-353] Don't call. Don't tap anything on that page. You just close it and walk away. Here's how.
+[a: go appswitch] Swipe up from the bottom of the screen and stop in the middle. You'll see your open apps like cards. Push the Safari card up and off the top. Then open Safari again. The page is gone. And if it ever comes back, close that tab with the little X, and don't visit that page again.
+[a: card round4] [p: Round 4  ·  Real or fake?] Round four. You tap a link, and before the page even loads, Safari shows a big red warning. It says this website may be trying to trick you. Real, or fake?
+[pausa: 4] [a: stamp REAL] This is the real one! That red page comes from Safari itself, not from the website. It's your phone stepping in front of you. When you see it, believe it, and go back.
+[w: fala-354] So the scary red page in round three was the liar, and the scary red page in round four was your friend.
+[w: fala-355] How did you do? Four out of four? Wonderful. Two? That's fine. Now let's make Safari catch what our eyes miss.
+[a: go settings] [p: Settings › Apps › Safari] Open Settings. The gray one, shaped like a gear. Scroll all the way down to the bottom, and tap Apps.
+[a: go apps] Here's every app on your phone, in alphabetical order. Slide down to the letter S, and tap Safari.
+[a: go safari] Here's the path again. Settings. Apps. Safari. Grab a pen if you'd like.
+[pausa: 5] [a: hl Privacy & Security] On older iPhones, there's no Apps row. Safari sits right in the main Settings list, with the same switches and the same names.
+[a: on Fraudulent Website Warning] [p: Guard  ·  Fraudulent Website Warning → ON] The first guard is the one behind round four. Scroll to the section called Privacy and Security, and find Fraudulent Website Warning. Make sure the switch is green.
+[w: fala-356] Without this switch, the red warning from round four may never show up. It won't catch every fake, but it catches plenty.
+Most phones have it on already. But switches get flipped by accident, or by a helpful grandson tidying up. One look costs you nothing.
+[a: go safari] [a: on Block Pop-ups] [p: Guard  ·  Block Pop-ups → ON] The second guard is for round three. Scroll back up to a section called General. Find Block Pop-ups, and make sure it's green too.
+Pop-ups are the extra windows that jump on top of the page you were reading. Some just sell shoes. Some are the fake virus kind. This keeps most of them out.
+If your pharmacy or your doctor's website ever really needs a pop-up, you can switch this off for a minute, finish your form, and switch it right back on.
+[a: hl Prevent Cross-Site Tracking] [p: Guard  ·  Prevent Cross-Site Tracking → ON] The third guard isn't about fakes. It's about being followed. Back down in Privacy and Security, find Prevent Cross-Site Tracking. Green, please.
+You look at walking shoes on one website, and then those same shoes chase you onto the news. That's hidden trackers riding along from site to site. This switch makes that much harder.
+[a: go hideip] Right below, tap Hide IP Address. Your IP address is a bit like your home address on the Internet. It can hint at roughly where you live.
+[a: check From Trackers] Make sure it says From Trackers. If you pay for iCloud Plus, you might also see Trackers and Websites. Either one is fine. Just not Off.
+[w: fala-357] And none of this changes how your websites look. Recipes, news, the grandkids' photos. Everything opens just like before.
+[a: go safariadv] [p: Settings › Apps › Safari › Advanced] One more, hiding at the very bottom of the Safari screen. Tap Advanced. Then tap Advanced Tracking and Fingerprinting Protection. Quite a mouthful, I know.
+[a: go fingerprint] You'll see three choices. Off. Private Browsing. And All Browsing. Choose All Browsing. On newer iPhones, it may already say that. Good.
+[a: check All Browsing] Some websites can recognize your phone from tiny details, like the size of your screen and the fonts it uses. Put together, that's a kind of fingerprint. This blurs those details.
+It also strips off some of the tracking codes that get glued onto the end of web links. And if a website you love ever acts strange, you can come back and change it.
+[w: fala-358] [a: card guide] Now, before the last one. Safari's menus have moved around a lot over the years, and they'll move again.
+[w: fala-359] [quadro] That's why I made The Phone Security Guide. A workbook you print at home, for iPhone and for Android.
+[w: fala-360] [quadro] Every switch from today, with the full path and a box to tick. Link's in the first comment.
+[a: go safari] [p: Settings › Apps › Safari › Clear History and Website Data] And the last one is a sweep. On the main Safari screen, scroll down and tap Clear History and Website Data.
+[a: go clearhist] It asks how far back to go. Last Hour, Today, Today and Yesterday, or All History. If you've never done this, choose All History, and tap Clear History.
+[a: hl Clear History] That wipes out the pages you visited and the little leftovers websites leave behind, including whatever that strange page from last month dropped off.
+Your saved passwords stay right where they are. But you'll be signed out of some websites, so keep your passwords handy. And if your iPad shares Safari with your phone, it clears there too. Once every few months is plenty.
+[w: fala-361] And if you ever did type a password on a page that felt wrong, don't panic. Change it, on the real site.
+[a: card bankcall] Then call your bank, using the phone number printed on the back of your card. Not a number from a text, and never a number from a pop-up.
+[a: card summary] [w: fala-362] Now, a pop quiz to finish. Which switch shows the red warning page? Fraudulent Website Warning. Make sure it's on.
+[a: reveal 3] [w: fala-363] Which one stops the fake virus windows? Block Pop-ups. And what keeps strangers from following you? Cross-Site Tracking, and Hide IP Address.
+[a: reveal 5] [w: fala-364] And for the nosy fingerprinters? All Browsing. Plus a sweep of your history now and then. Full marks.
+[w: fala-365] So, how many of the four screens did you get right? Put your score in the comments. Honest scores only.
+[w: fala-366] [end] And next time a website rushes you, slow right down. Keep your eyes sharp, and I'll see you next week.

@@ -1,0 +1,1041 @@
+{
+"eventos": [
+{
+"t": 34.346,
+"op": "show",
+"s": "settings",
+"top": 1
+},
+{
+"t": 34.346,
+"op": "pill",
+"a": "<b>#1</b> Stolen Device Protection → ON"
+},
+{
+"t": 39.846,
+"op": "scroll",
+"l": "Face ID & Passcode",
+"d": 2.0
+},
+{
+"t": 42.146,
+"op": "hl",
+"l": "Face ID & Passcode"
+},
+{
+"t": 42.746,
+"op": "hl",
+"l": null
+},
+{
+"t": 42.846,
+"op": "tap",
+"l": "Face ID & Passcode",
+"x": 560,
+"d": 0.6
+},
+{
+"t": 43.146,
+"op": "pass",
+"v": {
+"prompt": "Enter Passcode",
+"n": 6,
+"f": 0
+}
+},
+{
+"t": 43.306,
+"op": "pass",
+"v": {
+"prompt": "Enter Passcode",
+"n": 6,
+"f": 1
+}
+},
+{
+"t": 43.466,
+"op": "pass",
+"v": {
+"prompt": "Enter Passcode",
+"n": 6,
+"f": 2
+}
+},
+{
+"t": 43.626,
+"op": "pass",
+"v": {
+"prompt": "Enter Passcode",
+"n": 6,
+"f": 3
+}
+},
+{
+"t": 43.786,
+"op": "pass",
+"v": {
+"prompt": "Enter Passcode",
+"n": 6,
+"f": 4
+}
+},
+{
+"t": 43.946,
+"op": "pass",
+"v": {
+"prompt": "Enter Passcode",
+"n": 6,
+"f": 5
+}
+},
+{
+"t": 44.106,
+"op": "pass",
+"v": {
+"prompt": "Enter Passcode",
+"n": 6,
+"f": 6
+}
+},
+{
+"t": 44.446,
+"op": "pass",
+"v": null
+},
+{
+"t": 44.446,
+"op": "show",
+"s": "facepass",
+"top": 1
+},
+{
+"t": 47.227,
+"op": "scroll",
+"l": "Stolen Device Protection",
+"d": 1.8
+},
+{
+"t": 49.277,
+"op": "tap",
+"l": "Stolen Device Protection",
+"x": 560,
+"d": 0.6
+},
+{
+"t": 49.577,
+"op": "push",
+"s": "stolen",
+"d": 0.4
+},
+{
+"t": 52.609,
+"op": "hl",
+"l": "Stolen Device Protection"
+},
+{
+"t": 59.45,
+"op": "hl",
+"l": null
+},
+{
+"t": 59.9,
+"op": "crumb",
+"c": "Settings › Face ID &amp; Passcode › Stolen Device Protection"
+},
+{
+"t": 68.737,
+"op": "scroll",
+"l": "Stolen Device Protection",
+"d": 1.0
+},
+{
+"t": 69.137,
+"op": "hl",
+"l": "Stolen Device Protection"
+},
+{
+"t": 69.337,
+"op": "focus",
+"l": "Stolen Device Protection",
+"d": 0.8
+},
+{
+"t": 70.337,
+"op": "tap",
+"l": "Stolen Device Protection",
+"tg": 1,
+"d": 0.6
+},
+{
+"t": 70.487,
+"op": "tog",
+"k": "sdp",
+"v": 1,
+"d": 0.3
+},
+{
+"t": 70.537,
+"op": "vk",
+"k": "sdpv",
+"v": "On"
+},
+{
+"t": 72.137,
+"op": "focus",
+"l": null,
+"d": 0.8
+},
+{
+"t": 75.75,
+"op": "hl",
+"l": null
+},
+{
+"t": 83.955,
+"op": "scroll",
+"l": "Always",
+"d": 1.0
+},
+{
+"t": 84.955,
+"op": "hl",
+"l": "Away from Familiar Locations"
+},
+{
+"t": 98.059,
+"op": "hl",
+"l": null
+},
+{
+"t": 100.009,
+"op": "hl",
+"l": "Always"
+},
+{
+"t": 100.209,
+"op": "focus",
+"l": "Always",
+"d": 0.8
+},
+{
+"t": 101.209,
+"op": "tap",
+"l": "Always",
+"x": 560,
+"d": 0.6
+},
+{
+"t": 101.359,
+"op": "chk",
+"k": "d2",
+"off": [
+"d1"
+]
+},
+{
+"t": 102.809,
+"op": "focus",
+"l": null,
+"d": 0.8
+},
+{
+"t": 105.623,
+"op": "hl",
+"l": null
+},
+{
+"t": 105.973,
+"op": "card",
+"c": "qr"
+},
+{
+"t": 112.973,
+"op": "card",
+"c": null
+},
+{
+"t": 118.909,
+"op": "pill",
+"a": "<b>#2</b> A stronger passcode"
+},
+{
+"t": 120.109,
+"op": "tap",
+"x": 110,
+"y": 216,
+"d": 0.6
+},
+{
+"t": 120.359,
+"op": "pop",
+"s": "facepass",
+"d": 0.4
+},
+{
+"t": 125.137,
+"op": "scroll",
+"l": "Change Passcode",
+"d": 1.2
+},
+{
+"t": 126.337,
+"op": "hl",
+"l": "Change Passcode"
+},
+{
+"t": 136.878,
+"op": "hl",
+"l": null
+},
+{
+"t": 137.828,
+"op": "tap",
+"l": "Change Passcode",
+"x": 420,
+"d": 0.6
+},
+{
+"t": 138.128,
+"op": "pass",
+"v": {
+"prompt": "Enter your old passcode",
+"n": 6,
+"f": 0
+}
+},
+{
+"t": 138.488,
+"op": "pass",
+"v": {
+"prompt": "Enter your old passcode",
+"n": 6,
+"f": 1
+}
+},
+{
+"t": 138.648,
+"op": "pass",
+"v": {
+"prompt": "Enter your old passcode",
+"n": 6,
+"f": 2
+}
+},
+{
+"t": 138.808,
+"op": "pass",
+"v": {
+"prompt": "Enter your old passcode",
+"n": 6,
+"f": 3
+}
+},
+{
+"t": 138.968,
+"op": "pass",
+"v": {
+"prompt": "Enter your old passcode",
+"n": 6,
+"f": 4
+}
+},
+{
+"t": 139.128,
+"op": "pass",
+"v": {
+"prompt": "Enter your old passcode",
+"n": 6,
+"f": 5
+}
+},
+{
+"t": 139.288,
+"op": "pass",
+"v": {
+"prompt": "Enter your old passcode",
+"n": 6,
+"f": 6
+}
+},
+{
+"t": 139.628,
+"op": "pass",
+"v": {
+"prompt": "Enter your new passcode",
+"n": 6,
+"f": 0,
+"opts": 1
+}
+},
+{
+"t": 143.159,
+"op": "tap",
+"x": 585,
+"y": 990,
+"d": 0.6
+},
+{
+"t": 143.459,
+"op": "sheet",
+"v": 1
+},
+{
+"t": 144.809,
+"op": "hl",
+"l": "6-Digit Numeric Code"
+},
+{
+"t": 144.809,
+"op": "sheet",
+"v": 1,
+"hl": 1
+},
+{
+"t": 147.009,
+"op": "tap",
+"sheet": "6-Digit Numeric Code",
+"d": 0.6
+},
+{
+"t": 152.196,
+"op": "hl",
+"l": null
+},
+{
+"t": 152.196,
+"op": "sheet",
+"v": 0
+},
+{
+"t": 152.196,
+"op": "pass",
+"v": {
+"prompt": "Enter your new passcode",
+"n": 6,
+"f": 0
+}
+},
+{
+"t": 159.373,
+"op": "pass",
+"v": null
+},
+{
+"t": 159.373,
+"op": "show",
+"s": "facepass"
+},
+{
+"t": 159.573,
+"op": "scroll",
+"l": "Change Passcode",
+"d": 0.6
+},
+{
+"t": 160.173,
+"op": "hl",
+"l": "Change Passcode"
+},
+{
+"t": 165.682,
+"op": "crumb",
+"c": "Settings › Face ID &amp; Passcode › Change Passcode"
+},
+{
+"t": 172.241,
+"op": "hl",
+"l": null
+},
+{
+"t": 177.491,
+"op": "pill",
+"a": "<b>#3</b> Allow Access When Locked"
+},
+{
+"t": 177.791,
+"op": "scroll",
+"l": "Today View and Search",
+"d": 2.2
+},
+{
+"t": 185.719,
+"op": "scroll",
+"l": "Control Center",
+"d": 0.6
+},
+{
+"t": 186.119,
+"op": "hl",
+"l": "Control Center"
+},
+{
+"t": 190.641,
+"op": "hl",
+"l": null
+},
+{
+"t": 197.282,
+"op": "lock",
+"v": 1
+},
+{
+"t": 199.082,
+"op": "tap",
+"x": 1010,
+"y": 70,
+"d": 0.6
+},
+{
+"t": 199.282,
+"op": "cc",
+"v": 1,
+"d": 0.5
+},
+{
+"t": 201.682,
+"op": "tap",
+"x": 223,
+"y": 547,
+"d": 0.6
+},
+{
+"t": 201.832,
+"op": "ccplane",
+"v": 1
+},
+{
+"t": 208.837,
+"op": "cc",
+"v": 0,
+"d": 0.01
+},
+{
+"t": 208.837,
+"op": "lock",
+"v": 0
+},
+{
+"t": 208.837,
+"op": "ccplane",
+"v": 0
+},
+{
+"t": 209.437,
+"op": "scroll",
+"l": "Control Center",
+"d": 1.0
+},
+{
+"t": 209.837,
+"op": "hl",
+"l": "Control Center"
+},
+{
+"t": 210.037,
+"op": "focus",
+"l": "Control Center",
+"d": 0.8
+},
+{
+"t": 211.037,
+"op": "tap",
+"l": "Control Center",
+"tg": 1,
+"d": 0.6
+},
+{
+"t": 211.187,
+"op": "tog",
+"k": "acc_cc",
+"v": 0,
+"d": 0.3
+},
+{
+"t": 212.837,
+"op": "focus",
+"l": null,
+"d": 0.8
+},
+{
+"t": 215.332,
+"op": "hl",
+"l": null
+},
+{
+"t": 216.682,
+"op": "scroll",
+"l": "Accessories",
+"d": 1.0
+},
+{
+"t": 217.082,
+"op": "hl",
+"l": "Accessories"
+},
+{
+"t": 217.282,
+"op": "focus",
+"l": "Accessories",
+"d": 0.8
+},
+{
+"t": 218.282,
+"op": "tap",
+"l": "Accessories",
+"tg": 1,
+"d": 0.6
+},
+{
+"t": 218.432,
+"op": "tog",
+"k": "acc_usb",
+"v": 0,
+"d": 0.3
+},
+{
+"t": 220.082,
+"op": "focus",
+"l": null,
+"d": 0.8
+},
+{
+"t": 225.351,
+"op": "hl",
+"l": null
+},
+{
+"t": 226.501,
+"op": "scroll",
+"l": "Reply with Message",
+"d": 1.0
+},
+{
+"t": 226.901,
+"op": "hl",
+"l": "Reply with Message"
+},
+{
+"t": 227.101,
+"op": "focus",
+"l": "Reply with Message",
+"d": 0.8
+},
+{
+"t": 228.101,
+"op": "tap",
+"l": "Reply with Message",
+"tg": 1,
+"d": 0.6
+},
+{
+"t": 228.251,
+"op": "tog",
+"k": "acc_reply",
+"v": 0,
+"d": 0.3
+},
+{
+"t": 229.901,
+"op": "focus",
+"l": null,
+"d": 0.8
+},
+{
+"t": 231.823,
+"op": "hl",
+"l": null
+},
+{
+"t": 232.373,
+"op": "scroll",
+"l": "Siri",
+"d": 0.8
+},
+{
+"t": 233.173,
+"op": "hl",
+"l": "Siri"
+},
+{
+"t": 238.114,
+"op": "hl",
+"l": null
+},
+{
+"t": 238.664,
+"op": "crumb",
+"c": "Settings › Face ID &amp; Passcode › Allow Access When Locked"
+},
+{
+"t": 253.21,
+"op": "card",
+"c": "guide"
+},
+{
+"t": 274.728,
+"op": "card",
+"c": null
+},
+{
+"t": 274.728,
+"op": "show",
+"s": "settings",
+"top": 1
+},
+{
+"t": 274.728,
+"op": "pill",
+"a": "<b>#4</b> Find My → all ON"
+},
+{
+"t": 277.628,
+"op": "hl",
+"l": "Walt Harper"
+},
+{
+"t": 280.251,
+"op": "tap",
+"l": "Walt Harper",
+"x": 560,
+"d": 0.6
+},
+{
+"t": 280.551,
+"op": "hl",
+"l": null
+},
+{
+"t": 280.551,
+"op": "push",
+"s": "appleacct",
+"d": 0.4
+},
+{
+"t": 281.501,
+"op": "scroll",
+"l": "Find My",
+"d": 0.7
+},
+{
+"t": 282.201,
+"op": "tap",
+"l": "Find My",
+"x": 560,
+"d": 0.6
+},
+{
+"t": 282.501,
+"op": "push",
+"s": "findmy",
+"d": 0.4
+},
+{
+"t": 284.537,
+"op": "hl",
+"l": "Find My iPhone"
+},
+{
+"t": 292.551,
+"op": "hl",
+"l": null
+},
+{
+"t": 293.101,
+"op": "crumb",
+"c": "Settings › Walt Harper › Find My › Find My iPhone"
+},
+{
+"t": 300.583,
+"op": "tap",
+"l": "Find My iPhone",
+"x": 560,
+"d": 0.6
+},
+{
+"t": 300.883,
+"op": "push",
+"s": "findmyiphone",
+"d": 0.4
+},
+{
+"t": 301.583,
+"op": "hl",
+"l": "Find My iPhone"
+},
+{
+"t": 307.933,
+"op": "hl",
+"l": null
+},
+{
+"t": 308.583,
+"op": "hl",
+"l": "Find My network"
+},
+{
+"t": 314.133,
+"op": "hl",
+"l": null
+},
+{
+"t": 315.583,
+"op": "scroll",
+"l": "Send Last Location",
+"d": 1.0
+},
+{
+"t": 315.983,
+"op": "hl",
+"l": "Send Last Location"
+},
+{
+"t": 316.183,
+"op": "focus",
+"l": "Send Last Location",
+"d": 0.8
+},
+{
+"t": 317.183,
+"op": "tap",
+"l": "Send Last Location",
+"tg": 1,
+"d": 0.6
+},
+{
+"t": 317.333,
+"op": "tog",
+"k": "sll",
+"v": 1,
+"d": 0.3
+},
+{
+"t": 318.983,
+"op": "focus",
+"l": null,
+"d": 0.8
+},
+{
+"t": 324.342,
+"op": "hl",
+"l": null
+},
+{
+"t": 331.519,
+"op": "pill",
+"a": "<b>#5</b> Recovery Contact"
+},
+{
+"t": 332.419,
+"op": "tap",
+"x": 110,
+"y": 216,
+"d": 0.6
+},
+{
+"t": 332.669,
+"op": "pop",
+"s": "appleacct",
+"d": 0.4
+},
+{
+"t": 336.915,
+"op": "tap",
+"l": "Sign-In & Security",
+"x": 560,
+"d": 0.6
+},
+{
+"t": 337.215,
+"op": "push",
+"s": "signin",
+"d": 0.4
+},
+{
+"t": 340.115,
+"op": "tap",
+"l": "Recovery Contacts",
+"x": 560,
+"d": 0.6
+},
+{
+"t": 340.415,
+"op": "push",
+"s": "recovery",
+"d": 0.4
+},
+{
+"t": 341.965,
+"op": "hl",
+"l": "Add Recovery Contact"
+},
+{
+"t": 350.615,
+"op": "hl",
+"l": null
+},
+{
+"t": 366.992,
+"op": "pill",
+"a": "<b>Bonus</b> Medical ID on the lock screen"
+},
+{
+"t": 366.992,
+"op": "home",
+"v": 1,
+"hl": 1
+},
+{
+"t": 369.292,
+"op": "hl",
+"l": "Health"
+},
+{
+"t": 373.497,
+"op": "tap",
+"health": 1,
+"d": 0.6
+},
+{
+"t": 374.497,
+"op": "hl",
+"l": null
+},
+{
+"t": 374.747,
+"op": "home",
+"v": 0
+},
+{
+"t": 374.747,
+"op": "show",
+"s": "medicalid",
+"top": 1
+},
+{
+"t": 382.165,
+"op": "scroll",
+"l": "Show When Locked",
+"d": 1.0
+},
+{
+"t": 382.565,
+"op": "hl",
+"l": "Show When Locked"
+},
+{
+"t": 382.765,
+"op": "focus",
+"l": "Show When Locked",
+"d": 0.8
+},
+{
+"t": 383.765,
+"op": "tap",
+"l": "Show When Locked",
+"tg": 1,
+"d": 0.6
+},
+{
+"t": 383.915,
+"op": "tog",
+"k": "swl",
+"v": 1,
+"d": 0.3
+},
+{
+"t": 385.565,
+"op": "focus",
+"l": null,
+"d": 0.8
+},
+{
+"t": 387.888,
+"op": "hl",
+"l": null
+},
+{
+"t": 407.274,
+"op": "card",
+"c": "lost"
+},
+{
+"t": 407.274,
+"op": "lost",
+"n": 1
+},
+{
+"t": 420.674,
+"op": "lost",
+"n": 2
+},
+{
+"t": 428.419,
+"op": "lost",
+"n": 3
+},
+{
+"t": 441.892,
+"op": "lost",
+"n": 4,
+"hot": 4
+},
+{
+"t": 451.638,
+"op": "lost",
+"n": 4,
+"hot": 1
+},
+{
+"t": 463.001,
+"op": "card",
+"c": "sum"
+},
+{
+"t": 465.201,
+"op": "reveal",
+"n": 1
+},
+{
+"t": 469.201,
+"op": "reveal",
+"n": 2
+},
+{
+"t": 474.238,
+"op": "reveal",
+"n": 3
+},
+{
+"t": 477.638,
+"op": "reveal",
+"n": 4
+},
+{
+"t": 481.038,
+"op": "reveal",
+"n": 5
+}
+],
+"resumo": [
+[
+"Stolen Device Protection",
+"ON · Always"
+],
+[
+"Passcode",
+"6 digits, covered"
+],
+[
+"Control Center when locked",
+"OFF"
+],
+[
+"Find My (3 switches)",
+"ON"
+],
+[
+"Recovery Contact",
+"added"
+]
+]
+}

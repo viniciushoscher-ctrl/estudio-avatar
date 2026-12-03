@@ -1,0 +1,71 @@
+[w: fala-615] Some emails tell the sender the exact moment you open them. What time it was, and roughly what town you're in.
+[w: fala-616] You never clicked a thing. You only opened it. And to a scammer, that little open is a green light.
+[w: fala-617] I'll show you how the trick works with a plain paper letter. Then four fixes on your iPhone that shut it down.
+[w: fala-618] Grab your phone first, so it's ready when we need it. And fix four is the one that protects your wallet.
+[a: go settings] [p: Get ready  Settings › Apps › Mail] Open Settings now, and scroll down to the very end of the list. Tap Apps.
+[a: go apps] Find Mail in the alphabetical list. It's the blue icon with the white envelope. Tap it.
+[a: go mail] Scroll down a bit, to the section called Messages, and tap Privacy Protection. Don't touch anything yet.
+[a: go mailprivacy] On older iPhones, Mail sits right in the main Settings list. Tap Mail, then Privacy Protection.
+[a: card letter] Now, the paper letter. Say a store mails you a coupon. Glued in the corner is a tiny dot, too small to notice.
+[a: card postcard] The moment you unfold that letter, the dot mails a postcard back to the store. It says, opened, Tuesday, nine fifteen in the morning, somewhere near Tulsa.
+[a: card pixel] That's exactly how an email pixel works. It's a picture the size of a single dot, often see-through, hidden inside the email. To show it, your phone has to fetch it from the sender's computer.
+[w: fala-619] And when your phone fetches it, the sender's computer writes down when it happened, and from what internet address.
+[a: card ipaddress] Your internet address comes from your home Wi-Fi or your phone company. It often points to your town. Stores use all this to time their next email. Scammers use it to learn your address is real, and somebody reads it.
+[w: fala-620] So that's the whole trick. No magic. Just a tiny picture that phones home. Now let's take its phone away.
+[w: fala-621] [qr] Before the fixes, here's the code for my printable workbook. Your camera knows exactly what to do with it.
+[w: fala-622] Got it? Good. On to fix one.
+[a: go mailprivacy] [p: Fix 1  Protect Mail Activity → ON] Fix one. You're already on the right screen. Settings, Apps, Mail, Privacy Protection.
+[a: on Protect Mail Activity] Turn on Protect Mail Activity. The switch turns green. That's the whole fix. One tap.
+[p: Settings › Apps › Mail › Privacy Protection] Grab a pen if you want this one written down.
+[pausa: 5] Here's what changes, in paper terms. Your iPhone now picks up every one of those tiny dots for you, privately, in the background, whether you open the email or not.
+So the postcard back to the store says nothing useful. Not when you read it, and not even whether you read it. And your internet address is hidden, so it can't point to your town.
+It works for every email account inside Apple's Mail app. Gmail, Yahoo, the email from your internet company, all of them, as long as you read them in Mail.
+[w: fala-623] Read your email in a different app? This switch doesn't reach it. I covered the Gmail app in an earlier video.
+[a: off Protect Mail Activity] [p: Fix 2  Block All Remote Content] Fix two is the strict version, for people who like a belt and suspenders. Turn Protect Mail Activity off for a moment.
+[a: on Block All Remote Content] Two more switches appear underneath. Turn on Block All Remote Content. Now no pictures load from the internet at all, until you ask for them.
+[a: on Hide IP Address] Then turn on Hide IP Address, so your town stays hidden too. Now you have two green switches, and the top one is off.
+In paper terms, you're not even unfolding the letter until you decide to. Emails open plain, with empty boxes where the pictures would go. The words are all still there.
+When it's someone you trust, like your church newsletter, tap the note at the top of that one email to load its pictures. Just that once.
+[w: fala-624] Which fix is right for you? Most folks should pick fix one and stop there. Fix two is for the extra careful.
+[a: on Protect Mail Activity] Not sure? Turn Protect Mail Activity back on, like I'm doing now. That's the safe choice, and you can't go wrong with it.
+[w: fala-625] [a: card guide] We're halfway. If you like having all this on paper, that's what The Phone Security Guide is for.
+[w: fala-626] [quadro] Print it at home and keep it by the phone. iPhone and Android both, every path spelled out, a box beside each.
+[w: fala-627] [quadro] The link is pinned as my first comment, and it's also up top in the description. Now, fix three.
+[a: root] [p: Fix 3  Hide My Email] Fix three keeps your real address out of the store's hands. Go back to Settings, and tap your name at the very top.
+[a: go appleacct] Tap iCloud. It's the one with the little blue cloud.
+[a: go icloud] Scroll a bit further, and tap Hide My Email.
+[p: Settings › (your name) › iCloud › Hide My Email] That's Settings, your name, iCloud, Hide My Email.
+[a: go hidemyemail] This comes with iCloud plus, which is any paid iCloud storage plan, even the smallest one. Don't see it? No problem at all. Skip ahead. Fix four is free.
+[a: tap Create New Address] Tap Create New Address. Your iPhone invents a random address, a jumble of letters that ends in iCloud dot com.
+[a: hl Continue] Tap Continue, and give it a label you'll recognize, like pharmacy coupons. Your iPhone keeps the whole list for you, so there's nothing to memorize.
+You can make as many as you need. One for the pharmacy, one for the grocery store, one for that recipe website that writes to you every single morning.
+Back to our paper letter. This is like renting a separate post office box for each store. The mail still reaches you. But the store never learns where you really live.
+And if one box starts filling up with junk, close it. Come back here, tap that address, and deactivate it. The junk stops, and your real address never got out.
+And when you're done with a store for good, you can delete that address after you deactivate it.
+[w: fala-628] Here's a shortcut. In Safari, when a website asks for your email, Hide My Email often pops up right above the keyboard.
+[w: fala-629] Fix four is the one that protects your money. It's all about the name on the envelope.
+[a: go inbox] [p: Fix 4  Read the real address] Open the Mail app. Here's an email that says it's from Apple Support. The logo looks right. It says your account will be locked today.
+[a: go message] Opening an email just to look is fine, as long as you don't tap anything inside it. Now tap the sender's name at the top.
+[a: hl support-alert-7781] There's the real address. A jumble of letters, at a website you've never heard of. Not apple dot com. Two seconds, and you have your answer.
+On a paper envelope, anyone can write any name in the return address. Email works the same way. The name is easy to fake. The part after the at sign is much harder.
+Watch for names that look almost right, too. Apple, then a dash, then the word support, at some website you never heard of. If it isn't the company's real website, it isn't the company.
+[p: Tap the name › read the real address] So any time an email mentions money, a password, or a deadline, tap the name and read the real address first.
+[w: fala-630] And no honest company gives you twenty-four hours to save your account. The hurry is the scam.
+[a: tap Block this Contact] Once you know it's fake, tap the name again, and tap Block this Contact.
+[a: go mailsettings] [p: Settings › Apps › Mail › Blocked Sender Options] Then, in Settings, Apps, Mail, scroll down to Blocked Sender Options.
+[a: check Move to Trash] Choose Move to Trash. Now anything from that sender goes straight to the trash, unread.
+[a: go inbox] For other scam emails, swipe left on the email, tap More, and tap Move to Junk. That helps your email company catch the next one before it reaches you.
+And never tap Unsubscribe inside a scam email, and never reply, not even to say stop. To a scammer, any answer just means this address is alive.
+[a: go newsletter] Real stores you just don't want anymore are different. Many of their emails show a line at the very top that says the message is from a mailing list, with an Unsubscribe button.
+[a: hl Unsubscribe] That button is part of the Mail app itself, so it's safe. Here's a simple rule. Remember signing up? Use that button at the top. Don't remember? It goes to Junk.
+[a: card summary] [w: fala-631] Quick quiz before you go. Answer out loud, nobody's listening. Which switch stops the tiny dot from telling on you?
+[a: reveal 1] Protect Mail Activity. Settings, Apps, Mail, Privacy Protection. Turned on.
+[w: fala-632] Next question. You want no pictures at all until you say so. What do you turn on?
+[a: reveal 2] Block All Remote Content, together with Hide IP Address. The strict way.
+[w: fala-633] A store wants your email address for a coupon. What do you give them?
+[a: reveal 3] A Hide My Email address. Their very own little post office box.
+[w: fala-634] And an email says your account will be locked today. What's the very first thing you do?
+[a: reveal 4] Tap the name and read the real address. Then block it, or move it to Junk.
+[w: fala-635] Four for four? Then you know more about email than plenty of people half your age.
+[w: fala-636] Now my question for you. Has a fake email ever almost fooled you? What was it that gave it away?
+[w: fala-637] [end] Next time a store email arrives, open it in peace. That little dot has nothing to report. Talk soon, friends.

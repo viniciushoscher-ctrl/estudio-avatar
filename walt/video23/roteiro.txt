@@ -1,0 +1,71 @@
+[w: fala-525] Watch my hand. I'm not pressing a button or touching the screen. I'm just going to knock on the back. Twice.
+[a: go magnifier] Tap, tap. And look at that. The phone just turned into a magnifying glass. The tiny print on that pill bottle is suddenly big enough to read without your glasses.
+[w: fala-526] That's a real button, hidden on the back of most iPhones. Apple calls it Back Tap. Hardly anyone wakes it up.
+[w: fala-527] First we switch it on. Then three real moments where it rescues you. One of them isn't even on the back.
+[a: go settings] [p: Setup  Settings › Accessibility] Let's wake it up. Open Settings. It's the one with the little gray gear on it.
+[a: go accessibility] Scroll down a little, and tap Accessibility. It's blue, with a little person inside a circle. If you don't see it right away, keep scrolling. It's there.
+[a: go touch] Now tap Touch. You'll find it in the section called Physical and Motor, a little further down.
+[a: go backtap] Scroll to the very bottom of that screen, and tap Back Tap. It's the last thing on the list, below everything else.
+[a: hl Back Tap] Let me say that again. Settings. Accessibility. Touch. Back Tap.
+[p: Settings › Accessibility › Touch › Back Tap] Grab a pencil, if you'd like this one on paper. We'll come back to this screen twice.
+[pausa: 5] [a: hl Double Tap] You'll see two choices. Double Tap, and Triple Tap. Right now, they probably both say None. That means the button is there, but it doesn't have a job yet.
+[a: hl Triple Tap] Two knocks is one button. Three knocks is a second button. So you really get two hidden buttons, and neither one costs you a thing.
+[w: fala-528] [qr] This code opens my workbook, the kind you print at home. Point your camera at it, whenever you like.
+[w: fala-529] When you're done with it, come right back. We're about to give that back button its first job.
+[a: tap Double Tap] [p: Use 1  Tiny print › Double Tap › Magnifier] Moment number one. The tiny print. Tap Double Tap.
+[a: go backtaplist] A long list of jobs opens up. Home, Lock Screen, Siri, Control Center, volume up and down. Don't let it scare you. We only need one.
+[a: hl Magnifier] Scroll down to the part called Accessibility, and tap Magnifier, so a check mark appears next to it.
+[a: check Magnifier] That's all it takes. Now go to your Home Screen, and knock twice on the back, right below the camera, with one finger. Like knocking on a neighbor's door.
+[a: go magnifier] Point it at a pill bottle, a restaurant menu, or the fine print on a bill. Slide the bar to zoom in closer. At the grocery store, it reads the little price tags on the shelf, too.
+[a: hl Flashlight] There's even a button in the Magnifier for its own little light, for a dark restaurant. To close it, swipe up from the bottom, like any other app.
+[w: fala-530] There you go. A magnifying glass you can't leave at home, because it's already in your pocket.
+[a: hl Double Tap] Nothing happened? Knock a little firmer, and a little quicker. It works through most phone cases. And Back Tap is on the iPhone 8 and every iPhone since, so even an older phone has it.
+[w: fala-531] Moment number two is for the day something scary pops up on your screen. Sooner or later, it will.
+[a: go backtap] [p: Use 2  Scary pop-up › Triple Tap › Screenshot] Go back to the Back Tap screen, and this time, tap Triple Tap.
+[a: go backtaplist] Near the top of the list, in the part called System, tap Screenshot.
+[a: check Screenshot] Settings. Accessibility. Touch. Back Tap. Triple Tap. Screenshot.
+[p: Settings › Accessibility › Touch › Back Tap › Triple Tap] Here's the full path on the screen. Copy it whenever you're ready.
+[pausa: 5] Now knock three times. You'll see a quick flash, and a small picture in the corner. That's a picture of your screen, and it goes straight into your Photos app.
+[a: hl Screenshot] Why does that matter? A message says your bank account is locked. A pop-up says your phone has a virus. Knock three times, and show that picture to your son or daughter before you tap anything.
+[a: hl Screenshot] Tap the little picture in the corner right away, and you can draw a circle around the part that worries you. Then tap Done, and save it to your Photos.
+[a: hl Screenshot] It's handy for happy things too. A recipe on a website, a boarding pass, or directions somebody texted you.
+[w: fala-532] A scammer wants you to panic and tap. Three knocks buy you a calm minute, and a picture for someone you trust.
+[w: fala-533] And if it ever goes off by accident in your pocket, just set it back to None. No harm done.
+[w: fala-534] Moment number three. A dark parking lot, and your arms full of groceries. You need light, right now, without looking.
+[a: root] [p: Use 3  Dark parking lot › Action Button] Here's that other hidden button. On the iPhone 15 Pro and newer, there's a small button on the left side, above the volume buttons. Apple calls it the Action Button.
+[a: hl Action Button] Go back to the main Settings screen, and tap Action Button.
+[a: go actionbutton] You'll see a picture of your phone. Swipe left or right until you see Flashlight, and just leave it there. Nothing else to tap.
+[p: Settings › Action Button › Flashlight] Settings. Action Button. Swipe to Flashlight. Write it down, if you want it handy.
+[pausa: 5] [a: hl Flashlight] Now press and hold that little side button for about a second. The light comes on. Press and hold again, and it goes off. Even when the phone is locked.
+[a: hl Flashlight] A quick press, without holding, only shows you what the button is set to. That's normal. Nothing breaks.
+[a: hl Silent Mode] Rather keep it as a quiet button for church, or the movies? Pick Silent Mode in that same list instead.
+[a: hl Magnifier] It can also open the Camera, or the Magnifier. Pick the job you'll use the most. You can change your mind any time.
+On older iPhones, there's a little switch on that side, for silent mode, and no Action Button. Don't worry. Watch this.
+[a: go controlcenter] Swipe down from the top right corner, to open Control Center. Now touch and hold the flashlight button. A big bar opens up.
+[a: hl Brightness] Slide your finger up for a brighter light, and down for a softer one. The soft light is wonderful in the hallway at night, so you don't wake the whole house.
+[p: Control Center › touch and hold Flashlight] Control Center. Touch and hold the flashlight. Slide. And if your hands are full, just say, Siri, turn on the flashlight. That works on every iPhone.
+To switch it off, say, Siri, turn off the flashlight. Saying please is optional, but I always do.
+[w: fala-535] Groceries in both arms, one press, and the light comes on. That's my kind of gadget.
+[w: fala-536] Before the quiz, two more hidden buttons. One lives on your keyboard. The other one, you can put anywhere on the screen.
+[a: go messages] [p: Extra  The space bar trick] Open a text message, and type something with a mistake in the middle. Now touch the space bar, the long key at the bottom, and keep holding it.
+[a: go trackpad] The letters disappear, and the keyboard turns into a little mouse pad. Slide your finger, and the blinking line in your text moves with it.
+[a: hl Cursor] Stop right after the mistake, lift your finger, and tap delete. It takes two or three tries to get the feel.
+[a: hl Space] After that, you'll never poke at a typo again. It works in emails, in notes, and in the search bar on the internet. Anywhere you see a keyboard.
+[w: fala-537] That one surprises people the most. Years of fighting with typos, and the fix was hiding in the space bar.
+[a: go assistivetouch] [p: Extra  AssistiveTouch] And for sore fingers, or a stiff side button. Settings. Accessibility. Touch. At the very top, tap AssistiveTouch, and turn the switch on.
+[a: on AssistiveTouch] A gray round button appears on the edge of your screen. Drag it anywhere. Tap it, and you get Home, Control Center, and Siri. Under Device, you'll find the volume, and Lock Screen.
+A real help when arthritis is acting up, or when the side button gets stiff with age.
+[a: hl Single-Tap] On that same screen, you can choose what a single tap on the floating button does. Keep it simple at first. The menu is plenty.
+[a: off AssistiveTouch] And if you don't care for it, come back here and turn the switch off again. Nothing else changes.
+[a: card summary] [w: fala-538] Alright. Pop quiz, and no peeking. Knock twice on the back of your phone. What happens?
+[a: reveal 1] The magnifying glass. Now, knock three times?
+[a: reveal 2] A picture of your screen, for anything that looks scary. Show it to someone you trust before you tap. Next. Press and hold the Action Button?
+[a: reveal 3] The flashlight. Touch and hold the flashlight in Control Center?
+[a: reveal 4] A dimmer. Softer, or brighter. And last one. Touch and hold the space bar?
+[a: reveal 5] A little mouse pad, for fixing typos. No more poking at the screen.
+[w: fala-539] Five for five? Then you know more about your iPhone than plenty of people half your age.
+[w: fala-540] [a: card guide] If you'd like this quiz and every path on paper, it's all in The Phone Security Guide.
+[w: fala-541] [quadro] It's my workbook you print at home, for iPhone and for Android, with a little box to tick by each step.
+[w: fala-542] [quadro] Scroll down below the video, and the link is the very first thing you'll see.
+[w: fala-543] Now I'm curious. What job did you give your back button? Write it down there in the comments.
+[w: fala-544] [end] Go knock on the back of your phone tonight, and show a grandkid. They'll think you're a wizard. See you soon.

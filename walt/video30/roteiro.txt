@@ -1,0 +1,65 @@
+[w: fala-735] I keep a shoebox of old photographs in my closet. My parents' wedding. A fishing trip from nineteen seventy one.
+[w: fala-736] Someday my children will open that box, and sit on the floor, and laugh at my haircut. No password needed.
+[w: fala-737] Your phone is different. Years of pictures live behind your passcode, and your family may never be able to open it.
+[w: fala-738] Apple made a quiet way to pass those memories on. Let's set it up together, gently, one step at a time.
+[a: go settings] [p: Settings › (your name)] Open Settings with me. Your name is right at the top of the list. Give it a tap.
+[a: go appleacct] You'll see your picture, and a few rows underneath. Tap Sign-In and Security.
+[a: go signin] Now scroll down slowly. You'll find Legacy Contact, close to Recovery Contacts. Tap it.
+[a: go legacy] One more time, nice and easy. Settings. Your name. Sign-In and Security. Legacy Contact.
+[p: Settings › (your name) › Sign-In & Security › Legacy Contact] Take your time writing that down.
+[pausa: 5] [a: hl Add Legacy Contact] There's a button that says Add Legacy Contact. Before we tap it, let me tell you what it means.
+[w: fala-739] A legacy contact is someone you trust, who can open your Apple account after you've passed.
+Your photos and videos. Your notes, your messages kept in iCloud, your files, your calendar, your voice memos. Even the recipes you saved, and the birthday reminders. The small, everyday things that turn precious later.
+And while you're alive, nobody gets in. Not even them. The door only opens after Apple sees a death certificate, and the key you're about to give them.
+[w: fala-740] It's a little like leaving a spare key with a neighbor. Only this key waits until it's truly needed.
+[w: fala-741] [qr] I've put all of this in a workbook you print and keep with your papers. Here's the code.
+[w: fala-742] Open it whenever you like. There's no hurry today. Now, let's choose your person.
+[a: tap Add Legacy Contact] [p: Choose your person] Tap Add Legacy Contact. The phone may ask for your face, or your passcode. Then it explains things on one page. Read it, and tap Add Legacy Contact again.
+[a: go legacypick] If you share a family group on your iPhone, your family members appear here. Tap one. If not, tap Choose Someone Else, and pick from your contacts.
+[w: fala-743] Who should it be? Think of the person in your family who keeps the folders, and sends the cards on time.
+[a: hl Choose Someone Else] It can be a daughter, a son, a niece, an old friend. They don't need an iPhone, but they do need to be at least thirteen years old.
+[a: hl Legacy Contact] And you can add more than one. Many people add two of their children, so one can back up the other. If you're married, your husband or wife is a natural choice. But it's wise to add someone younger, too.
+[a: hl Legacy Contact] This isn't the same as the recovery contact from my earlier video. A recovery contact helps you get back into your account while you're here. A legacy contact is for afterward.
+[a: go legacyshare] [p: Send an iMessage  or  Print a Copy] Once you've picked them, your phone makes an access key. It's a long code, just for that person. It isn't your password, and it does nothing while you're living.
+[a: hl Send an iMessage] It asks how you'd like to share it. If they use an iPhone, Send an iMessage works nicely. You'll both need iMessage turned on. When they accept, the key is saved on their phone.
+[a: hl Print a Copy] Print a Copy gives you something to hold. You can print it, or save it as a file.
+[w: fala-744] My suggestion? Do both. Send it, and print it. Then put the paper with your will.
+[a: card accesskey] Apple can't look that key up, and can't make a new one. So that piece of paper matters. A folder in the desk drawer, next to the will, is a fine home for it.
+[w: fala-745] Then comes the part that isn't on any screen. You tell them. Out loud.
+[a: card accesskey] Something simple, like this. I've made you my legacy contact on my phone. The key is in the blue folder, in the desk. That one sentence will spare them a great deal of worry.
+[a: card paper] Some people also write a short note to go with the key. Which photos matter most. Where the old albums are. Who's in that picture from the lake. Those little stories are what make the pictures mean something.
+[a: go legacy] [a: hl Legacy Contact] And you can always change your mind. Your person's name now shows on the Legacy Contact screen. Tap it, and you'll see the choice to remove them, if life changes.
+[w: fala-746] Take a breath. The hardest part is already done. Truly.
+[w: fala-747] [a: card guide] If writing all this down feels like a lot, that's why I made The Phone Security Guide.
+[w: fala-748] [quadro] You print it at home, for iPhone or Android. Each step has a little box to tick.
+[w: fala-749] [quadro] It slips right into that folder with your other papers. The link is in the description, and in the first comment.
+[w: fala-750] Now, let's talk honestly about what your person will find, and what they won't.
+[a: card cansee] [p: What they can see] They can see what's kept in iCloud. Photos, notes, mail, contacts, calendars, messages in iCloud, and files. Also what's in your iCloud backup, which often includes photos, and the apps you had.
+[a: card cansee] It comes all together, not piece by piece. So choose someone you'd trust with your diary, and with the letters in the bottom drawer.
+[a: card cantsee] [p: What stays locked] Some things stay closed. Movies, music, and books you bought. Subscriptions. Payment cards. And your saved passwords. Other companies, like your bank, have their own rules.
+[a: go icloudphotos] [p: Settings › (your name) › iCloud › Photos] Here's one quiet thing to check. If your pictures are only on the phone, there's nothing in iCloud for your person to receive. So go to Settings, your name, iCloud, Photos.
+[a: on Sync this iPhone] Look for Sync this iPhone, at the top. On older phones it says iCloud Photos. If it's green, your pictures are going up. If it's gray, tap it. I talked more about this in my earlier video.
+[pausa: 5] [a: hl Sync this iPhone] Rest a moment here, and add that path to your page.
+[w: fala-751] About those passwords. Since they stay locked, it's kind to share the important ones now.
+[a: go passwords] [p: Passwords app › New Shared Group] Open the Passwords app. It's a white key on a gray background. Look for New Shared Group. On some iPhones, it's a plus sign.
+[a: hl New Shared Group] Give the group a name, like Family. Tap Add People, and choose your spouse, or one of your children. Then tap Create.
+[a: tap Create] Pick the passwords they'd truly need. The electric company. The bank. Your email. Then tap Move. Everyone in the group needs an iPhone, an iPad, or a Mac.
+[a: hl Family] If you change one of those passwords later, it changes for them too. Nothing to remember to update.
+[a: card paper] If paper feels better, write the important ones down, and keep that list with your will. Not in your wallet, and not next to the phone.
+[w: fala-752] And your family will want to know what to do, when the time comes. It's simpler than you'd think.
+[a: go legacy] [a: hl Request Access] [p: For your family  Request Access] On their iPhone, they go to Settings, their name, Sign-In and Security, Legacy Contact. They tap your name, then Request Access.
+[a: card digitallegacy] Or, from any computer, they visit digital dash legacy dot apple dot com. They'll need the access key, and a death certificate. If they don't have an Apple account, the site lets them leave an email address instead.
+[a: card digitallegacy] Apple reviews the request, and that can take some time.
+[a: card digitallegacy] If they left an email address, Apple writes when it receives the request, and again when the review is done. Once it's approved, they get a special account to see your things.
+[a: card digitallegacy] And Apple removes the lock from your old iPhone, so it can be erased and used again. Maybe by a grandchild.
+[w: fala-753] Gently, one thing they need to know. That access lasts three years from approval, and then it closes.
+[a: card digitallegacy] So encourage them to save the pictures they love early on, onto their own phone or computer, where they can keep them. Not someday. Soon.
+[w: fala-754] And here's a happier thought. Some of these memories, you can share right now, while you can watch them smile.
+[a: go photossettings] [p: Settings › Apps › Photos › Shared Library] In Settings, tap Apps, then Photos, then Shared Library. It needs iCloud Photos turned on. Invite up to five people, and choose which pictures to include. All of them, or just the grandkids.
+[a: hl Shared Library] Everyone in the library sees those pictures on their own phone. And they can add theirs. Like a family shoebox that everyone can open, any day of the week.
+[a: hl Sharing from Camera] On some iPhones, the Camera can even send new pictures straight into that shared library while you're out with the family. You'll see a small button for it at the top of the Camera.
+[a: card summary] [a: reveal 1] [w: fala-755] If you only do one thing tonight, make it this. Add one legacy contact. Just one person.
+[a: reveal 3] [w: fala-756] Print the key, slip it into the folder, and tomorrow, over coffee, tell them where it is.
+That's all for tonight. One person, one piece of paper, one conversation. Everything else in this video can wait for another quiet evening.
+[w: fala-757] Is there one photo you'd save first, if the house were on fire? I'd love to read about it below.
+[w: fala-758] [end] Thank you for spending this time with me. Go hug somebody you love today.

@@ -1,0 +1,68 @@
+[w: fala-585] Think of your iPhone as a house. Over the years, you handed out keys to apps you barely remember downloading.
+[w: fala-586] One got your address book, with your daughter's cell and your grandson's home address. Another got every photo you ever took.
+[w: fala-587] So today, you and I are going to walk through that house together, room by room, and collect a few keys back.
+[w: fala-588] Five rooms. The third one is a room most people don't even know they have. Get your phone, and let's start.
+[a: go settings] [p: Room 1  Contacts] Open your Settings app. Then scroll down a little, to Privacy and Security. The icon is a white hand on a blue square.
+[a: go privacy] Tap it. Think of this screen as the hallway of our house. Every room we visit opens from right here.
+[a: go contacts] The first room is Contacts. Tap Contacts.
+[p: Settings › Privacy & Security › Contacts] So that's Settings, then Privacy and Security, then Contacts. Pause the video if you'd like to jot that down.
+[pausa: 5] You're looking at every app that ever asked to see your address book. And on the right side, how much each one is allowed to see.
+[a: hl Full Access] Full Access is the big one. That app can read every name, phone number, email, street address, and birthday you've saved. Your whole family lives in there, not just you.
+[w: fala-589] One question for this room. Would I hand this app my paper address book? If not, no digital one either.
+[a: go contactsapp] Let's try one together. Tap the word game. You'll see a few choices.
+[a: check None] None means the game sees nobody at all. For a game, that's usually the right answer.
+[a: check Limited Access] Limited Access is for apps that need just a few people. A video calling app might only need the grandkids. You pick them, and you can add or remove people later.
+On older iPhones, you'll see a simple switch here instead of choices. Same idea. Off, unless the app really needs your contacts.
+[w: fala-590] [qr] Quick break. This code opens my printable workbook. Hold your camera over it, whenever you're ready.
+[w: fala-591] No rush at all. I'll wait right here. Then we head down the hall to room two.
+[a: go privacy] [p: Room 2  Photos] Tap Back once, and you're in the hallway again. The next room is Photos. Tap it.
+[a: go photos] Settings. Privacy and Security. Photos. Same hallway, different door. And this room holds more of your life than any other.
+[p: Settings › Privacy & Security › Photos] Next to each app, you'll see words like Full Access, Limited Access, Add Photos Only, or None.
+[a: hl Full Access] Now think about what lives in your photo album. The grandkids at the beach. A picture of your insurance card. The front of your house, with the number on it. Once a picture leaves your phone, you can't call it back.
+[a: go photosapp] Tap an app that says Full Access. On my screen, it's a photo printing app.
+[a: check Limited Access] Choose Limited Access. Then pick just the photos you want that app to have. Everything else stays in your album, out of sight.
+[a: check None] And if you never send pictures from that app at all, choose None. That's it for this one.
+One more choice you may see is Add Photos Only. That lets an app save a picture into your album, like a card from the pharmacy, without looking at anything already there. That one is perfectly fine to leave alone.
+If you guess wrong, nothing breaks. The next time the app needs a photo, it simply asks, and you choose right then. One picture at a time, your call every time.
+[w: fala-592] Two rooms tidied up already. See? This isn't hard. It's just a little housekeeping.
+[a: go privacy] [p: Room 3  Local Network] Now the room I promised you. Tap Back, and scroll further down the hallway, to Local Network.
+[a: go localnet] Settings. Privacy and Security. Local Network. It's a funny name, so people scroll right past it.
+[p: Settings › Privacy & Security › Local Network] Your local network is everything connected to the Wi-Fi in your home. The TV. The printer. The speaker in the kitchen. Maybe a doorbell camera.
+[a: hl Coupon Hunter] Every app on this list asked for permission to look around your home Wi-Fi and see what's connected. Now, why would a coupon app care what's in your living room?
+[w: fala-593] Exactly. It doesn't need to. That's why this room surprises so many people.
+[a: hl Doorbell Cam] Some apps do belong here. The app for your TV, your printer, or your doorbell camera. Leave those switches green. If you don't own that gadget anymore, you can switch its app off too.
+[a: off Coupon Hunter] Games, shopping apps, coupon apps? Switch them off. They can still use the internet just fine. They just can't go snooping around your house.
+If something stops working later, like printing from one of your apps, come back to this room and flip that one switch on again. Nothing here is permanent.
+[w: fala-594] Three rooms done. You're already ahead of most people I know. Only two to go.
+[a: go privacy] [p: Room 4  Bluetooth] Room four is Bluetooth. Back to the hallway, and tap Bluetooth. This one sounds harmless, which is exactly why nobody checks it.
+[a: go bluetooth] Settings. Privacy and Security. Bluetooth.
+[p: Settings › Privacy & Security › Bluetooth] Pause it here if you're writing these down. Bluetooth is the short range radio that talks to your hearing aids, your car, and your headphones.
+[pausa: 5] For those, it's wonderful. But some apps ask for Bluetooth so they can sense little gadgets nearby. And that can give away where you're standing.
+[a: hl Coupon Hunter] Some stores put small Bluetooth beacons on their shelves. A store app with Bluetooth turned on can tell which aisle you walked down, and how long you stayed there.
+[w: fala-595] I just wanted a coupon for paper towels. I never signed up to be followed down the cereal aisle.
+[a: hl Hearing Aid] Your hearing aid app, your car app, your fitness band, your bathroom scale. Those stay on. They're the reason Bluetooth exists in the first place.
+[a: off Coupon Hunter] Store apps, coupon apps, games, and any name you don't recognize? Off. If you switch off the wrong one, the app simply asks you again later.
+[w: fala-596] [a: card guide] Before the last room, a word about The Phone Security Guide. I made it for exactly this kind of housekeeping.
+[w: fala-597] [quadro] It's a workbook you print at home, for iPhone and for Android, with every path written out and a box to check.
+[w: fala-598] [quadro] When Apple moves things again, you'll still know where to look. Link's in the first comment, and atop the description.
+[a: go privacy] [p: Room 5  Calendars] Last room. Calendars. Back to the hallway one more time, and tap Calendars.
+[a: go calendars] Settings. Privacy and Security. Calendars.
+[p: Settings › Privacy & Security › Calendars] Your calendar knows your doctor visits, your trips, and the days nobody will be home. That last one is worth protecting.
+[a: hl Full Access] Full Access means the app can read everything on your calendar, past and future. Add Events Only means it can put something on your calendar, but it can't read anything else.
+[a: check Add Events Only] For an airline app or a restaurant app, Add Events Only is perfect. Your flight time shows up on your calendar, and your other plans stay private.
+[a: check None] And for any app on this list you can't explain, choose None. A coupon app has no business knowing when you'll be out of town. If you're not sure, None is the safe choice. You can always change it later.
+[w: fala-599] And with that, every room in the house has been tidied. Well done, really.
+[a: root] [p: The back door  Settings › Apps › (app name)] One more trick before you go. Sometimes it's easier to check one app at a time. Go back to Settings, scroll all the way to the bottom, and tap Apps.
+[a: go applist] The list is in alphabetical order. Find an app you're not so sure about, like a game you downloaded for the grandkids, and tap it.
+[a: go appperm] Right at the top, you'll see everything that app is allowed to touch. Photos, contacts, Bluetooth, location. All on one screen, instead of five.
+[a: off Bluetooth] Anything you don't like, tap it and change it right here. Settings, Apps, then the name of the app. Check your five favorite apps this way, and you're done.
+Do it with a cup of coffee on a quiet afternoon. It's oddly satisfying, like cleaning out a junk drawer.
+[a: hl Location] While you're on this screen, peek at Location too. If a game says Always, that's a game that knows where you sleep. Change it to Never, or While Using the App.
+[w: fala-600] And when a new app pops up asking for something, Don't Allow is a perfectly polite answer.
+[a: card dontallow] If the app truly needs it later, it will ask again, and you can change your mind in Settings. A flashlight doesn't need your friends. A crossword doesn't need your pictures.
+[w: fala-601] Haven't opened an app in a year? Delete it. A key you throw away can't open anything.
+[a: card summary] [w: fala-602] Here's our checklist, before and after. Contacts went from Full Access to Limited, or None. Photos, to Limited Access.
+[w: fala-603] Local Network, off for apps that don't need your Wi-Fi. Bluetooth, only for the gadgets you really own.
+[a: reveal 5] [w: fala-604] And Calendars, down to Add Events Only, or None. Five rooms, and five keys back in your pocket.
+[w: fala-605] Which room gave you the biggest surprise? Put the room in the comments, and the app too, if you like.
+[w: fala-606] [end] Next time you visit a friend, offer to tidy their rooms too. This is Walt, wishing you a quiet phone.

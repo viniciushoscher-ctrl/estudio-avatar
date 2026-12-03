@@ -1,0 +1,71 @@
+[w: fala-225] Grab a pen and an old envelope. Today we find out how much your iPhone charges you, every single month.
+[w: fala-226] Not a guess. A real number. Most of us think it's a few dollars. Then we add it up.
+[w: fala-227] There are only three places to look. Two are on your phone. The third is a website most people never visit.
+[w: fala-228] By the third place, you'll know your number, and how to ask Apple for some of it back. Let's start counting.
+[a: go settings] [p: Place 1  Your subscriptions list] The first place is in Settings. Find it on your home screen, and tap it.
+[a: go appleacct] Right at the top is your name, with your picture next to it. Tap your name.
+[a: go subs] Then tap Subscriptions. Give it a second or two to load. That little wait is normal.
+[p: Settings › (your name) › Subscriptions] Settings. Your name. Subscriptions. Pause here, if you want to write it down.
+[pausa: 5] [a: hl Active] Under the word Active is everything you're paying for right now. Every line has a name, a price, and the day it renews.
+[w: fala-229] Now let's do the math together, out loud. I'll use the example phone you see on the screen.
+[a: hl PhotoPro Editor] First, a photo editor. Nine dollars and ninety-nine cents a month. On your envelope, write down nine ninety-nine.
+[a: hl Weather Plus] Next, a weather app. Four ninety-nine a month. Nine ninety-nine plus four ninety-nine. That makes fourteen ninety-eight.
+[a: hl iCloud+] And iCloud, where the photos are kept. Two ninety-nine. Add that, and we're at seventeen dollars and ninety-seven cents a month.
+[a: hl Free Trial] Now look at this last line. A puzzle game, on a free trial. When the trial ends, it costs thirty-nine ninety-nine for the year.
+[w: fala-230] That's about three dollars and thirty-three cents a month. So our total is about twenty-one dollars and thirty cents. Every month.
+[w: fala-231] [qr] This code opens my print-at-home workbook, with every step from today. Just point your phone's camera at it.
+[w: fala-232] No rush, the link will wait for you. Now, let's start cutting that twenty-one dollars down.
+[a: go subdetail] [p: Cut  Cancel what you don't use] Ask one question for each line. Did I use this last month? The weather app? Not once. The photo editor? Twice, all year.
+[a: hl Cancel Subscription] So tap one of them. Near the bottom is a red button that says Cancel Subscription. Tap it. If it asks you to confirm, tap Confirm.
+[a: tap Cancel Subscription] Now the line says Expires, with a date. You can usually keep using it until that date, because you already paid for that time.
+[a: hl Expires] And if you ever see no Cancel button at all, look for that word, Expires. It means it's already canceled. Nothing left to do.
+[a: go subs] One careful word about iCloud. That's often where your photos are kept safe. Before you cancel it, be sure you know where your pictures would go.
+[a: hl Free Trial] Now the puzzle game. Apple says to cancel a free trial at least twenty-four hours before it ends, if you don't want to pay.
+[w: fala-233] My own rule is two days early. Put a reminder on your calendar the same day you start the trial.
+And before you say yes to any free trial, read the small print on that screen. It tells you the price after the free part, and if it's monthly or yearly.
+[a: home] [p: Place 2  Your purchase history] The second place shows things the subscriptions list doesn't. Go home, and open the App Store. It's blue, with a white letter A.
+[a: go appstore] Up in the top right corner, there's a small circle with your picture or your initials. Tap it.
+[a: go account] Then tap Purchase History. On some iPhones, you tap Apps and Purchase History first, and then Purchase History.
+[p: App Store › (your picture) › Purchase History] App Store. Your picture. Purchase History. Jot it down next to your numbers.
+[pausa: 5] [a: go history] This is every charge, with a date and a price. Apps, subscriptions, movies, books, and the little extras people buy inside games.
+[a: hl Last 90 Days] At the top, it says Last Ninety Days. Tap that to look further back, a whole year or more.
+[w: fala-234] Here's what to look for. The same price, on the same day, month after month. That's a subscription, every time.
+[a: hl Coins] And on my example phone, here's a surprise. A card game. Ninety-nine cents. Four times last month. Those are coins, bought inside the game.
+[w: fala-235] Four times ninety-nine cents is almost four dollars. Somebody loves that game. I have a feeling it was a grandchild.
+[a: hl Search] A little trick. If your bank statement shows an amount you don't recognize, type that amount in the search box. The charge pops up, with the name of the app.
+And if it isn't on this list at all, it may be on another Apple account in your house, like your spouse's. Or it may not be from Apple. Then call your bank.
+[a: root] [p: Lock it  Face ID for purchases] So let's make sure nothing gets bought without you. Go back to Settings, scroll down, and tap Face ID and Passcode.
+[a: go facepass] Type your passcode. On iPhones with a Home button, it's called Touch ID and Passcode. It works the same way.
+[a: hl iTunes & App Store] Under Use Face ID For, find the switch for iTunes and App Store. On some iPhones the name is a little different, but it's in this same list.
+[p: Settings › Face ID & Passcode › iTunes & App Store] [a: on iTunes & App Store] Turn it on, so it's green. Now every purchase needs a double click on the side button, and your face. Even free apps.
+[a: go mediapurch] Prefer typing a password? Turn that switch off instead. Then go to Settings, your name, Media and Purchases, Password Settings, and choose Always Require.
+[w: fala-236] Before we visit the third place, a quick word about something I made for you.
+[w: fala-237] [a: card guide] It's called The Phone Security Guide. A workbook you print at home, for iPhone and for Android.
+[w: fala-238] [quadro] Every step has the full path written out, and a little box to tick. Menus move around after updates. Paper doesn't.
+[w: fala-239] [quadro] You'll find the link pinned in the comments, and again right under this video. Now, place three. The money back.
+[a: card refund] [p: Place 3  reportaproblem.apple.com] The third place isn't in Settings at all. It's a website. And it's where you ask Apple for a refund.
+[a: go safari] Open Safari. That's the blue compass. Tap the address bar at the bottom, and type report a problem dot apple dot com.
+[p: reportaproblem.apple.com] Report a problem, all one word, dot apple dot com. Take a moment, and write that one on your envelope too.
+[pausa: 5] [a: go reportproblem] Sign in with the same Apple account you use on your iPhone. If a code shows up on your phone, type it in.
+[a: hl Request a refund] You'll see a box that says I'd like to. Tap it, and choose Request a refund.
+[a: hl Choose reason] Then pick the reason. For example, a child bought it without my permission. Or, I didn't mean to buy this. Tap Next.
+[a: hl Submit] Choose the purchase from the list. In our example, those game coins. Tap Submit. That's the whole thing.
+If you can't see the charge yet, it may still be pending. Try again in a day or two. And don't wait for months. A fresh charge is much easier to explain.
+[w: fala-240] Apple doesn't say yes to every request. But asking costs nothing, and the sooner you ask, the better.
+Apple says to check back in a day or two for the answer. If it's a yes, the money goes back to the card you paid with. Sometimes it takes a few more days to show up.
+[a: go mail] [p: Careful  Fake renewal emails] Now, one warning about Apple charges. Some of them aren't real. You may get an email that says, your subscription renewed for three hundred ninety-nine dollars. Call us to cancel.
+That's a scam. There's usually no charge at all. They want you on the phone, so they can talk you out of your bank details, or into handing over your computer.
+[w: fala-241] So don't call that number, and don't tap that link. Go back to place one instead. Your own Subscriptions list.
+[a: go subs] If the charge isn't on that list, it's not an App Store subscription. And if you're still worried, call your bank, with the number on the back of your card.
+[a: card receipt] [p: Our example  before and after] Now let's finish our math. We started at about twenty-one dollars and thirty cents a month.
+[a: hl Total] We canceled the photo editor and the weather app. We stopped the puzzle game before it charged us. We kept iCloud, for the photos. That's two ninety-nine a month.
+[w: fala-242] That's a little over eighteen dollars a month back in your pocket. Over a year, more than two hundred dollars.
+[w: fala-243] Your numbers will be different, of course. But now you know exactly where to look.
+[a: card summary] [w: fala-244] Now, a quick quiz. No peeking. Where is the list of every subscription you pay for?
+[a: reveal 1] Settings. Your name. Subscriptions.
+[a: reveal 2] Where do you see every charge, even game coins? The App Store. Your picture. Purchase History.
+[a: reveal 3] When do you cancel a free trial? Two days before it ends.
+[a: reveal 4] Where do you ask for your money back? Report a problem dot apple dot com.
+[a: reveal 5] [w: fala-245] And what stops anyone buying on your phone? Face ID for purchases. Five for five? Well done.
+[w: fala-246] So, what was your monthly number? Round it to the nearest dollar. Tell me below. I read every comment.
+[w: fala-247] [end] Now go spend that money on something nicer. A good pie, maybe. See you next time.

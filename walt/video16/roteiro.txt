@@ -1,0 +1,64 @@
+[w: fala-315] Your suitcase is packed. Pills, glasses, the charger. But your iPhone itself is about to travel with a few doors wide open.
+[w: fala-316] At a busy gate, a stranger can try to send a picture straight onto your screen. You never asked for it.
+[w: fala-317] And that free airport Wi-Fi with the official name? Anybody with a laptop can make one that looks just the same.
+[w: fala-318] So let's pack your phone like a suitcase. Three stops. Your kitchen table, the airport, and the hotel room.
+[a: home] [p: STOP ONE  Before you leave the house] Stop one is the kitchen table. Do this part at home, before the taxi honks. Find Settings on your home screen. It's the app with the little gears.
+[a: go settings] Tap it. Now scroll down just a little, and tap General.
+[a: go general] Inside General, look for AirDrop. It's a few rows down, a little below Software Update. Tap it.
+[a: go airdrop] So the path is Settings, then General, then AirDrop. Three taps, that's all.
+[p: Settings › General › AirDrop] Grab a pen, if you'd like to jot that down.
+[pausa: 5] [a: hl Everyone for 10 Minutes] AirDrop is how one iPhone hands a photo to another iPhone, right through the air. No phone number, no email. The other person just has to be nearby. Like at a gate full of travelers.
+[a: check Contacts Only] You'll see three choices. Receiving Off. Contacts Only. And Everyone for Ten Minutes. Tap Contacts Only, so the check mark jumps next to it.
+Now only people saved in your Contacts can send you something. The fellow in seat fourteen B can't even find your phone in his list.
+[a: hl Everyone for 10 Minutes] Everyone for Ten Minutes is for the rare day you really want a photo from somebody new. After ten minutes, your phone switches back on its own.
+[w: fala-319] [qr] Before we go on, every step from today is in a workbook you print at home. Point your camera right here.
+[w: fala-320] No rush. The page opens by itself. Okay, we're still at the kitchen table. Let's look a little lower on this screen.
+[a: hl Bringing Devices Together] Under a heading called Start Sharing By, there's a switch named Bringing Devices Together. That's the switch behind something called NameDrop.
+NameDrop lets two iPhones trade contact cards when you hold the tops of the phones very close together. Both phones have to be unlocked, and almost touching. So it isn't a big danger.
+Some couples use it at church, or at a reunion, to swap numbers with a new friend. It's handy. Your contact card glows onto the other screen.
+You still pick what goes out. You can choose Receive Only, and keep your own card to yourself. And it never sends your photos or your messages.
+[a: off Bringing Devices Together] But in a crowded line, with a phone in every hand, some folks would rather it stayed quiet. If you never use it, you can turn this switch off. Nothing else stops working.
+[w: fala-321] My own rule is easy. If I don't know what a switch does, and I never use it, it gets a vacation.
+[a: root] [p: Settings › Wi-Fi › Ask to Join Networks] Two more things before you zip up the bag. Go back to the main Settings screen, and tap Wi-Fi, right near the top.
+[a: go wifi] Scroll all the way down, past your home network and past the list of other networks. At the very bottom, you'll find Ask to Join Networks. Tap it.
+[a: go askjoin] There are three choices. Off. Notify. And Ask. Choose Ask.
+[a: check Ask] Now, in a strange place, your phone asks you before it joins any new network. It won't wander off on its own. You're the one holding the leash.
+Notify just puts a little message on the screen when free Wi-Fi is nearby. Off keeps the phone quiet. Ask is the only one where you decide, every single time.
+[a: back] [a: hl Auto-Join Hotspot] Just below is Auto-Join Hotspot. That's for borrowing Internet from a family member's phone. Set it to Ask to Join, so that you always decide.
+[a: hl Edit] Last thing at the table. Tap Edit, up in the top corner of the Wi-Fi screen. Your phone may ask for your face or your passcode. That's normal.
+[a: go knownnet] [p: Settings › Wi-Fi › Edit › Known Networks] This list is called Known Networks. Every Wi-Fi your phone has ever joined. The hotel from two summers ago. The hospital waiting room. The coffee shop downtown.
+[w: fala-322] Your phone remembers every one of them. And when it sees one of those names again, it can hop right on.
+[a: hl Airport Free WiFi] Here's the catch. A crook can name his own network after a place your phone already knows, especially an open one with no password. Your phone may connect without asking you.
+[a: go netinfo] So tap the little letter i in a circle, next to a public one, like a hotel or an airport. Then tap Forget This Network, and confirm.
+[a: tap Forget This Network] Keep your home, and your daughter's house. Clear out the hotels, the stores, and the airports. It takes about a minute, like cleaning out a junk drawer.
+[w: fala-323] There you go. The bag is zipped, and your phone is ready to leave the house. Next stop, the airport.
+[a: card airport] [p: STOP TWO  At the airport] You're at the gate, an hour early, like always. Coffee in one hand. And a little box pops up. Somebody wants to AirDrop you a picture.
+With Contacts Only, a stranger shouldn't be able to reach you at all. But if a box ever does show up, it gives you a small preview first, with two buttons. Tap Decline. That's the whole job.
+[w: fala-324] Don't open it just to see what it is. Curiosity is exactly what the sender is counting on.
+[a: go wifi] Now the Wi-Fi. You look at the list, and see three networks that all sound official. Free Airport WiFi. Airport Guest. Airport Free Internet. Which one is real?
+[w: fala-325] Honestly? You can't tell from the name. Anybody can call a network anything. Like a stranger in a borrowed uniform.
+So look for a sign on the wall, or ask the person at the gate desk for the exact name. Then pick that one, letter for letter.
+[a: go netinfo] [p: Settings › Wi-Fi › ⓘ › Private Wi-Fi Address] Once you've joined it, tap the little i next to its name. Find Private Wi-Fi Address, and tap that.
+[a: go privaddr] On newer iPhones, you'll see three choices. Off. Fixed. And Rotating. For an airport or a hotel, choose Rotating.
+[a: check Rotating] Every phone shows a sort of name tag to each network it joins. Rotating means your phone shows a made-up name tag, and swaps it for a fresh one every so often. So it's harder to recognize you from trip to trip.
+On older iPhones, it's a single switch called Private Address, or Private Wi-Fi Address. Just make sure it's on. And your home network can stay exactly the way it is.
+[a: card bank] And here's the airport habit I'd underline twice. For your bank, or anything with a password, turn Wi-Fi off and use your phone's own cell signal. For money matters, that's the safer road.
+One more airport habit, while we're here. Those charging spots with loose cables hanging out. Skip the strange cables. Bring your own charger, and plug it into a regular wall outlet.
+[w: fala-326] [a: card guide] Now, a quick word while we wait to board. Menus like these move around with every update.
+[w: fala-327] [quadro] So I wrote it all down in The Phone Security Guide. It's a workbook you print at home, for iPhone and Android.
+[w: fala-328] [quadro] Each setting has the whole path, and a little box to tick. You'll find the link pinned in the first comment.
+[a: card hotel] [p: STOP THREE  At the hotel] Stop three. You've checked in, your shoes are off, and you'd like to call the grandkids on video. Time for the hotel Wi-Fi.
+[w: fala-329] Before you pick a network, call the front desk. Ask them for the exact name. Same trick as the airport.
+[a: go wifi] Look at the list. A little lock next to a name means it needs a password. No lock means it's open to anybody. The open ones are the ones to be careful with.
+Many hotels show you a welcome page after you join. They might ask for your room number and your last name. That part is normal.
+[w: fala-330] But if that page wants a credit card, or wants you to download an app, stop. Go ask a real person.
+And if the room phone rings, and somebody says they're the front desk and needs your card number again, hang up. Call the desk yourself, from the room phone.
+[a: go netinfo] Here's one more setting, for while you're there. Tap the little i next to the hotel network. You'll see a switch called Auto-Join.
+[a: off Auto-Join] [p: Settings › Wi-Fi › ⓘ › Auto-Join] Turn it off. Now your phone only joins that network when you tap it yourself. It won't grab it again next year, if you ever come back.
+[a: hl Forget This Network] And on checkout morning, before you hand in the key card, open that same screen and tap Forget This Network. Thirty seconds. Done.
+[w: fala-331] Think of it like taking your toothbrush out of the bathroom. You don't leave a piece of yourself behind.
+[a: home] And when you're back home, unpacked, with your feet up, give the phone one quick look. Open the Known Networks list again, and clear out anything from the trip you forgot.
+[a: card summary] [w: fala-332] Here's your packing list. Before you leave. AirDrop on Contacts Only. NameDrop, your choice. Wi-Fi set to Ask.
+[a: reveal 5] [w: fala-333] Old networks cleared out. And at the airport and the hotel, a rotating private address. Check, check, and check.
+[w: fala-334] Where are you headed this holiday? Tell me below. I read every comment.
+[w: fala-335] [end] Safe travels, hug the grandkids for me, and keep that phone close. I'll see you in the next one.

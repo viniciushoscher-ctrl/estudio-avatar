@@ -1,0 +1,59 @@
+[w: fala-375] It's a quiet Tuesday morning. You're home alone. Your slipper catches the edge of the rug, and down you go.
+[w: fala-376] Your hip hurts. You can't get up. Your phone is in your robe pocket. What happens in the next ten minutes?
+[w: fala-377] That depends on what you set up today. So let's live that morning, minute by minute, and get your phone ready.
+[w: fala-378] First, something most people don't know. Your iPhone can't feel a fall by itself. It needs one move from you.
+[a: go settings] [p: 0:00  On the floor  ·  the squeeze] That move is a squeeze, and we're going to make sure it works. Open Settings, and scroll down to Emergency SOS. Its icon is red, with the letters S O S.
+[a: go sos] Let me say that again. Settings. Emergency SOS. It's right there in the main list.
+[p: Settings › Emergency SOS] Take a moment and jot that down.
+[pausa: 5] [a: on Call with Hold and Release] At the top, you'll see Call with Hold and Release. Make sure it's green. On most phones, it's on already.
+[a: hl Call with Hold and Release] So, back on the kitchen floor. You reach into your pocket, and you press and hold the button on the right side, and either volume button on the left. Both at once.
+You keep holding. The screen changes, and a countdown starts. When it ends, you let go, and your phone calls emergency services. You never had to unlock it. You never had to dial.
+[a: on Call with 5 Button Presses] Now, right below, there's Call with Five Button Presses. Turn this one on too. Then you can press the side button five times, quickly, and the same call starts.
+[w: fala-379] Why both? Because your hands may be shaking. On a bad morning, one way might work when the other doesn't.
+In a few countries, it's three quick presses instead of five. Whatever your screen says, that's the right number for your phone.
+[w: fala-380] [qr] Everything we set up this morning is in a workbook you print at home. Hold your camera up to this code.
+[w: fala-381] Go ahead, I'll wait. Alright. Back on the floor. The countdown has started. Let's talk about the next ten seconds.
+[a: hl Call Quietly] [p: 0:10  The countdown] During the countdown, your phone plays a loud warning sound. On this same screen there's a switch called Call Quietly. That one turns the sound off.
+Leave it off, unless you have a special reason. The loud sound tells you the call is coming, and it lets anyone in the next room hear that something's wrong.
+[a: hl Call with Hold and Release] And if you squeezed by mistake, while you were reaching for the remote? No harm. Let go before the countdown ends, and nothing is called. If a Stop button shows up, tap it.
+[w: fala-382] Can't reach the buttons? If Siri is turned on, you can also just say, Siri, call nine one one.
+[a: card call] [p: 1:00  The call connects] Now it's one minute in. A calm voice answers. If you can talk, tell them where you are, what happened, and whether your front door is locked. If you can't talk, stay on the line. Don't hang up.
+The call is going in. But here's the part most people miss. The moment that call ends, your iPhone sends a text message to the people you picked as your emergency contacts.
+[w: fala-383] Your daughter's phone buzzes at work. It says you called for help. And it includes where you are.
+[a: hl Emergency Contacts] For a while after that, it keeps sending her updates if your location changes. You don't dial a second number. You don't say a word. But only if those contacts are set up. So let's set them up.
+[a: go sos] [p: Settings › Emergency SOS › Emergency Contacts in Health] Stay on the Emergency SOS screen, and scroll down. Tap Set Up Emergency Contacts in Health. On some phones, it says Edit Emergency Contacts.
+[a: go medicalid] That opens your Medical ID, in the Health app. Tap Edit, at the top right. Then scroll down to Emergency Contacts.
+[a: hl add emergency contact] Tap the green plus button, next to Add Emergency Contact. Choose someone from your contacts, and pick how they're related to you. Daughter. Son. Neighbor. Friend.
+[pausa: 5] [a: tap Done] Add two or three people. Their numbers just need to be saved in your Contacts first. Then tap Done at the top. Pick people who keep their phones close, and who would pick up at two in the morning.
+[w: fala-384] A good neighbor belongs on that list. Your son three states away can worry. Your neighbor can knock on the door.
+[a: card medicalid] [p: 10:00  Help arrives] Ten minutes in. There's a knock, and the paramedics come in. They can see your Medical ID from your locked phone. Your medicines, your allergies, who to call.
+That only works if one switch is on. In your Medical ID, while you're in Edit, look for Show When Locked, and make sure it's green.
+[w: fala-385] We filled in that Medical ID together in my earlier video. The link to it is in the description.
+[w: fala-386] So that's the morning at home. But what if it hadn't happened at home? Let's change the story three times.
+[a: home] [p: What if  ·  on your evening walk] Story two. You go for a walk around the lake, alone, like you do every evening. Nobody knows you went. For this one, open the Messages app. The green one with the white speech bubble.
+[a: go msgthread] Open a conversation with someone you trust. Then tap the plus button, next to the box where you type, and tap Check In. If you don't see it, tap More, and it's in there.
+[a: go checkin] [p: Messages › (your person) › + › Check In] Tap Edit. Choose When I Arrive and pick home. Or choose After a Timer, and set it for, say, one hour. Then tap Send.
+[a: card checkin] When you get home, your phone tells her by itself. If you don't make it, and you don't answer when your phone checks on you, she gets an alert, and she can see where you are.
+[a: hl Check In] The first time, it asks how much to share. Limited is fine. Both of you need iPhones, with a recent update. And yes, she can send you one too.
+If you stop making progress toward home, your phone asks you first, before it alerts anybody. And you can always add more time if the walk runs long. It's just as handy for a drive home after dark, or a trip across town to the doctor.
+[w: fala-387] I like this for anyone who lives alone. It's a quiet little promise. If I don't get home, someone will know.
+[a: go sos] [p: What if  ·  in the car] Story three. You're in the car, and somebody runs a red light. Back in Settings, Emergency SOS, scroll down to Call After Severe Crash. Make sure it's green.
+[a: card crash] That's Crash Detection, on iPhone fourteen and newer. If your phone senses a bad crash, it sounds an alarm and shows a message. If you don't answer, it counts down, and then it calls for help, and texts those same contacts.
+It works whether you're driving or riding along, in your car or somebody else's. If your phone is older, you won't see this switch, and that's alright.
+[w: fala-388] If you're fine, tap Cancel. Nobody will be cross with you. A false alarm beats a silent phone.
+[a: card satellite] [p: What if  ·  no signal at all] Story four. A back road, or a long drive through the desert. No bars, no Wi-Fi. On iPhone fourteen and newer, in the United States and some other countries, your phone can text emergency services through a satellite.
+[a: hl satellite] If you call nine one one and it can't connect, your phone offers to try by satellite. You answer a few quick questions, then it shows you where to point the phone. You need to be outside, with open sky. Trees and tall buildings can get in the way.
+On newer iPhones, in some places, you can even send a regular text to family by satellite. But in an emergency, nine one one always comes first.
+[w: fala-389] Apple has a practice demo, so you can try it at home without calling anybody. The link is in the description.
+[a: home] [p: Practice  ·  the safe squeeze] Now, let's practice the squeeze, safely, right now. Press and hold the side button and one volume button, only until the screen changes. Then let go.
+[a: card practice] You'll see some sliders. Slide to Power Off. Medical ID. Emergency Call. Don't slide anything. Just tap the X, or Cancel, at the bottom. Nothing was called.
+[w: fala-390] The call only starts if you keep holding through the countdown. A quick squeeze is safe practice.
+And if you ever do call by accident, don't hang up. Stay on the line, and tell them you're okay. That's what they'd want you to do.
+Practice once a month, maybe on the first. It takes ten seconds, and after a few times, your hands will remember without you.
+[a: card summary] [w: fala-391] Let's rewind that Tuesday. Squeeze. Countdown. Call. Texts to your family. Help at the door. Every minute, your phone was ready.
+[a: reveal 5] [w: fala-392] Hold and Release, five presses, emergency contacts, Crash Detection, and Check In. That's what made it work.
+[w: fala-393] [a: card guide] If you'd like it all on paper, I wrote The Phone Security Guide. It's a workbook you print at home.
+[w: fala-394] [quadro] It covers iPhone and Android, with each path spelled out and a box to tick. The link is in the first comment.
+[w: fala-395] If you only do one thing tonight, call the person you'd want first, and tell them they're on your list.
+[w: fala-396] And once you've practiced the squeeze, type the word done in the comments. I'll be cheering you on.
+[w: fala-397] [end] Show this to someone who lives alone. It might matter someday. I'm Walt. Take care of yourself.

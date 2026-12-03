@@ -1,0 +1,69 @@
+[w: fala-675] Christmas morning. Wrapping paper everywhere, and your grandson tugs your sleeve. Can I play a game on your phone?
+[w: fala-676] You say yes, of course. Ten minutes later, he's wandered into your text messages, your photos, and your email.
+[w: fala-677] He doesn't mean any harm. Little ones tap everything. So let's get your phone ready before the doorbell rings.
+[w: fala-678] It takes about five minutes. Four little locks. And the last one ends the begging for one more level.
+[a: home] [p: Minute 1  Lock your private apps] Minute one. Start right on your Home Screen, where all your little app pictures live. Find the app you'd least like a child to open. Messages, maybe, or your bank.
+[a: hold Messages] Put your finger on that app, and keep it there. Don't tap. Hold. After a second or two, a small menu appears.
+[a: hl Require Face ID] Near the bottom of that menu, tap Require Face ID. The phone asks you to confirm. Tap Require Face ID once more.
+[a: hl Require Face ID] Once more, slowly. Hold the app. Require Face ID. Confirm.
+[p: Hold the app › Require Face ID] Grab a pen if you like, and jot that down.
+[pausa: 5] [a: lockdemo] Now watch what happens when somebody else taps Messages. The phone looks for a face. Not his face. Yours. And the app stays shut.
+And a nice extra. What's inside a locked app stays out of your notification previews, and out of search.
+[w: fala-679] Do that for every app that's just for grown-ups. Your email. Your bank. Your doctor's office app.
+[a: hold App] [p: Hold the app › Hide and Require Face ID] Some apps, you'd rather the kids not even see. Hold that app, and this time choose Hide and Require Face ID. Look at the phone, then tap Hide App.
+[a: go applibrary] Nothing gets deleted. The app moves into a folder named Hidden, at the very bottom of the App Library. That's the screen past your last page, when you keep swiping left.
+[w: fala-680] Small catch. Only apps you downloaded yourself can be hidden. The ones that came with the phone stay put.
+[w: fala-681] [qr] Every lock in this video is in a workbook you print at home. Aim your phone's camera right here.
+[w: fala-682] No rush. Let the link open. Then come on back, because minute two is all about your pictures.
+[a: go settings] [p: Minute 2  Lock the photo albums] Minute two. Open Settings now. Scroll all the way down, and tap Apps.
+[a: go apps] The list is in alphabetical order. Slide down to Photos, and tap it.
+[a: go photossettings] Look for a switch named Use Face ID. On older iPhones, Photos sits right in the main Settings list instead.
+[a: hl Use Face ID] Here's the trail one more time. Settings. Apps. Photos. Use Face ID.
+[p: Settings › Apps › Photos › Use Face ID] Jot it down, if that helps.
+[pausa: 5] [a: on Use Face ID] It should be green. On most newer phones, it already is. But it gets switched off by accident more than you'd think, so it's worth a peek.
+[w: fala-683] Why bother? Because a child scrolling your pictures will find two folders you'd rather keep closed.
+[a: go photosapp] [a: hl Recently Deleted] The first is Recently Deleted. A deleted picture isn't gone right away. It waits there for thirty days, in case you change your mind.
+[a: hl Hidden] The second is Hidden. With this switch on, both of those folders ask for your face first. Without it, they open for any little finger.
+[a: hl Hide] And if there's a picture you'd simply rather not show, hold it in Photos, and tap Hide. It slides into that Hidden folder. Still yours. Just out of sight.
+[a: go photossettings] [a: hl Show Hidden Album] Want to go one step further? Back in Settings, Apps, Photos, there's a switch called Show Hidden Album. Turn it off, and the Hidden folder doesn't even appear in your albums. You can switch it back on anytime.
+[a: go applibrary] [a: hl Hidden] One more thing about those hidden apps from minute one. If you ever forget what you tucked away, open Settings, tap Apps, and look for Hidden Apps at the top. There's your list.
+[w: fala-684] Two minutes done. Your apps and your albums are locked. Now, my favorite one for little ones.
+[a: go settings] [p: Minutes 3 and 4  Guided Access] Minutes three and four. This one takes a bit longer, so I'm giving it two. In Settings, tap Accessibility. It's the blue icon with a small person in a circle.
+[a: go accessibility] Scroll to the very bottom, to the section called General. Tap Guided Access.
+[a: go guidedaccess] [a: on Guided Access] Turn on the switch at the top. Nothing happens yet. It just sits ready, until you call for it.
+[a: hl Passcode Settings] Tap Passcode Settings, and turn on Face ID. That way, only your face can switch it off. You can also set a separate Guided Access passcode, if you'd rather use a number.
+[a: hl Guided Access] Settings. Accessibility. Guided Access. That's the whole trip.
+[p: Settings › Accessibility › Guided Access] Pen ready? Write it on your list.
+[pausa: 5] [a: go photosapp] Now, how to use it on Christmas morning. Open the game, or the cartoon, the child wants. Then press the side button three times, quickly. That's the long button on the right edge.
+[a: hl Start] A Guided Access screen slides up. If the triple click already does something else, like the Magnifier, a small menu shows first. Just choose Guided Access.
+[a: tap Options] Tap Options at the bottom. On some updates, it's called Session Settings. In here you can turn off the volume buttons, or set a time limit. Tap Done. Then tap Start, at the top right.
+[a: hl Time Limit] That time limit is handy, by the way. Set it for twenty minutes, and when the time runs out, the game stops and waits for you. You don't have to be the one who says it.
+[a: hl Guided Access started] It works in almost any app. A drawing app, a puzzle, a cartoon. Now hand it over. The phone is locked inside that one app. No swiping out. No Home Screen. No wandering into your messages.
+[a: tap End] When playtime is over, triple click the side button again, and look at the phone. Or type your passcode, and tap End.
+[w: fala-685] It's like handing a child one toy, instead of the key to your whole house.
+[w: fala-686] One honest warning. Emergency features may not work while it's running. So end it once the game is done.
+[a: tap Options] And a tip for showing just one picture. Open that photo, start Guided Access, tap Options, and turn off Touch. Now Aunt Linda can admire the baby, but she can't swipe to the next one.
+[w: fala-687] Four minutes in, and look how much we've done. Your phone is ready for a busy house.
+[a: home] [p: Bonus  Lock a private note] Here's a small bonus before the last minute. Open the Notes app. That's the yellow and white one. Find a note with private things in it. Your medicines, your doctors, the bills.
+[a: tap Lock] Tap the button with three dots at the top, and tap Lock. The first time, it asks how you'd like to lock your notes. Choose your iPhone passcode. Nothing new to remember.
+[a: hl Locked] Now that note shows only its title. The rest waits for your face. So give it a title that helps you, but not a stranger. Bills, instead of Bank Password.
+[w: fala-688] [a: card guide] And while we're here, a word about The Phone Security Guide, the workbook I mentioned.
+[w: fala-689] [quadro] You print it at home. It covers iPhone and Android, so it works for the whole family.
+[w: fala-690] [quadro] Each lock from today has its full path, and a little box you tick when it's done.
+[w: fala-691] [quadro] You'll find the link at the top of the description, and in the first comment. Alright. Minute five.
+[a: go settings] [p: Minute 5  A game time limit] Minute five. The games. In Settings, tap Screen Time. Purple icon, with a little hourglass.
+[a: go screentime] If you've never used it, tap Turn On Screen Time, then Continue, and choose This is My iPhone.
+[a: go applimits] Tap App Limits, then Add Limit. Put a check next to Games, and tap Next. Choose how long. Half an hour a day is a good start. Then tap Add.
+[a: hl App Limits] So that's Settings. Screen Time. App Limits. Add Limit.
+[p: Settings › Screen Time › App Limits] Add that one to your list, too.
+[pausa: 5] [a: tap Lock Screen Time Settings] Now the important part, because grandkids are clever. Go back one screen, and tap Lock Screen Time Settings. Choose a four digit code that's different from your phone passcode. Keep it on paper, at home.
+[a: hl Lock Screen Time Settings] On older iPhones, that button is called Use Screen Time Passcode. It does the same job.
+[a: hl Block at End of Limit] When the half hour is up, the games stop. Only your code adds more time. You're not the bad guy anymore. The phone is.
+[a: go screentime] [a: hl Always Allowed] And don't worry about your own phone calls. The limit only touches the games you checked. Calls, messages, and everything else work the way they always do.
+[a: hl Daily Average] Curious how long they played? The chart at the top of the Screen Time page shows the day's total, app by app. It's a fun thing to show them at dinner.
+[w: fala-692] No more arguing over one more level. The phone says no, so you don't have to.
+[a: card summary] [a: reveal 2] [w: fala-693] Here's your checklist for before the doorbell rings. Private apps locked or hidden. Photo albums behind your face.
+[a: reveal 4] [w: fala-694] Guided Access ready for the cartoon. Game time capped, with a code only you know.
+Copy that list onto the back of a Christmas card, and tick each one off tonight. Then, when the little ones come running in, the phone is ready, and so are you.
+[w: fala-695] Which grandchild is the fastest little tapper in your family? Tell me their age in the comments.
+[w: fala-696] [end] Merry Christmas to you and yours. Now go lock that bank app before they get there.

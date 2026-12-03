@@ -1,0 +1,194 @@
+name: Walt áudio
+run-name: Walt áudio vídeo ${{ inputs.video || 'fila' }}${{ inputs.linhas && ' (refazer)' || '' }}
+
+# Áudio completo de um vídeo do Walt (vídeos 10 em diante): um wav por linha de walt/videoNN/roteiro.txt,
+# narração E falas do Walt na câmera, na voz 3 aprovada (Qwen3-TTS clonando walt-c + 50% walt-b, tom -0,7,
+# ritmo 0,88), 8 takes por linha escolhidos pela semelhança com a voz aprovada, Resemble Enhance, EQ,
+# 48 kHz, -16 LUFS. Depois confere cada linha (Whisper, ECAPA, tom, rouquidão, DNSMOS), refaz sozinho as
+# reprovadas com 24 takes (até 2 rodadas) e publica tudo na Release "walt-videoNN-audio".
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "número do vídeo, ex. 10"
+        required: true
+      linhas:
+        description: "só refazer estas linhas, ex. 3 17 40 (vazio = todas)"
+        default: ""
+      rodada:
+        description: rodada de refação (uso interno)
+        default: "0"
+  push:
+    branches: [claude/project-thread-xbmxc5]
+    paths: [walt/audio/disparo.txt]
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  V: ${{ inputs.video }}
+
+jobs:
+  planejar:
+    runs-on: ubuntu-latest
+    outputs:
+      videos: ${{ steps.p.outputs.videos }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$V" ]; then echo "videos=[\"$V\"]" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # push do disparo.txt: dispara um run por vídeo listado (cada vídeo termina e publica sozinho)
+          for v in $(cat walt/audio/disparo.txt); do
+            gh workflow run walt-audio.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f video=$v
+            sleep 2
+          done
+          echo "videos=[]" >> "$GITHUB_OUTPUT"
+
+  voz:
+    needs: planejar
+    if: needs.planejar.outputs.videos != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-v1-asr
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq sox ffmpeg > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile librosa faster-whisper speechbrain speechmos
+      - run: |
+          N=$(echo "${{ inputs.linhas }}" | wc -w)
+          if [ "$N" -gt 0 ] && [ "$N" -le "${{ matrix.parte }}" ]; then echo "nada nesta parte"; exit 0; fi
+          PARTES=12; [ "$N" -gt 0 ] && [ "$N" -lt 12 ] && PARTES=$N
+          LINHAS="${{ inputs.linhas }}" TAKES=${{ inputs.linhas && 24 || 8 }} CREAK_PESO=${{ inputs.linhas && 120 || 40 }} CREAK_PARA=${{ inputs.linhas && 0.05 || 1 }} SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
+            python motor/voz_hiroshi.py "walt/video$V/roteiro.txt" saida --parte ${{ matrix.parte }} --partes $PARTES
+      - name: Tom -0,7 e ritmo 0,88 (rubberband, formantes preservados)
+        run: |
+          shopt -s nullglob
+          for f in saida/*.wav; do
+            C=0; [ -f "${f%.wav}.st" ] && C=$(cat "${f%.wav}.st")
+            P=$(python3 -c "print(2**((-0.7+$C)/12))")
+            ffmpeg -loglevel error -y -i "$f" -af "rubberband=pitch=$P:tempo=0.88:formant=preserved:pitchq=quality:window=standard" -ar 24000 "$f.tmp.wav"
+            mv "$f.tmp.wav" "$f"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bruto-${{ matrix.parte }}
+          path: saida/*.wav
+          if-no-files-found: ignore
+
+  hd:
+    needs: voz
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/download-artifact@v4
+        id: baixa
+        continue-on-error: true
+        with:
+          name: bruto-${{ matrix.parte }}
+          path: bruto
+      - if: steps.baixa.outcome != 'success'
+        run: echo "parte sem falas" && exit 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - if: steps.baixa.outcome == 'success'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/torch
+            ~/.cache/huggingface
+          key: resemble-enhance-v1
+      - if: steps.baixa.outcome == 'success'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q torch==2.1.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cpu
+          DS_BUILD_OPS=0 pip install -q resemble-enhance
+      - if: steps.baixa.outcome == 'success'
+        name: Resemble Enhance (CPU)
+        run: resemble-enhance bruto realcado --device cpu
+      - if: steps.baixa.outcome == 'success'
+        name: EQ leve, 48 kHz, -16 LUFS
+        run: |
+          mkdir -p hd
+          for f in bruto/*.wav; do
+            n=$(basename "$f"); src="realcado/$n"; [ -f "$src" ] || src="$f"
+            ffmpeg -loglevel error -y -i "$src" -af "highpass=f=70,equalizer=f=3200:t=q:w=1.2:g=1.5,loudnorm=I=-16:TP=-1.5:LRA=11" -ar 48000 -ac 1 "hd/$n"
+          done
+      - if: steps.baixa.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: hd-${{ matrix.parte }}
+          path: hd/
+
+  pacote:
+    needs: hd
+    if: ${{ !cancelled() && needs.hd.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: walt-video${{ inputs.video }}-audio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hd-*
+          path: novos
+          merge-multiple: true
+      - name: Junta com a versão já publicada (quando é refação)
+        run: |
+          mkdir -p hd
+          if [ -n "${{ inputs.linhas }}" ] && gh release download "$TAG" -p "walt-video$V-audio.zip" -D antigo --repo "$GITHUB_REPOSITORY"; then
+            unzip -q antigo/*.zip -d antigo/x
+            cp antigo/x/linhas/fala-*.wav hd/
+          fi
+          cp novos/*.wav hd/
+          ls hd | wc -l
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: walt-pacote-v1
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg zip > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q soundfile librosa faster-whisper speechbrain speechmos
+      - name: Confere cada linha e empacota
+        run: python walt/audio/pacote.py "walt/video$V/roteiro.txt" hd pacote | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Publica na Release
+        run: |
+          cp "walt/video$V/cenas.md" "walt/video$V/youtube.md" "walt/video$V/resumo.json" pacote/ 2>/dev/null || true
+          (cd pacote && rm -f ../walt-video$V-audio.zip && zip -qr ../walt-video$V-audio.zip linhas walt manifest.json relatorio.md roteiro.txt refazer.txt cenas.md youtube.md resumo.json)
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Walt vídeo $V: áudio (roteiro, narração e falas)" --notes "Ver walt/README-comfyui.md na branch $GITHUB_REF_NAME."
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber "walt-video$V-audio.zip" pacote/previa.mp3 pacote/manifest.json pacote/relatorio.md
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file pacote/relatorio.md
+      - name: Refaz as linhas reprovadas (24 takes, até 2 rodadas)
+        run: |
+          R=$(cat pacote/refazer.txt); RODADA=${{ inputs.rodada }}
+          if [ -n "$R" ] && [ "$RODADA" -lt 2 ]; then
+            gh workflow run walt-audio.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f video=$V -f linhas="$R" -f rodada=$((RODADA+1))
+            echo "refazendo: $R" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
