@@ -13,7 +13,8 @@ RAW = f"https://raw.githubusercontent.com/{REPO}"
 AQUI = Path(__file__).parent; LOTE = AQUI.parent / "producao" / "lote"
 IMG = "runpod/pytorch:2.2.0-cu1290-torch291-ubuntu2404"
 BOOT = f"{RAW}/claude/walt-video9/runpod/boot.sh"
-LIMITE, POR_S, US_H = 8, 13.0, 0.89   # GPUs na conta; s de GPU por s de vídeo (média cheio/meio); US$/h 4090 Secure
+LIMITE, US_H, TETO = 8, 0.89, 2.20   # GPUs na conta; US$/h 4090 Secure; teto de gasto por vídeo (Vinicius)
+POR_S = {"cheio": 15.5, "meio": 11.5}   # s de GPU por s de vídeo (832x480 medido; 512x576 ~74% dos pixels)
 EST = AQUI / "noite.json"; st = json.load(open(EST)) if EST.exists() else {}
 TOKEN = subprocess.run(["git", "credential", "fill"], input="protocol=https\nhost=github.com\n\n", capture_output=True, text=True).stdout
 TOKEN = next((l[9:] for l in TOKEN.splitlines() if l.startswith("password=")), "")
@@ -63,9 +64,10 @@ def preparar(v, rel):
     up = rel["upload_url"].split("{")[0] + f"?name={bz.name}"
     r = json.loads(curl(["-X", "POST", "-H", "Content-Type: application/zip", "--data-binary", f"@{bz}", up], timeout=3600) or b"{}")
     if not r.get("browser_download_url"): raise RuntimeError(f"upload falhou: {str(r)[:200]}")
-    P = json.load(open(d / "pecas.json")); gen_s = sum(p["fim"] - p["ini"] for p in P["pecas"] if p["tipo"] == "gen")
+    P = json.load(open(d / "pecas.json")); G = [p for p in P["pecas"] if p["tipo"] == "gen"]; gen_s = sum(p["fim"] - p["ini"] for p in G)
+    gpu_s = sum((p["fim"] - p["ini"]) * POR_S[p["formato"]] for p in G) + 8 * 60   # + instalação e carga do modelo
     shutil.rmtree(tmp, ignore_errors=True)
-    return r["browser_download_url"], round(gen_s * POR_S / 3600 * US_H + 0.10, 2), gen_s
+    return r["browser_download_url"], round(gpu_s / 3600 * US_H, 2), gen_s
 
 def ligar(v):
     corpo = {"name": f"walt-v{v}", "image": IMG, "cloud": "SECURE", "disk": 90, "ports": ["8188/http"],
@@ -95,6 +97,9 @@ while True:
     for v in VIDS:
         e = st[str(v)]
         if e["fase"] != "voz pronta": continue
+        if e["custo"] > TETO - 0.10:
+            if not e.get("aviso_teto"): diz(f"v{v}: estimativa US${e['custo']} passa do teto US${TETO}; NÃO liguei"); e["aviso_teto"] = 1; salva()
+            continue
         ativos = len(listar()); s = saldo()
         rodando = sum(max(0.0, st[k]["custo"] - (time.time() - st[k]["t0"]) / 3600 * US_H) for k in st if st[k]["fase"] == "walt na 4090")  # o que ainda vão gastar
         if ativos >= LIMITE: break
@@ -106,6 +111,12 @@ while True:
             diz(f"v{v}: 4090 do Walt ligada {e['pod']} (saldo US${s:.2f})")
         except Exception as ex:
             if e.get("erro_pod") != str(ex)[:60]: diz(f"v{v}: sem 4090 agora ({str(ex)[:100]})"); e["erro_pod"] = str(ex)[:60]
-    if all(st[str(v)]["fase"] == "walt na 4090" for v in VIDS):
-        diz("todas as 4090 ligadas; o monitor.py termina (baixa e apaga)"); break
+    # trava durante: 4090 que chega ao teto é apagada (o monitor já baixou o que ficou pronto)
+    vivos = {p["id"] for p in listar()}
+    for v in VIDS:
+        e = st[str(v)]
+        if e["fase"] == "walt na 4090" and e.get("pod") in vivos and (time.time() - e["t0"]) / 3600 * US_H >= TETO:
+            api("DELETE", f"/pods/{e['pod']}"); e["fase"] = "parado no teto"; salva(); diz(f"v{v}: chegou a US${TETO}: pod APAGADO")
+    if all(st[str(v)]["fase"] in ("walt na 4090", "parado no teto") for v in VIDS) and not (vivos & {st[str(v)].get("pod") for v in VIDS}):
+        diz("todas as 4090 terminaram; fim da noite"); break
     time.sleep(240)
