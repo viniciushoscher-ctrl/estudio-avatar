@@ -35,55 +35,47 @@ for w in L["walt"]:
         b["itens"].append(item); b["fim"] = max(b["fim"], item["fim"])
     else:
         blocos.append(dict(modo=modo, ini=item["ini"], fim=item["fim"], itens=[item]))
+# onde a voz começa/termina dentro de cada clipe; o bloco só aparece 0,15 s antes da primeira palavra (pula a pose parada)
+from costura import fala
+T0 = 0.0
+for b in blocos:
+    for it in b["itens"]: it["voz"] = fala(it["src"])
+    novo = q(b["itens"][0]["ini"] + b["itens"][0]["voz"][0] - 0.15)
+    if novo > b["ini"]:
+        if b["ini"] == 0.0: T0 = novo  # abertura: o vídeo começa aí (narração também)
+        b["ini"] = novo
 # abertura (antes do primeiro trecho de palco) em tela cheia; depois, quadro pequeno
 vis = False
 for i, b in enumerate(blocos):
-    if b["ini"] > (blocos[i - 1]["fim"] if i else 0.0) + 0.05: vis = True
+    if b["ini"] > (blocos[i - 1]["fim"] if i else T0) + 0.05: vis = True
     if b["modo"] == "walt": b["modo"] = "pip" if vis else "cheio"
 # encerramento: o último bloco do Walt (despedida) volta à tela cheia
 if blocos and blocos[-1]["modo"] == "pip": blocos[-1]["modo"] = "cheio"
 
 # 2) pedaços na ordem: palco entre os blocos
-total = q(L["duracao"]); pecas, t = [], 0.0
+total = q(L["duracao"]); pecas, t = [], T0
 for b in blocos:
     if b["ini"] > t: pecas.append(dict(tipo="palco", ini=t, dur=b["ini"] - t))
     pecas.append(dict(tipo="walt", ini=b["ini"], dur=b["fim"] - b["ini"], bloco=b))
     t = b["fim"]
 if t < total: pecas.append(dict(tipo="palco", ini=t, dur=total - t))
 
-def quadros(src, a, b, fps=15):
-    """Quadros pequenos (cinza 96x54) do clipe entre a e b segundos."""
-    import numpy as np
-    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{max(a, 0):.3f}", "-to", f"{b:.3f}", "-i", src, "-vf",
-                        f"fps={fps},scale=96:54,format=gray", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
-    return np.frombuffer(r, np.uint8).reshape(-1, 54, 96).astype(np.float32)
-
-def melhor_corte(prev, it):
-    """No trecho em que os dois clipes se sobrepõem (silêncio), o instante em que o fim do anterior mais se parece
-    com o começo do próximo: o corte cai ali e quase não se vê."""
-    a0, a1 = it["ini"] - prev["ini"], prev["fim"] - prev["ini"]
-    if a1 - a0 < 0.1: return it["ini"]
-    A = quadros(prev["src"], a0, a1); B = quadros(it["src"], 0, a1 - a0)
-    m = min(len(A), len(B))
-    if m == 0: return it["ini"]
-    err = [((A[i] - B[i]) ** 2).mean() for i in range(m)]
-    i = min(range(m), key=lambda i: err[i])
-    return it["ini"] + i / 15
-
 def walt_stream(b, k0):
-    """Entradas e filtro que geram [wv]: os clipes do bloco emendados (fusão curta no silêncio entre as frases)."""
-    ins, f = [], []
-    for i, it in enumerate(b["itens"]):
+    """Entradas e filtro que geram [wv]: os clipes do bloco emendados num fluxo só.
+    Cada clipe LongCat nasce PARADO na foto (~0,6 s sem nenhum movimento) e isso aparecia como o Walt parando e voltando.
+    Agora a parte parada nunca entra: o anterior segue mexendo depois da última palavra e a troca cai 0,08 s antes
+    da primeira palavra do próximo, já em movimento. Sem fusão (mãos duplicam). Enquadramento alterna (aberto / fechado
+    1,12x no rosto) a cada troca, como corte de câmera, para não parecer pulo."""
+    ins, f, segs = [], [], []
+    its = b["itens"]
+    for i, it in enumerate(its):
         ins += ["-i", it["src"]]
-        f.append(f"[{k0 + i}:v]fps={FPS},setsar=1,tpad=stop_mode=clone:stop_duration=3,settb=AVTB[c{i}]")
-    cur = "c0"
-    for i in range(1, len(b["itens"])):
-        prev, it = b["itens"][i - 1], b["itens"][i]
-        corte = melhor_corte(prev, it)  # cada clipe entra no seu tempo; troca seca no quadro mais parecido
-        f[i] = f[i].replace(f"[c{i}]", f"[c{i}r]")
-        f.append(f"[c{i}r]tpad=start_duration={it['ini'] - b['ini']:.3f}:start_mode=add,trim=start={corte - b['ini']:.3f},setpts=PTS-STARTPTS[c{i}]")
-        f.append(f"[{cur}]trim=end={corte - b['ini']:.3f},setpts=PTS-STARTPTS[p{i}];[p{i}][c{i}]concat=n=2:v=1:a=0[x{i}]"); cur = f"x{i}"
-    f.append(f"[{cur}]null[wv]")
+        s0 = b["ini"] if i == 0 else q(it["ini"] + it["voz"][0] - 0.08)
+        e0 = b["fim"] if i == len(its) - 1 else q(its[i + 1]["ini"] + its[i + 1]["voz"][0] - 0.08)
+        zoom = (",scale=4300:2419:flags=lanczos,crop=3840:2160:230:60") if i % 2 else ""
+        f.append(f"[{k0 + i}:v]fps={FPS},setsar=1,tpad=stop_mode=clone:stop_duration=3,settb=AVTB,"
+                 f"trim=start={s0 - it['ini']:.4f}:end={e0 - it['ini']:.4f},setpts=PTS-STARTPTS{zoom},setsar=1[c{i}]")
+    f.append("".join(f"[c{i}]" for i in range(len(its))) + f"concat=n={len(its)}:v=1:a=0[wv]")
     return ins, ";".join(f)
 
 lista = []
@@ -108,8 +100,12 @@ for k, p in enumerate(pecas):
     subprocess.run(cmd, check=True)
     print(f"{k:02d} {p['tipo']}{' ' + p['bloco']['modo'] + ' x' + str(len(p['bloco']['itens'])) if p['tipo'] == 'walt' else ''} {p['ini']:7.2f} +{p['dur']:5.2f}", flush=True)
 
+# voz igual do começo ao fim (tom e timbre de cada fala trazidos ao padrão do vídeo, sem mexer no tempo)
+VOZ = d / "narracao-igual.wav"
+if not VOZ.exists():
+    subprocess.run([sys.executable, "-W", "ignore", str(AQUI / "igualar_voz.py"), str(d / "narracao.wav"), str(VOZ), str(d / "linha.json")], check=True)
 (tmp / "lista.txt").write_text("".join(f"file '{x.name}'\n" for x in lista))
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "lista.txt"),
-                "-i", str(d / "narracao.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-t", f"{total:.3f}", "-movflags", "+faststart", out], check=True)
+                "-ss", f"{T0:.3f}", "-i", str(VOZ), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-t", f"{total - T0:.3f}", "-movflags", "+faststart", out], check=True)
 print("ok", out)
