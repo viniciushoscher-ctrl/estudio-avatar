@@ -1,0 +1,54 @@
+name: Walt versão leve
+run-name: Walt versão leve ${{ inputs.video || 'fila' }}
+
+# Versão leve (~metade do tamanho, ainda 4K) do vídeo final, para subir mais rápido no YouTube (que recodifica tudo).
+# Dispara com push de walt/montagem/leve/vNN.txt (um arquivo por vídeo) ou à mão. Publica walt-videoNN-4k-leve.mp4
+# na mesma Release walt-videoNN-final.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "número do vídeo, ex. 10"
+        required: true
+  push:
+    branches: [claude/walt-iphone-10-30]
+    paths: ["walt/montagem/leve/*.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  planejar:
+    runs-on: ubuntu-latest
+    outputs:
+      videos: ${{ steps.p.outputs.videos }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          if [ -n "${{ inputs.video }}" ]; then echo 'videos=["${{ inputs.video }}"]' >> "$GITHUB_OUTPUT"; exit 0; fi
+          L=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'walt/montagem/leve/*.txt' | sed -E 's#.*/v([0-9]+)[.]txt#"\1"#' | paste -sd, -)
+          echo "videos=[$L]" >> "$GITHUB_OUTPUT"; echo "vídeos: [$L]"
+
+  leve:
+    needs: planejar
+    if: needs.planejar.outputs.videos != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        video: ${{ fromJSON(needs.planejar.outputs.videos) }}
+    env:
+      V: ${{ matrix.video }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Baixa o final, recodifica e publica
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          gh release download "walt-video$V-final" --repo "$GITHUB_REPOSITORY" -p "walt-video$V-4k.mp4"
+          ffmpeg -loglevel error -stats -y -i "walt-video$V-4k.mp4" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p \
+            -c:a copy -movflags +faststart "walt-video$V-4k-leve.mp4"
+          ls -la *.mp4
+          gh release upload "walt-video$V-final" --repo "$GITHUB_REPOSITORY" --clobber "walt-video$V-4k-leve.mp4"
