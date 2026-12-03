@@ -48,24 +48,33 @@ nohup $W/vigia.sh > $W/vigia.log 2>&1 &
 EOF
 cat > "$W/vigia.sh" <<'EOF'
 #!/usr/bin/env bash
-# GPU cobra por tempo: fila do ComfyUI vazia por OCIOSO_MIN (15) min → para e apaga este pod.
-# Só arma depois que a 1ª geração entrar na fila (explorar o ComfyUI e baixar modelos não dispara o vigia).
-LIM=$(( ${OCIOSO_MIN:-15} * 60 )); parado=0; armado=0
-while sleep 30; do
-  q=$(curl -s localhost:8188/queue | python3 -c "import sys,json;d=json.load(sys.stdin);print(len(d['queue_running'])+len(d['queue_pending']))" 2>/dev/null || echo 0)
-  [ "$q" != "0" ] && armado=1
-  [ "$armado" = "1" ] || continue
-  if [ "$q" = "0" ]; then parado=$((parado+30)); else parado=0; fi
-  if [ "$parado" -ge "$LIM" ]; then
-    echo "[vigia $(date +%H:%M)] fila vazia há $((LIM/60)) min: apagando o pod $RUNPOD_POD_ID"
+# GPU cobra por tempo: fila do ComfyUI vazia por OCIOSO_MIN (15) min → apaga esta máquina (RunPod ou Vast).
+# Arma quando a 1ª geração entra na fila. Rede extra: se nada entrar na fila em ARMAR_MAX_MIN (75) min
+# (instalação travada ou com erro), apaga também.
+LIM=$(( ${OCIOSO_MIN:-15} * 60 )); ARM=$(( ${ARMAR_MAX_MIN:-75} * 60 )); parado=0; armado=0; t=0
+apaga(){
+  echo "[vigia $(date +%H:%M)] $1: apagando a máquina"
+  if [ -n "${CONTAINER_ID:-}" ] && [ -n "${CONTAINER_API_KEY:-}" ]; then   # Vast.ai
+    curl -sf -X DELETE -H "Authorization: Bearer $CONTAINER_API_KEY" "https://console.vast.ai/api/v0/instances/$CONTAINER_ID/" \
+      || curl -sf -X PUT -H "Authorization: Bearer $CONTAINER_API_KEY" -H "Content-Type: application/json" -d '{"state":"stopped"}' "https://console.vast.ai/api/v0/instances/$CONTAINER_ID/"
+  else
     runpodctl remove pod "$RUNPOD_POD_ID" || runpodctl pod delete "$RUNPOD_POD_ID" \
       || runpodctl stop pod "$RUNPOD_POD_ID" || runpodctl pod stop "$RUNPOD_POD_ID"
-    exit
   fi
+  exit
+}
+while sleep 30; do
+  t=$((t+30))
+  q=$(curl -s localhost:8188/queue | python3 -c "import sys,json;d=json.load(sys.stdin);print(len(d['queue_running'])+len(d['queue_pending']))" 2>/dev/null || echo 0)
+  [ "$q" != "0" ] && armado=1
+  if [ "$armado" != "1" ]; then [ "$t" -ge "$ARM" ] && apaga "nada na fila em $((ARM/60)) min"; continue; fi
+  if [ "$q" = "0" ]; then parado=$((parado+30)); else parado=0; fi
+  [ "$parado" -ge "$LIM" ] && apaga "fila vazia há $((LIM/60)) min"
 done
 EOF
 chmod +x "$W/iniciar.sh" "$W/vigia.sh"
-command -v runpodctl >/dev/null && log "runpodctl presente" || log "ATENÇÃO: sem runpodctl na imagem"
+if [ -n "${CONTAINER_ID:-}" ]; then log "Vast: o vigia apaga pela API (instância $CONTAINER_ID)"
+else command -v runpodctl >/dev/null && log "runpodctl presente" || log "ATENÇÃO: sem runpodctl na imagem"; fi
 
 # Com GPU: já sobe o ComfyUI agora (dá para explorar os menus enquanto os modelos baixam)
 if nvidia-smi >/dev/null 2>&1; then bash "$W/iniciar.sh"; log "ComfyUI subindo (porta 8188)"; fi
