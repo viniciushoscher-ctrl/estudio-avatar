@@ -1,7 +1,7 @@
 name: Walt montagem 4K
-run-name: Walt montagem 4K vídeo ${{ inputs.video || github.event.workflow_run.display_title }}
+run-name: Walt montagem 4K vídeo ${{ inputs.video }}
 
-# Montagem final de um vídeo do Walt (lote 10+) em 4K, de graça. Roda sozinha quando o "Walt painel iPhone" termina
+# Montagem final de um vídeo do Walt (lote 10+) em 4K, de graça. O "Walt painel iPhone" chama esta no fim
 # (ou à mão: Actions → Walt montagem 4K → vídeo). Junta:
 #  - Release walt-videoNN-walt: clipes do Walt (LongCat), trilha da voz e pecas.json (sobem do lote na GPU);
 #  - Release walt-videoNN-painel: painel do iPhone (metade direita);
@@ -13,29 +13,18 @@ on:
       video:
         description: "número do vídeo, ex. 10"
         required: true
-  workflow_run:
-    workflows: ["Walt painel iPhone"]
-    types: [completed]
 
 permissions:
   contents: write
 
 jobs:
   montar:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - name: Qual vídeo
-        id: v
-        env:
-          TITULO: ${{ github.event.workflow_run.display_title }}
-        run: |
-          V="${{ inputs.video }}"
-          if [ -z "$V" ]; then V=$(echo "$TITULO" | grep -oE '[0-9]+$'); fi
-          test -n "$V" || { echo "não achei o número do vídeo em: $TITULO"; exit 1; }
-          echo "V=$V" >> "$GITHUB_ENV"; echo "vídeo $V"
+        run: echo "V=${{ inputs.video }}" >> "$GITHUB_ENV"
       - name: Baixa Walt, voz e painel das Releases
         env:
           GH_TOKEN: ${{ github.token }}
@@ -46,7 +35,7 @@ jobs:
           gh release download "walt-video$V-painel" --repo "$GITHUB_REPOSITORY" -D m -p "painel-v$V.mp4" -p "painel-v$V.json"
           (cd m && unzip -q "v$V-clipes.zip" -d clipes && rm "v$V-clipes.zip")
           [ -f m/trilha.wav ] || ffmpeg -loglevel error -y -i m/trilha.flac -c:a pcm_s16le m/trilha.wav
-          cp walt/video2/logo-canal.png m/logo.png
+          cp walt/montagem/logo-canal.png m/logo.png
           cp "walt/video$V/roteiro.txt" m/roteiro.txt
           ls -la m m/clipes
       - name: Monta em 4K

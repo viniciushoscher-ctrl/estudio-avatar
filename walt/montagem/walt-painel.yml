@@ -1,0 +1,112 @@
+name: Walt painel iPhone
+run-name: Walt painel iPhone vídeo ${{ inputs.video || 'pecas.json novo' }}
+
+# Painel do iPhone (metade direita, 1920x2160, 30 fps) de um vídeo do Walt, vídeos 10 em diante.
+# Motor: walt/motor-iphone (palco.html + painel.py + telas/vNN.json). Os horários de cada fala vêm de
+# walt/videoNN/pecas.json (gerado pelo lote na GPU). Render em 4 partes paralelas (Playwright + ffmpeg),
+# junta e publica painel-vNN.mp4 + painel-vNN.json (início/fim no tempo do vídeo) na Release "walt-videoNN-painel".
+# Dispara sozinho quando um walt/videoNN/pecas.json chega por push.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "número do vídeo, ex. 10"
+        required: true
+  push:
+    branches: [claude/walt-iphone-10-30, claude/project-thread-xbmxc5]
+    paths: ["walt/video*/pecas.json"]
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  V: ${{ inputs.video }}
+
+jobs:
+  planejar:
+    runs-on: ubuntu-latest
+    outputs:
+      rodar: ${{ steps.p.outputs.rodar }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$V" ]; then echo "rodar=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # push de pecas.json: um run por vídeo que mudou
+          for f in $(git diff --name-only HEAD~1 HEAD -- 'walt/video*/pecas.json'); do
+            v=$(echo "$f" | sed -E 's#walt/video([0-9]+)/.*#\1#')
+            gh workflow run walt-painel.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f video=$v
+          done
+          echo "rodar=0" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: planejar
+    if: needs.planejar.outputs.rodar == '1'
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { parte: [0, 1, 2, 3] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Playwright e ffmpeg
+        working-directory: walt/motor-iphone
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Eventos (avisos não param o render)
+        working-directory: walt/motor-iphone
+        run: |
+          test -f ../video$V/pecas.json || { echo "falta walt/video$V/pecas.json"; exit 1; }
+          python3 painel.py $V --pecas ../video$V/pecas.json
+      - name: Render da parte ${{ matrix.parte }}
+        working-directory: walt/motor-iphone
+        run: |
+          read DE ATE < <(python3 -c "
+          import json; d=json.load(open('eventos-v$V.json')); i,f=d['palco_ini'],d['palco_fim']
+          N=round((f-i)*30); p=${{ matrix.parte }}; a=i+round(p*N/4)/30; b=i+round((p+1)*N/4)/30
+          print(f'{a:.4f} {b:.4f}')")
+          echo "parte ${{ matrix.parte }}: $DE → $ATE"
+          # 2 processos por máquina
+          M=$(python3 -c "print(round(($DE+$ATE)/2*30)/30)")
+          node render.js eventos-v$V.json $DE $M 30 a.mp4 & node render.js eventos-v$V.json $M $ATE 30 b.mp4; wait
+          printf "file 'a.mp4'\nfile 'b.mp4'\n" > l.txt
+          ffmpeg -loglevel error -y -f concat -safe 0 -i l.txt -c copy parte-${{ matrix.parte }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.parte }}
+          path: walt/motor-iphone/parte-${{ matrix.parte }}.mp4
+          retention-days: 3
+
+  juntar:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: partes, merge-multiple: true }
+      - name: Juntar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          cd walt/motor-iphone && python3 painel.py $V --pecas ../video$V/pecas.json > ../../avisos.txt; cd ../..
+          printf "file 'parte-0.mp4'\nfile 'parte-1.mp4'\nfile 'parte-2.mp4'\nfile 'parte-3.mp4'\n" > partes/l.txt
+          ffmpeg -loglevel error -y -f concat -safe 0 -i partes/l.txt -c copy painel-v$V.mp4
+          python3 -c "
+          import json; d=json.load(open('walt/motor-iphone/eventos-v$V.json'))
+          json.dump(dict(video='$V', ini=d['palco_ini'], fim=d['palco_fim'], fps=30, tempos=d['tempos'],
+                         nota='painel-v$V.mp4 começa em ini segundos da trilha do vídeo'), open('painel-v$V.json','w'), indent=1)"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 painel-v$V.mp4
+          TAG="walt-video$V-painel"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Walt vídeo $V: painel do iPhone" --notes "Metade direita 1920x2160, 30 fps. Ver walt/motor-iphone/README-MOTOR-IPHONE.md."
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber painel-v$V.mp4 painel-v$V.json
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file avisos.txt
+          # chama a montagem 4K deste vídeo (walt-montagem.yml)
+          gh workflow run walt-montagem.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f video=$V
