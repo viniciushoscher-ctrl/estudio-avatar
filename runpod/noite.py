@@ -36,7 +36,7 @@ def saldo():
 def voz_pronta(v, runs):
     """Release publicada e nenhuma corrida do vídeo na fila/rodando (a refação dispara antes do pacote terminar)."""
     meus = [r for r in runs if r.get("display_title", "").split(" (")[0] == f"Walt áudio vídeo {v}"]
-    if not meus or any(r["status"] != "completed" for r in meus): return None
+    if not meus or (not os.environ.get("SEM_ESPERAR") and any(r["status"] != "completed" for r in meus)): return None
     rel = gh(f"/releases/tags/walt-video{v}-audio")
     return rel if rel.get("id") else None
 
@@ -73,7 +73,7 @@ def ligar(v):
     corpo = {"name": f"walt-v{v}", "image": IMG, "cloud": "SECURE", "disk": 90, "ports": ["8188/http"],
              "gpu": {"id": "NVIDIA GeForce RTX 4090", "count": 1, "minCudaVersion": "13.0"},
              "args": json.dumps({"entrypoint": ["/bin/bash", "-c"], "cmd": [f"curl -fsSL {BOOT} | bash -s {v}"]}),
-             "env": {"OCIOSO_MIN": "15", "MODO": "walt", "VOZ_ZIP": st[str(v)]["zip"]}}
+             "env": {"OCIOSO_MIN": "15", "MODO": "walt", "VOZ_ZIP": st[str(v)]["zip"], **({"PULAR": st[str(v)]["pular"]} if st[str(v)].get("pular") else {})}}
     p = api("POST", "/pods", corpo)
     lp = AQUI / "lote-pods.json"; L = json.load(open(lp)) if lp.exists() else {}
     L[str(v)] = p["id"]; json.dump(L, open(lp, "w"), indent=1)
