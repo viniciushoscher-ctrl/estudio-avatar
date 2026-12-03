@@ -116,7 +116,8 @@ if a.parte is None or __import__("os").environ.get("CLIPES"):
             nota.ultima_sim = sim; nota.smin = smin
             # voz "robótica e grave": quedas de tom no fim das frases (vocal fry) e sinal ruim (DNSMOS)
             fv = f0[voz]; creak = float(np.mean(fv < 0.72 * hz)) if len(fv) else 0.0
-            pen_creak = max(0.0, creak - 0.04) * 40
+            # refação: CREAK_PESO maior (o pós-processo de tom -0,7 e ritmo 0,88 aumenta a rouquidão medida no pacote)
+            pen_creak = max(0.0, creak - 0.04) * float(__import__("os").environ.get("CREAK_PESO", "40"))
             pen_sig = 0.0
             if _dns is not None:
                 sig = float(_dns.run(y, sr=16000)["sig_mos"]); pen_sig = max(0.0, 3.55 - sig) * 8
@@ -134,7 +135,7 @@ if a.parte is None or __import__("os").environ.get("CLIPES"):
                 print(f"  fala {i} take {k}: nota {n:.2f} (tom {st:+.1f} st, erro {erro:.2f}, buraco {buraco:.1f}s, {cps:.0f} l/s, locutor {getattr(nota, 'ultima_sim', 1):.3f}, fry {getattr(nota, 'ultima_creak', 0):.2f}, sig {getattr(nota, 'ultima_sig', 0):.2f})", flush=True)
                 if melhor is None or n < melhor[0]:
                     melhor = (n, w, sr, st)
-                if n < 0.8 and getattr(nota, "ultima_sim", 1) >= getattr(nota, "smin", 0) + 0.04:  # take boa: não gasta mais tempo
+                if n < 0.8 and getattr(nota, "ultima_sim", 1) >= getattr(nota, "smin", 0) + 0.04 and getattr(nota, "ultima_creak", 0) <= float(__import__("os").environ.get("CREAK_PARA", "1")):  # take boa: não gasta mais tempo
                     break
             _, w, sr, st = melhor
             # corrige o resto do tom no pós-processo (rubberband), no máximo 2 semitons

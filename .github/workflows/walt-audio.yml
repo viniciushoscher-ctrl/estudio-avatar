@@ -5,7 +5,7 @@ run-name: Walt áudio vídeo ${{ inputs.video || 'fila' }}${{ inputs.linhas && '
 # narração E falas do Walt na câmera, na voz 3 aprovada (Qwen3-TTS clonando walt-c + 50% walt-b, tom -0,7,
 # ritmo 0,88), 8 takes por linha escolhidos pela semelhança com a voz aprovada, Resemble Enhance, EQ,
 # 48 kHz, -16 LUFS. Depois confere cada linha (Whisper, ECAPA, tom, rouquidão, DNSMOS), refaz sozinho as
-# reprovadas com 16 takes (até 2 rodadas) e publica tudo na Release "walt-videoNN-audio".
+# reprovadas com 24 takes (até 2 rodadas) e publica tudo na Release "walt-videoNN-audio".
 on:
   workflow_dispatch:
     inputs:
@@ -74,7 +74,7 @@ jobs:
           N=$(echo "${{ inputs.linhas }}" | wc -w)
           if [ "$N" -gt 0 ] && [ "$N" -le "${{ matrix.parte }}" ]; then echo "nada nesta parte"; exit 0; fi
           PARTES=12; [ "$N" -gt 0 ] && [ "$N" -lt 12 ] && PARTES=$N
-          LINHAS="${{ inputs.linhas }}" TAKES=${{ inputs.linhas && 16 || 8 }} SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
+          LINHAS="${{ inputs.linhas }}" TAKES=${{ inputs.linhas && 24 || 8 }} CREAK_PESO=${{ inputs.linhas && 120 || 40 }} CREAK_PARA=${{ inputs.linhas && 0.05 || 1 }} SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
             python motor/voz_hiroshi.py "walt/video$V/roteiro.txt" saida --parte ${{ matrix.parte }} --partes $PARTES
       - name: Tom -0,7 e ritmo 0,88 (rubberband, formantes preservados)
         run: |
@@ -185,7 +185,7 @@ jobs:
             gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Walt vídeo $V: áudio (roteiro, narração e falas)" --notes "Ver walt/README-comfyui.md na branch $GITHUB_REF_NAME."
           gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber "walt-video$V-audio.zip" pacote/previa.mp3 pacote/manifest.json pacote/relatorio.md
           gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file pacote/relatorio.md
-      - name: Refaz as linhas reprovadas (16 takes, até 2 rodadas)
+      - name: Refaz as linhas reprovadas (24 takes, até 2 rodadas)
         run: |
           R=$(cat pacote/refazer.txt); RODADA=${{ inputs.rodada }}
           if [ -n "$R" ] && [ "$RODADA" -lt 2 ]; then
