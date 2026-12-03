@@ -21,7 +21,7 @@ if [ $MODO = walt ]; then
   for f in comfy.py fila_local.py; do curl -fsSL $RAW/runpod/$f -o $W/$f || falha "baixar $f"; done
   curl -fsSL $RAW/avatares/walt-rosto.png -o $W/walt-rosto.png && curl -fsSL $RAW/avatares/walt-prompt.txt -o $W/walt-prompt.txt || falha "foto/prompt"
   retrato || falha "retrato"
-  curl -fsSL -A Mozilla/5.0 "$VOZ_URL/v$V/b.zip" -o $D/b.zip && (cd $D && python3 -m zipfile -e b.zip .) || falha "baixar voz pronta"
+  curl -fsSL -A Mozilla/5.0 "${VOZ_ZIP:-$VOZ_URL/v$V/b.zip}" -o $D/b.zip && (cd $D && python3 -m zipfile -e b.zip .) || falha "baixar voz pronta"
   cp $D/b/trilha.wav $D/b/pecas.json $O/v$V/
   est "walt: enfileirando"; python3 $W/fila_local.py $V $D/b || falha "fila"
   est "walt: gerando"; exit 0
