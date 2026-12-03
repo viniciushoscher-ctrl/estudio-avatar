@@ -1,8 +1,8 @@
 name: Walt montagem 4K
-run-name: Walt montagem 4K vídeo ${{ inputs.video }}
+run-name: Walt montagem 4K vídeo ${{ inputs.video || 'fila' }}
 
-# Montagem final de um vídeo do Walt (lote 10+) em 4K, de graça. O "Walt painel iPhone" chama esta no fim
-# (ou à mão: Actions → Walt montagem 4K → vídeo). Junta:
+# Montagem final de um vídeo do Walt (lote 10+) em 4K, de graça. Dispara com push de walt/montagem/fila/vNN.txt
+# (um arquivo por vídeo) ou à mão (Actions → Walt montagem 4K → vídeo). Junta:
 #  - Release walt-videoNN-walt: clipes do Walt (LongCat), trilha da voz e pecas.json (sobem do lote na GPU);
 #  - Release walt-videoNN-painel: painel do iPhone (metade direita);
 #  - walt/montagem/montar_lote.py: Walt cheio na abertura/encerramento, metade Walt/metade iPhone no meio, silêncios parados.
@@ -13,18 +13,40 @@ on:
       video:
         description: "número do vídeo, ex. 10"
         required: true
+  push:
+    branches: [claude/walt-iphone-10-30]
+    paths: ["walt/montagem/fila/*.txt"]
 
 permissions:
   contents: write
 
 jobs:
-  montar:
+  planejar:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    outputs:
+      videos: ${{ steps.p.outputs.videos }}
     steps:
       - uses: actions/checkout@v4
-      - name: Qual vídeo
-        run: echo "V=${{ inputs.video }}" >> "$GITHUB_ENV"
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          if [ -n "${{ inputs.video }}" ]; then echo 'videos=["${{ inputs.video }}"]' >> "$GITHUB_OUTPUT"; exit 0; fi
+          L=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'walt/montagem/fila/*.txt' | sed -E 's#.*/v([0-9]+)[.]txt#"\1"#' | paste -sd, -)
+          echo "videos=[$L]" >> "$GITHUB_OUTPUT"; echo "vídeos: [$L]"
+
+  montar:
+    needs: planejar
+    if: needs.planejar.outputs.videos != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        video: ${{ fromJSON(needs.planejar.outputs.videos) }}
+    env:
+      V: ${{ matrix.video }}
+    steps:
+      - uses: actions/checkout@v4
       - name: Baixa Walt, voz e painel das Releases
         env:
           GH_TOKEN: ${{ github.token }}
