@@ -14,7 +14,7 @@ for v in range(ini, fim + 1):
              "gpu": {"id": gpu, "count": 1, **({} if os.environ.get("SEM_CUDA") else {"minCudaVersion": "13.0"}), **({} if os.environ.get("SEM_FILTRO") else {"minVcpuCountPerGpu": 8, "minRamPerGpu": 30})},
              **({"cloud": os.environ["NUVEM"]} if os.environ.get("NUVEM") else {}),
              "args": json.dumps({"entrypoint": ["/bin/bash", "-c"], "cmd": [f"curl -fsSL {BOOT} | bash -s {v}"]}),
-             "env": {"OCIOSO_MIN": "45"}}
+             "env": {"OCIOSO_MIN": "15", **({"MODO": "walt", "VOZ_URL": os.environ["VOZ_URL"]} if os.environ.get("VOZ_URL") else {})}}
     try:
         p = api("POST", "/pods", corpo); pods[str(v)] = p["id"]
         print(f"v{v}: {p['id']} US${p.get('cost') or p.get('costPerHr')}/h", flush=True)

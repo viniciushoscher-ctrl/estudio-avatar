@@ -73,7 +73,7 @@ def ligar(v):
     corpo = {"name": f"walt-v{v}", "image": IMG, "cloud": "SECURE", "disk": 90, "ports": ["8188/http"],
              "gpu": {"id": "NVIDIA GeForce RTX 4090", "count": 1, "minCudaVersion": "13.0"},
              "args": json.dumps({"entrypoint": ["/bin/bash", "-c"], "cmd": [f"curl -fsSL {BOOT} | bash -s {v}"]}),
-             "env": {"OCIOSO_MIN": "45", "MODO": "walt", "VOZ_ZIP": st[str(v)]["zip"]}}
+             "env": {"OCIOSO_MIN": "15", "MODO": "walt", "VOZ_ZIP": st[str(v)]["zip"]}}
     p = api("POST", "/pods", corpo)
     lp = AQUI / "lote-pods.json"; L = json.load(open(lp)) if lp.exists() else {}
     L[str(v)] = p["id"]; json.dump(L, open(lp, "w"), indent=1)
