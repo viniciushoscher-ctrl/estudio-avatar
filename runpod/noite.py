@@ -71,7 +71,7 @@ def preparar(v, rel):
 
 def ligar(v):
     corpo = {"name": f"walt-v{v}", "image": IMG, "cloud": "SECURE", "disk": 90, "ports": ["8188/http"],
-             "gpu": {"id": "NVIDIA GeForce RTX 4090", "count": 1, "minCudaVersion": "13.0"},
+             "gpu": {"id": "NVIDIA GeForce RTX 4090", "count": 1, "minCudaVersion": "13.0", "minRamPerGpu": 48, "minVcpuCountPerGpu": 16},  # LongCat reserva ~32 GB de RAM do host: com 31 GB a 4090 ficou 65% mais lenta
              "args": json.dumps({"entrypoint": ["/bin/bash", "-c"], "cmd": [f"curl -fsSL {BOOT} | bash -s {v}"]}),
              "env": {"OCIOSO_MIN": "15", "MODO": "walt", "VOZ_ZIP": st[str(v)]["zip"], **({"PULAR": st[str(v)]["pular"]} if st[str(v)].get("pular") else {})}}
     p = api("POST", "/pods", corpo)
