@@ -47,8 +47,22 @@ if [ "$MOTOR" = infinitetalk ]; then
     (cd custom_nodes/$n && echo "$n $(git log --oneline -1)")
   done
   # O wav2vec2 do MultiTalk chama self.encoder(output_hidden_states=True); no transformers 5 isso volta
-  # hidden_states=None ("'NoneType' object is not subscriptable", 04/12/2026). ComfyUI pede só >=4.50.3.
-  pip install -q "transformers>=4.50.3,<5"
+  # hidden_states=None ("'NoneType' object is not subscriptable", 04/12/2026). Travar transformers<5 não serve
+  # (rebaixa o huggingface_hub e quebra outro import: resolve_revision). Então: hooks nas camadas do encoder
+  # capturam a saída de cada uma = hidden_states[1:] (o único trecho que o node usa; modelo base, sem norma final).
+  python - <<'PY'
+p = "custom_nodes/ComfyUI-WanVideoWrapper/multitalk/wav2vec2.py"; s = open(p, encoding="utf-8").read()
+if "_cap_hs" not in s:
+    a = "        encoder_outputs = self.encoder(\n"; b = "        hidden_states = encoder_outputs[0]\n"
+    c = "            hidden_states=encoder_outputs.hidden_states,\n"
+    assert s.count(a) == s.count(b) == s.count(c) >= 1, "wav2vec2.py mudou: rever o remendo"   # forward e encode
+    s = s.replace(a, "        _cap_hs = []\n        _hooks = [l.register_forward_hook(lambda m, i, o: _cap_hs.append(o[0] if isinstance(o, (tuple, list)) else o))"
+                     " for l in self.encoder.layers] if output_hidden_states else []\n" + a)
+    s = s.replace(b, "        for _h in _hooks: _h.remove()\n" + b)
+    s = s.replace(c, "            hidden_states=(encoder_outputs.hidden_states if getattr(encoder_outputs, 'hidden_states', None) is not None"
+                     " else ((hidden_states,) + tuple(_cap_hs) if _cap_hs else None)),\n")
+    open(p, "w", encoding="utf-8").write(s); print("wav2vec2.py remendado (hooks)")
+PY
   # teste na CPU (pesos aleatórios, segundos): falha aqui, antes de baixar 33 GB e de ligar a fila
   python - <<'PY'
 import sys, torch, transformers
@@ -57,7 +71,7 @@ from wav2vec2 import Wav2Vec2Model
 from transformers import Wav2Vec2Config
 m = Wav2Vec2Model(Wav2Vec2Config.from_json_file("custom_nodes/ComfyUI-WanVideoWrapper/multitalk/wav2vec2_config.json")).eval()
 with torch.no_grad(): o = m(torch.zeros(1, 16000), seq_len=25, output_hidden_states=True)
-assert o.hidden_states is not None, "wav2vec2 sem hidden_states"
+assert o.hidden_states is not None and len(o.hidden_states) == 13, "wav2vec2 sem hidden_states"
 print("wav2vec2 ok: transformers", transformers.__version__, len(o.hidden_states), "camadas")
 PY
 else
