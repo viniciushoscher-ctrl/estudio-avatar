@@ -91,7 +91,7 @@ baixa(){ local repo=$1 rev=$2 arq=$3 dest=$4 tam=$5 k
   for k in 1 2 3; do
     [ "$(stat -c %s $dest 2>/dev/null)" = "$tam" ] && return 0
     if command -v aria2c >/dev/null; then
-      aria2c -q -x16 -s16 -k16M --file-allocation=none --continue=true --max-tries=5 --retry-wait=5 \
+      aria2c -x16 -s16 -k16M --file-allocation=none --summary-interval=30 --console-log-level=warn --show-console-readout=false --continue=true --max-tries=5 --retry-wait=5 \
         -d "$(dirname $dest)" -o "$(basename $dest)" "https://huggingface.co/$repo/resolve/$rev/$arq" >> $W/dl.log 2>&1
     else
       hf download "$repo" "$arq" --revision "$rev" --local-dir "$W/.hf/$repo" >> $W/dl.log 2>&1 && mv -f "$W/.hf/$repo/$arq" "$dest"
@@ -108,9 +108,10 @@ DLPIDS=$(jobs -p)
 # progresso + trava de download parado
 ( ult=0; parado=0; t0=$(date +%s)
   while sleep 20; do
-    b=$(du -sb $M $W/.hf 2>/dev/null | awk '{s+=$1} END{print s+0}'); dt=$(( $(date +%s) - t0 ))
+    b=$(du -s --block-size=1 $M $W/.hf 2>/dev/null | awk '{s+=$1} END{print s+0}'); dt=$(( $(date +%s) - t0 ))
     echo "$(date -u +%H:%M:%S) $((b/1000000000)) de ~43 GB  média $((b/1000000/(dt+1))) MB/s  ok:$(ls $W/.ok* 2>/dev/null | wc -l)/4" > $ST/dl.txt
-    tail -n 5 $W/dl.log >> $ST/dl.txt 2>/dev/null
+    du -s --block-size=1M $M/*/* 2>/dev/null | sort -n | tail -n 6 >> $ST/dl.txt
+    grep -vE "^\s*$" $W/dl.log 2>/dev/null | tail -n 8 >> $ST/dl.txt
     [ -e $W/.ok1 ] && [ -e $W/.ok2 ] && [ -e $W/.ok3 ] && [ -e $W/.ok4 ] && break
     if [ "$b" -le "$ult" ]; then parado=$((parado+20)); else parado=0; fi; ult=$b
     [ $parado -ge 360 ] && { echo "download parado 6 min" > $ST/ERRO; est "ERRO: download parado 6 min"; break; }
