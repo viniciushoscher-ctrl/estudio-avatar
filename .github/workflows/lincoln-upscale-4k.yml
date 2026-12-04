@@ -14,7 +14,19 @@ permissions:
   contents: read
 
 jobs:
+  checar:
+    runs-on: ubuntu-latest
+    env:
+      DADOS: ${{ github.repository_owner }}/estudio-avatar-dados
+      GH_TOKEN: ${{ secrets.DADOS_TOKEN }}
+    steps:
+      - run: |
+          echo "token tem ${#GH_TOKEN} caracteres"
+          gh api repos/$DADOS --jq '.full_name' || true
+          gh api "repos/$DADOS/branches/lincoln-grwm-4k" --jq '.name' || true
+          gh release view resultados --repo "$DADOS" --json name --jq .name
   upscale:
+    needs: checar
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
