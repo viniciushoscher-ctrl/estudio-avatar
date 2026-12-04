@@ -1,0 +1,54 @@
+name: Lincoln GRWM upscale 4K
+run-name: Lincoln GRWM 4K ${{ github.run_number }}
+
+# Upscale 4K grátis (Real-ESRGAN realesr-general-x4v3, BSD-3, via spandrel) em paralelo.
+# Entrada: pedaços 480p sem som no branch lincoln-grwm-4k do repositório de dados (privado).
+# Saída: pedaços 4K (H.264, mesmos parâmetros, para juntar com -c copy) na Release "resultados" do repositório de dados.
+on:
+  push:
+    branches: [claude/lincoln-grwm-4k]
+    paths: [.github/workflows/lincoln-upscale-4k.yml, runpod/lincoln/upscale_pedaco.py]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  upscale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        c: [c00,c01,c02,c03,c04,c05,c06,c07,c08,c09,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24]
+    env:
+      DADOS: ${{ github.repository_owner }}/estudio-avatar-dados
+      GH_TOKEN: ${{ secrets.DADOS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Já feito?
+        id: feito
+        run: |
+          if gh release view resultados --repo "$DADOS" --json assets --jq '.assets[].name' | grep -qx "lincoln-grwm-4k-${{ matrix.c }}.mp4"; then echo "sim=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Instalar
+        if: steps.feito.outputs.sim != '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install spandrel==0.4.1 "numpy<2"
+      - name: Baixar pedaço
+        if: steps.feito.outputs.sim != '1'
+        run: |
+          mkdir -p ent
+          gh api -H "Accept: application/vnd.github.raw" "repos/$DADOS/contents/grwm/${{ matrix.c }}.mp4?ref=lincoln-grwm-4k" > ent/${{ matrix.c }}.mp4
+          ffprobe -v error -show_entries stream=width,height,nb_frames -of compact ent/${{ matrix.c }}.mp4
+      - name: Upscale 4K
+        if: steps.feito.outputs.sim != '1'
+        run: python runpod/lincoln/upscale_pedaco.py ent/${{ matrix.c }}.mp4 lincoln-grwm-4k-${{ matrix.c }}.mp4
+      - name: Enviar
+        if: steps.feito.outputs.sim != '1'
+        run: gh release upload resultados "lincoln-grwm-4k-${{ matrix.c }}.mp4" --repo "$DADOS" --clobber
