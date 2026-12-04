@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""Fila do vídeo "Get Ready With Me, 1863" no ComfyUI do pod, controlada DAQUI (fora do pod) pelo proxy da RunPod.
+Cada clipe é baixado assim que fica pronto. Não precisa de chave da API: o pod se apaga sozinho (vigia do boot_ltx.sh).
+
+Uso:  POD=<id> python3 rodar_fila.py [--teste] [--so P01,P04] [--seco] [--esperar] [--apagar-no-fim]
+  --teste          piloto: P28 (o mais longo, vira 2 clipes), P18 (movimento, câmera caindo), P25 com _lipsync e P25 com o áudio inteiro
+  --seco           não gera nada: monta e VALIDA todos os prompts (POST /prompt) e limpa a fila (ComfyUI local com pesos falsos)
+  --esperar        espera o pod dizer PRONTO na porta 8000 antes de enfileirar (máx. 60 min)
+  --apagar-no-fim  quando a fila acabar, manda o pod se apagar (arquivo APAGAR_AGORA.txt; o vigia remove o pod)
+  Env: POD=<id> ou COMFY_URL=...  PULAR=P01,P02 (pula esses nomes)  TETO=2.00 (US$; para tudo se a projeção passar)
+       PRECO_H=0.89 (US$/h do pod)  TE=<arquivo do text encoder> (reserva: gemma_3_12B_it_fp8_scaled.safetensors)
+Saída: ./clipes/<nome>.mp4 e ./clipes/medicoes.csv (s de GPU por s de vídeo, por clipe)."""
+import json, os, sys, time, uuid, math, zlib, subprocess, urllib.request, urllib.parse, urllib.error
+import numpy as np, soundfile as sf
+HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE); sys.path.insert(0, HERE)
+import prompts
+POD = os.environ.get('POD', '')
+URL = os.environ.get('COMFY_URL') or (f'https://{POD}-8188.proxy.runpod.net' if POD else 'http://127.0.0.1:8188')
+URL = URL.rstrip('/'); ST = f'https://{POD}-8000.proxy.runpod.net' if POD else None
+MAXSEG = 15.0; TIMEOUT_CLIPE = 20 * 60
+TETO = float(os.environ.get('TETO', '0') or 0); PRECO_H = float(os.environ.get('PRECO_H', '0.89'))
+PULAR = set(os.environ.get('PULAR', '').replace(' ', ',').split(',')) - {''}
+UA = {'User-Agent': 'Mozilla/5.0 fila-lincoln'}          # o proxy da RunPod recusa o User-Agent do Python (403)
+BASE = json.load(open('ltx23_ia2v_api.json')); jobs = json.load(open('jobs.json'))
+os.makedirs('clipes', exist_ok=True); os.makedirs('tmp_audio', exist_ok=True)
+def diz(*a): print(time.strftime('%H:%M:%S'), *a, flush=True)
+
+def http(url, data=None, ct='application/json', tries=6, timeout=120, raw=False):
+    err = None
+    for t in range(tries):
+        try:
+            h = dict(UA); h.update({'Content-Type': ct} if data is not None else {})
+            r = urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h), timeout=timeout).read()
+            return r if raw else json.loads(r or b'{}')
+        except urllib.error.HTTPError as e:
+            if e.code == 400: raise                     # validação: não adianta repetir
+            err = f'HTTP {e.code}'
+        except Exception as e: err = repr(e)[:200]
+        time.sleep(min(60, 5 * (t + 1)))
+    raise RuntimeError(f'{url}: {err}')
+def req(path, data=None, ct='application/json', **k): return http(URL + path, data, ct, **k)
+
+def upload(fn, nome=None):
+    b = uuid.uuid4().hex; name = nome or os.path.basename(fn)
+    body = (f'--{b}\r\nContent-Disposition: form-data; name="image"; filename="{name}"\r\nContent-Type: application/octet-stream\r\n\r\n').encode() \
+        + open(fn, 'rb').read() + f'\r\n--{b}\r\nContent-Disposition: form-data; name="overwrite"\r\n\r\ntrue\r\n--{b}--\r\n'.encode()
+    return req('/upload/image', body, f'multipart/form-data; boundary={b}')['name']
+
+def split(a, sr):
+    if len(a) / sr <= MAXSEG: return [a]
+    win = int(0.05 * sr); e = np.array([np.abs(a[i:i + win]).mean() for i in range(0, len(a) - win, win)])
+    n = math.ceil(len(a) / sr / MAXSEG); out = []; start = 0
+    for k in range(1, n):
+        target = int(len(a) * k / n / win); lo = max(target - 60, 1); hi = min(target + 60, len(e) - 1)
+        cut = lo + int(np.argmin(e[lo:hi])); out.append(a[start:cut * win]); start = cut * win
+    out.append(a[start:]); return out
+
+def segs(j, sufixo='', audio_inteiro=False):
+    base = f"audio/{j['job']}"
+    fn = base + '_lipsync.wav' if (os.path.exists(base + '_lipsync.wav') and not audio_inteiro) else base + '.wav'
+    if not j['lines']:
+        sr = 24000; a = np.zeros(int(j['dur'] * sr), np.float32)          # plano mudo: silêncio = boca fechada
+    else:
+        if not os.path.exists(fn): sys.exit(f'FALTA o áudio {fn} (plano falado)')
+        a, sr = sf.read(fn, dtype='float32')
+        if a.ndim > 1: a = a.mean(1)
+    parts = split(a, sr); res = []
+    for i, pa in enumerate(parts):
+        d = math.ceil((len(pa) / sr + 0.3) * 3) / 3                       # múltiplo de 1/3 s -> 24*d+1 quadros (8k+1)
+        if d > MAXSEG + 0.5: sys.exit(f"{j['job']}: pedaço de {d:.1f}s passa de 15 s")
+        pa = np.concatenate([pa, np.zeros(int(round(d * sr)) - len(pa), np.float32)])
+        name = j['job'] + sufixo + (f'_{i + 1}' if len(parts) > 1 else '')
+        out = f'tmp_audio/{name}.wav'; sf.write(out, pa, sr); res.append((name, out, d))
+    return res
+
+def montar(job, name, img, aud, dur):
+    p = json.loads(json.dumps(BASE))
+    p['269']['inputs']['image'] = upload(img); p['276']['inputs']['audio'] = upload(aud)
+    p['340:319']['inputs']['value'] = prompts.prompt(job)
+    p['340:331']['inputs']['value'] = float(dur)
+    seed = zlib.crc32(name.encode()) % (2 ** 31)                           # semente fixa: refazer dá o mesmo clipe
+    p['340:285']['inputs']['noise_seed'] = seed; p['340:286']['inputs']['noise_seed'] = seed + 1
+    p['341']['inputs']['filename_prefix'] = f'grwm/{name}'
+    if os.environ.get('TE'): p['340:318']['inputs']['text_encoder'] = os.environ['TE']
+    return p
+
+def nome_do_prompt(pr):
+    try: return pr['341']['inputs']['filename_prefix'].split('/', 1)[1]
+    except Exception: return None
+
+def no_pod():
+    """{nome: prompt_id} do que já está na fila ou no histórico do pod (para não pagar duas vezes depois de um reinício)."""
+    q = req('/queue'); h = req('/history?max_items=500'); r = {}
+    for item in q.get('queue_running', []) + q.get('queue_pending', []):
+        n = nome_do_prompt(item[2]); r[n] = item[1]
+    for pid, x in h.items():
+        n = nome_do_prompt(x.get('prompt', [None, None, {}])[2])
+        if n and x.get('status', {}).get('status_str') != 'error': r[n] = pid
+    return r
+
+def dur_mp4(fn):
+    try:
+        o = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,duration,width,height', '-of', 'json', fn],
+                           capture_output=True, text=True).stdout
+        s = json.loads(o)['streams']; v = [x for x in s if x['codec_type'] == 'video']; a = [x for x in s if x['codec_type'] == 'audio']
+        return float(v[0]['duration']) if v and a else None
+    except Exception: return None
+
+def tempo_gpu(st):
+    ini = fim = None
+    for tipo, d in st.get('messages', []):
+        if tipo == 'execution_start': ini = d.get('timestamp')
+        if tipo in ('execution_success', 'execution_error', 'execution_interrupted'): fim = d.get('timestamp')
+    return (fim - ini) / 1000 if ini and fim else None
+
+def esperar(pid, name, d):
+    t0 = time.time()
+    while time.time() - t0 < TIMEOUT_CLIPE:
+        try: h = req(f'/history/{pid}')
+        except Exception as e: diz('aguardando (rede)', name, e); time.sleep(15); continue
+        if pid in h:
+            st = h[pid].get('status', {})
+            if st.get('status_str') == 'error': diz('ERRO', name, json.dumps(st.get('messages'))[-1500:]); return None
+            for o in h[pid].get('outputs', {}).values():
+                for v in o.get('images', []) + o.get('videos', []) + o.get('gifs', []):
+                    if not v['filename'].endswith('.mp4'): continue
+                    q = urllib.parse.urlencode({'filename': v['filename'], 'subfolder': v['subfolder'], 'type': v['type']})
+                    fn = f'clipes/{name}.mp4'
+                    open(fn + '.part', 'wb').write(req(f'/view?{q}', raw=True, timeout=600)); os.replace(fn + '.part', fn)
+                    dd = dur_mp4(fn)
+                    if dd is None or abs(dd - d) > 0.6: diz('AVISO', name, 'duração', dd, 'esperado', d)
+                    return tempo_gpu(st) or 0.0
+            if st.get('completed'): diz('SEM SAÍDA', name); return None
+        time.sleep(5)
+    diz('TIMEOUT', name); req('/interrupt', b'{}'); return None
+
+def esperar_pronto():
+    t0 = time.time(); ult = ''
+    while time.time() - t0 < 3600:
+        try: e = http(ST + '/estado.txt', raw=True, tries=1, timeout=20).decode(errors='replace').strip()
+        except Exception: e = 'sem resposta (pod subindo)'
+        if e != ult: diz('pod:', e); ult = e
+        if e.startswith('PRONTO'): return
+        if e.startswith(('ERRO', 'GPU_RUIM', 'APAGANDO')): sys.exit('pod falhou: ' + e)
+        time.sleep(20)
+    sys.exit('pod não ficou PRONTO em 60 min')
+
+# ---------------- seleção ----------------
+sel = None; extra = []
+if '--teste' in sys.argv: sel = {'P28', 'P18', 'P25'}; extra = [('P25', '_inteiro')]
+if '--so' in sys.argv: sel = set(sys.argv[sys.argv.index('--so') + 1].split(','))
+seco = '--seco' in sys.argv
+fila = []
+for j in jobs:
+    vari = [('', False)] + [(suf, True) for jb, suf in extra if jb == j['job']]
+    if sel and j['job'] not in sel: continue
+    if j['job'] not in prompts.J: sys.exit(f"{j['job']} sem imagem em prompts.J")
+    img = f"imagens/{prompts.J[j['job']][0]}.jpg"
+    if not os.path.exists(img): sys.exit(f'FALTA {img}')
+    for suf, inteiro in vari:
+        for name, aud, d in segs(j, suf, inteiro):
+            if name in PULAR: continue
+            if not seco and os.path.exists(f'clipes/{name}.mp4') and dur_mp4(f'clipes/{name}.mp4'): continue
+            fila.append((j['job'], name, img, aud, d))
+if not fila: diz('nada a fazer: todos os clipes já estão em clipes/'); sys.exit(0)
+total = sum(f[4] for f in fila)
+diz(len(fila), 'clipes;', round(total / 60, 2), 'min de vídeo; maior', max(f[4] for f in fila), 's;', URL)
+if '--esperar' in sys.argv and ST: esperar_pronto()
+req('/system_stats')
+
+# ---------------- enfileira tudo de uma vez (pula o que o pod já tem) ----------------
+ja = {} if seco else no_pod(); pids = []
+for job, n, img, aud, d in fila:
+    if n in ja: diz('já está no pod:', n); pids.append((n, ja[n], d)); continue
+    try: pid = req('/prompt', json.dumps({'prompt': montar(job, n, img, aud, d), 'client_id': 'fila-lincoln'}).encode())['prompt_id']
+    except urllib.error.HTTPError as e: diz('VALIDAÇÃO FALHOU', n, e.read().decode()[:1500]); continue
+    pids.append((n, pid, d))
+if seco:
+    req('/queue', json.dumps({'clear': True}).encode()); req('/interrupt', b'{}')
+    diz('SECO:', len(pids), 'de', len(fila), 'prompts aceitos pelo ComfyUI'); sys.exit(0 if len(pids) == len(fila) else 1)
+diz('na fila:', len(pids))
+
+# ---------------- baixa um por um, mede, projeta o custo ----------------
+med = open('clipes/medicoes.csv', 'a'); falhas = []; gs = vs = 0.0; t0 = time.time()
+for i, (n, pid, d) in enumerate(pids):
+    g = esperar(pid, n, d)
+    if g is None: falhas.append(n); continue
+    gs += g; vs += d; med.write(f'{n},{d:.2f},{g:.1f},{g / d:.2f}\n'); med.flush()
+    falta = sum(x[2] for x in pids[i + 1:]); proj = (time.time() - t0 + falta * gs / max(vs, 1e-6)) / 3600 * PRECO_H
+    diz(f'{n} ok  {g:.0f}s GPU / {d:.1f}s = {g / d:.1f} s/s  ({i + 1}/{len(pids)})  falta ~{falta * gs / max(vs, 1e-6) / 60:.0f} min de GPU (estimativa)')
+    if TETO and i >= 2 and proj > TETO:
+        diz(f'PARANDO: projeção da fila US${proj:.2f} passa do teto US${TETO:.2f} (estimativa). Limpando a fila.')
+        req('/queue', json.dumps({'clear': True}).encode()); falhas += [x[0] for x in pids[i + 1:]]; break
+diz('FIM.', len(pids) - len(falhas), 'ok; falhas:', ','.join(falhas) or 'nenhuma', f'; média {gs / max(vs, 1e-6):.1f} s de GPU por s')
+if '--apagar-no-fim' in sys.argv:
+    open('tmp_audio/APAGAR_AGORA.txt', 'w').write('fim')
+    upload('tmp_audio/APAGAR_AGORA.txt'); diz('pedido de apagar enviado ao pod (o vigia remove em até 30 s)')
+sys.exit(1 if falhas else 0)
