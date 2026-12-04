@@ -30,6 +30,8 @@ grep -viE '^(torch|torchvision|torchaudio)([<>=~ ]|$)' requirements.txt > /tmp/r
 pip install -q -r /tmp/req.txt
 pip install -q -U "huggingface_hub[hf_transfer]" hf_xet
 pip show comfyui-frontend-package | grep -i '^version' | sed 's/^/frontend /'
+# SAGE=1: SageAttention (triton) para a atenção do ComfyUI, que o LongCat usa (optimized_attention): teste de velocidade
+if [ "${SAGE:-0}" = 1 ]; then pip install -q sageattention && python -c "import sageattention" && log "sageattention instalado" || log "sageattention FALHOU"; fi
 
 # 3) Node do LongCat 1.6
 [ -d custom_nodes/ComfyUI-LongCat-Avatar ] || \
@@ -41,9 +43,9 @@ cat > "$W/iniciar.sh" <<'EOF'
 #!/usr/bin/env bash
 W=/workspace; cd $W/ComfyUI; . $W/venv/bin/activate
 sobe(){ nohup python3 main.py --listen 0.0.0.0 --port 8188 --enable-cors-header '*' "$@" > $W/comfy.log 2>&1 & echo $! > $W/comfy.pid; }
-sobe --use-ck-attention
+if [ "${SAGE:-0}" = 1 ] && python3 -c "import sageattention" 2>/dev/null; then sobe --use-sage-attention; else sobe --use-ck-attention; fi
 sleep 20
-if ! kill -0 "$(cat $W/comfy.pid)" 2>/dev/null; then echo "sem ck attention" >> $W/comfy.log; sobe; fi
+if ! kill -0 "$(cat $W/comfy.pid)" 2>/dev/null; then echo "flag de atenção recusada: subindo sem" >> $W/comfy.log; sobe; fi
 nohup $W/vigia.sh > $W/vigia.log 2>&1 &
 EOF
 cat > "$W/vigia.sh" <<'EOF'

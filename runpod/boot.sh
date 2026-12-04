@@ -8,7 +8,8 @@ mkdir -p /workspace/st && cd /workspace
 (nohup python3 -m http.server 8000 -d /workspace/st >/dev/null 2>&1 &)
 { nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader; echo "$(nproc) vCPU"; free -g | awk '/Mem/{print $2" GB RAM"}'; df -h /workspace | tail -1
   python3 -c "import torch;print('cuda', torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else '')" 2>&1 | tail -1; } > st/gpu.txt 2>&1
-(while sleep 20; do tail -n 15 setup.log > st/setup.txt 2>/dev/null; cp ComfyUI/output/estado-v$V.txt st/ 2>/dev/null; tail -n 5 vigia.log > st/vigia.txt 2>/dev/null; done &)
+(while sleep 20; do tail -n 15 setup.log > st/setup.txt 2>/dev/null; cp ComfyUI/output/estado-v$V.txt st/ 2>/dev/null; tail -n 5 vigia.log > st/vigia.txt 2>/dev/null
+  grep -iE "attention|recusada|it/s|s/it|Traceback|Error" comfy.log 2>/dev/null | tail -n 12 > st/comfy.txt; done &)
 curl -fsSL $RAW/setup_pod.sh -o setup.sh && bash setup.sh > setup.log 2>&1
 curl -fsSL $RAW/trabalho.sh -o trabalho.sh && bash trabalho.sh $V
 sleep infinity
