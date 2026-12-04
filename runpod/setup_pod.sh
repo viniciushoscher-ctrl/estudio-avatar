@@ -46,6 +46,20 @@ if [ "$MOTOR" = infinitetalk ]; then
     pip install -q -r /tmp/req-$n.txt
     (cd custom_nodes/$n && echo "$n $(git log --oneline -1)")
   done
+  # O wav2vec2 do MultiTalk chama self.encoder(output_hidden_states=True); no transformers 5 isso volta
+  # hidden_states=None ("'NoneType' object is not subscriptable", 04/12/2026). ComfyUI pede só >=4.50.3.
+  pip install -q "transformers>=4.50.3,<5"
+  # teste na CPU (pesos aleatórios, segundos): falha aqui, antes de baixar 33 GB e de ligar a fila
+  python - <<'PY'
+import sys, torch, transformers
+sys.path.insert(0, "custom_nodes/ComfyUI-WanVideoWrapper/multitalk")
+from wav2vec2 import Wav2Vec2Model
+from transformers import Wav2Vec2Config
+m = Wav2Vec2Model(Wav2Vec2Config.from_json_file("custom_nodes/ComfyUI-WanVideoWrapper/multitalk/wav2vec2_config.json")).eval()
+with torch.no_grad(): o = m(torch.zeros(1, 16000), seq_len=25, output_hidden_states=True)
+assert o.hidden_states is not None, "wav2vec2 sem hidden_states"
+print("wav2vec2 ok: transformers", transformers.__version__, len(o.hidden_states), "camadas")
+PY
 else
   [ -d custom_nodes/ComfyUI-LongCat-Avatar ] || \
     git clone -q https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar.git custom_nodes/ComfyUI-LongCat-Avatar
