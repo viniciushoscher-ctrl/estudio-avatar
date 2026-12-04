@@ -13,7 +13,7 @@ from pathlib import Path
 
 try: sys.stdout.reconfigure(encoding="utf-8")
 except Exception: pass
-SHA = os.environ.get("BOOT_SHA", "7e977c06d5e5fa889723fde1386ca0ddaa0ea11e")          # commit fixo do boot (nada de cache do raw.githubusercontent)
+SHA = os.environ.get("BOOT_SHA", "8c07e960a3cd9ccf018cdb52d4dc362c7465d715")          # commit fixo do boot (nada de cache do raw.githubusercontent)
 BOOT = f"https://raw.githubusercontent.com/viniciushoscher-ctrl/estudio-avatar/{SHA}/runpod/lincoln/boot_ltx.sh"
 IMG = "runpod/pytorch:2.2.0-cu1290-torch291-ubuntu2404"
 GPU = "NVIDIA GeForce RTX 4090"
