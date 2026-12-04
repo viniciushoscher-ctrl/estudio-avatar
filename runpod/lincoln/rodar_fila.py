@@ -79,6 +79,8 @@ def montar(job, name, img, aud, dur):
     txt = prompts.prompt(job)
     if '_inteiro' in name:   # teste: áudio com as duas vozes -> cada um mexe a boca só na própria fala
         txt = txt.replace("Only the tall man's mouth moves clearly.", "His wife behind him says her short lines with her own lips clearly moving while he keeps his mouth closed, then he answers to the lens; each one's mouth moves only on their own words.")
+    if name.endswith('_r2'):   # refação pedida pelo revisor: outra semente (o nome muda) + boca sempre falando, sem risada
+        txt += " He never laughs and never grins widely; his lips keep moving in sync with every spoken word until the very last word, then close."
     p['340:319']['inputs']['value'] = txt
     p['340:331']['inputs']['value'] = float(dur)
     seed = zlib.crc32(name.encode()) % (2 ** 31)                           # semente fixa: refazer dá o mesmo clipe
@@ -175,6 +177,22 @@ for j in jobs:
             if name in PULAR: continue
             if not seco and os.path.exists(f'clipes/{name}.mp4') and dur_mp4(f'clipes/{name}.mp4'): continue
             fila.append((j['job'], name, img, aud, d))
+TODOS = {}                                   # nome -> (job, img, audio, dur) de todos os pedaços (para refazer)
+for j in jobs:
+    if j['job'] not in prompts.J: continue
+    for name, aud, d in segs(j): TODOS[name] = (j['job'], f"imagens/{prompts.J[j['job']][0]}.jpg", aud, d)
+PEDIDOS = set()
+def refazer_novos():
+    """Nomes em refazer.txt (um por linha, ex.: P28_2) que ainda não têm clipes/<nome>_r2.mp4 -> entram na fila como <nome>_r2."""
+    try: nomes = [x.strip() for x in open('refazer.txt').read().replace(',', '\n').split('\n') if x.strip()]
+    except FileNotFoundError: return []
+    novos = []
+    for n in nomes:
+        rn = n + '_r2'
+        if n not in TODOS or rn in PEDIDOS or (os.path.exists(f'clipes/{rn}.mp4') and dur_mp4(f'clipes/{rn}.mp4')): continue
+        PEDIDOS.add(rn); job, img, aud, d = TODOS[n]; novos.append((job, rn, img, aud, d))
+    return novos
+fila += refazer_novos()
 if '--tudo' in sys.argv: fila.sort(key=lambda f: PILOTO.index(f[0]) if f[0] in PILOTO else len(PILOTO))   # estável: o resto mantém a ordem
 if not fila: diz('nada a fazer: todos os clipes já estão em clipes/'); sys.exit(0)
 if not seco and TETO <= 0: sys.exit('TETO é obrigatório (ex.: TETO=0.75 no piloto, TETO=2.00 na fila inteira)')
@@ -196,8 +214,16 @@ if seco:
 diz('na fila:', len(pids))
 
 # ---------------- baixa um por um, mede, projeta o custo ----------------
-med = open('clipes/medicoes.csv', 'a'); falhas = []; gs = vs = 0.0; t0 = time.time(); parou = False
-for i, (n, pid, d) in enumerate(pids):
+med = open('clipes/medicoes.csv', 'a'); falhas = []; gs = vs = 0.0; parou = False
+t0 = float(os.environ.get('T0_POD') or time.time())   # hora em que o pod foi criado: a projeção conta o tempo já pago
+def poe_refazer():
+    for job, n, img, aud, d in refazer_novos():
+        try:
+            pids.append((n, req('/prompt', json.dumps({'prompt': montar(job, n, img, aud, d), 'client_id': 'fila-lincoln'}).encode())['prompt_id'], d))
+            fila.append((job, n, img, aud, d)); diz('REFAZER na fila:', n)
+        except Exception as e: diz('não enfileirou a refação', n, e)
+for i, (n, pid, d) in enumerate(pids):   # a lista cresce com as refações pedidas durante a fila
+    poe_refazer()
     g = esperar(pid, n, d)
     if g is None: falhas.append(n); continue
     gs += g; vs += d; med.write(f'{n},{d:.2f},{g:.1f},{g / d:.2f}\n'); med.flush()
@@ -217,6 +243,19 @@ if falhas and not parou:                     # uma nova tentativa (semente difer
         g = esperar(pid, n, d)
         if g is not None:
             falhas.remove(n); gs += g; vs += d; med.write(f'{n},{d:.2f},{g:.1f},{g / d:.2f}\n'); med.flush(); diz(n, 'ok na 2ª tentativa')
+ESPERA = float(os.environ.get('ESPERA_REVISOR', '0'))   # min parados esperando o revisor pedir refações (pod ligado = custo)
+if ESPERA and not parou:
+    diz(f'fila acabou; espero o revisor até {ESPERA:.0f} min (refazer.txt) ou revisao_ok.txt')
+    fim_espera = time.time() + ESPERA * 60
+    while time.time() < fim_espera and not os.path.exists('revisao_ok.txt'):
+        k = len(pids); poe_refazer()
+        for n, pid, d in pids[k:]:
+            g = esperar(pid, n, d)
+            if g is None: falhas.append(n); continue
+            gs += g; vs += d; med.write(f'{n},{d:.2f},{g:.1f},{g / d:.2f}\n'); med.flush(); diz(f'{n} ok (refação) {g:.0f}s GPU')
+            fim_espera = max(fim_espera, time.time() + 3 * 60)
+        if (time.time() - t0) / 3600 * PRECO_H > TETO: diz('PARANDO a espera: passou do teto'); break
+        time.sleep(15)
 diz('FIM.', len(pids) - len(falhas), 'ok; falhas:', ','.join(falhas) or 'nenhuma', f'; média {gs / max(vs, 1e-6):.1f} s de GPU por s')
 if '--apagar-no-fim' in sys.argv:
     try:
