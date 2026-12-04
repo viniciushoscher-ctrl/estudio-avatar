@@ -79,8 +79,10 @@ def montar(job, name, img, aud, dur):
     txt = prompts.prompt(job)
     if '_inteiro' in name:   # teste: áudio com as duas vozes -> cada um mexe a boca só na própria fala
         txt = txt.replace("Only the tall man's mouth moves clearly.", "His wife behind him says her short lines with her own lips clearly moving while he keeps his mouth closed, then he answers to the lens; each one's mouth moves only on their own words.")
-    if '_r2' in name:   # refação pedida pelo revisor: outra semente (o nome muda) + boca sempre falando, sem risada
-        txt += (' ' + EXTRA[name.split('_r2')[0]]) if EXTRA.get(name.split('_r2')[0]) else ''
+    if '_r2' in name or '_r3' in name:   # refação pedida pelo revisor: outra semente (o nome muda) + boca sempre falando, sem risada
+        base = name.split('_r2')[0].split('_r3')[0]
+        extra = EXTRA.get(name) if '_r3' in name else EXTRA.get(base)
+        txt += (' ' + extra) if extra else ''
         txt += " He never laughs and never grins widely; his lips keep moving in sync with every spoken word until the very last word, then close."
     p['340:319']['inputs']['value'] = txt
     p['340:331']['inputs']['value'] = float(dur)
@@ -192,6 +194,13 @@ def refazer_novos():
     novos = []
     for ln in linhas:
         n, _, extra = (x.strip() for x in ln.partition('|'))
+        if '_r2' in n and n not in TODOS and n.split('_r2')[0] in TODOS and os.path.exists(f'tmp_audio/{n}.wav'):
+            # 2ª refação de um pedaço já refeito (ex.: P11A_r2a -> P11A_r3a): mesmo áudio, outra semente, sem cortar de novo
+            rn = n.replace('_r2', '_r3')
+            if extra: EXTRA[rn] = extra
+            if rn in PEDIDOS or (os.path.exists(f'clipes/{rn}.mp4') and dur_mp4(f'clipes/{rn}.mp4')): continue
+            job, img = TODOS[n.split('_r2')[0]][:2]; a, sr = sf.read(f'tmp_audio/{n}.wav', dtype='float32')
+            PEDIDOS.add(rn); novos.append((job, rn, img, f'tmp_audio/{n}.wav', len(a) / sr)); continue
         if n not in TODOS: diz('refazer: nome desconhecido', n); continue
         if extra: EXTRA[n] = extra
         job, img, aud, d = TODOS[n]
