@@ -46,12 +46,12 @@ def upload(fn, nome=None):
         + open(fn, 'rb').read() + f'\r\n--{b}\r\nContent-Disposition: form-data; name="overwrite"\r\n\r\ntrue\r\n--{b}--\r\n'.encode()
     return req('/upload/image', body, f'multipart/form-data; boundary={b}')['name']
 
-def split(a, sr):
+def split(a, sr, MAXSEG=MAXSEG, jan=60):
     if len(a) / sr <= MAXSEG: return [a]
     win = int(0.05 * sr); e = np.array([np.abs(a[i:i + win]).mean() for i in range(0, len(a) - win, win)])
     n = math.ceil(len(a) / sr / MAXSEG); out = []; start = 0
     for k in range(1, n):
-        target = int(len(a) * k / n / win); lo = max(target - 60, 1); hi = min(target + 60, len(e) - 1)
+        target = int(len(a) * k / n / win); lo = max(target - jan, 1); hi = min(target + jan, len(e) - 1)
         cut = lo + int(np.argmin(e[lo:hi])); out.append(a[start:cut * win]); start = cut * win
     out.append(a[start:]); return out
 
@@ -79,7 +79,8 @@ def montar(job, name, img, aud, dur):
     txt = prompts.prompt(job)
     if '_inteiro' in name:   # teste: áudio com as duas vozes -> cada um mexe a boca só na própria fala
         txt = txt.replace("Only the tall man's mouth moves clearly.", "His wife behind him says her short lines with her own lips clearly moving while he keeps his mouth closed, then he answers to the lens; each one's mouth moves only on their own words.")
-    if name.endswith('_r2'):   # refação pedida pelo revisor: outra semente (o nome muda) + boca sempre falando, sem risada
+    if '_r2' in name:   # refação pedida pelo revisor: outra semente (o nome muda) + boca sempre falando, sem risada
+        txt += (' ' + EXTRA[name.split('_r2')[0]]) if EXTRA.get(name.split('_r2')[0]) else ''
         txt += " He never laughs and never grins widely; his lips keep moving in sync with every spoken word until the very last word, then close."
     p['340:319']['inputs']['value'] = txt
     p['340:331']['inputs']['value'] = float(dur)
@@ -181,19 +182,32 @@ TODOS = {}                                   # nome -> (job, img, audio, dur) de
 for j in jobs:
     if j['job'] not in prompts.J: continue
     for name, aud, d in segs(j): TODOS[name] = (j['job'], f"imagens/{prompts.J[j['job']][0]}.jpg", aud, d)
-PEDIDOS = set()
+PEDIDOS = set(); EXTRA = {}
+MAXR = float(os.environ.get('MAXR', '6'))    # refação em pedaços de no máx. ~6 s (as bocas congeladas começaram depois de ~5 s)
 def refazer_novos():
-    """Nomes em refazer.txt (um por linha, ex.: P28_2) que ainda não têm clipes/<nome>_r2.mp4 -> entram na fila como <nome>_r2."""
-    try: nomes = [x.strip() for x in open('refazer.txt').read().replace(',', '\n').split('\n') if x.strip()]
+    """refazer.txt: uma linha por clipe, "P01_1" ou "P01_1 | texto extra do prompt (inglês)".
+    Cada um entra na fila como <nome>_r2 (ou _r2a, _r2b... cortado no ponto mais quieto, pedaços <= MAXR s)."""
+    try: linhas = [x.strip() for x in open('refazer.txt').read().split('\n') if x.strip()]
     except FileNotFoundError: return []
     novos = []
-    for n in nomes:
-        rn = n + '_r2'
-        if n not in TODOS or rn in PEDIDOS or (os.path.exists(f'clipes/{rn}.mp4') and dur_mp4(f'clipes/{rn}.mp4')): continue
-        PEDIDOS.add(rn); job, img, aud, d = TODOS[n]; novos.append((job, rn, img, aud, d))
+    for ln in linhas:
+        n, _, extra = (x.strip() for x in ln.partition('|'))
+        if n not in TODOS: diz('refazer: nome desconhecido', n); continue
+        if extra: EXTRA[n] = extra
+        job, img, aud, d = TODOS[n]
+        a, sr = sf.read(aud, dtype='float32')
+        nz = np.nonzero(np.abs(a) > 1e-4)[0]; a = a[:nz[-1] + 1] if len(nz) else a      # tira o silêncio do enchimento
+        partes = split(a, sr, MAXR, jan=25)   # corte quieto a até 1,25 s do ponto ideal: pedaços parecidos
+        for i, pa in enumerate(partes):
+            rn = n + '_r2' + (chr(97 + i) if len(partes) > 1 else '')
+            if rn in PEDIDOS or (os.path.exists(f'clipes/{rn}.mp4') and dur_mp4(f'clipes/{rn}.mp4')): continue
+            dd = math.ceil((len(pa) / sr + 0.3) * 3) / 3
+            pa = np.concatenate([pa, np.zeros(int(round(dd * sr)) - len(pa), np.float32)])
+            out = f'tmp_audio/{rn}.wav'; sf.write(out, pa, sr)
+            PEDIDOS.add(rn); novos.append((job, rn, img, out, dd))
     return novos
-fila += refazer_novos()
 if '--tudo' in sys.argv: fila.sort(key=lambda f: PILOTO.index(f[0]) if f[0] in PILOTO else len(PILOTO))   # estável: o resto mantém a ordem
+fila += refazer_novos()   # refações sempre no FIM (o ComfyUI as põe no fim da fila; esperar por elas antes travaria os downloads)
 if not fila: diz('nada a fazer: todos os clipes já estão em clipes/'); sys.exit(0)
 if not seco and TETO <= 0: sys.exit('TETO é obrigatório (ex.: TETO=0.75 no piloto, TETO=2.00 na fila inteira)')
 total = sum(f[4] for f in fila)
