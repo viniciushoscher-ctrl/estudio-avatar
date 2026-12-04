@@ -44,7 +44,9 @@ jobs:
         if: steps.feito.outputs.sim != '1'
         run: |
           mkdir -p ent
-          gh api -H "Accept: application/vnd.github.raw" "repos/$DADOS/contents/grwm/${{ matrix.c }}.mp4?ref=lincoln-grwm-4k" > ent/${{ matrix.c }}.mp4
+          git clone -q --depth 1 -b lincoln-grwm-4k --filter=blob:none --sparse "https://x-access-token:${GH_TOKEN}@github.com/${DADOS}.git" dados
+          git -C dados sparse-checkout set --no-cone "/grwm/${{ matrix.c }}.mp4"
+          cp dados/grwm/${{ matrix.c }}.mp4 ent/
           ffprobe -v error -show_entries stream=width,height,nb_frames -of compact ent/${{ matrix.c }}.mp4
       - name: Upscale 4K
         if: steps.feito.outputs.sim != '1'
