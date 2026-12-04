@@ -141,7 +141,8 @@ def listar():
 
 
 def apagar(alvo):
-    ids = [p["id"] for p in listar()] if alvo == "todos" else [alvo]
+    # A conta é dividida com outros agentes (ex.: máquinas "lincoln-"): "todos" = só as do Walt (nome começa com "walt").
+    ids = [p["id"] for p in listar() if str(p.get("name", "")).startswith("walt")] if alvo == "todos" else [alvo]
     for pid in ids:
         api("DELETE", f"/pods/{pid}"); print("apagado:", pid)
     if not ids: print("nenhum pod")
