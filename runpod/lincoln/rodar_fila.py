@@ -2,7 +2,7 @@
 """Fila do vídeo "Get Ready With Me, 1863" no ComfyUI do pod, controlada DAQUI (fora do pod) pelo proxy da RunPod.
 Cada clipe é baixado assim que fica pronto. Não precisa de chave da API: o pod se apaga sozinho (vigia do boot_ltx.sh).
 
-Uso:  POD=<id> python3 rodar_fila.py [--teste] [--so P01,P04] [--seco] [--esperar] [--apagar-no-fim]
+Uso:  POD=<id> python3 rodar_fila.py [--teste|--tudo] [--so P01,P04] [--seco] [--esperar] [--apagar-no-fim]
   --teste          piloto: P28 (o mais longo, vira 2 clipes), P18 (movimento, câmera caindo), P25 com _lipsync e P25 com o áudio inteiro
   --seco           não gera nada: monta e VALIDA todos os prompts (POST /prompt) e limpa a fila (ComfyUI local com pesos falsos)
   --esperar        espera o pod dizer PRONTO na porta 8000 antes de enfileirar (máx. 60 min)
@@ -159,6 +159,8 @@ def esperar_pronto():
 # ---------------- seleção ----------------
 sel = None; extra = []
 if '--teste' in sys.argv: sel = {'P28', 'P18', 'P25'}; extra = [('P25', '_inteiro')]
+PILOTO = ['P28', 'P18', 'P25']
+if '--tudo' in sys.argv: extra = [('P25', '_inteiro')]   # fila inteira, com os clipes do piloto na frente
 if '--so' in sys.argv: sel = set(sys.argv[sys.argv.index('--so') + 1].split(','))
 seco = '--seco' in sys.argv
 fila = []
@@ -173,6 +175,7 @@ for j in jobs:
             if name in PULAR: continue
             if not seco and os.path.exists(f'clipes/{name}.mp4') and dur_mp4(f'clipes/{name}.mp4'): continue
             fila.append((j['job'], name, img, aud, d))
+if '--tudo' in sys.argv: fila.sort(key=lambda f: PILOTO.index(f[0]) if f[0] in PILOTO else len(PILOTO))   # estável: o resto mantém a ordem
 if not fila: diz('nada a fazer: todos os clipes já estão em clipes/'); sys.exit(0)
 if not seco and TETO <= 0: sys.exit('TETO é obrigatório (ex.: TETO=0.75 no piloto, TETO=2.00 na fila inteira)')
 total = sum(f[4] for f in fila)

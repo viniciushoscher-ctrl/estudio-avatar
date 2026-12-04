@@ -79,15 +79,23 @@ echo "limites do container: ${RAM} GB RAM, ${CPU} vCPU" >> $ST/gpu.txt
 [ "$(livre $W)" -ge 70 ] || erro "disco pequeno: $(livre $W) GB livres (precisa de 70)"
 marca gpu_ok; est "2/7 GPU ok: $(head -1 $ST/gpu.txt)"
 
-# --- 3) pesos (~56 GB) em paralelo, fixos por revisão; confere o tamanho exato ---
-python3 -m pip install -q -U "huggingface_hub[hf_transfer]" hf_xet >> $W/setup.log 2>&1
+# --- 3) pesos (~43 GB) em paralelo, fixos por revisão; confere o tamanho exato ---
+# 1º pod (04/12) ficou 22 min em "esperando os pesos" sem mostrar nada: agora aria2c com 16 conexões por arquivo,
+# progresso público em st/dl.txt e trava: se nada crescer em 6 min, ERRO (o vigia apaga).
+{ command -v aria2c || { apt-get update -qq && apt-get install -y -qq aria2; }; } >> $W/setup.log 2>&1
+python3 -m pip install -q -U "huggingface_hub[hf_transfer]" >> $W/setup.log 2>&1
 export HF_HUB_ENABLE_HF_TRANSFER=1 HF_HUB_DISABLE_PROGRESS_BARS=1
 M=$W/ComfyUI/models
 baixa(){ local repo=$1 rev=$2 arq=$3 dest=$4 tam=$5 k
   mkdir -p "$(dirname $dest)"
   for k in 1 2 3; do
     [ "$(stat -c %s $dest 2>/dev/null)" = "$tam" ] && return 0
-    hf download "$repo" "$arq" --revision "$rev" --local-dir "$W/.hf/$repo" >> $W/dl.log 2>&1 && mv -f "$W/.hf/$repo/$arq" "$dest"
+    if command -v aria2c >/dev/null; then
+      aria2c -q -x16 -s16 -k16M --file-allocation=none --continue=true --max-tries=5 --retry-wait=5 \
+        -d "$(dirname $dest)" -o "$(basename $dest)" "https://huggingface.co/$repo/resolve/$rev/$arq" >> $W/dl.log 2>&1
+    else
+      hf download "$repo" "$arq" --revision "$rev" --local-dir "$W/.hf/$repo" >> $W/dl.log 2>&1 && mv -f "$W/.hf/$repo/$arq" "$dest"
+    fi
   done
   [ "$(stat -c %s $dest 2>/dev/null)" = "$tam" ]
 }
@@ -95,9 +103,18 @@ mkdir -p $W/ComfyUI   # o clone vem depois; os pesos já vão para o lugar certo
 (baixa Lightricks/LTX-2.3-fp8 91eda216f820e5ecb3d17dc9fe3b7cdaf56b587d ltx-2.3-22b-dev-fp8.safetensors $M/checkpoints/ltx-2.3-22b-dev-fp8.safetensors 29145431166 && echo ok > $W/.ok1) &
 (baixa Lightricks/LTX-2.3 c1521179de480464f366a98a9d9b2acc4cc097b9 ltx-2.3-spatial-upscaler-x2-1.1.safetensors $M/latent_upscale_models/ltx-2.3-spatial-upscaler-x2-1.1.safetensors 995743560 && echo ok > $W/.ok2) &
 (baixa Comfy-Org/ltx-2.3 f20f3a54378001e5e6d642acc84719cc78addf4b split_files/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors $M/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors 2741024390 && echo ok > $W/.ok3) &
-(baixa Comfy-Org/ltx-2 ccde4ba417d7900669fd56dd292a883cee11ff37 split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors $M/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors 9447702218 && echo ok > $W/.ok4 \
-  && baixa Comfy-Org/ltx-2 ccde4ba417d7900669fd56dd292a883cee11ff37 split_files/text_encoders/gemma_3_12B_it_fp8_scaled.safetensors $M/text_encoders/gemma_3_12B_it_fp8_scaled.safetensors 13205434827 && echo ok > $W/.ok5) &
+(baixa Comfy-Org/ltx-2 ccde4ba417d7900669fd56dd292a883cee11ff37 split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors $M/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors 9447702218 && echo ok > $W/.ok4) &
 DLPIDS=$(jobs -p)
+# progresso + trava de download parado
+( ult=0; parado=0; t0=$(date +%s)
+  while sleep 20; do
+    b=$(du -sb $M $W/.hf 2>/dev/null | awk '{s+=$1} END{print s+0}'); dt=$(( $(date +%s) - t0 ))
+    echo "$(date -u +%H:%M:%S) $((b/1000000000)) de ~43 GB  média $((b/1000000/(dt+1))) MB/s  ok:$(ls $W/.ok* 2>/dev/null | wc -l)/4" > $ST/dl.txt
+    tail -n 5 $W/dl.log >> $ST/dl.txt 2>/dev/null
+    [ -e $W/.ok1 ] && [ -e $W/.ok2 ] && [ -e $W/.ok3 ] && [ -e $W/.ok4 ] && break
+    if [ "$b" -le "$ult" ]; then parado=$((parado+20)); else parado=0; fi; ult=$b
+    [ $parado -ge 360 ] && { echo "download parado 6 min" > $ST/ERRO; est "ERRO: download parado 6 min"; break; }
+  done ) &
 
 # --- 4) enquanto baixa: venv com PyTorch cu130, ComfyUI no commit validado, SageAttention testado na GPU ---
 est "3/7 instalando (pesos baixando em paralelo)"
@@ -133,8 +150,9 @@ cd $W || erro "cd"; marca instalado
 # --- 5) espera os pesos e confere ---
 est "4/7 esperando os pesos"
 for p in $DLPIDS; do wait $p; done
-for i in 1 2 3 4; do [ -e $W/.ok$i ] || erro "peso $i não baixou certo (ver dl.log)"; done
-[ -e $W/.ok5 ] || echo "aviso: gemma fp8 reserva não baixou" >> $ST/log.txt
+for i in 1 2 3 4; do [ -e $W/.ok$i ] || erro "peso $i não baixou certo (ver dl.txt)"; done
+# reserva do text encoder (fp8) baixa depois, sem segurar nada
+(baixa Comfy-Org/ltx-2 ccde4ba417d7900669fd56dd292a883cee11ff37 split_files/text_encoders/gemma_3_12B_it_fp8_scaled.safetensors $M/text_encoders/gemma_3_12B_it_fp8_scaled.safetensors 13205434827 && echo ok > $W/.ok5) &
 rm -rf $W/.hf; du -sh $M/*/ > $ST/pesos.txt 2>&1; marca pesos
 
 # --- 6) sobe o ComfyUI (sage se passou no teste; se cair, sobe sem) ---
@@ -150,5 +168,5 @@ if ! espera; then
 fi
 (while sleep 20; do grep -iE "attention|Traceback|Error|out of memory|it/s|s/it|Prompt executed" $W/comfy.log | tail -n 25 > $ST/comfy.txt; done &)
 marca comfy_no_ar
-est "PRONTO $(git -C $W/ComfyUI rev-parse --short HEAD) ${SAGEFLAG:-sem-sage} $(cat $W/.ok5 2>/dev/null && echo te_reserva)"
+est "PRONTO $(git -C $W/ComfyUI rev-parse --short HEAD) ${SAGEFLAG:-sem-sage}"
 sleep infinity
