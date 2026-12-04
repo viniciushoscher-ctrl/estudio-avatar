@@ -76,7 +76,10 @@ def segs(j, sufixo='', audio_inteiro=False):
 def montar(job, name, img, aud, dur):
     p = json.loads(json.dumps(BASE))
     p['269']['inputs']['image'] = upload(img); p['276']['inputs']['audio'] = upload(aud)
-    p['340:319']['inputs']['value'] = prompts.prompt(job)
+    txt = prompts.prompt(job)
+    if '_inteiro' in name:   # teste: áudio com as duas vozes -> cada um mexe a boca só na própria fala
+        txt = txt.replace("Only the tall man's mouth moves clearly.", "His wife behind him says her short lines with her own lips clearly moving while he keeps his mouth closed, then he answers to the lens; each one's mouth moves only on their own words.")
+    p['340:319']['inputs']['value'] = txt
     p['340:331']['inputs']['value'] = float(dur)
     seed = zlib.crc32(name.encode()) % (2 ** 31)                           # semente fixa: refazer dá o mesmo clipe
     p['340:285']['inputs']['noise_seed'] = seed; p['340:286']['inputs']['noise_seed'] = seed + 1
@@ -134,16 +137,24 @@ def esperar(pid, name, d):
         time.sleep(5)
     diz('TIMEOUT', name); req('/interrupt', b'{}'); return None
 
+def apagar_pela_api(motivo):
+    """Rede de segurança além do vigia: apaga o NOSSO pod pela API (chave só no ambiente) e confere."""
+    diz('APAGANDO o pod pela API:', motivo)
+    if not os.environ.get('RUNPOD_API_KEY'): diz('SEM RUNPOD_API_KEY aqui: apague com pod_lincoln.py apagar AGORA'); return
+    import pod_lincoln; pod_lincoln.apagar()
+
 def esperar_pronto():
-    t0 = time.time(); ult = ''
+    t0 = time.time(); ult = ''; viu_boot = False
     while time.time() - t0 < 3600:
         try: e = http(ST + '/estado.txt', raw=True, tries=1, timeout=20).decode(errors='replace').strip()
         except Exception: e = 'sem resposta (pod subindo)'
         if e != ult: diz('pod:', e); ult = e
+        if e[:2] in ('1/', '2/', '3/', '4/', '5/') or e.startswith('PRONTO'): viu_boot = True
         if e.startswith('PRONTO'): return
-        if e.startswith(('ERRO', 'GPU_RUIM', 'APAGANDO')): sys.exit('pod falhou: ' + e)
+        if e.startswith(('ERRO', 'GPU_RUIM', 'HOST_FRACO', 'APAGANDO')): apagar_pela_api(e); sys.exit('pod falhou: ' + e)
+        if not viu_boot and time.time() - t0 > 600: apagar_pela_api('o boot não começou em 10 min'); sys.exit('boot não começou')
         time.sleep(20)
-    sys.exit('pod não ficou PRONTO em 60 min')
+    apagar_pela_api('não ficou PRONTO em 60 min'); sys.exit('pod não ficou PRONTO em 60 min')
 
 # ---------------- seleção ----------------
 sel = None; extra = []
@@ -163,6 +174,7 @@ for j in jobs:
             if not seco and os.path.exists(f'clipes/{name}.mp4') and dur_mp4(f'clipes/{name}.mp4'): continue
             fila.append((j['job'], name, img, aud, d))
 if not fila: diz('nada a fazer: todos os clipes já estão em clipes/'); sys.exit(0)
+if not seco and TETO <= 0: sys.exit('TETO é obrigatório (ex.: TETO=0.75 no piloto, TETO=2.00 na fila inteira)')
 total = sum(f[4] for f in fila)
 diz(len(fila), 'clipes;', round(total / 60, 2), 'min de vídeo; maior', max(f[4] for f in fila), 's;', URL)
 if '--esperar' in sys.argv and ST: esperar_pronto()
@@ -181,7 +193,7 @@ if seco:
 diz('na fila:', len(pids))
 
 # ---------------- baixa um por um, mede, projeta o custo ----------------
-med = open('clipes/medicoes.csv', 'a'); falhas = []; gs = vs = 0.0; t0 = time.time()
+med = open('clipes/medicoes.csv', 'a'); falhas = []; gs = vs = 0.0; t0 = time.time(); parou = False
 for i, (n, pid, d) in enumerate(pids):
     g = esperar(pid, n, d)
     if g is None: falhas.append(n); continue
@@ -190,9 +202,23 @@ for i, (n, pid, d) in enumerate(pids):
     diz(f'{n} ok  {g:.0f}s GPU / {d:.1f}s = {g / d:.1f} s/s  ({i + 1}/{len(pids)})  falta ~{falta * gs / max(vs, 1e-6) / 60:.0f} min de GPU (estimativa)')
     if TETO and i >= 2 and proj > TETO:
         diz(f'PARANDO: projeção da fila US${proj:.2f} passa do teto US${TETO:.2f} (estimativa). Limpando a fila.')
-        req('/queue', json.dumps({'clear': True}).encode()); falhas += [x[0] for x in pids[i + 1:]]; break
+        req('/queue', json.dumps({'clear': True}).encode()); falhas += [x[0] for x in pids[i + 1:]]; parou = True; break
+if falhas and not parou:                     # uma nova tentativa (semente diferente) para os que falharam
+    diz('tentando de novo 1 vez:', ','.join(falhas)); de_novo = []
+    for job, n, img, aud, d in fila:
+        if n not in falhas: continue
+        p = montar(job, n, img, aud, d); p['340:285']['inputs']['noise_seed'] += 7; p['340:286']['inputs']['noise_seed'] += 7
+        try: de_novo.append((n, req('/prompt', json.dumps({'prompt': p, 'client_id': 'fila-lincoln'}).encode())['prompt_id'], d))
+        except Exception as e: diz('não reenfileirou', n, e)
+    for n, pid, d in de_novo:
+        g = esperar(pid, n, d)
+        if g is not None:
+            falhas.remove(n); gs += g; vs += d; med.write(f'{n},{d:.2f},{g:.1f},{g / d:.2f}\n'); med.flush(); diz(n, 'ok na 2ª tentativa')
 diz('FIM.', len(pids) - len(falhas), 'ok; falhas:', ','.join(falhas) or 'nenhuma', f'; média {gs / max(vs, 1e-6):.1f} s de GPU por s')
 if '--apagar-no-fim' in sys.argv:
-    open('tmp_audio/APAGAR_AGORA.txt', 'w').write('fim')
-    upload('tmp_audio/APAGAR_AGORA.txt'); diz('pedido de apagar enviado ao pod (o vigia remove em até 30 s)')
+    try:
+        open('tmp_audio/APAGAR_AGORA.txt', 'w').write('fim')
+        upload('tmp_audio/APAGAR_AGORA.txt'); diz('pedido de apagar enviado ao pod (o vigia remove em até 30 s)')
+    except Exception as e: diz('não consegui avisar o pod:', e)
+    time.sleep(45); apagar_pela_api('fim da fila (confirmação)')
 sys.exit(1 if falhas else 0)

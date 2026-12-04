@@ -100,12 +100,29 @@ def criar():
         try: p = api("POST", "/pods", corpo)
         except RuntimeError as ex: print(f"sem 4090 Secure com RAM>={ram}: {str(ex)[:150]}"); continue
         custo = p.get("cost") or p.get("costPerHr")
+        ok, motivo = conferir(p["id"], ram)
+        if not ok:
+            api("DELETE", f"/pods/{p['id']}"); print(f"APAGADO NA HORA {p['id']}: {motivo}"); continue
         EST.write_text(json.dumps({"id": p["id"], "nome": corpo["name"], "ram_min": ram, "custo_h": custo,
                                    "saldo_inicial": s0, "criado": time.time()}, indent=1), encoding="utf-8")
         print(f"CRIADO {p['id']} {corpo['name']} US${custo}/h RAM>={ram} saldo inicial US${s0}")
         print(f"status: https://{p['id']}-8000.proxy.runpod.net/estado.txt")
         return
     sys.exit("Nenhuma 4090 Secure disponível agora. Nada foi criado.")
+
+
+def conferir(pid, ram_min):
+    """Depois de criar: o pod tem mesmo SECURE, 4090, disco >= 100, RAM >= 48 e vCPU >= 16? Campo ausente = aviso (o boot confere de novo)."""
+    p = api("GET", f"/pods/{pid}"); txt = json.dumps(p)
+    print("pod criado (campos da API):", {k: p.get(k) for k in ("name", "cloud", "cloudType", "costPerHr", "cost", "containerDiskInGb",
+          "disk", "memoryInGb", "vcpuCount", "image", "imageName")}, (p.get("gpu") or {}).get("id"), (p.get("machine") or {}).get("gpuTypeId"))
+    if "4090" not in txt: return False, "não é 4090"
+    if "COMMUNITY" in txt.upper() and "SECURE" not in txt.upper(): return False, "não é SECURE"
+    for campo, minimo in (("containerDiskInGb", 100), ("disk", 100), ("memoryInGb", 48), ("vcpuCount", 16)):
+        v = p.get(campo)
+        if isinstance(v, (int, float)) and v < minimo: return False, f"{campo}={v} < {minimo}"
+        if v is None: print(f"aviso: a API não mostrou {campo}; o boot confere RAM/CPU/disco e apaga se faltar")
+    return True, ""
 
 
 def estado():

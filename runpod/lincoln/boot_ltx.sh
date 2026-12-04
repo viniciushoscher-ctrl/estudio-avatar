@@ -7,13 +7,14 @@
 set -uo pipefail
 COMFY_REF=${COMFY_REF:-d57b9d0ab8a695304490d90afdad026af1cabfe1}
 OCIOSO_MIN=${OCIOSO_MIN:-15}; ARMAR_MAX_MIN=${ARMAR_MAX_MIN:-75}; MAX_MIN=${MAX_MIN:-240}; SAGE=${SAGE:-1}
-T0=$(date +%s)
 
 # --- pasta de trabalho: a que tiver mais espaço livre (no RunPod sem volume, /workspace pode ser pequeno) ---
 livre(){ df -BG --output=avail "$1" 2>/dev/null | tail -1 | tr -dc 0-9; }
 W=/workspace; mkdir -p $W 2>/dev/null
 if [ "$(livre $W)" -lt 75 ] 2>/dev/null && [ "$(livre /)" -gt "$(livre $W)" ]; then W=/root/w; mkdir -p $W; fi
-ST=$W/st; mkdir -p $ST; cd $W || exit 1
+ST=$W/st; mkdir -p $ST; cd $W || { sleep 30; cd /; }
+[ -s $W/.t0 ] || date +%s > $W/.t0; T0=$(cat $W/.t0)   # reinício do container não zera o tempo máximo
+echo "boot $(date -u +%H:%M:%S) (T0 $T0)" >> $ST/reinicios.txt
 est(){ echo "$(date -u +%H:%M:%S) $*" >> $ST/log.txt; echo "$*" > $ST/estado.txt; }
 marca(){ echo "$1 $(( $(date +%s) - T0 ))s" >> $ST/tempos.txt; }
 (nohup python3 -m http.server 8000 -d $ST >/dev/null 2>&1 &)
@@ -33,12 +34,12 @@ apaga(){
       || runpodctl stop pod "$RUNPOD_POD_ID" >> $ST/vigia.txt 2>&1
     sleep 60; log "ainda vivo, tentando de novo ($i)"; echo "ERRO_APAGAR: o vigia não conseguiu apagar" > $ST/estado.txt
   done
-  exit 1
+  while true; do runpodctl remove pod "$RUNPOD_POD_ID" >> $ST/vigia.txt 2>&1; sleep 120; done   # nunca desiste
 }
 log "vigia ligado: ocioso ${LIM}s, armar ${ARM}s, máximo ${MAX}s, pod ${RUNPOD_POD_ID:-SEM_ID}"
 [ -z "${RUNPOD_POD_ID:-}" ] && log "ATENÇÃO: sem RUNPOD_POD_ID"
 command -v runpodctl >/dev/null || log "ATENÇÃO: sem runpodctl"
-while sleep 30; do
+while true; do
   t=$(( $(date +%s) - T0 ))
   [ -e $W/ComfyUI/input/APAGAR_AGORA.txt ] && apaga "pedido do controle (fim da fila)"
   [ $t -ge $MAX ] && apaga "tempo máximo de ${MAX}s"
@@ -52,17 +53,29 @@ while sleep 30; do
   if [ $armado != 1 ]; then [ $t -ge $ARM ] && apaga "nada entrou na fila em $((ARM/60)) min"; continue; fi
   [ "$q" = 0 ] && parado=$((parado+30))
   [ $parado -ge $LIM ] && apaga "fila vazia há $((LIM/60)) min"
+  sleep 30
 done
 EOF
 chmod +x $W/vigia.sh
 (OCIOSO_MIN=$OCIOSO_MIN ARMAR_MAX_MIN=$ARMAR_MAX_MIN MAX_MIN=$MAX_MIN nohup $W/vigia.sh $W $T0 >/dev/null 2>&1 &)
-erro(){ est "ERRO: $*"; echo "$*" > $ST/ERRO; exit 1; }   # o vigia apaga 5 min depois (dá tempo de ler o status)
+# NUNCA sai do script: se o processo principal morre, o container reinicia, o vigia morre junto e o pod fica cobrando.
+erro(){ est "ERRO: $*"; [ -e $ST/ERRO ] || echo "$*" > $ST/ERRO; sleep infinity; }   # o vigia apaga 5 min depois (dá tempo de ler o status)
+apaga_ja(){ est "$1"; echo "$1" > $ST/ERRO; echo "$(date -u +%H:%M:%S) APAGANDO JÁ: $1" >> $ST/vigia.txt
+  for i in 1 2 3 4 5; do runpodctl remove pod "${RUNPOD_POD_ID:-}" >> $ST/vigia.txt 2>&1; sleep 30; done; sleep infinity; }
 
 # --- 2) GPU de verdade, RAM, CPU, disco (máquina ruim = apaga na hora) ---
 { nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader; echo "$(nproc) vCPU"
   free -g | awk '/Mem/{print $2" GB RAM"}'; df -h $W | tail -1
   python3 -c "import torch;x=torch.randn(2048,2048,device='cuda');print('cuda ok',torch.cuda.get_device_name(0),float((x@x).sum())!=0)"; } > $ST/gpu.txt 2>&1
-grep -q "cuda ok" $ST/gpu.txt || { est "GPU_RUIM"; echo "GPU_RUIM" > $ST/ERRO; touch -d '10 min ago' $ST/ERRO; exit 1; }
+grep -q "cuda ok" $ST/gpu.txt || apaga_ja "GPU_RUIM: $(tail -1 $ST/gpu.txt)"
+# RAM e CPU de verdade (limite do container, não do host)
+RAM=$(free -g | awk '/Mem/{print $2}'); MX=$(cat /sys/fs/cgroup/memory.max 2>/dev/null || echo max)
+[ "$MX" != max ] && [ $((MX/1073741824)) -lt "$RAM" ] && RAM=$((MX/1073741824))
+CPU=$(nproc); { read -r CQ CP < /sys/fs/cgroup/cpu.max; } 2>/dev/null || CQ=max
+[ "${CQ:-max}" != max ] && [ $((CQ/CP)) -lt "$CPU" ] && CPU=$((CQ/CP))
+echo "limites do container: ${RAM} GB RAM, ${CPU} vCPU" >> $ST/gpu.txt
+[ "$RAM" -ge 46 ] || apaga_ja "HOST_FRACO: só ${RAM} GB de RAM (precisa de 46)"
+[ "$CPU" -ge 16 ] || apaga_ja "HOST_FRACO: só ${CPU} vCPU (precisa de 16)"
 [ "$(livre $W)" -ge 70 ] || erro "disco pequeno: $(livre $W) GB livres (precisa de 70)"
 marca gpu_ok; est "2/7 GPU ok: $(head -1 $ST/gpu.txt)"
 
@@ -115,7 +128,7 @@ o=sageattn(q,q,q,tensor_layout="HND",is_causal=False); torch.cuda.synchronize();
 PY
 fi
 echo "sage=${SAGEFLAG:-NAO}" >> $ST/torch.txt
-cd $W || exit 1; marca instalado
+cd $W || erro "cd"; marca instalado
 
 # --- 5) espera os pesos e confere ---
 est "4/7 esperando os pesos"
