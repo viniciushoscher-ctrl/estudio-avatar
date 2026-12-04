@@ -3,9 +3,13 @@
 # a partir de um pod SÓ DE CPU (barato). Depois o pod de GPU monta o mesmo volume e roda /workspace/iniciar.sh,
 # que sobe o ComfyUI em ~1-2 min (nada é baixado com a GPU ligada).
 # Uso (no pod de CPU): bash setup_pod.sh   → log em /workspace/setup.log ; fim marcado por /workspace/INSTALADO
+# MOTOR=infinitetalk (teste de comparação): no lugar do LongCat instala InfiniteTalk (MeiGen, Apache-2.0) pelo
+# ComfyUI-WanVideoWrapper do kijai + KJNodes + VideoHelperSuite, com Wan 2.1 I2V 480p fp8 (~33 GB de pesos).
 set -euo pipefail
 W=${W:-/workspace}; mkdir -p "$W"; cd "$W"
+MOTOR=${MOTOR:-longcat}
 log(){ echo "[setup $(date +%H:%M:%S)] $*"; }
+log "motor: $MOTOR"
 rm -f "$W/INSTALADO"
 python3 --version; python3 -c "import torch;print('torch',torch.__version__,'cuda',torch.version.cuda)"
 
@@ -33,10 +37,20 @@ pip show comfyui-frontend-package | grep -i '^version' | sed 's/^/frontend /'
 # SAGE=1: SageAttention (triton) para a atenção do ComfyUI, que o LongCat usa (optimized_attention): teste de velocidade
 if [ "${SAGE:-0}" = 1 ]; then pip install -q sageattention && python -c "import sageattention" && log "sageattention instalado" || log "sageattention FALHOU"; fi
 
-# 3) Node do LongCat 1.6
-[ -d custom_nodes/ComfyUI-LongCat-Avatar ] || \
-  git clone -q https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar.git custom_nodes/ComfyUI-LongCat-Avatar
-(cd custom_nodes/ComfyUI-LongCat-Avatar && git log --oneline -1)
+# 3) Nodes: LongCat 1.6 (padrão) ou InfiniteTalk (WanVideoWrapper + KJNodes + VideoHelperSuite)
+if [ "$MOTOR" = infinitetalk ]; then
+  for r in kijai/ComfyUI-WanVideoWrapper kijai/ComfyUI-KJNodes Kosinkadink/ComfyUI-VideoHelperSuite; do
+    n=${r#*/}; [ -d custom_nodes/$n ] || git clone -q --depth 1 https://github.com/$r.git custom_nodes/$n
+    # sem mexer no torch do venv (cu130)
+    grep -viE '^(torch|torchvision|torchaudio)([<>=~ ]|$)' custom_nodes/$n/requirements.txt > /tmp/req-$n.txt || true
+    pip install -q -r /tmp/req-$n.txt
+    (cd custom_nodes/$n && echo "$n $(git log --oneline -1)")
+  done
+else
+  [ -d custom_nodes/ComfyUI-LongCat-Avatar ] || \
+    git clone -q https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar.git custom_nodes/ComfyUI-LongCat-Avatar
+  (cd custom_nodes/ComfyUI-LongCat-Avatar && git log --oneline -1)
+fi
 
 # 4) Script de início do pod de GPU (sobe o ComfyUI + vigia que para e apaga o pod após OCIOSO_MIN sem fila)
 cat > "$W/iniciar.sh" <<'EOF'
@@ -91,6 +105,21 @@ baixa(){ local repo=$1 arq=$2 dest=$3
   mkdir -p "$(dirname "$dest")"; mv "$W/.hf/$repo/$arq" "$dest"; log "pronto $dest"; }
 LC=PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI
 WAN=Comfy-Org/Wan_2.1_ComfyUI_repackaged
+if [ "$MOTOR" = infinitetalk ]; then   # ~33 GB: I2V 16,6 + T5 11,4 + InfiniteTalk 2,7 + clip 1,3 + LoRA 0,7 + VAE + wav2vec
+  FP8=Kijai/WanVideo_comfy_fp8_scaled; KJ=Kijai/WanVideo_comfy
+  baixa $FP8 I2V/Wan2_1-I2V-14B-480p_fp8_e4m3fn_scaled_KJ.safetensors $M/diffusion_models/Wan2_1-I2V-14B-480p_fp8_e4m3fn_scaled_KJ.safetensors &
+  baixa $FP8 InfiniteTalk/Wan2_1-InfiniteTalk-Single_fp8_e4m3fn_scaled_KJ.safetensors \
+             $M/diffusion_models/Wan2_1-InfiniteTalk-Single_fp8_e4m3fn_scaled_KJ.safetensors &
+  baixa $KJ Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors \
+            $M/loras/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors &
+  baixa $KJ Wan2_1_VAE_bf16.safetensors $M/vae/Wan2_1_VAE_bf16.safetensors &
+  baixa $KJ umt5-xxl-enc-bf16.safetensors $M/text_encoders/umt5-xxl-enc-bf16.safetensors &
+  baixa $WAN split_files/clip_vision/clip_vision_h.safetensors $M/clip_vision/clip_vision_h.safetensors &
+  baixa Kijai/wav2vec2_safetensors wav2vec2-chinese-base_fp16.safetensors $M/wav2vec2/wav2vec2-chinese-base_fp16.safetensors &
+  wait
+  rm -rf "$W/.hf"; du -sh $M/*/ 2>/dev/null | sort -h | tail -8
+  date > "$W/INSTALADO"; log "INSTALADO (infinitetalk)"; exit 0
+fi
 baixa $LC diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors \
           $M/diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors &
 baixa $LC loras/longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors \

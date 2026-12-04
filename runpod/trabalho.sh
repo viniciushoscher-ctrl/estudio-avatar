@@ -12,19 +12,21 @@ est(){ echo "$*" > $O/estado-v$V.txt; echo "[$(date +%H:%M:%S)] $*"; }
 falha(){ est "ERRO: $*"; tail -n 40 $D/log > $O/v$V/erro.txt; exit 1; }
 RAW=https://raw.githubusercontent.com/viniciushoscher-ctrl/estudio-avatar/claude/walt-video9
 MODO=${MODO:-tudo}   # tudo | instalar (só instala a voz) | voz (só a voz: deixa vNN/b.zip) | walt (baixa $VOZ_URL/vNN/b.zip e enfileira)
+                     # | it (igual a walt, mas enfileira o teste de ~TESTE_S s do InfiniteTalk: setup com MOTOR=infinitetalk)
+FILA=fila_local.py; [ $MODO = it ] && FILA=fila_it.py
 cd $W
 retrato(){ P=$W/venv-voz/bin/python; [ -x $P ] || { P=python3; $P -c "import PIL" 2>/dev/null || pip install -q pillow; }; $P -c "
 from PIL import Image; im=Image.open('$W/walt-rosto.png').convert('RGB'); w,h=im.size; cw=round(h*512/576); x=(w-cw)//2
 im.crop((x,0,x+cw,h)).resize((512,576),Image.LANCZOS).save('$W/walt-retrato.png')"; }
-if [ $MODO = walt ]; then
+if [ $MODO = walt ] || [ $MODO = it ]; then
   est "walt: baixando a voz pronta"
-  for f in comfy.py fila_local.py; do curl -fsSL $RAW/runpod/$f -o $W/$f || falha "baixar $f"; done
+  for f in comfy.py $FILA; do curl -fsSL $RAW/runpod/$f -o $W/$f || falha "baixar $f"; done
   curl -fsSL $RAW/avatares/walt-rosto.png -o $W/walt-rosto.png && curl -fsSL $RAW/avatares/walt-prompt.txt -o $W/walt-prompt.txt || falha "foto/prompt"
   retrato || falha "retrato"
   curl -fsSL -A Mozilla/5.0 "${VOZ_ZIP:-$VOZ_URL/v$V/b.zip}" -o $D/b.zip && (cd $D && python3 -m zipfile -e b.zip .) || falha "baixar voz pronta"
   cp $D/b/trilha.wav $D/b/pecas.json $O/v$V/
-  est "walt: enfileirando"; python3 $W/fila_local.py $V $D/b || falha "fila"
-  est "walt: gerando"; exit 0
+  est "walt: enfileirando ($MODO)"; python3 $W/$FILA $V $D/b || falha "fila"
+  est "walt: gerando ($MODO)"; exit 0
 fi
 if [ ! -f $W/.voz-instalada ]; then
 est "instalando voz"
