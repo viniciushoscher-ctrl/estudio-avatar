@@ -1,0 +1,64 @@
+[w: fala-114] A stranger watches you type your passcode at the coffee shop. A few minutes later, your phone is gone.
+[w: fala-115] With that passcode, he can change your Apple password, lock you out of your own photos, and open your bank app.
+[w: fala-116] That has really happened to people. So Apple built a switch to stop it. Most people have never even looked at it.
+[w: fala-117] Today we turn it on, and we close four more doors a thief would use. And stay to the end. I'll tell you what to do in the first ten minutes if your phone ever goes missing.
+[a: go settings] [p: #1  Stolen Device Protection → ON] Number one. Open Settings. That's the gray icon with the gear.
+[a: go facepass] Scroll down a little, and tap Face ID and Passcode. Type your passcode when it asks.
+[a: go stolen] Now scroll down to Stolen Device Protection, and tap it.
+[a: hl Stolen Device Protection] Let me say that again. Settings. Face ID and Passcode. Stolen Device Protection.
+[p: Settings › Face ID & Passcode › Stolen Device Protection] Pause here, if you want to write it down.
+[pausa: 5] [a: on Stolen Device Protection] Make sure the switch is green. On newer updates, it may already be on. If it's gray, tap it.
+[w: fala-118] Here's what that switch does. Your passcode alone is no longer enough for the big changes. Your face is.
+[a: hl Require Security Delay] Now, when you're away from home, changing your Apple password, or signing out of your Apple account, needs your face, then a one-hour wait, then your face again. A thief doesn't have your face, and he doesn't have an hour.
+[a: check Always] Right below, you'll see Require Security Delay. Choose Always. That way the protection works at home too.
+[w: fala-119] [qr] I put every one of these steps in a workbook you print at home. Point your camera at the code on the screen.
+[w: fala-120] Take your time. The link pops right up. Alright. Number two.
+[a: back] [p: #2  A stronger passcode] Number two. Tap Back, to Face ID and Passcode.
+[a: hl Change Passcode] Look at your passcode for a moment. If it's four numbers, or your birthday, or one, two, three, four, five, six, it's too easy to guess, and too easy to watch.
+[a: go changepass] Tap Change Passcode. Type your old one. Then tap Passcode Options, at the bottom.
+[a: hl 6-Digit Numeric Code] Choose six digits. Pick numbers that mean nothing to anybody else. Not your birthday, not your house number.
+[w: fala-121] And here's the part nobody tells you. Cover the screen with your other hand when you type it in public.
+[a: back] Again. Settings. Face ID and Passcode. Change Passcode.
+[p: Settings › Face ID & Passcode › Change Passcode] Pause here, and write the new code somewhere safe at home. Not in your wallet, and not next to the phone.
+[pausa: 5] [a: go facepass] [p: #3  Allow Access When Locked] Number three. Stay on this same screen, and scroll down to a section called Allow Access When Locked.
+[a: hl Control Center] This list is everything a person can do with your phone, without unlocking it.
+[w: fala-122] Watch this. This is the first thing a thief does with a phone that's still locked.
+[a: lockdemo] From the lock screen, he swipes down from the top corner, and taps airplane mode. Now your phone is much harder to find, and you can't erase it while it's offline.
+[a: off Control Center] So turn off Control Center, right here. You can still use it whenever your phone is unlocked.
+[a: off Accessories] Then, near the bottom, find the switch for accessories. Make sure it's off. That stops strangers from plugging gadgets into a locked phone.
+[a: off Reply with Message] And turn off Reply with Message, so nobody can send texts as you from the lock screen.
+[a: hl Wallet] If you turned off Siri on the lock screen in my earlier video, it stays off. Good.
+[p: Settings › Face ID & Passcode › Allow Access When Locked] One more time. Settings. Face ID and Passcode. Allow Access When Locked.
+[w: fala-123] Let me stop here for a second. You just made your phone a whole lot harder to steal from.
+[w: fala-124] [a: card guide] These menus change with every update. That's why I made The Phone Security Guide. It's a workbook you print at home, for iPhone and for Android.
+[w: fala-125] [quadro] Every switch from today is in there, with the full path and a little box to tick.
+[w: fala-126] [quadro] The link is in the first comment, and at the top of the description. Okay. Number four.
+[a: root] [p: #4  Find My → all ON] Number four. Go back to Settings. At the very top, tap your name.
+[a: go appleacct] Then tap Find My.
+[a: go findmy] And tap Find My iPhone.
+[a: hl Find My iPhone] Again. Settings. Your name. Find My. Find My iPhone.
+[p: Settings › [your name] › Find My › Find My iPhone] Pause here.
+[pausa: 5] [a: on Find My iPhone] There are three switches. All three should be green. Find My iPhone, so you can see the phone on a map and erase it.
+[a: on Find My network] Find My network, so the phone can still be found when it's off, or has no signal.
+[a: on Send Last Location] And Send Last Location. When the battery is almost dead, the phone sends Apple its last spot. That one is off on a lot of phones.
+[w: fala-127] That last switch can lead you to a phone whose battery already died. Leave all three on.
+[a: back] [p: #5  Recovery Contact] Number five. Go back to your name. Tap Sign-In and Security.
+[a: go signin] Then tap Recovery Contacts.
+[a: go recovery] And tap Add Recovery Contact.
+[a: hl Add Recovery Contact] Pick someone you trust, with an iPhone. A daughter, a son, an old friend.
+If you ever get locked out of your Apple account, they get a code on their phone, and they read it to you. They can't get into your account. They just help you get back in.
+[w: fala-128] That one person can save you a whole week of phone calls with Apple. Set it up tonight.
+[a: home] [p: Bonus  Medical ID on the lock screen] And a bonus. This one is a door you want open. Open the Health app. The white icon with the red heart.
+[a: go medicalid] Tap your picture at the top right, then tap Medical ID, then Edit.
+[a: on Show When Locked] Fill in your medications, your allergies, and an emergency contact. Then turn on Show When Locked.
+If you ever fall, or can't speak, a paramedic can see this without your passcode. And a good stranger who finds your phone can call your family.
+[w: fala-129] Now, the ten minutes I promised you. Write these down. If your phone ever goes missing, here's what you do.
+[a: card lostplan] [p: If your phone goes missing] First. From any computer, or a family member's phone, go to icloud dot com slash find. Sign in, find your phone, and tap Mark As Lost. The phone locks, and shows your message on the screen.
+Second. Call your phone company. Ask them to suspend your line, so nobody can use your number for codes.
+Third. Change the password of your bank and your email from a safe device. And do not remove the phone from Find My. As long as it's there, the thief can't easily erase it and sell it.
+[w: fala-130] And one more warning. A few days later, you may get a text that says your iPhone was found, with a link. That's a trick to steal your password.
+[a: hl Mark As Lost] Apple will never contact you to say your iPhone was found. Don't tap it. Open the Find My app yourself, or go to icloud dot com slash find.
+[a: card summary] [w: fala-131] Let's go over it. One. Stolen Device Protection. On, and set to Always. Two. A six digit passcode, covered in public.
+[a: reveal 5] [w: fala-132] Three. Control Center on the lock screen. Off. Four. Find My. All three switches on. And five. A recovery contact you trust.
+[w: fala-133] Did you know a thief could do all that with just your passcode? Tell me below. I read every comment.
+[w: fala-134] [end] If this helped, show it to someone you love, before they need it. I'm Walt. Take care of yourself.

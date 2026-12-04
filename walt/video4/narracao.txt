@@ -1,0 +1,52 @@
+Let's start with what's really going on, because the truth is a little different from the rumor.
+Researchers have tested thousands of apps, looking for phones that secretly record conversations to sell ads. So far, nobody has found good proof of that.
+But here's the part most people miss. Apps don't need to hear you. They already know what you search, what you buy, where you go, and who you spend time with.
+So when you talk about a new recliner with your sister, and she searched for one last night, the ad can find you anyway.
+That's why today isn't only about the microphone. We'll close the microphone, and we'll close the other doors too.
+Number one. Open Settings. That's the gray icon with the gear.
+Scroll down, and tap Privacy and Security.
+Now tap Microphone.
+Let me say that again. Settings. Privacy and Security. Microphone.
+Pause here, if you want to write it down.
+A messaging app, like this one, needs the microphone for voice messages and calls. That one can stay on.
+But a coupon app? Why would a coupon app need to hear your kitchen?
+Tap the switch. It turns gray. Gray means off.
+Same for this puzzle game. Off.
+Go down your whole list, slowly, one app at a time.
+And here's a little trick, so you always know. When an app is using your microphone, a small orange dot lights up at the top of your screen.
+Right there, near the clock. If you see that dot, and you're not on a call or recording something, close the app and check this list again.
+And if you turn off an app you need, don't worry. Nothing breaks. The next time it needs the microphone, it will simply ask you.
+Want to see who used your microphone this week? Your iPhone can keep a report for you.
+Open Settings, tap Privacy and Security, and scroll all the way to the bottom.
+Tap App Privacy Report. If it's off, tap Turn On App Privacy Report. It starts counting from today.
+After a few days, it shows every app that touched your microphone, your camera, your location, or your contacts. And when it happened.
+If you see an app there that you don't remember using, that's your cue. Go back to the microphone list and switch it off.
+Number two. Open Settings again.
+Scroll down a little, and tap Apple Intelligence and Siri. On some phones, it just says Siri.
+Then tap Talk and Type to Siri.
+Let me say that again. Settings. Apple Intelligence and Siri. Talk and Type to Siri.
+Pause here, if you're taking notes.
+This is where your phone waits for you to say "Siri" or "Hey Siri". Apple says that listening happens on the phone itself, and nothing is sent until it hears those words.
+If you'd rather your phone didn't wait for a voice at all, choose Off. You can still use Siri by holding the side button.
+While we're here, tap Back. Look for Allow Siri When Locked.
+Turn that off. Now nobody can pick up your phone from the table and ask Siri questions about you.
+One more. Tap Siri and Dictation History.
+Then tap Delete Siri and Dictation History. That clears what Apple kept from your past requests.
+And the last Siri door. Go back to Settings. Tap Privacy and Security.
+Scroll all the way to the bottom.
+Tap Analytics and Improvements.
+If Improve Siri and Dictation is on, turn it off. That means people at Apple won't review recordings of your requests.
+Number three. In Settings, tap Privacy and Security.
+Scroll down to the bottom part.
+And tap Apple Advertising.
+Again. Settings. Privacy and Security. Apple Advertising.
+Pause here.
+See the switch called Personalized Ads? Tap it, so it turns gray.
+You'll still see ads. They just won't be picked using what Apple knows about you.
+Number four. Tap Back, and scroll up to the top.
+Tap Tracking.
+This is the screen that decides if apps can follow you from app to app, and from website to website. That's how one app learns what you did in another.
+Turn off Allow Apps to Request to Track. Now every app that asks gets a no, automatically. You'll never see those pop-ups again.
+And if you see an app below with a green switch, turn that one off too.
+One more time. Settings. Privacy and Security. Tracking.
+Because updates can bring new features, and new apps can ask for your microphone on their very first day.

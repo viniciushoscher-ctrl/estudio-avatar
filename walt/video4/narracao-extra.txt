@@ -1,0 +1,12 @@
+And stay with me until the end. I'll show you a tiny orange dot at the top of your screen. Once you know it, you'll always know when something is listening.
+Now, Siri isn't the only thing that listens for a sound. There are two quieter switches most people have never seen.
+Go to Settings, scroll down, and tap Accessibility.
+Then tap Sound Recognition. When this is on, your phone listens all day for sounds, like a doorbell or a baby crying.
+If you don't use it, turn it off. Again. Settings. Accessibility. Sound Recognition.
+The second one is in Settings, Privacy and Security.
+Scroll down a little, and tap Speech Recognition.
+These are the apps that can send your voice away to be turned into text.
+If an app on this list has no reason to understand your voice, turn it off.
+And now, the orange dot I promised you. This one takes ten seconds, and you'll use it for the rest of your life.
+Here's how you always know. When an app is using your microphone, a small orange dot lights up at the top of your screen.
+And if you're not sure which app it is, swipe down from the top right corner of the screen. Your phone shows you the name of the app that's using it.

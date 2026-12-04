@@ -1,0 +1,33 @@
+First, why does this list exist at all? Your phone uses it to be helpful.
+It can tell you how long the drive home will take, before you ask. It can suggest the next place on your calendar. It can show memories in your Photos from a trip.
+That's handy. But it also means that, over months, your phone builds a pretty good diary of your life. Where you sleep, which doctor you see, and when you're usually away from home.
+Apple says this list is encrypted, and it stays on your device. That's good. But a phone can be lost, borrowed, or picked up by someone you live with. So let's look at it together, and you decide.
+Number one. Open Settings. The gray icon with the gear.
+Scroll down and tap Privacy and Security.
+Tap Location Services, at the very top.
+Now scroll all the way to the bottom, and tap System Services.
+Scroll down again, and tap Significant Locations and Routes. Your phone will ask for your Face ID or your passcode. That's normal.
+Let me say the whole path again. Settings. Privacy and Security. Location Services. System Services. Significant Locations.
+Pause here, and write it down. It's a long one. Five taps.
+To clear it, scroll to the bottom and tap Clear History. Then confirm. The list is wiped.
+To stop it for good, tap the switch at the top, so it turns gray. Your maps and directions still work. You just lose a few automatic suggestions.
+Number two. Go back to Settings, and tap Privacy and Security.
+Then tap Tracking, right under Location Services.
+Again. Settings. Privacy and Security. Tracking.
+Pause here.
+Turn off Allow Apps to Request to Track. Now every app that wants to follow you around gets a no, automatically. You'll never be asked again.
+If there's an app in the list below with a green switch, turn that off too.
+Number three. Tap Back, and tap Location Services again.
+Below the switches, you'll see every app that asked for your location. Next to each one, it says Never, Ask, While Using, or Always.
+Look for the word Always. Always means the app can see where you are, even when you're not using it.
+Tap that app, and choose While Using the App. The weather still works when you open it. It just doesn't follow you the rest of the day.
+And while you're here, look at Precise Location. A weather app doesn't need to know your exact house. You can turn that off, and it will still know your town.
+Go down the list slowly, one app at a time. Never, Ask, or While Using is enough for almost everything.
+Number four. Go back one screen, and tap Share My Location, near the top.
+This shows who can see where you are, through the Find My app.
+Sharing with your family can be a real comfort. Your daughter can find you if you need help. That's a good reason.
+But read the list. If you see someone you don't recognize, or an old phone you gave away, tap it, and stop sharing.
+And a bonus, because you stayed with me. Every photo you take can carry the exact spot where you took it. Including the ones you take at home.
+When you send that photo to someone, or post it online, the location can travel with it.
+If that bothers you, find Camera in this same list, and choose Never. Your pictures look exactly the same. They just don't remember the address.
+Or keep it on, and when you share a photo, tap Options at the top of the share screen, and turn off Location just for that one.
