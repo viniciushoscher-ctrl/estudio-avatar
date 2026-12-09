@@ -1,0 +1,32 @@
+Number one. Open Settings. The gray icon with the gear.
+Scroll all the way down, and tap Apps.
+Find Messages, and tap it.
+Scroll down to the part called Message Filtering. Let me say it again. Settings. Apps. Messages. Message Filtering.
+Pause here, if you want to write it down.
+Turn on Screen Unknown Senders. On some phones it's called Filter Unknown Senders. Same switch.
+And if you see Filter Spam right below it, make sure that's on too.
+By the way, all of this fits on one sheet of paper, in a workbook you print at home.
+So where do the others go? Open the Messages app.
+At the top, tap the little button with lines, called Filters. You'll see Known Senders, Unknown Senders, and Spam.
+Once a week or so, take a quick look in Unknown Senders. The pharmacy reminder, or a new doctor, might land there. Everything else, you can ignore.
+Let's look at one together, so you know it the moment you see it.
+Here's a common one. It says a package couldn't be delivered, and you need to update your address. There's a link, and a deadline.
+Here's another. An unpaid toll, with a late fee if you don't pay today.
+Notice what they have in common. A company you know. A small amount of money. A link. And a reason to hurry.
+The post office doesn't text you links to pay fees. The toll road doesn't either. The link leads to a fake page that looks real, and it asks for your card number.
+Look at who sent it, too. A real company texts from a short number, or from its name. These come from an email address, or a long number from another country.
+And the link is a little off. A strange word, or extra letters after the company name. That's not a typo. That's the trap.
+Number two. When a fake text arrives, open it. Opening it is safe. Just don't tap the link inside.
+Under the message, you'll see Report Junk, in blue.
+Tap it. Then tap Delete and Report Junk. The message is gone, and Apple and your phone company learn about that sender.
+If you don't see Report Junk, you can forward the text to seven, seven, two, six. That spells SPAM. Then delete it.
+Number three. Never reply to these texts. Not even with the word Stop. A reply tells them your number is real, and the texts get worse.
+Number four. Watch out for this one, because it looks so friendly. Hi, is this Linda? Are we still on for dinner?
+It looks like an honest mistake. But it's often the start of a long scam. They chat with you for weeks, become your friend, and then ask for money, or talk about an investment.
+If you get a text like this from a number you don't know, don't answer, not even to be polite. Just report it as junk, and delete it.
+And number five. Sometimes you'll get a text with a code you didn't ask for. Then someone calls, and says they sent it by mistake, and could you read it back?
+Never. Not to anyone. That code is the key to one of your accounts. A real company will never call to ask for it.
+And if you really are waiting for a package? Don't use the link in the text. Open the shipper's own app, or type their web address yourself, and use the tracking number from your receipt or your order email. If there's a real problem, you'll see it there.
+Same for your bank, and for tolls. Go to them. Don't let a text bring you to them.
+First, don't panic. Tapping a link, by itself, usually isn't the end of the world. What matters is what you typed.
+And if you gave a card number, ask the bank to cancel the card and send a new one. If you gave your Social Security number, you can report it at identity theft dot gov. They'll walk you through every step.

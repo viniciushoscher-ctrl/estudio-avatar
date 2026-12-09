@@ -1,0 +1,6 @@
+Tap the switch. It turns gray. Gray means off.
+Go down your whole list, slowly, one app at a time.
+Number three. In Settings, tap Privacy and Security.
+Pause here.
+You'll still see ads. They just won't be picked using what Apple knows about you.
+One more time. Settings. Privacy and Security. Tracking.

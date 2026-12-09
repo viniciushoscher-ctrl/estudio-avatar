@@ -1,0 +1,67 @@
+[w: fala-069] That text says your package is stuck. Or your toll is unpaid. Don't touch that link.
+[w: fala-070] Those messages are built to make you panic, so you tap before you think.
+[w: fala-071] They look like they come from the post office, your bank, even the toll road. They don't.
+[w: fala-072] Your iPhone can help. I'll show you how to send them to their own folder, report them, and delete them without opening anything.
+[w: fala-073] We'll go step by step. And at the end, I'll tell you what to do if you already tapped one.
+[a: go settings] [p: #1  Filter unknown senders → ON] Number one. Open Settings. The gray icon with the gear.
+[a: go apps] Scroll all the way down, and tap Apps.
+[a: go messages] Find Messages, and tap it.
+[a: hl Screen Unknown Senders] Scroll down to the part called Message Filtering. Let me say it again. Settings. Apps. Messages. Message Filtering.
+[p: Settings › Apps › Messages › Screen Unknown Senders] Pause here, if you want to write it down.
+[pausa: 5] [a: on Screen Unknown Senders] Turn on Screen Unknown Senders. On some phones it's called Filter Unknown Senders. Same switch.
+[a: on Filter Spam] And if you see Filter Spam right below it, make sure that's on too.
+[w: fala-077] There. From now on, messages from people who aren't in your contacts go into their own list.
+[w: fala-078] Don't worry. Your family's texts still show up right where they always did.
+By the way, all of this fits on one sheet of paper, in a workbook you print at home.
+[w: fala-075] [qr] Aim your camera at the code on the screen, and wait for the little link. That's my printable workbook.
+[a: home] [p: Where the filtered texts go] So where do the others go? Open the Messages app.
+[a: go msglist] At the top, tap the little button with lines, called Filters. You'll see Known Senders, Unknown Senders, and Spam.
+Once a week or so, take a quick look in Unknown Senders. The pharmacy reminder, or a new doctor, might land there. Everything else, you can ignore.
+[p: The fake text trick] Let's look at one together, so you know it the moment you see it.
+[a: hl USPS] Here's a common one. It says a package couldn't be delivered, and you need to update your address. There's a link, and a deadline.
+[a: hl E-ZPass] Here's another. An unpaid toll, with a late fee if you don't pay today.
+Notice what they have in common. A company you know. A small amount of money. A link. And a reason to hurry.
+The post office doesn't text you links to pay fees. The toll road doesn't either. The link leads to a fake page that looks real, and it asks for your card number.
+[a: hl USPS] Look at who sent it, too. A real company texts from a short number, or from its name. These come from an email address, or a long number from another country.
+And the link is a little off. A strange word, or extra letters after the company name. That's not a typo. That's the trap.
+[p: More fake texts to know] A few more you'll see. A fraud alert from your bank. Did you just spend five hundred dollars? Reply yes or no.
+A message that your Apple Pay, or your Netflix, was suspended, and you need to log in to fix it.
+A job offer you never applied for, with great pay for very little work. Or a prize you never entered.
+Different stories, same trick. Something scary or exciting, and a link, or a request to reply. When you see that pattern, you already know what it is.
+[w: fala-079] Now, see that small link that says Report Junk? That's your new best friend.
+[a: go scamtext] [p: #2  Report Junk → Delete] Number two. When a fake text arrives, go ahead and open it. Opening it is safe. Just don't tap the link inside.
+[a: hl Report Junk] Under the message, you'll see Report Junk, in blue.
+[a: tap Report Junk] Tap it. Then tap Delete and Report Junk. The message is gone, and Apple and your phone company learn about that sender.
+[a: hl Report Junk] If you don't see Report Junk, forward the text to seven, seven, two, six. That spells SPAM on the keypad. Then delete it.
+[a: go info] [p: Bonus  Block the sender] And if the same sender keeps coming back, block it. Open the message, and tap the number at the very top. Then tap Info.
+[a: hl Block Caller] Scroll down to the bottom, and tap Block Caller. Then confirm.
+[a: tap Block Caller] That number can't text you, or call you, anymore. They'll try a new one, sure. But you've closed one more door.
+[a: back 2] [p: #3  Never reply STOP] Number three. Never reply to these texts. Not even with the word Stop. A reply tells them your number is real, and the texts get worse.
+[p: #4  The "wrong number" text] Number four. Watch out for this one, because it looks so friendly. Hi, is this Linda? Are we still on for dinner?
+[a: hl +1 (415)] It looks like an honest mistake. But it's often the start of a long scam. They chat with you for weeks, become your friend, and then ask for money, or talk about an investment.
+If you get a text like this from a number you don't know, don't answer, not even to be polite. Just report it as junk, and delete it.
+[a: hl 28734] [p: #5  Codes you didn't ask for] And number five. Sometimes you'll get a text with a code you didn't ask for. Then someone calls, and says they sent it by mistake, and could you read it back?
+Never. Not to anyone. That code is the key to one of your accounts. A real company will never call to ask for it.
+[a: home] [p: Expecting a real package?] And if you really are waiting for a package? Don't use the link in the text. Open the shipper's own app, or type their web address yourself, and use the tracking number from your receipt or your order email. If there's a real problem, you'll see it there.
+Same for your bank, and for tolls. Go to them. Don't let a text bring you to them.
+[p: Report it to the FTC] You can also report scam texts to the Federal Trade Commission, at report fraud dot f t c dot gov. It takes a couple of minutes, and it helps them shut these people down.
+And here's one more thing you can do, and it might be the most helpful of all. Tell a friend, or your sister, or the folks at church about these texts.
+Scammers send the same message to thousands of people at once. If one person warns ten others, that's ten people who won't get fooled this week.
+[w: fala-080] Here's a rule I want you to keep. If a message makes you hurry, slow down.
+[w: fala-081] Scammers count on you being in a rush. A real company can wait while you check.
+[w: fala-082] [a: card guide] That's why I made The Phone Security Guide. It's a workbook you print at home, for iPhone and for Android.
+[w: fala-083] [quadro] It has a plan for spam calls and texts, step by step, with a box to tick, so you can work through it with a pen.
+[w: fala-084] [quadro] The link is in the first comment. Okay. Now, what if you already tapped one?
+[a: card rule] [p: Already tapped the link?] First, don't panic. Tapping a link, by itself, usually isn't the end of the world. What matters is what you typed.
+[w: fala-085] First, don't type anything on that page. No passwords, no card numbers. Just close it.
+[w: fala-086] If you did type something, call your bank using the number on your card. And change that password.
+[a: card rule] And if you gave a card number, ask the bank to cancel the card and send a new one. If you gave your Social Security number, you can report it at identity theft dot gov. They'll walk you through every step.
+[p: Keep an eye on your account] For the next few weeks, look at your bank and card statements a little more often. Scammers sometimes test a card with a tiny charge first, like one dollar.
+Most bank apps can send you an alert for every purchase. Turn that on. Then if something strange happens, you'll know the same minute.
+And if you see a charge you don't recognize, call the bank right away. In most cases, the sooner you report it, the better your chances of getting that money back.
+[p: How did they get my number?] People always ask me, Walt, how did they even get my number? Most of the time, they didn't pick you.
+Computers send these texts to long lists of numbers, many of them just guessed in order. So it isn't personal, and it doesn't mean you did anything wrong.
+[w: fala-087] [a: card summary] Let's go over it. Filter unknown senders. On. Report junk. Every time. And never tap a link you weren't expecting.
+[w: fala-088] [a: reveal 4] Real companies don't text you a link to fix your account. Open their app, or call them yourself.
+[w: fala-089] Which fake text shows up on your phone the most? Tell me below. I read every comment.
+[w: fala-090] [end] That's it for today. Your messages are a lot calmer now. I'm Walt. Talk soon.

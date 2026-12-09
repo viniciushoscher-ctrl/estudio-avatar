@@ -1,0 +1,74 @@
+[w: fala-023] Every time you answer a call from a number you don't know, you might be telling a scammer your number is real.
+[w: fala-024] And once they know it's real, the calls don't stop. They come back, from a new number, every time.
+[w: fala-025] There's a switch on your iPhone that stops those calls from ringing. Your family and friends still get through.
+[w: fala-026] Tonight I'll show you that switch, and four more ways to make the scam calls quieter.
+[w: fala-027] We'll go slow. I'll say every step twice. And stay with me until number four. That's the one most people miss.
+[a: go settings] [p: #1  Unknown callers → Silence] Number one. Open Settings. That's the gray icon with the gear.
+[a: go apps] Now scroll all the way down, and tap Apps.
+[a: go phone] Find Phone in the list, and tap it.
+[a: go screencallers] Then tap Screen Unknown Callers.
+[a: hl Silence] Let me say it again. Settings. Apps. Phone. Screen Unknown Callers.
+[p: Settings › Apps › Phone › Screen Unknown Callers] Pause here, if you want to write it down.
+[pausa: 5] [a: check Silence] Choose Silence. Now, calls from numbers that aren't in your contacts won't ring. They go straight to voicemail, and they still show up in your call list.
+[a: hl Ask Reason for Calling] On newer iPhones, there's also Ask Reason for Calling. Your phone answers for you, asks who's calling and why, and only then lets you decide. That's a good choice too.
+On older iPhones, this is one switch called Silence Unknown Callers. Turn it on.
+[w: fala-031] There you go. That one switch already makes a big difference. Let's keep going.
+By the way, I put every one of these steps on paper, in a workbook you print at home.
+[w: fala-029] [qr] Point your phone camera at the square code on the screen. Hold still a second, and a link shows up.
+[a: hl Silence] [p: Save these numbers first] One warning, and it's an important one. Before you turn this on, save your doctor, your pharmacy, and your grandkids in your Contacts.
+Anyone who isn't saved will go to voicemail. That's the whole point. So make sure the people you need are on the list.
+[w: fala-032] Now, this next one sounds technical, but it's just two taps. Watch my finger.
+[a: back] [p: #2  Call blocking apps] Number two. Tap Back, so you're on the Phone screen.
+[a: go callblocking] Then tap Call Blocking and Identification.
+[a: hl Carrier Spam Filter] Again. Settings. Apps. Phone. Call Blocking and Identification.
+[p: Settings › Apps › Phone › Call Blocking & Identification] Pause here, if you want to write it down.
+[pausa: 5] [a: on Carrier Spam Filter] If you see an app here with a switch, turn it on. Most phone companies have a free call filter. You install their app once, from the App Store, and it shows up in this list.
+It warns you with words like Spam Likely, or blocks the worst calls before they ever ring.
+[a: back] [p: Bonus  Live Voicemail → ON] While you're here, tap Back once more, to the Phone screen.
+[a: hl Live Voicemail] Look for a switch called Live Voicemail. Make sure it's on, so it's green.
+[a: on Live Voicemail] Here's why I love this one. When a call goes to voicemail, you can watch the words appear on your screen, while the caller is still talking.
+If it's your doctor, or your daughter, you just tap and pick up. If it's a robot, you let it talk to nobody.
+[w: fala-033] Good. If your screen looks a little different, that's alright. The words are the same.
+[w: fala-034] Quick pause. Scammers change their tricks all the time, so one switch is never the whole plan.
+[w: fala-035] [a: card guide] That's why I made The Phone Security Guide. It's a workbook you print at home, for iPhone and for Android.
+[w: fala-036] [quadro] It has a six-step plan for spam calls and texts, with a box to tick for each step.
+[w: fala-037] [quadro] You put it next to your phone, and when a strange call comes in, you know exactly what to do.
+[w: fala-038] [quadro] The link is in the first comment, and at the top of the description. Okay. Number three.
+[a: home] [p: Why the calls keep coming] Now, let's talk about how this works, because once you see the trick, it loses a lot of its power.
+Scammers don't dial you because they know you. Computers dial thousands of numbers a minute, mostly at random.
+When someone picks up, or presses a button, or even says hello, the computer marks that number as live.
+That's why you should never press a number to be taken off their list. And never say yes when a stranger asks, can you hear me. Both just tell the computer a real person is there.
+And a live number gets sold, and shared, and called again. Often from a number that looks local, so you'll think it's a neighbor.
+So the goal tonight is simple. Your phone should only ring for the people who matter. Everyone else can leave a message.
+And here's something worth knowing. Real people leave a message. The doctor's office does. Your bank does. Robots almost never do.
+[a: home] [p: #3  Block the number] Number three. Every time a scam call gets through, block that number. It only takes a moment.
+[a: go recents] Open the Phone app. That's the green icon with the phone. Tap Recents at the bottom. On the newest iPhones, your calls are right there on the first screen.
+[a: hl (555) 301-7788] Find the call you didn't want. Next to it, there's a small letter i in a circle. Tap that.
+[a: go info] It opens a screen about that number.
+[a: hl Block Caller] Scroll down to the bottom, and tap Block Caller.
+[a: tap Block Caller] Then tap Block Contact to confirm. That number can't call you, or text you, or FaceTime you again.
+Yes, they'll try a new number. But every block makes your list a little quieter.
+And if you ever block someone by mistake, don't worry. You can unblock them from that same screen.
+[w: fala-039] This is number four. The one I told you about. Take your time with this one.
+[a: card report] [p: #4  Report it] Number four. Report the scam. Most people just hang up and forget it. But a report helps everyone.
+If it was a text, you can forward it to the number seven, seven, two, six. That spells SPAM on the keypad. It goes straight to your phone company, for free.
+If it was a call, go to report fraud dot f t c dot gov. That's the Federal Trade Commission. Tell them the number, the time, and what they said.
+And while you're on a computer, visit do not call dot gov, and add your number to the Do Not Call list. Real companies follow that list. So after that, a lot of the calls left are the ones you can safely ignore.
+[p: Already gave them something?] And if you already gave a scammer a card number, or a code, don't be embarrassed. It happens to smart people every single day.
+Call your bank right away, using the number on the back of your card. Tell them what happened. The sooner you call, the more they can stop.
+If you gave away a password, change it today. And you can get a free, step by step recovery plan at identity theft dot gov.
+[a: home] [p: Bonus  Scam texts → Screen Unknown Senders] Before we wrap up, one more switch, this time for scam texts. They come from the very same people.
+[a: go settings] Open Settings again.
+[a: go apps] Scroll to the bottom once more, and tap Apps.
+[a: go messages] Find Messages in the list, and tap it.
+[a: hl Screen Unknown Senders] Now scroll all the way to the bottom. Under Message Filtering, there's a switch called Screen Unknown Senders.
+[a: on Screen Unknown Senders] Turn it on. Texts from numbers you don't know now go into their own list, and they don't buzz your phone.
+[a: hl Filter Spam] And right under it, make sure Filter Spam is on too. Your family still lands in your main list, the same as always.
+[w: fala-040] [a: card summary] Let's go over everything, slowly. One. Silence unknown callers. On. Two. Call blocking apps. Your choice.
+[w: fala-041] [a: reveal 4] Three. Block the number after every scam call. Four. Report it, so it helps everyone else too.
+[w: fala-042] [a: reveal 5] And five. Never press a number to stop the calls. That only tells them you're there.
+[a: home] [p: Your bank won't call like this] One last thing. Some scam calls pretend to be your bank, or Medicare, or even a grandchild in trouble.
+[w: fala-043] And remember. Your bank won't call you asking for a code, or for a gift card. Not ever.
+[w: fala-044] If a call feels urgent, hang up and dial the number on the back of your card.
+[w: fala-045] Tell me below. What's the strangest scam call you ever got? I read every comment.
+[w: fala-046] [end] That's it for today. Your phone is a little quieter now. I'm Walt. Take care of yourself.

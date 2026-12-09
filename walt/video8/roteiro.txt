@@ -1,0 +1,73 @@
+[w: fala-091] Your iPhone may be keeping a list of the places you go most. Your home. Your doctor. Your church.
+[w: fala-092] It's called Significant Locations. It's on by default, and most people have never seen it.
+[w: fala-093] Apple says that list stays on your phone. Still, it's your life, and you should be the one who decides.
+[w: fala-094] I'll show you where it hides, how to clear it, and three more settings that keep track of more than you'd think.
+[w: fala-095] We'll go slow, I'll repeat every step, and I'll stop so you can write it down.
+[a: go settings] [p: #1  Significant Locations] Number one. Open Settings. The gray icon with the gear.
+[a: go privacy] Scroll down and tap Privacy and Security.
+[a: go location] Tap Location Services, at the very top.
+[a: go sysservices] Now scroll all the way to the bottom, and tap System Services.
+[w: fala-099] It takes a lot of taps to get here. That's no accident. Keep going with me.
+[a: go siglocs] Scroll down again, and tap Significant Locations and Routes. Your phone will ask for your Face ID or your passcode. That's normal.
+[a: hl Home] Let me say the whole path one more time. Settings. Privacy and Security. Location Services. System Services. Significant Locations.
+[p: Settings › Privacy & Security › Location Services › System Services › Significant Locations] Pause here, and write it down. It's a long one. Five taps.
+[w: fala-100] [pausa: 6] There it is. Look at that. Places, dates, even times. Take a moment to read it.
+[w: fala-101] Now, I don't want to scare you. These features have a purpose. You just get to choose.
+[w: fala-102] If you want to keep the feature, you can still clear the history. If not, switch it off.
+By the way, these menus are buried deep, so I wrote every path down in a workbook you print at home.
+[w: fala-097] [qr] Point your camera at the code, and you'll get the link. Take your time.
+[a: tap Clear History] [p: Clear the list] To clear it, scroll to the bottom and tap Clear History. Then confirm. The list is wiped.
+[a: off Significant Locations & Routes] To stop it for good, tap the switch at the top, so it turns gray. Your maps and directions still work. You just lose a few automatic suggestions.
+[w: fala-103] Let me pause here. A lot of people tell me they never knew this screen existed.
+[w: fala-104] [a: card guide] That's why I made The Phone Security Guide. It's a workbook you print at home, for iPhone and for Android.
+[w: fala-105] [quadro] Every switch from today is in there, with the full path, and a little box to tick.
+[w: fala-106] [quadro] So in a few months, you take it out, grab a pen, and check that nothing came back on.
+[w: fala-107] [quadro] The link is in the first comment. Okay. Number two.
+[w: fala-108] This one is about apps that want to follow you from app to app. You can tell all of them no, at once.
+[a: home] [p: Why your phone keeps this list] So why does this list exist at all? Your phone uses it to be helpful.
+It can tell you how long the drive home will take, before you ask. It can suggest the next place on your calendar. It can show memories in your Photos from a trip.
+That's handy. But it also means that, over months, your phone builds a pretty good diary of your life. Where you sleep, which doctor you see, and when you're usually away from home.
+Apple says this list is encrypted, and it stays on your device. That's good. But a phone can be lost, borrowed, or picked up by someone you live with. So let's look at it together, and you decide.
+[a: root] [p: #2  Apps asking to track → OFF] Number two. Go back to Settings, and tap Privacy and Security.
+[a: go privacy] Then tap Tracking, right under Location Services.
+[a: go tracking] Again. Settings. Privacy and Security. Tracking.
+[p: Settings › Privacy & Security › Tracking] Pause here, if you want to write it down.
+[pausa: 5] [a: off Allow Apps to Request to Track] Turn off Allow Apps to Request to Track. Now every app that wants to follow you around gets a no, automatically. You'll never be asked again.
+[a: off Coupons Daily] If there's an app in the list below with a green switch, turn that off too.
+[a: back] [p: #3  Location → While Using] Number three. Tap Back, and tap Location Services again.
+[a: go location] Below the switches, you'll see every app that asked for your location. Next to each one, it says Never, Ask, While Using, or Always.
+[a: hl Weather] Look for the word Always. Always means the app can see where you are, even when you're not using it.
+[a: go weatherloc] Tap that app, and choose While Using the App. The weather still works when you open it. It just doesn't follow you the rest of the day.
+[a: check While Using the App] And while you're here, look at Precise Location. A weather app doesn't need to know your exact house. You can turn that off, and it will still know your town.
+[a: off Precise Location] Go down the list slowly, one app at a time. Never, Ask, or While Using is enough for almost everything.
+[a: go sysservices] [p: Bonus  Product Improvement → OFF] While you're in Location Services, scroll to the bottom and tap System Services one more time.
+[a: hl iPhone Analytics] Way down at the bottom, there's a part called Product Improvement.
+[a: off iPhone Analytics] These switches send information from your phone, some of it about places, to help Apple improve its products. Apple says it's anonymous. Still, you can say no.
+[a: off Routing & Traffic] Turn them off, one by one. Routing and Traffic. Improve Maps.
+[a: off Improve Maps] Your maps and directions keep working exactly the same. You just stop sending the extra information.
+[a: back] [p: #4  Share My Location] Number four. Go back one screen, and tap Share My Location, near the top.
+[a: go sharemyloc] This shows who can see where you are, through the Find My app.
+[a: hl Mary (daughter)] Sharing with your family can be a real comfort. Your daughter can find you if you need help. That's a good reason.
+[a: hl Old phone] But read the list. If you see someone you don't recognize, or an old phone you gave away, tap it, and stop sharing.
+[a: back] [p: Bonus  Photos carry your address] And a bonus, because you stayed with me. Every photo you take can carry the exact spot where you took it. Including the ones you take at home.
+[a: go location] When you send that photo to someone, or post it online, the location can travel with it.
+[a: hl Camera] If that bothers you, find Camera in this same list, and choose Never. Your pictures look exactly the same. They just don't remember the address.
+Or, keep it on. And when you share a photo, tap Options at the top of the share screen, then turn off Location, just for that one picture.
+[a: root] [p: Bonus  Safety Check] One more, and it's a good one if you ever worry that someone is checking up on you. Go back to Settings, and tap Privacy and Security.
+[a: go privacy] Scroll down a little, and tap Safety Check.
+[a: hl Safety Check] It walks you through, step by step, who can see your location, and which apps and people have access to your information. You can stop it all in one place.
+If you ever feel unsafe, there's even an Emergency Reset button, that stops all sharing at once. It's good to know it's there.
+[a: hl App Privacy Report] And just below it, there's App Privacy Report. Turn it on, and in a week, come back and look.
+It shows which apps checked your location, your photos, or your contacts, and how often. Some of the answers can be surprising.
+If an app is looking more than it should, you know exactly where to go now. Back to Location Services, and set it to Never.
+[a: home] [p: A tracker moving with you?] And one last thing. Your iPhone also watches for tracking devices, like an AirTag, that someone could slip into a bag, or a car.
+If one is traveling with you, your phone shows an alert. It says an item was found moving with you. Don't ignore it.
+Open the alert, and tap Play Sound to find it. If you feel unsafe, go somewhere public, and call the police.
+[p: Your photos have a map] Here's a fun one to try tonight. Open the Photos app, and look for a section called Places, or a map.
+Your phone puts every picture on a map, by where you took it. It's lovely for remembering trips. It also shows how much your photos know.
+That's exactly why the Camera setting from a minute ago matters, if you share a lot of pictures.
+[a: card summary] [w: fala-109] Let's go over it. One. Significant Locations. Cleared, or off. Two. Ask apps not to track. On.
+[a: reveal 5] [w: fala-110] Three. Location for each app. Only while using. Four. Share my location. Only with people you choose.
+[w: fala-111] Your phone works for you. Not the other way around.
+[w: fala-112] Which of these surprised you the most? Let me know below. I read every comment.
+[w: fala-113] [end] That's it for today. Your phone knows a little less about you now. I'm Walt. Be well.
