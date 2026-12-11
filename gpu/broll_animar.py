@@ -35,7 +35,8 @@ MOVIMENTOS = [
     "slow camera pan from left to right, gentle natural motion",
     "slow camera pull back, gentle natural motion",
 ]
-NEGATIVO = "worst quality, blurry, jittery, distorted, deformed hands, deformed face, text, watermark, cartoon"
+NEGATIVO = ("worst quality, blurry, jittery, distorted, deformed hands, deformed face, text, watermark, cartoon, "
+            "subtitles, captions, letters, words, chinese characters, logo, signature")
 
 
 @app.cls(gpu="H100", image=image, volumes={"/pesos": pesos}, memory=65536, timeout=3600, scaledown_window=60)
