@@ -1,0 +1,50 @@
+name: Trazer artefato
+run-name: Trazer ${{ inputs.artefato }} da execução ${{ inputs.run_id }}
+
+# Copia um artefato de outra execução para o branch kaien-saidas (para conferir fora do GitHub).
+# Vídeos grandes viram prévia 540p + quadros de conferência; o original fica no artefato.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        required: true
+      artefato:
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  trazer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar e enviar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          git clone -q --depth 1 --branch kaien-saidas "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" out 2>/dev/null || {
+            git init -q out && git -C out checkout -q --orphan kaien-saidas
+            git -C out remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"; }
+          D="out/${{ inputs.run_id }}-${{ inputs.artefato }}"; mkdir -p "$D" art
+          gh run download ${{ inputs.run_id }} -R ${{ github.repository }} -n "${{ inputs.artefato }}" -D art
+          find art -type f | while read -r f; do
+            rel="${f#art/}"; mkdir -p "$D/$(dirname "$rel")"
+            tam=$(stat -c %s "$f")
+            if [ "$tam" -lt 90000000 ]; then cp "$f" "$D/$rel"; continue; fi
+            case "$f" in
+              *.mp4|*.mov|*.mkv)
+                ffmpeg -loglevel error -y -i "$f" -vf scale=-2:540 -c:v libx264 -crf 30 -preset veryfast -c:a aac -b:a 96k "$D/${rel%.*}-previa540.mp4"
+                dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+                for p in 0.02 0.15 0.3 0.45 0.6 0.75 0.9; do
+                  t=$(python3 -c "print($dur*$p)")
+                  ffmpeg -loglevel error -y -ss "$t" -i "$f" -frames:v 1 -q:v 3 "$D/${rel%.*}-quadro-$p.jpg"
+                done
+                echo "$rel $tam bytes, $dur s" >> "$D/GRANDES.txt";;
+              *) echo "$rel $tam bytes (grande demais)" >> "$D/GRANDES.txt";;
+            esac
+          done
+          # prévia também ficaria grande? então reduz mais
+          find "$D" -name '*-previa540.mp4' -size +90M -exec sh -c 'ffmpeg -loglevel error -y -i "$1" -vf scale=-2:360 -crf 34 -c:a aac -b:a 64k "${1%.mp4}-360.mp4" && rm "$1"' _ {} \;
+          cd out && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Trazer ${{ inputs.artefato }} (${{ inputs.run_id }})" && git push -q origin kaien-saidas
