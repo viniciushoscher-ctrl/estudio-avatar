@@ -50,9 +50,26 @@ falas = [re.sub(r"^\s*\[[^\]]*\]\s*", "", l).strip()
          for l in Path(a.roteiro).read_text(encoding="utf-8").splitlines() if l.strip()]
 
 
+# vozes/<VOZ>.json (opcional): {"ritmo": 0.88, "pausa": 0.8} -> fala mais lenta (rubberband, mesma voz) e
+# pausa maior entre as linhas. Sem o arquivo, nada muda.
+_cfg_arq = AQUI / "vozes" / f"{VOZ}.json"
+CFG = json.loads(_cfg_arq.read_text()) if _cfg_arq.exists() else {}
+RITMO = float(CFG.get("ritmo", 1.0))
+PAUSA = float(CFG.get("pausa", 0.45))
+
+
 def dizer(texto):
     wavs, sr = m.generate_voice_clone(text=texto, language="English", voice_clone_prompt=prompt)
-    return wavs[0].astype(np.float32), sr
+    w = wavs[0].astype(np.float32)
+    if abs(RITMO - 1.0) > 1e-3:
+        import subprocess, tempfile
+        d = Path(tempfile.mkdtemp())
+        sf.write(d / "a.wav", w, sr)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(d / "a.wav"), "-af",
+                        f"rubberband=tempo={RITMO}:formant=preserved:pitchq=quality:window=standard",
+                        "-ar", str(sr), "-ac", "1", str(d / "b.wav")], check=True)
+        w, _ = sf.read(d / "b.wav", dtype="float32")
+    return w, sr
 
 
 if a.parte is None:
@@ -67,8 +84,8 @@ else:
     partes, sr, tempos = [], 24000, []
     for fala in minhas:
         w, sr = dizer(str(fala))
-        partes += [w, np.zeros(int(sr * 0.45), dtype=np.float32)]
-        tempos.append(len(w) + int(sr * 0.45))
+        partes += [w, np.zeros(int(sr * PAUSA), dtype=np.float32)]
+        tempos.append(len(w) + int(sr * PAUSA))
         print(f"{len(w) / sr:.1f}s  {str(fala)[:40]}", flush=True)
     if partes:
         sf.write(a.saida, np.concatenate(partes), sr)
