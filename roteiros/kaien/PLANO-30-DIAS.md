@@ -9,7 +9,7 @@ Teste: 6 temas giram em ciclo (A casa, B espírito/mente, C alimentação, D ani
 |---|---|---|---|---|
 | 1 | dom 13/12 | B espírito | L | 7 Zen Morning Habits That Make the Whole Day Feel Lighter |
 | 2 | ter 15/12 | A casa | L | A Zen Nun's 9 Rules for a Peaceful Home (Most People Break #4) |
-| 3 | qua 16/12 | C alimentação | L | What a Zen Temple Eats Every Day (And Why We Rarely Get Sick) |
+| 3 | qua 16/12 | C alimentação | L | What a Zen Temple Eats Every Day (9 Simple Foods) |
 | 4 | qui 17/12 | D animais | H | The Temple Cat Who Taught Me to Stop Worrying |
 | 5 | sex 18/12 | E concentração | L | 6 Zen Ways to Stop Overthinking in 5 Minutes |
 | 6 | sáb 19/12 | F sono | P | Do This Before Bed: The Zen Ritual for Deep Sleep |
