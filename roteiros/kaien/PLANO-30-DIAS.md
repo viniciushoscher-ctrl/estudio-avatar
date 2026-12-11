@@ -15,7 +15,7 @@ Teste: 6 temas giram em ciclo (A casa, B espírito/mente, C alimentação, D ani
 | 6 | sáb 19/12 | F sono | P | Do This Before Bed: The Zen Ritual for Deep Sleep |
 | 7 | dom 20/12 | B espírito | H | The Monk Who Carried the Woman: Let Go of What Weighs on You |
 | 8 | seg 21/12 | A casa | L | 10 Things a Zen Nun Never Keeps at Home |
-| 9 | ter 22/12 | C alimentação | P | How to Eat Like a Zen Monk: The 5 Reflections Before a Meal |
+| 9 | ter 22/12 | C alimentação | P | The Zen Way to Eat Less Without Feeling Hungry |
 | 10 | qua 23/12 | D animais | L | What Dogs Know About Happiness That Humans Forgot |
 | 11 | qui 24/12 | B espírito | H | A Quiet Christmas Eve: The Zen Gift of Doing Less |
 | 12 | sex 25/12 | E concentração | P | Sit With Me for 5 Minutes: Zen Breathing for a Busy Mind |
