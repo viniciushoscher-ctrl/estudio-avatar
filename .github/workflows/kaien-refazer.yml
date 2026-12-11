@@ -1,0 +1,72 @@
+name: Refazer b-roll
+run-name: Refazer b-roll (Kaien)
+
+# Refaz só algumas linhas de b-roll de um vídeo pronto (imagem de IA + LTX) e monta de novo,
+# reaproveitando a voz e as falas do avatar da execução original (sem gastar GPU com o LongCat).
+# Disparo: roteiros/kaien/refazer.txt = "RUN_ID caminho/do/roteiro.txt 12,30,41" + push.
+on:
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/refazer.txt]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  refazer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Baixar fala, falas do avatar e b-roll da execução original
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          read RUN ROT LIN < roteiros/kaien/refazer.txt
+          echo "RUN=$RUN" >> $GITHUB_ENV; echo "ROTEIRO=$ROT" >> $GITHUB_ENV; echo "LINHAS=$LIN" >> $GITHUB_ENV
+          gh run download $RUN -R ${{ github.repository }} -n fala -D .
+          gh run download $RUN -R ${{ github.repository }} -n clipes -D clipes
+          gh run download $RUN -R ${{ github.repository }} -n broll -D broll
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Apagar as linhas ruins e preparar o roteiro só com elas
+        run: |
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+          alvo = {int(x) for x in os.environ["LINHAS"].split(",") if x.strip()}
+          for f in Path("broll").glob("linha-*"):
+              m = re.match(r"linha-(\d+)", f.name)
+              if m and int(m.group(1)) in alvo:
+                  f.unlink(); print("apagado", f)
+          linhas = [l for l in Path(os.environ["ROTEIRO"]).read_text(encoding="utf-8").splitlines() if l.strip()]
+          out = [l if i in alvo else re.sub(r"^\s*\[(broll|split)\s*:[^\]]*\]\s*", "", l) for i, l in enumerate(linhas)]
+          Path("faltam.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
+          PY
+      - name: Imagens novas + animação (GPU da Modal, créditos grátis)
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          pip install -q modal
+          TUDO="$MODAL_TOKEN_ID $MODAL_TOKEN_SECRET"
+          export MODAL_TOKEN_ID=$(grep -oE 'ak-[A-Za-z0-9]+' <<<"$TUDO" | head -n1)
+          export MODAL_TOKEN_SECRET=$(grep -oE 'as-[A-Za-z0-9]+' <<<"$TUDO" | head -n1)
+          modal run gpu/broll_imagens.py --roteiro faltam.txt --saida broll
+          modal run gpu/broll_animar.py --roteiro faltam.txt --tempos tempos.json --broll broll || echo "::warning::animação falhou"
+      - name: Montar de novo em 4K
+        run: |
+          python3 motor/montar.py --roteiro "$ROTEIRO" --tempos tempos.json --clipes clipes \
+            --audio fala.wav --broll broll --saida kaien-final.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 kaien-final.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kaien-final
+          path: kaien-final.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: broll
+          path: broll/
