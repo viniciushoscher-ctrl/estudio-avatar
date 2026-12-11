@@ -13,6 +13,7 @@ import argparse
 import json
 import random
 import re
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -82,7 +83,18 @@ if a.parte is None:
 else:
     minhas = np.array_split(np.array(falas, dtype=object), a.partes)[a.parte]
     partes, sr, tempos = [], 24000, []
+    import importlib.util as _iu
+    _s = _iu.spec_from_file_location("banco", AQUI / "motor" / "banco.py"); _b = _iu.module_from_spec(_s)
+    sys.path.insert(0, str(AQUI / "motor")); _s.loader.exec_module(_b)
+    BANCO = AQUI / "banco" / VOZ
+    IDX = _b.indice(BANCO)
     for fala in minhas:
+        s = IDX.get(_b.norm(str(fala)))
+        if s and (BANCO / f"{s}.wav").exists() and (BANCO / f"{s}.mp4").exists():
+            w, _ = sf.read(BANCO / f"{s}.wav", dtype="float32")  # áudio do banco, já com a pausa
+            partes.append(w); tempos.append(len(w))
+            print(f"[banco] {s}", flush=True)
+            continue
         w, sr = dizer(str(fala))
         partes += [w, np.zeros(int(sr * PAUSA), dtype=np.float32)]
         tempos.append(len(w) + int(sr * PAUSA))
