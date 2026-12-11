@@ -1,15 +1,13 @@
 name: Trazer artefato
-run-name: Trazer ${{ inputs.artefato }} da execução ${{ inputs.run_id }}
+run-name: Trazer artefato
 
 # Copia um artefato de outra execução para o branch kaien-saidas (para conferir fora do GitHub).
 # Vídeos grandes viram prévia 540p + quadros de conferência; o original fica no artefato.
+# Disparo: editar roteiros/kaien/trazer.txt com "RUN_ID ARTEFATO" e dar push no branch claude/kaien-roshi.
 on:
-  workflow_dispatch:
-    inputs:
-      run_id:
-        required: true
-      artefato:
-        required: true
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/trazer.txt]
 
 permissions:
   contents: write
@@ -19,16 +17,20 @@ jobs:
   trazer:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: roteiros/kaien
       - name: Baixar e enviar
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          read RUN ART < roteiros/kaien/trazer.txt
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          git clone -q --depth 1 --branch kaien-saidas "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" out 2>/dev/null || {
+          rm -rf out art; git clone -q --depth 1 --branch kaien-saidas "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" out 2>/dev/null || {
             git init -q out && git -C out checkout -q --orphan kaien-saidas
             git -C out remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"; }
-          D="out/${{ inputs.run_id }}-${{ inputs.artefato }}"; mkdir -p "$D" art
-          gh run download ${{ inputs.run_id }} -R ${{ github.repository }} -n "${{ inputs.artefato }}" -D art
+          D="out/$RUN-$ART"; mkdir -p "$D" art
+          gh run download $RUN -R ${{ github.repository }} -n "$ART" -D art
           find art -type f | while read -r f; do
             rel="${f#art/}"; mkdir -p "$D/$(dirname "$rel")"
             tam=$(stat -c %s "$f")
@@ -47,4 +49,4 @@ jobs:
           done
           # prévia também ficaria grande? então reduz mais
           find "$D" -name '*-previa540.mp4' -size +90M -exec sh -c 'ffmpeg -loglevel error -y -i "$1" -vf scale=-2:360 -crf 34 -c:a aac -b:a 64k "${1%.mp4}-360.mp4" && rm "$1"' _ {} \;
-          cd out && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Trazer ${{ inputs.artefato }} (${{ inputs.run_id }})" && git push -q origin kaien-saidas
+          cd out && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Trazer $ART ($RUN)" && git push -q origin kaien-saidas
