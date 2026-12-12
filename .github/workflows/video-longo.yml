@@ -167,6 +167,8 @@ jobs:
             export MODAL_TOKEN_SECRET=$(grep -oE 'as-[A-Za-z0-9]+' <<<"$TUDO" | head -n1)
             timeout 35m modal run gpu/broll_imagens.py --roteiro faltam.txt --saida broll || echo "::warning::imagens falharam"
             # imagem parada vira vídeo com movimento (LTX-Video); se falhar, fica a imagem com zoom
+            # Kaien: sem LTX (inventa legendas chinesas); a imagem de IA fica com zoom lento
+            [ "$(cat roteiros/produzir-avatar.txt 2>/dev/null | tr -d '[:space:]')" = kaien ] && exit 0
             timeout 40m modal run gpu/broll_animar.py --roteiro "$ROTEIRO" --tempos tempos.json --broll broll \
               || echo "::warning::animação falhou"
           fi
