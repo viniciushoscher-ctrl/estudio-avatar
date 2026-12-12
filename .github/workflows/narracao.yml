@@ -53,6 +53,7 @@ jobs:
         with:
           python-version: "3.11"
       - uses: actions/cache@v4
+        id: cache-hf
         with:
           path: ~/.cache/huggingface
           key: qwen3-tts-base-v1
@@ -62,7 +63,11 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile
           export VOZ=${{ needs.planejar.outputs.voz }}
-          python motor/voz_hiroshi.py "${{ needs.planejar.outputs.roteiro }}" voz-${{ matrix.parte }}.wav --parte ${{ matrix.parte }} --partes $PARTES_VOZ
+          falar() { python motor/voz_hiroshi.py "${{ needs.planejar.outputs.roteiro }}" voz-${{ matrix.parte }}.wav --parte ${{ matrix.parte }} --partes $PARTES_VOZ; }
+          # com o modelo já no cache, não consulta o Hugging Face (12 partes juntas levam 429 Too Many Requests)
+          if [ "${{ steps.cache-hf.outputs.cache-hit }}" = "true" ] && HF_HUB_OFFLINE=1 falar; then exit 0; fi
+          for t in 1 2 3; do falar && exit 0; sleep $((t * 30 + RANDOM % 30)); done
+          falar
       - uses: actions/upload-artifact@v4
         with:
           name: voz-${{ matrix.parte }}
