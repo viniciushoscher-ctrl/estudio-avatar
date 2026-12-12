@@ -26,11 +26,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          read RUN ROT LIN < roteiros/kaien/refazer.txt
+          read RUN ROT LIN MODO BRUN < roteiros/kaien/refazer.txt
+          BRUN=${BRUN:-$RUN}; [ "$LIN" = "-" ] && LIN=""
           echo "RUN=$RUN" >> $GITHUB_ENV; echo "ROTEIRO=$ROT" >> $GITHUB_ENV; echo "LINHAS=$LIN" >> $GITHUB_ENV
+          echo "MODO=${MODO:-ltx}" >> $GITHUB_ENV
           gh run download $RUN -R ${{ github.repository }} -n fala -D .
           gh run download $RUN -R ${{ github.repository }} -n clipes -D clipes
-          gh run download $RUN -R ${{ github.repository }} -n broll -D broll
+          gh run download $BRUN -R ${{ github.repository }} -n broll -D broll
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Apagar as linhas ruins e preparar o roteiro só com elas
         run: |
@@ -55,8 +57,13 @@ jobs:
           TUDO="$MODAL_TOKEN_ID $MODAL_TOKEN_SECRET"
           export MODAL_TOKEN_ID=$(grep -oE 'ak-[A-Za-z0-9]+' <<<"$TUDO" | head -n1)
           export MODAL_TOKEN_SECRET=$(grep -oE 'as-[A-Za-z0-9]+' <<<"$TUDO" | head -n1)
-          modal run gpu/broll_imagens.py --roteiro faltam.txt --saida broll
-          modal run gpu/broll_animar.py --roteiro faltam.txt --tempos tempos.json --broll broll || echo "::warning::animação falhou"
+          if [ -n "$LINHAS" ]; then modal run gpu/broll_imagens.py --roteiro faltam.txt --saida broll; fi
+          if [ "$MODO" = zoom ]; then
+            # LTX inventa legendas/letras: toda linha com imagem de IA fica como foto com zoom lento (Ken Burns)
+            for j in broll/linha-*.jpg; do b=${j%.jpg}; rm -f "$b"-*.mp4 && echo "zoom: $j"; done
+          elif [ -n "$LINHAS" ]; then
+            modal run gpu/broll_animar.py --roteiro faltam.txt --tempos tempos.json --broll broll || echo "::warning::animação falhou"
+          fi
       - name: Montar de novo em 4K
         run: |
           python3 motor/montar.py --roteiro "$ROTEIRO" --tempos tempos.json --clipes clipes \
