@@ -143,7 +143,10 @@ jobs:
         run: |
           mkdir -p broll && echo ok > broll/.vazio
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          python3 motor/broll_videos.py "$ROTEIRO" tempos.json broll || echo "::warning::Pexels falhou"
+          # Kaien: sem banco de vídeos (Coverr vem com marca d'água e gente ocidental); tudo imagem de IA
+          if [ "$(cat roteiros/produzir-avatar.txt 2>/dev/null | tr -d '[:space:]')" != kaien ]; then
+            python3 motor/broll_videos.py "$ROTEIRO" tempos.json broll || echo "::warning::Pexels falhou"
+          fi
       - name: Imagens de IA só nas linhas sem vídeo (Qwen-Image, GPU da Modal; só com motor=longcat)
         if: ${{ inputs.motor == 'longcat' }}
         env:

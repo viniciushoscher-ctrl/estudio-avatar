@@ -39,7 +39,13 @@ jobs:
           python3 - <<'PY'
           import os, re
           from pathlib import Path
-          alvo = {int(x) for x in os.environ["LINHAS"].split(",") if x.strip()}
+          alvo = {int(x) for x in os.environ["LINHAS"].split(",") if x.strip().isdigit()}
+          if "stock" in os.environ["LINHAS"]:  # todas as linhas que vieram de banco de vídeos (sem imagem de IA)
+              comvid = {int(re.match(r"linha-(\d+)-", f.name).group(1)) for f in Path("broll").glob("linha-*-*.mp4")}
+              comimg = {int(re.match(r"linha-(\d+)\.jpg", f.name).group(1)) for f in Path("broll").glob("linha-*.jpg")}
+              alvo |= comvid - comimg
+          print("linhas a refazer:", sorted(alvo))
+          Path("alvo.txt").write_text(",".join(map(str, sorted(alvo))))
           for f in Path("broll").glob("linha-*"):
               m = re.match(r"linha-(\d+)", f.name)
               if m and int(m.group(1)) in alvo:
@@ -57,6 +63,7 @@ jobs:
           TUDO="$MODAL_TOKEN_ID $MODAL_TOKEN_SECRET"
           export MODAL_TOKEN_ID=$(grep -oE 'ak-[A-Za-z0-9]+' <<<"$TUDO" | head -n1)
           export MODAL_TOKEN_SECRET=$(grep -oE 'as-[A-Za-z0-9]+' <<<"$TUDO" | head -n1)
+          LINHAS=$(cat alvo.txt)
           if [ -n "$LINHAS" ]; then modal run gpu/broll_imagens.py --roteiro faltam.txt --saida broll; fi
           if [ "$MODO" = zoom ]; then
             # LTX inventa legendas/letras: toda linha com imagem de IA fica como foto com zoom lento (Ken Burns)
