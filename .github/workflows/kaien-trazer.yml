@@ -9,6 +9,10 @@ on:
     branches: [claude/kaien-roshi]
     paths: [roteiros/kaien/trazer.txt]
 
+concurrency:
+  group: kaien-saidas
+  cancel-in-progress: false
+
 permissions:
   contents: write
   actions: read
