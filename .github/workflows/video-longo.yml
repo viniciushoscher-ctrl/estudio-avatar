@@ -26,7 +26,7 @@ on:
         description: "Boca nítida com GFPGAN 1.4 (sim/nao) - só motor musetalk"
         default: "sim"
       motor:
-        description: "ditto (grátis, CPU do GitHub), longcat (GPU da Modal) ou musetalk"
+        description: "ditto (grátis, CPU do GitHub), longcat (GPU da Modal), runpod (GPU alugada) ou musetalk"
         default: ditto
   push:
     branches: [claude/project-thread-f10yr5]
@@ -184,7 +184,7 @@ jobs:
 
   avatar:
     needs: audio
-    if: ${{ inputs.motor == 'longcat' }}
+    if: ${{ inputs.motor == 'longcat' || inputs.motor == 'runpod' }}
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
@@ -195,8 +195,9 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: fala
-      - name: Hiroshi falando cada trecho (LongCat 720p, GPU da Modal)
+      - name: Hiroshi falando cada trecho (LongCat 720p, GPU da Modal ou da RunPod)
         env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
           AVATAR_GPU: H100,A100-80GB
           MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
           MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
@@ -205,6 +206,29 @@ jobs:
           python motor/cortar_falas.py --roteiro "$ROTEIRO" --tempos tempos.json --audio fala.wav --saida falas
           AV0=$(cat roteiros/produzir-avatar.txt 2>/dev/null | tr -d '[:space:]'); AV0=${AV0:-hiroshi}
           python3 motor/banco.py separar --roteiro "$ROTEIRO" --tempos tempos.json --falas falas --lista banco-lista.json --banco banco/$AV0
+          if [ "$MOTOR" = runpod ]; then
+            # GPU alugada na RunPod: falas novas do LongCat + imagens Qwen num pod só (motor/runpod.py)
+            AV=$(cat roteiros/produzir-avatar.txt 2>/dev/null | tr -d '[:space:]'); AV=${AV:-hiroshi}
+            mkdir -p entrada/falas && cp falas/*.wav entrada/falas/ 2>/dev/null || true
+            cp avatares/$AV-mesa.png entrada/avatar.png
+            if [ -f avatares/$AV-prompt.txt ]; then cp avatares/$AV-prompt.txt entrada/prompt.txt; else echo "$PROMPT" > entrada/prompt.txt; fi
+            cp "$ROTEIRO" entrada/faltam.txt
+            cp gpu/runpod_longcat.py gpu/runpod_broll.py entrada/
+            cat > entrada/rodar.sh <<'SH'
+          mkdir -p saida/clipes saida/broll
+          ERRO=0
+          if ls falas/*.wav >/dev/null 2>&1; then
+            /venv/lc/bin/python runpod_longcat.py --imagem avatar.png --falas falas --saida saida/clipes --prompt "$(cat prompt.txt)" || ERRO=1
+          fi
+          /venv/qw/bin/python runpod_broll.py --roteiro faltam.txt --saida saida/broll || ERRO=1
+          exit $ERRO
+          SH
+            python3 motor/runpod.py rodar --id "r${{ github.run_id }}" --entrada entrada --saida . --limite-h 3.5
+            mkdir -p clipes broll-ia && cp saida/clipes/*.mp4 clipes/ 2>/dev/null; cp saida/broll/*.jpg broll-ia/ 2>/dev/null
+            echo ok > broll-ia/.vazio
+            ls clipes broll-ia | head -50
+            exit 0
+          fi
           if ! ls falas/*.wav >/dev/null 2>&1; then mkdir -p clipes; echo "todas as falas vêm do banco"; exit 0; fi
           pip install -q modal
           TUDO="$MODAL_TOKEN_ID $MODAL_TOKEN_SECRET"
@@ -228,6 +252,12 @@ jobs:
         with:
           name: clipes
           path: clipes/
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.motor == 'runpod' }}
+        with:
+          name: broll-ia
+          path: broll-ia/
+          include-hidden-files: true
 
   # motor padrão: Ditto (Apache-2.0) na CPU do GitHub, grátis, uma máquina por fala do avatar
   falas:
@@ -407,6 +437,11 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: broll
+          path: broll
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.motor == 'runpod' && needs.avatar.result == 'success' }}
+        with:
+          name: broll-ia
           path: broll
       - uses: actions/download-artifact@v4
         if: ${{ needs.avatar.result == 'success' || needs.ditto_clipes.result == 'success' }}
