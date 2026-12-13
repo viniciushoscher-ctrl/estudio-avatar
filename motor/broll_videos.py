@@ -6,6 +6,11 @@ Fontes (todas com licença de uso comercial grátis, inclusive YouTube, sem atri
 - Pexels (até 4K), só se houver PEXELS_API_KEY
 Sem resultado bom, a linha fica com a imagem de IA.
 
+Ajustes por ambiente (padrão: tudo ligado, como sempre foi):
+- BROLL_FONTES=pexels          só estas fontes (pexels, coverr, mixkit, separadas por vírgula)
+- BROLL_SEM_GENTE=1            pula as linhas que pedem gente e recusa clipes com gente no nome
+  (Kaien: o Coverr vinha com marca d'água e os bancos com gente ocidental; cena com gente fica com a IA)
+
 Marca no roteiro:  [broll: descrição longa da imagem | busca curta em inglês]
 Sem "|", a busca é tirada do começo da descrição.
 
@@ -136,6 +141,30 @@ PESSOAS = {"man", "men", "woman", "women", "people", "person", "family", "couple
            "fisherman", "gardener", "mother", "father", "group", "girl", "boy", "chef", "cook"}
 
 
+FONTES = {x.strip() for x in os.environ.get("BROLL_FONTES", "pexels,coverr,mixkit").lower().split(",") if x.strip()}
+SEM_GENTE = os.environ.get("BROLL_SEM_GENTE", "0") == "1"
+GENTE = PESSOAS | {"nun", "nuns", "monk", "monks", "lady", "ladies", "guy", "female", "male", "human", "face",
+                   "portrait", "farmer", "teacher", "student", "students", "baby", "kid", "kids", "tourist",
+                   "tourists", "crowd", "worker", "workers", "dancer", "girls", "boys", "persons", "feet", "legs"}
+
+
+def tem_gente(texto_ou_palavras):
+    p = texto_ou_palavras if isinstance(texto_ou_palavras, set) else set(re.findall(r"[a-z]+", texto_ou_palavras.lower()))
+    return bool(p & GENTE)
+
+
+def nas_fontes(b, chave):
+    """Candidatos de uma busca, só nas fontes ligadas (BROLL_FONTES)."""
+    out = []
+    if chave and "pexels" in FONTES:
+        out += pexels_cands(b, chave)
+    if "coverr" in FONTES:
+        out += coverr(b)
+    if "mixkit" in FONTES:
+        out += mixkit(b)
+    return [c for c in out if not (SEM_GENTE and tem_gente(c["palavras"]))]
+
+
 def precisa_japao(marca):
     """Cena com gente descrita como japonesa: o clipe tem que ser de pessoa asiática (nada de jantar americano)."""
     p = set(re.findall(r"[a-z]+", marca.lower()))
@@ -147,9 +176,7 @@ def candidatos(q, chave, marca=""):
     cands = []
     buscas = [q] + ([" ".join(termos)] if termos else []) + ([termos[-1]] if len(termos) > 1 else [])
     for b in dict.fromkeys(buscas):
-        if chave:
-            cands += pexels_cands(b, chave)
-        cands += coverr(b) + mixkit(b)
+        cands += nas_fontes(b, chave)
         if sum(1 for c in cands if nota(c, termos) >= 1) >= 3:
             break
     vistos, unicos = set(), []
@@ -182,7 +209,7 @@ def relaxados(q, chave, marca=""):
         buscas = [b for b in dict.fromkeys(buscas) if b]
     for b in buscas:
         bt = [t for t in b.split() if t != "japan"]
-        cands = coverr(b) + mixkit(b) + (pexels_cands(b, chave) if chave else [])
+        cands = nas_fontes(b, chave)
         vistos, ok = set(), []
         for c in cands:
             if c["id"] in vistos:
@@ -223,6 +250,9 @@ def main(roteiro, tempos, saida):
             continue
         precisa = (t["q1"] - t["q0"]) / 25 + 0.5
         q = busca(m.group(1))
+        if SEM_GENTE and tem_gente(m.group(1)):
+            print(f"[broll] linha {t['linha']:3d} '{q}': cena com gente, fica com a IA", flush=True)
+            continue
         cands = candidatos(q, chave, m.group(1))
         if not [c for c in cands if c["id"] not in usados] and os.environ.get("BROLL_RELAXADO", "1") == "1":
             cands = relaxados(q, chave, m.group(1))  # sem GPU: melhor um clipe próximo do que nenhum

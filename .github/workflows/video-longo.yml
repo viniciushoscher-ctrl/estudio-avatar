@@ -143,8 +143,12 @@ jobs:
         run: |
           mkdir -p broll && echo ok > broll/.vazio
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          # Kaien: sem banco de vídeos (Coverr vem com marca d'água e gente ocidental); tudo imagem de IA
-          if [ "$(cat roteiros/produzir-avatar.txt 2>/dev/null | tr -d '[:space:]')" != kaien ]; then
+          # Kaien: só Pexels (sem marca d'água) e só cenas sem gente (os bancos vêm com gente ocidental);
+          # o resto fica com a imagem de IA. Sem PEXELS_API_KEY nada é baixado e tudo fica com a IA.
+          if [ "$(cat roteiros/produzir-avatar.txt 2>/dev/null | tr -d '[:space:]')" = kaien ]; then
+            BROLL_FONTES=pexels BROLL_SEM_GENTE=1 BROLL_RELAXADO=0 \
+              python3 motor/broll_videos.py "$ROTEIRO" tempos.json broll || echo "::warning::Pexels falhou"
+          else
             python3 motor/broll_videos.py "$ROTEIRO" tempos.json broll || echo "::warning::Pexels falhou"
           fi
       - name: Imagens de IA só nas linhas sem vídeo (Qwen-Image, GPU da Modal; só com motor=longcat)
