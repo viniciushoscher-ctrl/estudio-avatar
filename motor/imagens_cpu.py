@@ -16,13 +16,33 @@ NEGATIVO = ("text, letters, subtitles, caption, watermark, logo, signature, cart
             "deformed hands, extra fingers, blurry, western people, christian, cross")
 
 
+# o modelo inventa letras quando o pedido tem escrita grande na cena: troca por algo sem texto
+TROCAS = [
+    (r"(Japanese )?calligraphy scroll", "ink painting scroll of misty mountains"),
+    (r"with (Japanese )?calligraphy", "with a simple ink painting of bamboo"),
+    (r"(writing|practicing|starting a) calligraphy( stroke)?", "painting bamboo with an ink brush"),
+    (r"(Japanese )?calligraphy", "ink painting of bamboo"),
+    (r"handwritten Japanese style brush strokes", "brush paintings of bamboo"),
+    (r"handwritten ", ""),
+    (r"bright signs", "bright lights"),
+    (r"newspapers and magazines", "old boxes"),
+    (r"with one task written on the page", "open on a blank page"),
+]
+
+
+def limpar(p):
+    for a, b in TROCAS:
+        p = re.sub(a, b, p, flags=re.I)
+    return p
+
+
 def instrucoes(roteiro):
     saida = []
     linhas = [l for l in Path(roteiro).read_text(encoding="utf-8").splitlines() if l.strip()]
     for i, l in enumerate(linhas):
         m = re.match(r"^\s*\[(broll|split)\s*:\s*([^\]]+)\]", l, re.I)
         if m:
-            saida.append((i, m.group(2).split("|")[0].strip()))
+            saida.append((i, limpar(m.group(2).split("|")[0].strip())))
     return saida
 
 
