@@ -1,0 +1,35 @@
+name: Kaien - saldo e volumes da RunPod
+on:
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/runpod-saldo.txt]
+permissions:
+  contents: read
+jobs:
+  saldo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar saldo, volumes e pods (só leitura)
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+        run: |
+          if [ -z "$RUNPOD_API_KEY" ]; then echo "SEM_SECRET: RUNPOD_API_KEY não existe no repositório"; exit 0; fi
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          K = os.environ["RUNPOD_API_KEY"].strip()
+          def req(url, corpo=None):
+              r = urllib.request.Request(url, data=json.dumps(corpo).encode() if corpo else None,
+                  method="POST" if corpo else "GET",
+                  headers={"Authorization": f"Bearer {K}", "Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(r, timeout=60) as x: return x.status, x.read().decode()
+              except urllib.error.HTTPError as e: return e.code, e.read().decode(errors="ignore")[:400]
+              except Exception as e: return 0, str(e)[:200]
+          q = {"query": "query { myself { clientBalance currentSpendPerHr spendLimit "
+               "networkVolumes { id name size dataCenterId } "
+               "pods { id name desiredStatus costPerHr gpuCount } } }"}
+          for url in ("https://api.runpod.io/graphql",):
+              c, t = req(url, q); print("GRAPHQL", c, t[:2000])
+          for p in ("/pods", "/networkvolumes", "/network-volumes", "/billing", "/user", "/me", "/account"):
+              c, t = req("https://api.runpod.io/v2" + p); print("V2", p, c, t[:1200])
+          PY
