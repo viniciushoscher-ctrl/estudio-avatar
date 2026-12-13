@@ -22,8 +22,7 @@ from pathlib import Path
 API = "https://api.runpod.io/v2"
 NOME = "kaien-gpu"
 IMAGEM = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
-GPUS = ["NVIDIA H100 80GB HBM3", "NVIDIA H100 PCIe", "NVIDIA H100 NVL",
-        "NVIDIA A100-SXM4-80GB", "NVIDIA A100 80GB PCIe"]
+GPUS = ["NVIDIA GeForce RTX 4090"]  # pedido do Vinicius: RTX 4090 em Secure Cloud
 CHAVE = os.environ.get("RUNPOD_API_KEY", "").strip()
 
 
@@ -51,16 +50,16 @@ def criar():
     servidor = base64.b64encode((Path(__file__).parent.parent / "gpu/runpod_servidor.py").read_bytes()).decode()
     args = f"bash -c 'echo {servidor} | base64 -d > /servidor.py && exec python3 /servidor.py'"
     for gpu in GPUS:
-        corpo = {"name": NOME, "image": IMAGEM, "gpu": {"id": gpu, "count": 1}, "cloud": "SECURE",
-                 "disk": 250, "ports": ["8000/http"], "args": args,
-                 "env": {"RUNPOD_CHAVE": CHAVE, "OCIOSO_MIN": "25",
-                         "MAX_HORAS": os.environ.get("RUNPOD_MAX_HORAS", "6")}}
+        corpo = {"name": NOME, "image": IMAGEM, "gpu": {"id": gpu, "count": 1, "minRamPerGpu": 62}, "cloud": "SECURE",
+                 "disk": 120, "ports": ["8000/http"], "args": args,
+                 "env": {"RUNPOD_CHAVE": CHAVE, "OCIOSO_MIN": "20",
+                         "MAX_HORAS": os.environ.get("RUNPOD_MAX_HORAS", "2")}}
         cod, r = api("POST", "/pods", corpo)
         if cod in (200, 201) and r.get("id"):
             print(f"[runpod] pod {r['id']} criado com {gpu} (US$ {r.get('cost', '?')}/h)", flush=True)
             return r["id"]
         print(f"[runpod] {gpu}: {cod} {str(r)[:300]}", flush=True)
-    sys.exit("[runpod] nenhuma GPU de 80 GB disponível agora")
+    sys.exit("[runpod] nenhuma RTX 4090 Secure disponível agora")
 
 
 def apagar(pid):

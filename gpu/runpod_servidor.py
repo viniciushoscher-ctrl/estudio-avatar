@@ -32,28 +32,39 @@ trava = threading.Lock()
 PREPARO = r"""
 set -ex
 export DEBIAN_FRONTEND=noninteractive
+echo "RAM: $(free -g | awk '/Mem/{print $2}') GB | disco: $(df -h / | tail -1) | GPU: $(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader)"
 apt-get update -qq && apt-get install -y -qq git ffmpeg libgl1 libglib2.0-0 python3.11-venv > /dev/null
-export HF_HUB_ENABLE_HF_TRANSFER=1 HF_HOME=/pesos/hf
-mkdir -p /pesos
-# LongCat (mesmas versões do gpu/kenji_longcat.py)
-python3.11 -m venv /venv/lc
-TORCH=https://download.pytorch.org/whl/cu124
-/venv/lc/bin/pip install -q torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url $TORCH
-/venv/lc/bin/pip install -q xformers==0.0.29.post3 --index-url $TORCH
-/venv/lc/bin/pip install -q gradio==6.10.0 "spaces>=0.30" "huggingface_hub>=0.27,<1.0" hf_transfer \
-  transformers==4.49.0 diffusers==0.32.2 "accelerate>=1.0" "safetensors>=0.4" "einops>=0.8" loguru ftfy \
-  regex imageio imageio-ffmpeg opencv-python-headless Pillow numpy==1.26.4 scipy==1.15.3 \
-  scikit-image==0.25.2 soundfile==0.13.1 librosa==0.11.0 pyloudnorm==0.1.1 audio-separator==0.30.2 \
-  onnx==1.18.0 onnxruntime==1.20.1
-rm -rf /longcat
-GIT_LFS_SKIP_SMUDGE=1 git clone -q https://huggingface.co/spaces/victor/LongCat-Video-Avatar-1.5 /longcat
-cd /longcat && git checkout -q daeb7c18bdfd051b5f94a2e88287a50ccf2988e3 && rm -rf assets
-# Qwen-Image (precisa de diffusers novo: venv separado)
-python3.11 -m venv /venv/qw
-/venv/qw/bin/pip install -q torch==2.6.0 torchvision==0.21.0 --index-url $TORCH
-/venv/qw/bin/pip install -q "diffusers>=0.36" "transformers>=4.51,<5" "accelerate>=1.0" safetensors \
-  sentencepiece protobuf "huggingface_hub[hf_transfer]<1.0" Pillow
-/venv/qw/bin/python -c "from huggingface_hub import snapshot_download as s; s('Qwen/Qwen-Image')"
+# ComfyUI no commit usado no vlog do Lincoln (LTX-2.3 funcionou nele)
+git clone -q https://github.com/comfyanonymous/ComfyUI /comfy
+cd /comfy && git checkout -q d57b9d0
+python3.11 -m venv /venv/cf
+/venv/cf/bin/pip install -q torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+/venv/cf/bin/pip install -q -r /comfy/requirements.txt "huggingface_hub[hf_transfer]<1.0"
+export HF_HUB_ENABLE_HF_TRANSFER=1
+/venv/cf/bin/python - <<'PY'
+import os
+from huggingface_hub import hf_hub_download as d
+M = "/comfy/models"
+LISTA = [  # 4 arquivos, conferidos um a um abaixo
+    ("Lightricks/LTX-2.3-fp8", "ltx-2.3-22b-dev-fp8.safetensors", "checkpoints"),
+    ("Comfy-Org/ltx-2.3", "split_files/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors", "loras"),
+    ("Comfy-Org/ltx-2", "split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors", "text_encoders"),
+    ("Lightricks/LTX-2.3", "ltx-2.3-spatial-upscaler-x2-1.1.safetensors", "latent_upscale_models"),
+]
+for repo, arq, pasta in LISTA:
+    os.makedirs(f"{M}/{pasta}", exist_ok=True)
+    origem = d(repo, arq, local_dir="/pesos")
+    destino = f"{M}/{pasta}/{os.path.basename(arq)}"
+    if not os.path.exists(destino):
+        os.symlink(origem, destino)
+    tam = os.path.getsize(origem) / 1e9
+    assert tam > 0.3, (arq, tam)
+    print(f"ok {pasta}/{os.path.basename(arq)} {tam:.1f} GB", flush=True)
+print(f"{len(LISTA)} de {len(LISTA)} modelos prontos", flush=True)
+PY
+cd /comfy && nohup /venv/cf/bin/python main.py --listen 127.0.0.1 --port 8188 > /w/comfy.log 2>&1 &
+for i in $(seq 1 90); do curl -sf http://127.0.0.1:8188/system_stats > /dev/null && break; sleep 5; done
+curl -sf http://127.0.0.1:8188/system_stats
 """
 
 
