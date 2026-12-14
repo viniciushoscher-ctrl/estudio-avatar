@@ -15,10 +15,10 @@ Teste: 6 temas giram em ciclo (A casa, B espírito/mente, C alimentação, D ani
 | 6 | sáb 19/12 | F sono | P | Do This Before Bed: The Zen Ritual for Deep Sleep |
 | 7 | dom 20/12 | B espírito | H | The Monk Who Carried the Woman: Let Go of What Weighs on You |
 | 8 | seg 21/12 | A casa | L | 10 Things a Zen Nun Never Keeps at Home |
-| 9 | ter 22/12 | C alimentação | P | The Zen Way to Eat Less Without Feeling Hungry |
+| 9 | ter 22/12 | B espírito | P | Lonely at Christmas, Even Surrounded by Family? (thumb: 60% FEEL THIS) |
 | 10 | qua 23/12 | D animais | L | What Dogs Know About Happiness That Humans Forgot |
-| 11 | qui 24/12 | B espírito | H | A Quiet Christmas Eve: The Zen Gift of Doing Less |
-| 12 | sex 25/12 | E concentração | P | Sit With Me for 5 Minutes: Zen Breathing for a Busy Mind |
+| 11 | qui 24/12 | B espírito | H | You Don't Have to Look Happy This Christmas (thumb: STOP PRETENDING) |
+| 12 | sex 25/12 | E concentração | P | 1.3 Billion People Meditate. Here's the 5-Minute Version (thumb: 1 IN 4 DO THIS) |
 | 13 | sáb 26/12 | F corpo | L | 8 Gentle Japanese Habits That Keep the Body Young After 60 |
 | 14 | dom 27/12 | A casa | H | Why I Live With Only 50 Things |
 | 15 | seg 28/12 | B espírito | L | 7 Zen Lessons to Let Go of the Past Before the New Year |
@@ -39,3 +39,5 @@ Teste: 6 temas giram em ciclo (A casa, B espírito/mente, C alimentação, D ani
 | 30 | ter 12/01 | B espírito | L | 10 Zen Sayings That Will Change How You See Your Life |
 
 Rotina diária: roteiro pronto com 2 dias de folga → GitHub Actions gera voz, b-roll, falas LongCat e monta em 4K → conferência (boca, letras inventadas, b-roll fiel) → thumbnail + título A/B → Vinicius sobe no YouTube (agendado 13h ET).
+
+14/12: temas em alta trocados: 9 (solidão no Natal, substitui 'eat less', que já está no 23), 11 (pressão para parecer feliz), 12 (meditação, dado Gallup 9/12/2026: quase 1 em 4 no mundo medita).
