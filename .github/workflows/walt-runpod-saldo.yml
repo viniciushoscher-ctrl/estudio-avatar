@@ -1,0 +1,29 @@
+name: Walt - saldo da RunPod (só leitura)
+on:
+  push:
+    branches: [claude/project-thread-t6i83m]
+    paths: [walt/runpod/saldo.txt]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  saldo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Saldo, pods e preço da 4090 (sem ligar nada)
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+        run: |
+          if [ -z "$RUNPOD_API_KEY" ]; then echo "SEM_SECRET"; exit 0; fi
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          K = os.environ["RUNPOD_API_KEY"].strip()
+          def gql(q):
+              r = urllib.request.Request("https://api.runpod.io/graphql", data=json.dumps({"query": q}).encode(), method="POST",
+                  headers={"Authorization": f"Bearer {K}", "Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(r, timeout=60) as x: return x.status, x.read().decode()[:3000]
+              except urllib.error.HTTPError as e: return e.code, e.read().decode(errors="ignore")[:400]
+          print("SALDO", gql("query { myself { clientBalance currentSpendPerHr spendLimit pods { id name desiredStatus costPerHr } } }"))
+          print("PRECO", gql('query { gpuTypes(input:{id:"NVIDIA GeForce RTX 4090"}) { id securePrice communityPrice lowestPrice(input:{gpuCount:1}){ minimumBidPrice uninterruptablePrice stockStatus } } }'))
+          PY
