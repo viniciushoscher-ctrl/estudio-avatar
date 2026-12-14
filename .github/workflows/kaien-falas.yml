@@ -8,6 +8,7 @@ on:
   push:
     branches: [claude/kaien-roshi]
     paths: [roteiros/kaien/falas.txt]
+  workflow_dispatch:
 permissions:
   contents: read
   actions: read
@@ -33,7 +34,7 @@ jobs:
           # falas.txt: 1ª linha = RUN do kaien-falas-audio; depois um NN por linha (vazio = todos)
           RUN=$(head -n1 roteiros/kaien/falas.txt | tr -d '[:space:]')
           gh run download $RUN -R ${{ github.repository }} -p "falas-audio-*" -D fa
-          VIDEOS=$(tail -n +2 roteiros/kaien/falas.txt | tr -s ' \n' ' ')
+          VIDEOS=$(tail -n +2 roteiros/kaien/falas.txt | grep -v '^#' | tr -s ' \n' ' ')
           [ -z "${VIDEOS// /}" ] && VIDEOS=$(ls fa | sed 's/falas-audio-//')
           mkdir -p entrada/falas listas
           for NN in $VIDEOS; do
