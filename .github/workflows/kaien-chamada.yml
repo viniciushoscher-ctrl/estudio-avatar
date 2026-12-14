@@ -40,7 +40,9 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq sox ffmpeg > /dev/null
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile
-          VOZ=kaien python motor/voz_hiroshi.py roteiros/kaien/chamada-fala.txt cta.wav
+          VOZ=kaien python motor/voz_hiroshi.py roteiros/kaien/chamada-fala.txt ctadir
+          ls -la ctadir
+          cp "$(ls ctadir/*.wav | head -n1)" cta.wav
           ffprobe -v error -show_entries format=duration -of csv=p=0 cta.wav
       - name: Baixar o vídeo pronto
         env:
