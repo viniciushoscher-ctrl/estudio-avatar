@@ -20,7 +20,7 @@ import urllib.request
 from pathlib import Path
 
 API = "https://api.runpod.io/v2"
-NOME = "kaien-gpu"
+NOME = os.environ.get("RUNPOD_NOME", "kaien-gpu")
 IMAGEM = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
 GPUS = ["NVIDIA GeForce RTX 4090"]  # pedido do Vinicius: RTX 4090 em Secure Cloud
 PRECO_MAX = float(os.environ.get("RUNPOD_PRECO_MAX", "0.89"))  # pedido do Vinicius: só 4090 até US$0,89/h
@@ -94,7 +94,7 @@ def ping(pid):
 def rodar(tid, entrada, saida, limite_h):
     if not CHAVE:
         sys.exit("[runpod] falta o secret RUNPOD_API_KEY")
-    vivos = [p for p in pods() if str(p.get("status", "")).upper() not in ("TERMINATED", "EXITED", "STOPPED")]
+    vivos = [p for p in pods() if p.get("name") == NOME and str(p.get("status", "")).upper() not in ("TERMINATED", "EXITED", "STOPPED")]
     novo = not vivos
     pid = vivos[0]["id"] if vivos else criar()
     if not novo:
@@ -166,7 +166,9 @@ if __name__ == "__main__":
     a.add_argument("--limite-h", type=float, default=3.5)
     o = a.parse_args()
     if o.acao == "apagar":
+        so = os.environ.get("RUNPOD_NOME")  # com RUNPOD_NOME: só esse pod; sem: todos os kaien-
         for p in pods():
-            apagar(p["id"])
+            if not so or p.get("name") == so:
+                apagar(p["id"])
     else:
         rodar(o.id, o.entrada, o.saida, o.limite_h)

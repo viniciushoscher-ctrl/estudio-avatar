@@ -12,7 +12,10 @@ permissions:
   contents: read
   actions: read
 env:
-  TETO_USD: "6"
+  TETO_USD: "3"
+  PISTAS: "2"
+  MAX_HORAS_POD: "1.6"
+  FIM_UTC: "2026-12-14T21:30:00Z"
   USD_HORA: "0.89"
   GPU_S_POR_S: "14"
 jobs:
@@ -42,29 +45,19 @@ jobs:
           done
           ls entrada/falas | wc -l
       - id: l
-        name: Estimar o custo e dividir em lotes
+        name: Dividir os vídeos entre as pistas (um pod RTX 4090 por pista)
         run: |
           python3 - <<'PY'
-          import glob, json, os, subprocess
-          ws = sorted(glob.glob("entrada/falas/*.wav"))
-          dur = {w: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", w])) for w in ws}
-          tot = sum(dur.values())
-          horas = tot * float(os.environ["GPU_S_POR_S"]) / 3600 + 0.5
-          usd = horas * float(os.environ["USD_HORA"])
-          print(f"{len(ws)} falas, {tot/60:.1f} min de fala, ~{horas:.1f} h de GPU, ~US$ {usd:.2f}")
-          if usd > float(os.environ["TETO_USD"]):
-              raise SystemExit(f"estimativa US$ {usd:.2f} passa do teto US$ {os.environ['TETO_USD']}: nada foi ligado")
-          # lotes de ~70 min de GPU, um vídeo nunca fica dividido
-          videos = sorted({os.path.basename(w)[:2] for w in ws})
-          lotes, atual, carga = [], [], 0.0
-          for v in videos:
-              c = sum(d for w, d in dur.items() if os.path.basename(w).startswith(v + "-")) * float(os.environ["GPU_S_POR_S"])
-              if atual and carga + c > 70 * 60:
-                  lotes.append(" ".join(atual)); atual, carga = [], 0.0
-              atual.append(v); carga += c
-          if atual: lotes.append(" ".join(atual))
-          print("lotes:", lotes)
-          open(os.environ["GITHUB_OUTPUT"], "a").write("lotes=" + json.dumps(lotes) + "\n")
+          import glob, json, os
+          vids = sorted({os.path.basename(w)[:2] for w in glob.glob("entrada/falas/*.wav")})
+          n = int(os.environ["PISTAS"])
+          teto = n * float(os.environ["MAX_HORAS_POD"]) * float(os.environ["USD_HORA"])
+          print(f"{len(vids)} vídeos em {n} pistas; custo máximo garantido US$ {teto:.2f} (teto US$ {os.environ['TETO_USD']})")
+          if teto > float(os.environ["TETO_USD"]):
+              raise SystemExit("pistas x horas passa do teto: nada foi ligado")
+          pistas = [{"pista": chr(97 + i), "videos": " ".join(vids[i::n])} for i in range(n)]
+          print(pistas)
+          open(os.environ["GITHUB_OUTPUT"], "a").write("lotes=" + json.dumps(pistas) + "\n")
           PY
       - uses: actions/upload-artifact@v4
         with:
@@ -78,10 +71,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 200
     strategy:
-      max-parallel: 1
       fail-fast: false
       matrix:
         lote: ${{ fromJSON(needs.preparar.outputs.lotes) }}
+    env:
+      RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+      RUNPOD_MAX_HORAS: "1.6"
+      RUNPOD_MODELO: longcat
+      RUNPOD_NOME: kaien-gpu-${{ matrix.lote.pista }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -90,41 +87,43 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: falas-entrada
-      - name: Lipsync do lote na RTX 4090 (pod reaproveitado)
-        env:
-          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
-          RUNPOD_MAX_HORAS: "6.5"
-          RUNPOD_MODELO: longcat
+      - name: LongCat vídeo a vídeo, um atrás do outro, no mesmo pod
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          mkdir -p lote/falas
-          for NN in ${{ matrix.lote }}; do cp entrada/falas/$NN-*.wav lote/falas/; done
-          ls lote/falas | wc -l
-          cp avatares/kaien-mesa.png lote/avatar.png
-          cp avatares/kaien-prompt.txt lote/prompt.txt
-          cp gpu/runpod_longcat16.py lote/
-          cat > lote/rodar.sh <<'SH'
-          mkdir -p saida/clipes
-          /venv/cf/bin/python runpod_longcat16.py --imagem avatar.png --falas falas --saida saida/clipes --prompt prompt.txt
-          SH
-          ID=$(echo "${{ matrix.lote }}" | tr ' ' '-')
-          python3 motor/runpod.py rodar --id "f${{ github.run_id }}-$ID" --entrada lote --saida . --limite-h 3
-          ls saida/clipes | wc -l
-      - name: Cor da boca e falas do banco
-        run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q face-alignment opencv-python-headless numpy
-          for NN in ${{ matrix.lote }}; do
-            mkdir -p clipes-$NN
-            for c in saida/clipes/$NN-*.mp4; do [ -f "$c" ] && cp "$c" "clipes-$NN/${c##*/$NN-}"; done
-            python motor/boca_cor.py clipes-$NN clipes-$NN || echo "::warning::cor da boca falhou em $NN"
-            python3 motor/banco.py colocar --lista listas/banco-$NN.json --clipes clipes-$NN --banco banco/kaien
-            echo "$NN: $(ls clipes-$NN | wc -l) clipes"
+          INICIO=$(date +%s); mkdir -p todos
+          for NN in ${{ matrix.lote.videos }}; do
+            # não começa um vídeo que não termina antes do fim do pod (cada vídeo ~15 min de GPU)
+            DECORRIDO=$(( $(date +%s) - INICIO ))
+            if [ $DECORRIDO -gt $(python3 -c "print(int(float('$MAX_HORAS_POD')*3600 - 18*60))") ]; then echo "sem tempo para o $NN"; break; fi
+            if [ -n "$FIM_UTC" ] && [ $(date -u +%s) -gt $(( $(date -u -d "$FIM_UTC" +%s) - 15*60 )) ]; then echo "prazo: parei antes do $NN"; break; fi
+            rm -rf lote saida && mkdir -p lote/falas
+            cp entrada/falas/$NN-*.wav lote/falas/
+            cp avatares/kaien-mesa.png lote/avatar.png
+            cp avatares/kaien-prompt.txt lote/prompt.txt
+            cp gpu/runpod_longcat16.py lote/
+            printf 'mkdir -p saida/clipes\n/venv/cf/bin/python runpod_longcat16.py --imagem avatar.png --falas falas --saida saida/clipes --prompt prompt.txt\n' > lote/rodar.sh
+            if ! python3 motor/runpod.py rodar --id "f${{ github.run_id }}-$NN" --entrada lote --saida . --limite-h 1.5; then
+              echo "::error::vídeo $NN falhou"; break
+            fi
+            mkdir -p todos/clipes-$NN
+            for c in saida/clipes/$NN-*.mp4; do [ -f "$c" ] && cp "$c" "todos/clipes-$NN/${c##*/$NN-}"; done
+            echo "$NN pronto: $(ls todos/clipes-$NN | wc -l) clipes em $(( ($(date +%s) - INICIO) / 60 )) min"
           done
-          mkdir -p todos && mv clipes-* todos/
+          python3 motor/runpod.py apagar || true
+      - name: Cor da boca e falas do banco (CPU, depois de apagar o pod)
+        if: ${{ always() }}
+        run: |
+          for d in todos/clipes-*; do
+            [ -d "$d" ] || continue; NN=${d##*-}
+            python motor/boca_cor.py $d $d || echo "::warning::cor da boca falhou em $NN"
+            python3 motor/banco.py colocar --lista listas/banco-$NN.json --clipes $d --banco banco/kaien
+          done
       - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
         with:
-          name: clipes-lote-${{ strategy.job-index }}
+          name: clipes-lote-${{ matrix.lote.pista }}
           path: todos/
           retention-days: 90
 
