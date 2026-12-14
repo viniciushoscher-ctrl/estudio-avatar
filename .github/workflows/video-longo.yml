@@ -28,6 +28,9 @@ on:
       imagens_run:
         description: "Kaien: id da execução 'imagens em lote' para reaproveitar as imagens (vazio = gerar)"
         default: ""
+      falas_run:
+        description: "Kaien: id da execução kaien-falas-audio (as falas dela entram prontas na narração)"
+        default: ""
       motor:
         description: "ditto (grátis, CPU do GitHub), longcat (GPU da Modal), runpod (GPU alugada) ou musetalk"
         default: ditto
@@ -84,6 +87,14 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: qwen3-tts-base-v1
+      - name: Falas prontas da Kaien (mesmo áudio do lipsync)
+        if: ${{ inputs.falas_run != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NN=$(basename "$ROTEIRO" | cut -c1-2)
+          gh run download ${{ inputs.falas_run }} -R ${{ github.repository }} -n falas-audio-$NN -D prontas
+          echo "FALAS_PRONTAS=$PWD/prontas" >> $GITHUB_ENV
       - name: Falar a parte ${{ matrix.parte }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq sox ffmpeg > /dev/null

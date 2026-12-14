@@ -73,6 +73,26 @@ def dizer(texto):
     return w, sr
 
 
+import os as _os
+SO_AVATAR = _os.environ.get("SO_AVATAR", "").strip()      # pasta: gera só as falas novas do avatar (linha-NNN.wav)
+PRONTAS = _os.environ.get("FALAS_PRONTAS", "").strip()   # pasta: usa essas falas já geradas (mesmo áudio do lipsync)
+todas = [l for l in Path(a.roteiro).read_text(encoding="utf-8").splitlines() if l.strip()]
+
+if SO_AVATAR:
+    import importlib.util as _iu
+    _s = _iu.spec_from_file_location("banco", AQUI / "motor" / "banco.py"); _b = _iu.module_from_spec(_s)
+    sys.path.insert(0, str(AQUI / "motor")); _s.loader.exec_module(_b)
+    IDX = _b.indice(AQUI / "banco" / VOZ)
+    pasta = Path(SO_AVATAR); pasta.mkdir(parents=True, exist_ok=True)
+    for i, l in enumerate(todas):
+        if l.lstrip().startswith("[") or IDX.get(_b.norm(falas[i])):
+            continue
+        torch.manual_seed(1000 + i)
+        w, sr = dizer(falas[i])
+        sf.write(pasta / f"linha-{i:03d}.wav", w, sr)
+        print(f"linha-{i:03d}.wav {len(w) / sr:.1f}s  {falas[i]}", flush=True)
+    sys.exit(0)
+
 if a.parte is None:
     pasta = Path(a.saida); pasta.mkdir(parents=True, exist_ok=True)
     for i, fala in enumerate(falas, 1):
@@ -81,14 +101,22 @@ if a.parte is None:
         sf.write(pasta / f"fala-{i:02d}.wav", np.concatenate([p, w, p]), sr)
         print(f"fala-{i:02d}.wav: {(len(w) / sr) + 0.5:.1f}s", flush=True)
 else:
-    minhas = np.array_split(np.array(falas, dtype=object), a.partes)[a.parte]
+    _idx = np.array_split(np.arange(len(falas)), a.partes)[a.parte]
+    minhas = [falas[j] for j in _idx]
     partes, sr, tempos = [], 24000, []
     import importlib.util as _iu
     _s = _iu.spec_from_file_location("banco", AQUI / "motor" / "banco.py"); _b = _iu.module_from_spec(_s)
     sys.path.insert(0, str(AQUI / "motor")); _s.loader.exec_module(_b)
     BANCO = AQUI / "banco" / VOZ
     IDX = _b.indice(BANCO)
-    for fala in minhas:
+    for j, fala in zip(_idx, minhas):
+        pronta = Path(PRONTAS, f"linha-{int(j):03d}.wav") if PRONTAS else None
+        if pronta and pronta.exists():
+            w, _ = sf.read(pronta, dtype="float32")  # mesma fala que foi para o lipsync
+            partes += [w, np.zeros(int(sr * PAUSA), dtype=np.float32)]
+            tempos.append(len(w) + int(sr * PAUSA))
+            print(f"[pronta] linha {int(j)}", flush=True)
+            continue
         s = IDX.get(_b.norm(str(fala)))
         if s and (BANCO / f"{s}.wav").exists() and (BANCO / f"{s}.mp4").exists():
             w, _ = sf.read(BANCO / f"{s}.wav", dtype="float32")  # áudio do banco, já com a pausa

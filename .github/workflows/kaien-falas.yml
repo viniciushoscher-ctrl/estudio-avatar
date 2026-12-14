@@ -1,6 +1,6 @@
 name: Kaien - falas com lipsync (todas num pod só da RunPod)
 run-name: Falas da Kaien (lipsync LTX-2.3, RTX 4090)
-# roteiros/kaien/falas.txt: "NN RUN_DA_VOZ" por linha (RUN = execução do video-longo que já tem o artefato "fala").
+# roteiros/kaien/falas.txt: 1ª linha = RUN do kaien-falas-audio; depois os NN (vazio = todos).
 # 1) preparar: corta as falas novas de cada vídeo (as do banco não vão para a GPU) e estima o custo
 # 2) lipsync: lotes em sequência no MESMO pod "kaien-gpu" (aquecimento pago uma vez só); teto de custo abaixo
 # 3) artefato "clipes-NN" por vídeo, com a cor da boca corrigida e as falas do banco no lugar
@@ -22,18 +22,23 @@ jobs:
       lotes: ${{ steps.l.outputs.lotes }}
     steps:
       - uses: actions/checkout@v4
-      - name: Cortar as falas de cada vídeo
+      - name: Falas prontas de cada vídeo (áudio do kaien-falas-audio + pausa, igual à narração)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          # falas.txt: 1ª linha = RUN do kaien-falas-audio; depois um NN por linha (vazio = todos)
+          RUN=$(head -n1 roteiros/kaien/falas.txt | tr -d '[:space:]')
+          gh run download $RUN -R ${{ github.repository }} -p "falas-audio-*" -D fa
+          VIDEOS=$(tail -n +2 roteiros/kaien/falas.txt | tr -s ' \n' ' ')
+          [ -z "${VIDEOS// /}" ] && VIDEOS=$(ls fa | sed 's/falas-audio-//')
           mkdir -p entrada/falas listas
-          grep -v '^\s*$' roteiros/kaien/falas.txt | while read NN RUN; do
-            R=$(ls roteiros/kaien/$NN-*.txt | head -n1)
-            gh run download $RUN -R ${{ github.repository }} -n fala -D v/$NN
-            python motor/cortar_falas.py --roteiro "$R" --tempos v/$NN/tempos.json --audio v/$NN/fala.wav --saida f/$NN > /dev/null
-            python3 motor/banco.py separar --roteiro "$R" --tempos v/$NN/tempos.json --falas f/$NN --lista listas/banco-$NN.json --banco banco/kaien
-            for w in f/$NN/*.wav; do [ -f "$w" ] && cp "$w" "entrada/falas/$NN-$(basename $w)"; done
+          for NN in $VIDEOS; do
+            echo '{}' > listas/banco-$NN.json
+            for w in fa/falas-audio-$NN/linha-*.wav; do
+              # pausa de 0,8 s depois da fala, como na narração (o trecho do avatar inclui a pausa)
+              ffmpeg -loglevel error -y -i "$w" -af "apad=pad_dur=0.8" -ac 1 -ar 24000 "entrada/falas/$NN-$(basename $w)"
+            done
           done
           ls entrada/falas | wc -l
       - id: l

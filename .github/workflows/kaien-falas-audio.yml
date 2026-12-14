@@ -1,0 +1,50 @@
+name: Kaien - áudio só das falas dela (antes da narração)
+run-name: Áudio das falas da Kaien
+# roteiros/kaien/falas-audio.txt: um roteiro por linha. Gera só as falas novas do avatar (Qwen3-TTS, CPU grátis),
+# uma semente fixa por linha. Esse mesmo áudio vai para o lipsync E para a narração (FALAS_PRONTAS no video-longo),
+# então a boca bate com a voz final. Artefato falas-audio-NN (linha-NNN.wav).
+on:
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/falas-audio.txt]
+permissions:
+  contents: read
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      r: ${{ steps.l.outputs.r }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "r=$(grep -v '^\s*$' roteiros/kaien/falas-audio.txt | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin]))')" >> "$GITHUB_OUTPUT"
+  falas:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        roteiro: ${{ fromJSON(needs.lista.outputs.r) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-v1
+      - name: Falas do avatar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq sox ffmpeg rubberband-cli > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile
+          NN=$(basename "${{ matrix.roteiro }}" | cut -c1-2); echo "NN=$NN" >> $GITHUB_ENV
+          VOZ=kaien SO_AVATAR=falas-$NN python motor/voz_hiroshi.py "${{ matrix.roteiro }}" x.wav
+          ls falas-$NN | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: falas-audio-${{ env.NN }}
+          path: falas-${{ env.NN }}/
+          retention-days: 90
