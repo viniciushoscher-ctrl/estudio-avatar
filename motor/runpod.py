@@ -49,7 +49,9 @@ def pods():
 
 def criar():
     servidor = base64.b64encode((Path(__file__).parent.parent / "gpu/runpod_servidor.py").read_bytes()).decode()
-    args = f"bash -c 'echo {servidor} | base64 -d > /servidor.py && exec python3 /servidor.py'"
+    # forma JSON: a API v2 divide um "args" de texto em palavras sem respeitar aspas (o bash -c '...' quebrava)
+    args = json.dumps({"entrypoint": ["/bin/bash", "-c"],
+                       "cmd": [f"echo {servidor} | base64 -d > /servidor.py && exec python3 /servidor.py"]})
     espera = float(os.environ.get("RUNPOD_ESPERA_MIN", "120")) * 60
     inicio = time.time()
     tentativa = 0
@@ -117,10 +119,13 @@ def rodar(tid, entrada, saida, limite_h):
         print(f"[runpod] reaproveitando pod {pid}", flush=True)
     t = time.time()
     while ping(pid) is None:
-        if time.time() - t > 25 * 60:
+        if time.time() - t > 15 * 60:
             if novo:
                 apagar(pid)
-            sys.exit("[runpod] o pod não respondeu em 25 min")
+            sys.exit("[runpod] o pod não respondeu em 15 min")
+        if int(time.time() - t) % 120 < 20:
+            cod, info = api("GET", f"/pods/{pid}")
+            print(f"[runpod] aguardando pod: {cod} " + json.dumps({k: info.get(k) for k in info if any(x in k.lower() for x in ("status", "message", "uptime", "image", "error", "args", "runtime"))})[:600], flush=True)
         time.sleep(20)
     print(f"[runpod] pod respondendo ({time.time() - t:.0f}s)", flush=True)
 
