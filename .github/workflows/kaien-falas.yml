@@ -1,0 +1,134 @@
+name: Kaien - falas com lipsync (todas num pod só da RunPod)
+run-name: Falas da Kaien (lipsync LTX-2.3, RTX 4090)
+# roteiros/kaien/falas.txt: "NN RUN_DA_VOZ" por linha (RUN = execução do video-longo que já tem o artefato "fala").
+# 1) preparar: corta as falas novas de cada vídeo (as do banco não vão para a GPU) e estima o custo
+# 2) lipsync: lotes em sequência no MESMO pod "kaien-gpu" (aquecimento pago uma vez só); teto de custo abaixo
+# 3) artefato "clipes-NN" por vídeo, com a cor da boca corrigida e as falas do banco no lugar
+on:
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/falas.txt]
+permissions:
+  contents: read
+  actions: read
+env:
+  TETO_USD: "6"
+  USD_HORA: "0.69"
+  GPU_S_POR_S: "7"
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      lotes: ${{ steps.l.outputs.lotes }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cortar as falas de cada vídeo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p entrada/falas listas
+          grep -v '^\s*$' roteiros/kaien/falas.txt | while read NN RUN; do
+            R=$(ls roteiros/kaien/$NN-*.txt | head -n1)
+            gh run download $RUN -R ${{ github.repository }} -n fala -D v/$NN
+            python motor/cortar_falas.py --roteiro "$R" --tempos v/$NN/tempos.json --audio v/$NN/fala.wav --saida f/$NN > /dev/null
+            python3 motor/banco.py separar --roteiro "$R" --tempos v/$NN/tempos.json --falas f/$NN --lista listas/banco-$NN.json --banco banco/kaien
+            for w in f/$NN/*.wav; do [ -f "$w" ] && cp "$w" "entrada/falas/$NN-$(basename $w)"; done
+          done
+          ls entrada/falas | wc -l
+      - id: l
+        name: Estimar o custo e dividir em lotes
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, subprocess
+          ws = sorted(glob.glob("entrada/falas/*.wav"))
+          dur = {w: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", w])) for w in ws}
+          tot = sum(dur.values())
+          horas = tot * float(os.environ["GPU_S_POR_S"]) / 3600 + 0.5
+          usd = horas * float(os.environ["USD_HORA"])
+          print(f"{len(ws)} falas, {tot/60:.1f} min de fala, ~{horas:.1f} h de GPU, ~US$ {usd:.2f}")
+          if usd > float(os.environ["TETO_USD"]):
+              raise SystemExit(f"estimativa US$ {usd:.2f} passa do teto US$ {os.environ['TETO_USD']}: nada foi ligado")
+          # lotes de ~70 min de GPU, um vídeo nunca fica dividido
+          videos = sorted({os.path.basename(w)[:2] for w in ws})
+          lotes, atual, carga = [], [], 0.0
+          for v in videos:
+              c = sum(d for w, d in dur.items() if os.path.basename(w).startswith(v + "-")) * float(os.environ["GPU_S_POR_S"])
+              if atual and carga + c > 70 * 60:
+                  lotes.append(" ".join(atual)); atual, carga = [], 0.0
+              atual.append(v); carga += c
+          if atual: lotes.append(" ".join(atual))
+          print("lotes:", lotes)
+          open(os.environ["GITHUB_OUTPUT"], "a").write("lotes=" + json.dumps(lotes) + "\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: falas-entrada
+          path: |
+            entrada/
+            listas/
+
+  lipsync:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        lote: ${{ fromJSON(needs.preparar.outputs.lotes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          name: falas-entrada
+      - name: Lipsync do lote na RTX 4090 (pod reaproveitado)
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+          RUNPOD_MAX_HORAS: "6"
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p lote/falas
+          for NN in ${{ matrix.lote }}; do cp entrada/falas/$NN-*.wav lote/falas/; done
+          ls lote/falas | wc -l
+          cp avatares/kaien-mesa.png lote/avatar.png
+          cp avatares/kaien-prompt-ltx.txt lote/prompt.txt
+          cp gpu/runpod_ltx.py lote/
+          cat > lote/rodar.sh <<'SH'
+          mkdir -p saida/clipes
+          /venv/cf/bin/python runpod_ltx.py --imagem avatar.png --falas falas --saida saida/clipes --prompt prompt.txt
+          SH
+          ID=$(echo "${{ matrix.lote }}" | tr ' ' '-')
+          python3 motor/runpod.py rodar --id "f${{ github.run_id }}-$ID" --entrada lote --saida . --limite-h 3
+          ls saida/clipes | wc -l
+      - name: Cor da boca e falas do banco
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q face-alignment opencv-python-headless numpy
+          for NN in ${{ matrix.lote }}; do
+            mkdir -p clipes-$NN
+            for c in saida/clipes/$NN-*.mp4; do [ -f "$c" ] && cp "$c" "clipes-$NN/${c##*/$NN-}"; done
+            python motor/boca_cor.py clipes-$NN clipes-$NN || echo "::warning::cor da boca falhou em $NN"
+            python3 motor/banco.py colocar --lista listas/banco-$NN.json --clipes clipes-$NN --banco banco/kaien
+            echo "$NN: $(ls clipes-$NN | wc -l) clipes"
+          done
+          mkdir -p todos && mv clipes-* todos/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clipes-lote-${{ strategy.job-index }}
+          path: todos/
+          retention-days: 90
+
+  desligar:
+    needs: lipsync
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apagar o pod no fim (não fica cobrando)
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+        run: python3 motor/runpod.py apagar || true

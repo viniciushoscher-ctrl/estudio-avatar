@@ -91,6 +91,59 @@ def video_broll(clipes, n, seg, enc_extra):
     return True
 
 
+TOMADA = float(os.environ.get("TOMADA_S", "0"))  # >0: cortes a cada ~N s (retenção), mistura imagem e clipes
+
+
+def mov_imagem(img, quadros, w, h, tipo):
+    """Quatro movimentos de câmera numa imagem parada: aproximar, afastar, panorâmica p/ direita e p/ esquerda."""
+    k = 1.25
+    sw, sh = int(w * k) // 2 * 2, int(h * k) // 2 * 2
+    base = f"scale={sw}:{sh}:force_original_aspect_ratio=increase:flags=lanczos,crop={sw}:{sh},"
+    if tipo % 4 == 0:
+        z, x, y = f"min(1+0.12*on/{quadros},1.12)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+    elif tipo % 4 == 1:
+        z, x, y = f"max(1.12-0.12*on/{quadros},1.0)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+    elif tipo % 4 == 2:
+        z, x, y = "1.15", f"(iw-iw/zoom)*on/{quadros}", "ih/2-(ih/zoom/2)"
+    else:
+        z, x, y = "1.15", f"(iw-iw/zoom)*(1-on/{quadros})", "ih/2-(ih/zoom/2)"
+    return base + f"zoompan=z='{z}':x='{x}':y='{y}':d={quadros}:s={w}x{h}:fps={FPS},setsar=1"
+
+
+def broll_misto(img, videos, n, seg, k):
+    """Retenção: tomadas de ~TOMADA s alternando a imagem de IA (com movimentos diferentes) e clipes reais."""
+    tmp = Path(seg).with_suffix("")
+    tmp.mkdir(exist_ok=True)
+    vids = [(c, duracao(c)) for c in videos]
+    vids = [(c, d) for c, d in vids if d > 1.5]
+    alvo = max(int(TOMADA * FPS), FPS * 3)
+    nt = max(1, round(n / alvo))
+    tam = [n // nt + (1 if i < n % nt else 0) for i in range(nt)]
+    partes, iv, im = [], 0, 0
+    for i, q in enumerate(tam):
+        p = tmp / f"t{i:03d}.mp4"
+        usar_video = vids and img.exists() and i % 2 == 1 or (vids and not img.exists())
+        if usar_video:
+            c, d = vids[iv % len(vids)]
+            ini = 0.3 + (iv // len(vids)) * 4.0
+            if ini + q / FPS > d:
+                ini = 0.3 if d > 2 else 0.0
+            iv += 1
+            ff("-ss", f"{ini:.2f}", "-i", str(c), "-vf",
+               f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,"
+               "tpad=stop_mode=clone:stop=300", "-frames:v", str(q), "-an", "-c:v", "libx264", "-crf", "18",
+               "-preset", "fast", "-pix_fmt", "yuv420p", str(p))
+        else:
+            ff("-loop", "1", "-i", str(img), "-vf", mov_imagem(img, q, W, H, k + im), "-frames:v", str(q),
+               "-r", str(FPS), "-an", "-c:v", "libx264", "-crf", "18", "-preset", "fast", "-pix_fmt", "yuv420p",
+               str(p))
+            im += 1
+        partes.append(p)
+    (tmp / "l.txt").write_text("".join(f"file '{p}'\n" for p in partes))
+    ff("-f", "concat", "-safe", "0", "-i", str(tmp / "l.txt"), "-c", "copy", str(seg))
+    return nt
+
+
 def montar(roteiro, tempos, avatar, audio, broll, saida, clipes=None):
     tempos = json.loads(Path(tempos).read_text())
     tmp = Path(tempfile.mkdtemp())
@@ -105,6 +158,11 @@ def montar(roteiro, tempos, avatar, audio, broll, saida, clipes=None):
         clipe = Path(clipes, f"linha-{t['linha']:03d}.mp4") if clipes else None
         fonte, ini_fonte = (str(clipe), 0.0) if clipe and clipe.exists() else (avatar, ini)
         videos = sorted(Path(broll).glob(f"linha-{t['linha']:03d}-*.mp4"))
+        if TOMADA > 0 and t["tipo"] == "broll" and (img.exists() or videos):
+            nt = broll_misto(img, videos, n, seg, k)
+            lista.append(seg)
+            print(f"[montar] misto  {ini:7.2f}s +{dur:5.2f}s ({nt} tomadas, {len(videos)} clipe(s))", flush=True)
+            continue
         if t["tipo"] in ("broll", "split") and videos and video_broll(videos, n, seg, None):
             lista.append(seg)
             print(f"[montar] video  {ini:7.2f}s +{dur:5.2f}s ({len(videos)} clipe(s))", flush=True)

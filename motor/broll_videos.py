@@ -130,6 +130,11 @@ def nota(c, termos):
         + c["largura"] / 10000
 
 
+# Kaien: Coverr às vezes vem com marca d'água; linhas da monja (BROLL_PULAR) ficam só com a imagem de IA
+SEM_COVERR = os.environ.get("BROLL_SEM_COVERR", "0") == "1"
+PULAR = os.environ.get("BROLL_PULAR", "").strip()
+FRACAO = float(os.environ.get("BROLL_FRACAO", "1"))
+
 JAPAO = {"japan", "japanese", "tokyo", "kyoto", "osaka", "okinawa", "okinawan", "asian", "asia", "kimono", "geisha"}
 PESSOAS = {"man", "men", "woman", "women", "people", "person", "family", "couple", "grandmother", "grandfather",
            "grandma", "grandpa", "seniors", "senior", "elderly", "friends", "child", "children", "hands", "hand",
@@ -139,6 +144,8 @@ PESSOAS = {"man", "men", "woman", "women", "people", "person", "family", "couple
 def precisa_japao(marca):
     """Cena com gente descrita como japonesa: o clipe tem que ser de pessoa asiática (nada de jantar americano)."""
     p = set(re.findall(r"[a-z]+", marca.lower()))
+    if os.environ.get("BROLL_GENTE_ASIA") == "1":  # Kaien: toda cena com gente tem que ser asiática
+        return bool(p & PESSOAS)
     return bool(p & JAPAO) and bool(p & PESSOAS)
 
 
@@ -149,7 +156,7 @@ def candidatos(q, chave, marca=""):
     for b in dict.fromkeys(buscas):
         if chave:
             cands += pexels_cands(b, chave)
-        cands += coverr(b) + mixkit(b)
+        cands += (coverr(b) if not SEM_COVERR else []) + mixkit(b)
         if sum(1 for c in cands if nota(c, termos) >= 1) >= 3:
             break
     vistos, unicos = set(), []
@@ -182,7 +189,7 @@ def relaxados(q, chave, marca=""):
         buscas = [b for b in dict.fromkeys(buscas) if b]
     for b in buscas:
         bt = [t for t in b.split() if t != "japan"]
-        cands = coverr(b) + mixkit(b) + (pexels_cands(b, chave) if chave else [])
+        cands = (coverr(b) if not SEM_COVERR else []) + mixkit(b) + (pexels_cands(b, chave) if chave else [])
         vistos, ok = set(), []
         for c in cands:
             if c["id"] in vistos:
@@ -221,7 +228,9 @@ def main(roteiro, tempos, saida):
         m = re.match(r"^\s*\[(?:broll|split)\s*:\s*([^\]]*)\]", linhas[t["linha"]], re.I)
         if not m:
             continue
-        precisa = (t["q1"] - t["q0"]) / 25 + 0.5
+        if PULAR and re.search(PULAR, m.group(1), re.I):
+            continue
+        precisa = (t["q1"] - t["q0"]) / 25 * FRACAO + 0.5
         q = busca(m.group(1))
         cands = candidatos(q, chave, m.group(1))
         if not [c for c in cands if c["id"] not in usados] and os.environ.get("BROLL_RELAXADO", "1") == "1":

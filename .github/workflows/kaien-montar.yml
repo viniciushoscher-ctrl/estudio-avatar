@@ -1,0 +1,96 @@
+name: Kaien - montar vídeos finais (b-roll com cortes + falas + chamada do guia)
+run-name: Montar vídeos da Kaien
+# roteiros/kaien/montar.txt: "NN RUN_VOZ RUN_FALAS RUN_IMAGENS" por linha.
+# B-roll pensado em retenção: tomadas de ~5 s alternando a imagem de IA (4 movimentos de câmera) e clipes reais
+# grátis (Mixkit; Pexels se houver PEXELS_API_KEY; Coverr fora por causa de marca d'água). Linhas da monja
+# ficam só com a imagem dela. No fim, a chamada do guia The Kaien Method entra na pausa mais perto do meio.
+on:
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/montar.txt]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      itens: ${{ steps.l.outputs.i }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "i=$(grep -v '^\s*$' roteiros/kaien/montar.txt | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin]))')" >> "$GITHUB_OUTPUT"
+  cta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-v1
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq sox ffmpeg > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile
+          VOZ=kaien python motor/voz_hiroshi.py roteiros/kaien/chamada-fala.txt ctadir
+          cp "$(ls ctadir/*.wav | head -n1)" cta.wav
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cta
+          path: cta.wav
+  montar:
+    needs: [lista, cta]
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        item: ${{ fromJSON(needs.lista.outputs.itens) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: cta
+      - name: Baixar voz, falas e imagens
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          read NN RV RF RI <<< "${{ matrix.item }}"
+          echo "NN=$NN" >> $GITHUB_ENV
+          echo "ROTEIRO=$(ls roteiros/kaien/$NN-*.txt | head -n1)" >> $GITHUB_ENV
+          gh run download $RV -R ${{ github.repository }} -n fala -D .
+          gh run download $RF -R ${{ github.repository }} -p "clipes-lote-*" -D lotes
+          mkdir -p clipes broll
+          cp lotes/*/clipes-$NN/*.mp4 clipes/
+          gh run download $RI -R ${{ github.repository }} -p "img-$NN-*" -D img
+          find img -name '*.jpg' -exec cp {} broll/ \;
+          echo "clipes: $(ls clipes | wc -l)  imagens: $(ls broll | wc -l)"
+      - name: Clipes reais grátis para as linhas de b-roll (sem as da monja)
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          BROLL_SEM_COVERR: "1"
+          BROLL_PULAR: '\bnuns?\b|\bmonks?\b|\bkaien\b'
+          BROLL_FRACAO: "0.5"
+          BROLL_RELAXADO: "0"
+          BROLL_GENTE_ASIA: "1"
+        run: python3 motor/broll_videos.py "$ROTEIRO" tempos.json broll || echo "::warning::busca de clipes falhou; segue com imagens"
+      - name: Montar em 4K com cortes a cada ~5 s
+        env:
+          TOMADA_S: "5"
+        run: |
+          python3 motor/montar.py --roteiro "$ROTEIRO" --tempos tempos.json --clipes clipes --audio fala.wav --broll broll --saida base.mp4
+      - name: Chamada do guia no meio
+        run: |
+          bash motor/inserir_chamada.sh base.mp4 cta.wav "" kaien-$NN-final.mp4
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 kaien-$NN-final.mp4)
+          python3 -c "d=$D; print(f'duração {int(d//60)}:{int(d%60):02d}'); import sys; sys.exit(0 if 780<=d<=880 else print('::warning::fora de 13:00-14:40') or 0)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kaien-${{ env.NN }}-final
+          path: kaien-*-final.mp4
+          retention-days: 90
