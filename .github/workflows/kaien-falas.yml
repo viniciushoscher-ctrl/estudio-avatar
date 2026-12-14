@@ -13,7 +13,7 @@ permissions:
   actions: read
 env:
   TETO_USD: "6"
-  USD_HORA: "0.69"
+  USD_HORA: "0.89"
   GPU_S_POR_S: "7"
 jobs:
   preparar:

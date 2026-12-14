@@ -23,6 +23,7 @@ API = "https://api.runpod.io/v2"
 NOME = "kaien-gpu"
 IMAGEM = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
 GPUS = ["NVIDIA GeForce RTX 4090"]  # pedido do Vinicius: RTX 4090 em Secure Cloud
+PRECO_MAX = float(os.environ.get("RUNPOD_PRECO_MAX", "0.89"))  # pedido do Vinicius: só 4090 até US$0,89/h
 CHAVE = os.environ.get("RUNPOD_API_KEY", "").strip()
 
 
@@ -56,7 +57,11 @@ def criar():
                          "MAX_HORAS": os.environ.get("RUNPOD_MAX_HORAS", "2")}}
         cod, r = api("POST", "/pods", corpo)
         if cod in (200, 201) and r.get("id"):
-            print(f"[runpod] pod {r['id']} criado com {gpu} (US$ {r.get('cost', '?')}/h)", flush=True)
+            preco = r.get("costPerHr") or r.get("cost") or r.get("adjustedCostPerHr")
+            print(f"[runpod] pod {r['id']} criado com {gpu} (US$ {preco or '?'}/h)", flush=True)
+            if preco is not None and float(preco) > PRECO_MAX:
+                apagar(r["id"])
+                sys.exit(f"[runpod] RTX 4090 a US$ {preco}/h passa do máximo US$ {PRECO_MAX}/h: pod apagado, tente mais tarde")
             return r["id"]
         print(f"[runpod] {gpu}: {cod} {str(r)[:300]}", flush=True)
     sys.exit("[runpod] nenhuma RTX 4090 Secure disponível agora")
