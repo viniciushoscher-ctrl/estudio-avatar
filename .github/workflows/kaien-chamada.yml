@@ -1,0 +1,93 @@
+name: Kaien - chamada do guia no meio do vídeo
+run-name: Chamada do guia (The Kaien Method)
+# Insere no meio de um vídeo pronto uma fala dela (voz clonada, CPU grátis) sobre o cartão do guia.
+# roteiros/kaien/chamada.txt: "NN RUN ARTEFATO SEGUNDO_ALVO" por linha. O corte cai no silêncio mais perto do alvo.
+on:
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/chamada.txt]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      itens: ${{ steps.l.outputs.i }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "i=$(grep -v '^\s*$' roteiros/kaien/chamada.txt | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin]))')" >> "$GITHUB_OUTPUT"
+  chamada:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.lista.outputs.itens) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-v1
+      - name: Voz da chamada (Kaien, Qwen3-TTS na CPU)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq sox ffmpeg > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile
+          VOZ=kaien python motor/voz_hiroshi.py roteiros/kaien/chamada-fala.txt cta.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 cta.wav
+      - name: Baixar o vídeo pronto
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          read NN RUN ART ALVO <<< "${{ matrix.item }}"
+          gh run download $RUN -R ${{ github.repository }} -n "$ART" -D base
+          ls -la base
+      - name: Inserir a chamada no silêncio mais perto do alvo
+        run: |
+          read NN RUN ART ALVO <<< "${{ matrix.item }}"
+          V=$(ls base/*.mp4 | head -n1)
+          python3 - "$V" "$ALVO" <<'PY'
+          import json, re, subprocess, sys
+          v, alvo = sys.argv[1], float(sys.argv[2])
+          ini = max(0, alvo - 8)
+          r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(ini), "-t", "16", "-i", v, "-vn", "-af",
+                              "silencedetect=noise=-38dB:d=0.3", "-f", "null", "-"], capture_output=True, text=True).stderr
+          s = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r)]
+          e = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r)]
+          meios = [ini + (a + b) / 2 for a, b in zip(s, e)]
+          t = min(meios, key=lambda m: abs(m - alvo)) if meios else alvo
+          print("silêncios:", [round(m, 2) for m in meios], "corte em", round(t, 2))
+          open("corte.txt", "w").write(f"{t:.3f}")
+          info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-of", "json", v],
+                                           capture_output=True, text=True).stdout)
+          vs = [x for x in info["streams"] if x["codec_type"] == "video"][0]
+          au = [x for x in info["streams"] if x["codec_type"] == "audio"][0]
+          n, d = vs["r_frame_rate"].split("/")
+          open("formato.txt", "w").write(f"{vs['width']} {vs['height']} {float(n)/float(d):.3f} {au['sample_rate']}")
+          PY
+          T=$(cat corte.txt); read W H FPS AR < formato.txt
+          D=$(python3 -c "import subprocess;print(round(float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','cta.wav']))+1.4,3))")
+          echo "corte $T s, chamada $D s, ${W}x${H} ${FPS} fps"
+          # cartão com zoom lento + fala (0,7 s de respiro antes e depois)
+          ffmpeg -y -loglevel error -loop 1 -framerate $FPS -t $D -i assets/kaien/chamada-guia.jpg -i cta.wav -filter_complex \
+            "[0]scale=${W}x${H},zoompan=z='1+0.0004*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=${W}x${H}:fps=$FPS,fade=in:st=0:d=0.4,fade=out:st=$(python3 -c "print($D-0.4)"):d=0.4,format=yuv420p[v];[1]adelay=700|700,apad=whole_dur=$D,aresample=$AR,aformat=channel_layouts=stereo[a]" \
+            -map "[v]" -map "[a]" -t $D -c:v libx264 -preset veryfast -crf 17 -c:a pcm_s16le meio.mkv
+          ffmpeg -y -loglevel error -i "$V" -i meio.mkv -filter_complex \
+            "[0:v]trim=0:$T,setpts=PTS-STARTPTS[v1];[0:a]atrim=0:$T,asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo[a1];[0:v]trim=start=$T,setpts=PTS-STARTPTS[v2];[0:a]atrim=start=$T,asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo[a2];[1:v]setpts=PTS-STARTPTS[vm];[1:a]asetpts=PTS-STARTPTS[am];[v1][a1][vm][am][v2][a2]concat=n=3:v=1:a=1[v][a]" \
+            -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart \
+            kaien-$NN-com-chamada.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 kaien-$NN-com-chamada.mp4
+          echo "$NN corte=$T chamada=$D" > kaien-$NN-chamada.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kaien-${{ strategy.job-index }}-final-chamada
+          path: |
+            kaien-*-com-chamada.mp4
+            kaien-*-chamada.txt
