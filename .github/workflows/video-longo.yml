@@ -25,6 +25,9 @@ on:
       realce:
         description: "Boca nítida com GFPGAN 1.4 (sim/nao) - só motor musetalk"
         default: "sim"
+      imagens_run:
+        description: "Kaien: id da execução 'imagens em lote' para reaproveitar as imagens (vazio = gerar)"
+        default: ""
       motor:
         description: "ditto (grátis, CPU do GitHub), longcat (GPU da Modal), runpod (GPU alugada) ou musetalk"
         default: ditto
@@ -34,6 +37,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 env:
   ROTEIRO: ${{ inputs.roteiro || 'roteiros/produzir.txt' }}
@@ -185,7 +189,7 @@ jobs:
   # motor=runpod: imagens de b-roll de graça na CPU do GitHub (RealVisXL Lightning), 8 máquinas
   imagens:
     needs: audio
-    if: ${{ inputs.motor == 'runpod' }}
+    if: ${{ inputs.motor == 'runpod' && inputs.imagens_run == '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -440,6 +444,8 @@ jobs:
   juntar:
     needs: [boca, avatar, ditto_clipes, broll, imagens]
     if: ${{ !cancelled() && (needs.boca.result == 'success' || needs.avatar.result == 'success' || needs.ditto_clipes.result == 'success') }}
+    env:
+      ROTEIRO: ${{ inputs.roteiro || 'roteiros/produzir.txt' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -461,6 +467,16 @@ jobs:
           pattern: img-*
           merge-multiple: true
           path: broll
+      - name: Imagens prontas de outra execução (lote)
+        if: ${{ inputs.motor == 'runpod' && inputs.imagens_run != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NN=$(basename "$ROTEIRO" | cut -c1-2)
+          mkdir -p broll lote
+          gh run download ${{ inputs.imagens_run }} -R ${{ github.repository }} -p "img-$NN-*" -D lote
+          find lote -name '*.jpg' -exec cp {} broll/ \;
+          ls broll | wc -l
       - uses: actions/download-artifact@v4
         if: ${{ needs.avatar.result == 'success' || needs.ditto_clipes.result == 'success' }}
         with:
