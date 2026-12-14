@@ -19,7 +19,7 @@ on:
         description: rodada de refação (uso interno)
         default: "0"
   push:
-    branches: [claude/project-thread-xbmxc5]
+    branches: [claude/project-thread-xbmxc5, claude/project-thread-t6i83m]
     paths: [walt/audio/disparo.txt]
 
 permissions:

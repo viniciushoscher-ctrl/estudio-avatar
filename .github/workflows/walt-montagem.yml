@@ -14,7 +14,7 @@ on:
         description: "número do vídeo, ex. 10"
         required: true
   push:
-    branches: [claude/walt-iphone-10-30]
+    branches: [claude/walt-iphone-10-30, claude/project-thread-t6i83m]
     paths: ["walt/montagem/fila/*.txt"]
 
 permissions:
