@@ -63,8 +63,11 @@ jobs:
                               "silencedetect=noise=-38dB:d=0.3", "-f", "null", "-"], capture_output=True, text=True).stderr
           s = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r)]
           e = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r)]
-          meios = [ini + (a + b) / 2 for a, b in zip(s, e)]
-          t = min(meios, key=lambda m: abs(m - alvo)) if meios else alvo
+          pares = [(ini + (a + b) / 2, b - a) for a, b in zip(s, e)]
+          longos = [m for m, dd in pares if dd >= 0.7] or [m for m, _ in pares]  # 0,8 s = pausa entre parágrafos
+          meios = [m for m, _ in pares]
+          print("pausas:", [(round(m, 2), round(dd, 2)) for m, dd in pares])
+          t = min(longos, key=lambda m: abs(m - alvo)) if longos else alvo
           print("silêncios:", [round(m, 2) for m in meios], "corte em", round(t, 2))
           open("corte.txt", "w").write(f"{t:.3f}")
           info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-of", "json", v],
@@ -72,7 +75,7 @@ jobs:
           vs = [x for x in info["streams"] if x["codec_type"] == "video"][0]
           au = [x for x in info["streams"] if x["codec_type"] == "audio"][0]
           n, d = vs["r_frame_rate"].split("/")
-          open("formato.txt", "w").write(f"{vs['width']} {vs['height']} {float(n)/float(d):.3f} {au['sample_rate']}")
+          open("formato.txt", "w").write(f"{vs['width']} {vs['height']} {float(n)/float(d):.3f} {au['sample_rate']}\n")
           PY
           T=$(cat corte.txt); read W H FPS AR < formato.txt
           D=$(python3 -c "import subprocess;print(round(float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','cta.wav']))+1.4,3))")
