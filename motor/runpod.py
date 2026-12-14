@@ -50,8 +50,24 @@ def pods():
 def criar():
     servidor = base64.b64encode((Path(__file__).parent.parent / "gpu/runpod_servidor.py").read_bytes()).decode()
     args = f"bash -c 'echo {servidor} | base64 -d > /servidor.py && exec python3 /servidor.py'"
+    espera = float(os.environ.get("RUNPOD_ESPERA_MIN", "120")) * 60
+    inicio = time.time()
+    tentativa = 0
+    while True:
+        tentativa += 1
+        ram = 62 if tentativa % 2 else 46
+        pid = _criar_uma(args, ram)
+        if pid:
+            return pid
+        if time.time() - inicio > espera:
+            sys.exit("[runpod] nenhuma RTX 4090 Secure disponível no tempo de espera")
+        print(f"[runpod] sem RTX 4090 Secure (tentativa {tentativa}, RAM {ram} GB): nova tentativa em 3 min", flush=True)
+        time.sleep(180)
+
+
+def _criar_uma(args, ram):
     for gpu in GPUS:
-        corpo = {"name": NOME, "image": IMAGEM, "gpu": {"id": gpu, "count": 1, "minRamPerGpu": 62}, "cloud": "SECURE",
+        corpo = {"name": NOME, "image": IMAGEM, "gpu": {"id": gpu, "count": 1, "minRamPerGpu": ram}, "cloud": "SECURE",
                  "disk": 120, "ports": ["8000/http"], "args": args,
                  "env": {"RUNPOD_CHAVE": CHAVE, "OCIOSO_MIN": "20", "MODELO": os.environ.get("RUNPOD_MODELO", "ltx"),
                          "MAX_HORAS": os.environ.get("RUNPOD_MAX_HORAS", "2")}}
@@ -64,7 +80,7 @@ def criar():
                 sys.exit(f"[runpod] RTX 4090 a US$ {preco}/h passa do máximo US$ {PRECO_MAX}/h: pod apagado, tente mais tarde")
             return r["id"]
         print(f"[runpod] {gpu}: {cod} {str(r)[:300]}", flush=True)
-    sys.exit("[runpod] nenhuma RTX 4090 Secure disponível agora")
+    return None
 
 
 def apagar(pid):
@@ -159,7 +175,7 @@ def rodar(tid, entrada, saida, limite_h):
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
-    a.add_argument("acao", choices=["rodar", "apagar"])
+    a.add_argument("acao", choices=["rodar", "apagar", "ligar"])
     a.add_argument("--id")
     a.add_argument("--entrada")
     a.add_argument("--saida")
@@ -170,5 +186,10 @@ if __name__ == "__main__":
         for p in pods():
             if not so or p.get("name") == so:
                 apagar(p["id"])
+    elif o.acao == "ligar":  # espera uma RTX 4090 Secure aparecer e cria o pod (sem rodar nada)
+        if not CHAVE:
+            sys.exit("[runpod] falta o secret RUNPOD_API_KEY")
+        if not [p for p in pods() if p.get("name") == NOME and str(p.get("status", "")).upper() not in ("TERMINATED", "EXITED", "STOPPED")]:
+            criar()
     else:
         rodar(o.id, o.entrada, o.saida, o.limite_h)

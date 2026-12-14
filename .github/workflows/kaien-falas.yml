@@ -69,7 +69,7 @@ jobs:
   lipsync:
     needs: preparar
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 345
     strategy:
       fail-fast: false
       matrix:
@@ -92,7 +92,10 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q face-alignment opencv-python-headless numpy
-          INICIO=$(date +%s); mkdir -p todos
+          mkdir -p todos
+          # espera até 2 h por uma RTX 4090 Secure (tenta a cada 3 min); o relógio do teto só começa com o pod criado
+          RUNPOD_ESPERA_MIN=120 python3 motor/runpod.py ligar || { echo "::error::sem RTX 4090 Secure em 2 h"; exit 1; }
+          INICIO=$(date +%s)
           for NN in ${{ matrix.lote.videos }}; do
             # não começa um vídeo que não termina antes do fim do pod (cada vídeo ~15 min de GPU)
             DECORRIDO=$(( $(date +%s) - INICIO ))
