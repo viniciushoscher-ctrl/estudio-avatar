@@ -1,0 +1,26 @@
+name: Kaien - publicar áudio das falas (branch kaien-falas-audio)
+# O pod da RunPod baixa o áudio das falas daqui (repo público), sem precisar de chave.
+on:
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/falas-publicar.txt]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: roteiros/kaien
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN=$(head -n1 roteiros/kaien/falas-publicar.txt | tr -d '[:space:]')
+          mkdir out && cd out
+          gh run download $RUN -R ${{ github.repository }} -p "falas-audio-*"
+          ls | head; find . -name '*.wav' | wc -l; du -sh .
+          git init -q && git checkout -q --orphan kaien-falas-audio
+          git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "falas $RUN"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" kaien-falas-audio
