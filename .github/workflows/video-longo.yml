@@ -241,7 +241,7 @@ jobs:
           name: fala
       - name: Hiroshi falando cada trecho (LongCat 720p, GPU da Modal ou da RunPod)
         env:
-          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY || secrets.RUNPOD_API_KEY_MONJAKAIEN }}
           AVATAR_GPU: H100,A100-80GB
           MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
           MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
