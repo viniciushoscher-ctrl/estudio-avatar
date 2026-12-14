@@ -32,7 +32,7 @@ for NN in $VIDEOS; do
   T=$SECONDS
   rm -rf /w/lote && mkdir -p /w/lote/falas /w/lote/saida/clipes
   for w in /workspace/audio/falas-audio-$NN/linha-*.wav; do
-    ffmpeg -loglevel error -y -i "$w" -af apad=pad_dur=0.8 "/w/lote/falas/$NN-$(basename "$w")"
+    ffmpeg -loglevel error -y -i "$w" -af apad=pad_dur=0.8 -ac 1 -ar 24000 "/w/lote/falas/$NN-$(basename "$w")"
   done
   cd /w/lote
   cp /workspace/repo/avatares/kaien-mesa.png avatar.png
