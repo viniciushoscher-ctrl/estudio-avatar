@@ -57,7 +57,7 @@ def criar():
     tentativa = 0
     while True:
         tentativa += 1
-        ram = 62 if tentativa % 2 else 46
+        ram = 62  # sempre 62 GB de RAM (pedido do Vinicius: todas as especificações)
         pid = _criar_uma(args, ram)
         if pid:
             return pid
