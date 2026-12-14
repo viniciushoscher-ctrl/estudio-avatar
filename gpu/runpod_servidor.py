@@ -67,6 +67,52 @@ for i in $(seq 1 90); do curl -sf http://127.0.0.1:8188/system_stats > /dev/null
 curl -sf http://127.0.0.1:8188/system_stats
 """
 
+PREPARO_LONGCAT = r"""
+set -ex
+export DEBIAN_FRONTEND=noninteractive
+echo "RAM: $(free -g | awk '/Mem/{print $2}') GB | disco: $(df -h / | tail -1) | GPU: $(nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader)"
+apt-get update -qq && apt-get install -y -qq git ffmpeg libgl1 libglib2.0-0 python3.11-venv > /dev/null
+# ComfyUI atual (os nós LongCat Avatar Native foram testados no 0.44) + nós ComfyUI-LongCat-Avatar
+git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI /comfy
+git clone -q --depth 1 https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar /comfy/custom_nodes/ComfyUI-LongCat-Avatar
+python3.11 -m venv /venv/cf
+/venv/cf/bin/pip install -q torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+/venv/cf/bin/pip install -q -r /comfy/requirements.txt "huggingface_hub[hf_transfer]<1.0"
+export HF_HUB_ENABLE_HF_TRANSFER=1
+/venv/cf/bin/python - <<'PY'
+import os
+from huggingface_hub import hf_hub_download as d
+M = "/comfy/models"
+R = "PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI"
+W = "Comfy-Org/Wan_2.1_ComfyUI_repackaged"
+LISTA = [  # 6 arquivos, conferidos um a um
+    (R, "diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors", "diffusion_models/longcat-video-avatar"),
+    (R, "loras/longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors", "loras/longcat-video-avatar"),
+    (R, "loras/longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors", "loras/longcat-video-avatar"),
+    (R, "audio_encoders/whisper_large_v3_encoder_fp16.safetensors", "audio_encoders"),
+    (W, "split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors", "text_encoders"),
+    (W, "split_files/vae/wan_2.1_vae.safetensors", "vae"),
+]
+for repo, arq, pasta in LISTA:
+    os.makedirs(f"{M}/{pasta}", exist_ok=True)
+    origem = d(repo, arq, local_dir="/pesos")
+    destino = f"{M}/{pasta}/{os.path.basename(arq)}"
+    if not os.path.exists(destino):
+        os.symlink(origem, destino)
+    tam = os.path.getsize(origem) / 1e9
+    assert tam > 0.1, (arq, tam)
+    print(f"ok {pasta}/{os.path.basename(arq)} {tam:.1f} GB", flush=True)
+print(f"{len(LISTA)} de {len(LISTA)} modelos prontos", flush=True)
+PY
+EXTRA=""
+/venv/cf/bin/python /comfy/main.py --help 2>/dev/null | grep -q -- --use-ck-attention && EXTRA="--use-ck-attention"
+cd /comfy && nohup /venv/cf/bin/python main.py --listen 127.0.0.1 --port 8188 $EXTRA > /w/comfy.log 2>&1 &
+for i in $(seq 1 90); do curl -sf http://127.0.0.1:8188/system_stats > /dev/null && break; sleep 5; done
+curl -sf http://127.0.0.1:8188/object_info/LongCatAvatarVideo | head -c 300
+"""
+if os.environ.get("MODELO", "ltx") == "longcat":
+    PREPARO = PREPARO_LONGCAT
+
 
 def apagar_pod(motivo):
     print(f"[pod] apagando: {motivo}", flush=True)

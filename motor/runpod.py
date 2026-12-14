@@ -53,7 +53,7 @@ def criar():
     for gpu in GPUS:
         corpo = {"name": NOME, "image": IMAGEM, "gpu": {"id": gpu, "count": 1, "minRamPerGpu": 62}, "cloud": "SECURE",
                  "disk": 120, "ports": ["8000/http"], "args": args,
-                 "env": {"RUNPOD_CHAVE": CHAVE, "OCIOSO_MIN": "20",
+                 "env": {"RUNPOD_CHAVE": CHAVE, "OCIOSO_MIN": "20", "MODELO": os.environ.get("RUNPOD_MODELO", "ltx"),
                          "MAX_HORAS": os.environ.get("RUNPOD_MAX_HORAS", "2")}}
         cod, r = api("POST", "/pods", corpo)
         if cod in (200, 201) and r.get("id"):

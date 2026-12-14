@@ -1,5 +1,5 @@
 name: Kaien - falas com lipsync (todas num pod só da RunPod)
-run-name: Falas da Kaien (lipsync LTX-2.3, RTX 4090)
+run-name: Falas da Kaien (lipsync LongCat 1.6, RTX 4090)
 # roteiros/kaien/falas.txt: 1ª linha = RUN do kaien-falas-audio; depois os NN (vazio = todos).
 # 1) preparar: corta as falas novas de cada vídeo (as do banco não vão para a GPU) e estima o custo
 # 2) lipsync: lotes em sequência no MESMO pod "kaien-gpu" (aquecimento pago uma vez só); teto de custo abaixo
@@ -14,7 +14,7 @@ permissions:
 env:
   TETO_USD: "6"
   USD_HORA: "0.89"
-  GPU_S_POR_S: "7"
+  GPU_S_POR_S: "14"
 jobs:
   preparar:
     runs-on: ubuntu-latest
@@ -93,18 +93,19 @@ jobs:
       - name: Lipsync do lote na RTX 4090 (pod reaproveitado)
         env:
           RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
-          RUNPOD_MAX_HORAS: "6"
+          RUNPOD_MAX_HORAS: "6.5"
+          RUNPOD_MODELO: longcat
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           mkdir -p lote/falas
           for NN in ${{ matrix.lote }}; do cp entrada/falas/$NN-*.wav lote/falas/; done
           ls lote/falas | wc -l
           cp avatares/kaien-mesa.png lote/avatar.png
-          cp avatares/kaien-prompt-ltx.txt lote/prompt.txt
-          cp gpu/runpod_ltx.py lote/
+          cp avatares/kaien-prompt.txt lote/prompt.txt
+          cp gpu/runpod_longcat16.py lote/
           cat > lote/rodar.sh <<'SH'
           mkdir -p saida/clipes
-          /venv/cf/bin/python runpod_ltx.py --imagem avatar.png --falas falas --saida saida/clipes --prompt prompt.txt
+          /venv/cf/bin/python runpod_longcat16.py --imagem avatar.png --falas falas --saida saida/clipes --prompt prompt.txt
           SH
           ID=$(echo "${{ matrix.lote }}" | tr ' ' '-')
           python3 motor/runpod.py rodar --id "f${{ github.run_id }}-$ID" --entrada lote --saida . --limite-h 3
