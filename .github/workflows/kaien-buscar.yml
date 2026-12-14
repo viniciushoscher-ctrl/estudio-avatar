@@ -1,0 +1,43 @@
+name: Kaien - buscar clipes do pod (branch kaien-clipes)
+# roteiros/kaien/buscar.txt: 1ª linha = id do pod; depois os NN. Copia clipes-NN.tgz da porta 8000 do pod
+# para o branch kaien-clipes (clipes-NN/linha-XXX.mp4) e para o artefato clipes-direto.
+on:
+  push:
+    branches: [claude/kaien-roshi]
+    paths: [roteiros/kaien/buscar.txt]
+concurrency:
+  group: kaien-clipes
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: roteiros/kaien
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          POD=$(head -n1 roteiros/kaien/buscar.txt | tr -d '[:space:]')
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"
+          git clone -q --depth 1 --branch kaien-clipes "$URL" out 2>/dev/null || {
+            git init -q out && git -C out checkout -q --orphan kaien-clipes && git -C out remote add origin "$URL"; }
+          curl -sf --max-time 60 "https://$POD-8000.proxy.runpod.net/STATUS.txt" -o out/STATUS.txt || echo "sem STATUS"
+          cat out/STATUS.txt || true
+          for NN in $(tail -n +2 roteiros/kaien/buscar.txt | grep -v '^#'); do
+            if curl -sf --retry 3 --max-time 300 "https://$POD-8000.proxy.runpod.net/clipes-$NN.tgz" -o c.tgz; then
+              rm -rf out/clipes-$NN && mkdir -p out/clipes-$NN && tar xzf c.tgz -C out/clipes-$NN
+              curl -sf --max-time 60 "https://$POD-8000.proxy.runpod.net/log-$NN.txt" -o out/clipes-$NN/log.txt || true
+              echo "$NN: $(ls out/clipes-$NN | wc -l) arquivos, $(du -sh out/clipes-$NN | cut -f1)"
+            else
+              echo "::warning::clipes-$NN.tgz ainda não existe no pod"
+            fi
+          done
+          cd out && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "clipes do pod $POD" && git push -q origin kaien-clipes || echo "nada novo"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clipes-direto
+          path: out/clipes-*
+          retention-days: 90
