@@ -12,10 +12,10 @@ permissions:
   contents: read
   actions: read
 env:
-  TETO_USD: "3"
+  TETO_USD: "6"
   PISTAS: "2"
-  MAX_HORAS_POD: "1.6"
-  FIM_UTC: "2026-12-14T21:30:00Z"
+  MAX_HORAS_POD: "3.3"
+  FIM_UTC: ""
   USD_HORA: "0.89"
   GPU_S_POR_S: "14"
 jobs:
@@ -76,7 +76,7 @@ jobs:
         lote: ${{ fromJSON(needs.preparar.outputs.lotes) }}
     env:
       RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY || secrets.RUNPOD_API_KEY_MONJAKAIEN }}
-      RUNPOD_MAX_HORAS: "1.6"
+      RUNPOD_MAX_HORAS: "3.3"
       RUNPOD_MODELO: longcat
       RUNPOD_NOME: kaien-gpu-${{ matrix.lote.pista }}
     steps:
