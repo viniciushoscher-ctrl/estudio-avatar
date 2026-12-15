@@ -17,10 +17,10 @@ from pathlib import Path
 V = sys.argv[1]
 REPO = os.environ.get("GITHUB_REPOSITORY", "viniciushoscher-ctrl/estudio-avatar")
 RAW9 = f"https://raw.githubusercontent.com/{REPO}/claude/walt-video9"
-BOOT = f"{RAW9}/runpod/boot.sh"
+BOOT = f"https://raw.githubusercontent.com/{REPO}/claude/project-thread-t6i83m/walt/runpod/boot_encadeado.sh"   # blocos em sequência, do último quadro
 IMG = "runpod/pytorch:2.2.0-cu1290-torch291-ubuntu2404"
 TETO = float(os.environ.get("TETO", "2.40"))          # US$ por vídeo (o lote 10–18 usou 2,20)
-POR_S = {"cheio": 15.5, "meio": 11.5}                  # s de GPU por s de vídeo na 4090 (medido no lote 10–18)
+POR_S = {"cheio": 15.5, "meio": 11.5}   # em sequência não muda o total de GPU (1 bloco por vez já era o caso na 4090)                  # s de GPU por s de vídeo na 4090 (medido no lote 10–18)
 LIMITE_MIN = int(os.environ.get("LIMITE_MIN", "320"))  # tempo máximo de pod ligado
 CHAVE = os.environ["RUNPOD_API_KEY"].strip()
 GHT = os.environ["GH_TOKEN"]
@@ -90,11 +90,10 @@ def preparar():
         z = zipfile.ZipFile(tmp / "a.zip")
         for n in z.namelist():
             if n.startswith("linhas/fala-") and n.endswith(".wav"): (tmp / "hd" / Path(n).name).write_bytes(z.read(n))
-        for f in ("igualar_falas.py", "blocos2.py"):
-            subprocess.run(["curl", "-fsSL", f"{RAW9}/runpod/{f}", "-o", str(tmp / f)], check=True)
+        for f in ("igualar_falas.py", "blocos3.py"): shutil.copy(AQUI / f, tmp / f)
         rot = REPO_DIR / f"walt/video{V}/roteiro.txt"
         subprocess.run([sys.executable, str(tmp / "igualar_falas.py"), str(tmp / "hd"), str(tmp / "hd-eq")], check=True)
-        subprocess.run([sys.executable, str(tmp / "blocos2.py"), str(rot), str(tmp / "hd-eq"), str(tmp / "b"), V, "150"], check=True)
+        subprocess.run([sys.executable, str(tmp / "blocos3.py"), str(rot), str(tmp / "hd-eq"), str(tmp / "b"), V, "150"], check=True)
         bz = RAIZ / f"v{V}-b.zip"
         with zipfile.ZipFile(bz, "w", zipfile.ZIP_DEFLATED) as zz:
             zz.write(tmp / "b" / "pecas.json", "b/pecas.json")
