@@ -1,0 +1,42 @@
+[w: fala-1005] When my kids were small, calling Grandma meant a long-distance bill. We'd pass the phone around the kitchen, three minutes each, and watch the clock.
+[w: fala-1006] Now my granddaughter calls me from her school bus, with her face on my screen, for free. And I still see folks my age doing it the old way.
+[w: fala-1007] So today, it's old way versus new way. Five things we all do with family calls, and how the iPhone does them now, with FaceTime.
+[w: fala-1008] And the last one, I promise, will make your grandkids laugh out loud on the next call.
+[a: card old1] [p: Old way vs new way  1. Seeing their face] Number one. The old way. You call, you hear their voice, and you ask, how big has the baby gotten? And they try to describe it.
+[a: go ftapp] The new way. Open FaceTime. It's the green icon with the little white video camera.
+[a: tap New FaceTime] Tap New FaceTime.
+[a: go ftnew] Type the first letters of the name, like M, A, R. Tap Mary when she shows up.
+[a: hl FaceTime] Then tap the big green FaceTime button. Her phone rings, and when she answers, there she is. And there's the baby. No describing needed.
+[a: go ftcall] Hold your phone a little away from you, at the height of your eyes, not under your chin. Your family will thank you. Nobody needs to see up our noses.
+[a: card old2] [p: Old way vs new way  2. The whole family] Number two. The old way. Sunday afternoon, you call your son. Then your daughter. Then your sister. Same news, three times.
+[a: go ftnew2] The new way. In New FaceTime, add more than one name. Mary, Tom, and Aunt Ruth. Each one gets a little bubble.
+[a: hl FaceTime] Tap FaceTime, and everyone's phone rings at once. Now it's one big call, everybody's face in its own little square. Like Sunday dinner, without the dishes.
+[a: go ftgroup] Whoever is talking gets a little bigger on the screen, so you can follow along.
+[w: fala-1009] I do this every Sunday at five. My sister in Ohio, my kids in two different states, all at one table.
+[w: fala-1010] [qr] All five, step by step, are in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card old3] [p: Old way vs new way  3. The grandson with the other phone] Number three. The old way. Your grandson has a phone that isn't an iPhone. So you think FaceTime is out. You just call.
+[a: go ftapp] The new way. In FaceTime, tap Create Link.
+[a: tap Create Link] A little window opens. Choose Messages, and send the link to your grandson, like any text.
+[a: go ftlink] He taps the link on his phone, or even on his computer, types his name, and joins the call from his web browser. No app to install. You let him in with one tap, when he asks to join.
+[a: hl Messages] It works with Android phones and computers too. So nobody in the family is left out.
+[a: card old4] [p: Old way vs new way  4. They didn't answer] Number four. The old way. You call, nobody answers, and you leave a voicemail. Hi, it's Dad. Call me back. And they never listen to it.
+[a: go ftmissed] The new way. When a FaceTime call isn't answered, you'll see a button that says Record Video.
+[a: tap Record Video] Tap it. You get a few seconds to get ready, then it records. Wave, say happy birthday, show them the cake. Then tap send.
+[a: go ftmissed] They get a little video message, with your face and your voice. Grandkids watch those. Ten times, sometimes.
+[w: fala-1011] [quadro] Simple, step by step, nothing you can break. That's how my workbook works too. The Phone Security Guide.
+[w: fala-1012] [quadro] It's for iPhone and Android, printed at home in big letters. The link is in the first comment, and at the top of the description.
+[a: card old5] [p: Old way vs new way  5. Making them laugh] And number five. The old way. You tell a joke, and you hope it lands.
+[a: go ftcall] The new way. On newer iPhones, during a FaceTime video call, try this. Hold up two thumbs up, so the camera sees them.
+[a: go ftfire] Fireworks. Real fireworks, right on the screen, around your face. Two thumbs down, and you get a little rain cloud. A peace sign with both hands, and balloons come up.
+[a: hl Fireworks] The first time I did it, my granddaughter laughed so hard she dropped her phone. Now she asks me to do the fireworks every call.
+[a: hl Fireworks] If nothing happens, your phone may be too old for it, or the effects are turned off. Everything else in this video still works.
+[w: fala-1013] Five old ways, five new ways. Same family, same love. Just a little easier now.
+[a: card summary] [p: Recap  FaceTime, the new way] Here's the card. Take a picture of your screen.
+[a: reveal 1] See their face. FaceTime, New FaceTime, type the name, green button.
+[a: reveal 2] The whole family. Add more than one name. Everybody rings at once.
+[a: reveal 3] Grandson with another phone. Create Link, send it in Messages.
+[a: reveal 4] No answer. Record Video, and leave a video message.
+[a: reveal 5] Make them laugh. Two thumbs up for fireworks.
+[w: fala-1014] Try number five on your next call. Don't tell them first. Just do it.
+[w: fala-1015] And tell me below. Who's the first person you're going to FaceTime this week?
+[w: fala-1016] [end] Talk soon. I'm Walt. Take good care of yourself.
