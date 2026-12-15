@@ -1,0 +1,43 @@
+[w: fala-1095] My phone has artificial intelligence in it now. Apple calls it Apple Intelligence. And for a year, I ignored it. I figured it wasn't for people like me.
+[w: fala-1096] So last month, I made myself a deal. One week. One new feature every day. If it was useless, I'd turn it off and tell you so.
+[w: fala-1097] Here's my honest diary, Monday to Sunday. Some of it surprised me. Some of it, I turned right off.
+[w: fala-1098] And Tuesday's feature fixed a picture of my wife that I thought was ruined forever. Stay for that one.
+[a: card day0] [p: Before Monday  Do you have it?] First, does your phone even have it? Apple Intelligence only works on newer iPhones. The iPhone 15 Pro, and everything from the iPhone 16 on.
+[a: go aisiri] To check, open Settings, and look for Apple Intelligence and Siri. Tap it.
+[a: hl Apple Intelligence] If you see a switch called Apple Intelligence, your phone has it. Turn it on, and the phone downloads what it needs. If you don't see it, your phone can't do this, and that's fine. Everything else on this channel still works for you.
+[a: card mon] [p: Monday  The letter checker] Monday. I wrote an email to my insurance company. I was a little angry, and I type with two fingers.
+[a: go mailtools] I selected the whole message, and a menu came up with Writing Tools. I tapped it, then tapped Proofread.
+[a: tap Proofread] It fixed my spelling and my commas, and underlined each change, so I could see what it did. There's also a button called Friendly. I tapped it. It took the anger out, and kept the point. My verdict for Monday? Keep.
+[a: card tue] [p: Tuesday  The eraser] Tuesday. The big one. I have a picture of my wife at the lake, on our fortieth anniversary trip. And right behind her, a man in a bright orange shirt, waving at somebody else.
+[a: go cleanup] I opened the picture in Photos, tapped the little edit button, then Tools, then Clean Up. Then I just drew a circle around the man in the orange shirt with my finger.
+[a: tap Clean Up] He disappeared. The lake filled in behind him, like he was never there. Just her, and the water. I printed it, and it's on my fridge now.
+[a: hl Reset] And if you don't like it, it's not permanent. Open the edit button again, and tap Reset. The original comes back. Verdict? Keep, keep, keep.
+[w: fala-1099] My wife saw it on the fridge and cried. Good tears. That one paid for the whole week.
+[w: fala-1100] [qr] My whole week, with a box to tick for each feature, is in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card wed] [p: Wednesday  The short version] Wednesday. My phone buzzes all day. Group chats, the pharmacy, the news. So I tried notification summaries.
+[a: go lockai] Now, when a group chat has thirty messages, the Lock Screen shows a short summary instead. Mary, Tom and Ruth are planning Sunday dinner, Ruth is bringing pie.
+[a: hl Summary] It's mostly right. Once it got a joke wrong, and said my grandson was in trouble. He wasn't. So I read the real messages when it matters. Verdict? Keep, but don't trust it with the important stuff.
+[a: card thu] [p: Thursday  Typing to Siri] Thursday. I don't like talking to my phone in the doctor's waiting room. Everybody hears you.
+[a: go siritype] So I tried typing to Siri. Tap the very bottom edge of the screen twice, quickly. A little box appears with a keyboard. Type what you'd say. Remind me to call the pharmacy at three.
+[a: hl Type to Siri] And Siri does it, quietly. Nobody knows. Verdict? Keep. This one's for every waiting room in America.
+[a: card fri] [p: Friday  The camera that reads] Friday. A flyer at the church for a pancake breakfast. Date, time, address. Normally I'd squint and type it all into my calendar.
+[a: card visual] On my phone, I pressed and held the camera button on the side, pointed it at the flyer, and tapped the button to look. It read the flyer, and offered to add the event to my calendar. One tap. On some iPhones, you start it from the Action button, or from Control Center instead.
+[a: card friverdict] Verdict? Keep. Though I'll admit I still wrote it on the paper calendar too. Old habits.
+[w: fala-1101] [quadro] My workbook, The Phone Security Guide, covers the plain old features too, the ones every phone has. For iPhone and Android, printed at home.
+[w: fala-1102] [quadro] The link is in the first comment, and at the top of the description.
+[a: card sat] [p: Saturday  A silly one] Saturday, I tried something just for fun. It's called Genmoji. You describe a little picture, and the phone draws it for you, like an emoji.
+[a: go genmoji] In a message, I tapped the smiley face on the keyboard, then the little button with the plus sign, and typed, grandpa fishing in a tiny boat.
+[a: hl Genmoji] It drew one. I sent it to my granddaughter. She sent back nine of them. Verdict? Useless, and I loved it.
+[a: card sun] [p: Sunday  The verdict] Sunday. The verdict. Out of six features, I kept five. The eraser in Photos, the letter checker, typing to Siri, and the camera that reads, I use every week now.
+[a: card privacy] The notification summaries, I keep, but I double-check. And none of it sends my pictures or emails off to strangers. Apple says most of it happens right on the phone. You can read their privacy page, it's in the description.
+[w: fala-1103] So, is it for people like me? Turns out, it is. Just not all of it.
+[a: card summary] [p: Recap  One week with Apple Intelligence] Here's my week. Take a picture of your screen.
+[a: reveal 1] Monday. Select your text, Writing Tools, Proofread.
+[a: reveal 2] Tuesday. Photos, edit, Tools, Clean Up. Circle what you want gone.
+[a: reveal 3] Wednesday. Notification summaries. Handy, but double-check.
+[a: reveal 4] Thursday. Tap the bottom edge twice to type to Siri.
+[a: reveal 5] Friday. Hold the camera button, point, and tap to look.
+[a: reveal 6] Saturday. Genmoji, just for fun.
+[w: fala-1104] If your phone has it, try Tuesday first. Find that one picture you thought was ruined.
+[w: fala-1105] And tell me below. Have you tried Apple Intelligence yet? Did you keep it, or turn it off? I want the honest answer.
+[w: fala-1106] [end] Talk soon. I'm Walt. Take good care of yourself.

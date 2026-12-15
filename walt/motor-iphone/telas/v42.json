@@ -1,0 +1,230 @@
+{
+ "_doc": "Vídeo 42 — Diário de uma semana com Apple Intelligence.",
+ "telas": {
+  "aisiri": {
+   "title": "Apple Intelligence & Siri",
+   "de": [
+    "settings",
+    "Apple Intelligence & Siri"
+   ],
+   "hero": {
+    "ic": "siri",
+    "t": "Apple Intelligence & Siri",
+    "d": "Apple Intelligence helps you write, express yourself, and get things done effortlessly. Built with privacy from the ground up."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Apple Intelligence",
+       "tog": 1
+      }
+     ],
+     "f": "Requires iPhone 15 Pro or later. <a>About Apple Intelligence & Privacy…</a>"
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Talk & Type to Siri",
+       "v": "“Siri” or “Hey Siri”"
+      },
+      {
+       "l": "Language",
+       "v": "English (United States)"
+      },
+      {
+       "l": "Voice",
+       "v": "American (Voice 4)"
+      },
+      {
+       "l": "Siri Responses"
+      }
+     ]
+    }
+   ]
+  },
+  "mailtools": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Mail",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px;font:400 44px Inter\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:30px\"><span style=\"color:#0A84FF\">Cancel</span><b>Claim #44817</b><span style=\"width:110px;height:110px;border-radius:55px;background:#0A84FF;display:inline-flex;align-items:center;justify-content:center\">↑</span></div><div style=\"border-bottom:2px solid #2c2c2e;padding:20px 0;color:#8e8e93\">To: <span style=\"color:#0A84FF\">claims@insurance.example</span></div><div style=\"border-bottom:2px solid #2c2c2e;padding:20px 0\">Subject: Claim #44817</div><div style=\"margin-top:30px;line-height:1.5;font:400 46px Inter\"><span style=\"background:rgba(10,132,255,.35)\">To who it may concern, this is the THIRD time i write about my claim. nobody call me back and its been six weeks.. i want a answer this week</span></div></div><div style=\"position:absolute;left:30px;right:30px;top:1100px;border-radius:50px;background:#2c2c2e;padding:40px;box-shadow:0 20px 60px rgba(0,0,0,.6)\"><div style=\"display:flex;align-items:center;gap:20px;font:600 46px Inter;margin-bottom:34px\"><span style=\"width:60px;height:60px;border-radius:30px;background:linear-gradient(90deg,#4f8cff,#b05cff,#ff5c8a,#ffb04f)\"></span>Writing Tools</div><div style=\"display:flex;gap:24px;margin-bottom:34px\"><div data-l=\"Proofread\" style=\"flex:1;height:170px;border-radius:30px;background:#3a3a3c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:500 38px Inter\"><span style=\"font-size:56px\">✓</span>Proofread</div><div style=\"flex:1;height:170px;border-radius:30px;background:#3a3a3c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:500 38px Inter\"><span style=\"font-size:56px\">↻</span>Rewrite</div></div><div style=\"display:flex;gap:20px;flex-wrap:wrap\"><span data-l=\"Friendly\" style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Friendly</span><span style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Professional</span><span style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Concise</span><span style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Summary</span><span style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Key Points</span></div></div>",
+   "tapa": {
+    "Proofread": {
+     "go": "mailfixed"
+    }
+   }
+  },
+  "cleanup": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;height:1500px;overflow:hidden;background:linear-gradient(180deg,#9cc9ec 0 40%,#3f7fae 40% 75%,#c9b48a 75%)\"><div style=\"position:absolute;left:0;right:0;top:36%;height:8%;background:linear-gradient(180deg,#5a8a4a,#3f6b35)\"></div><div style=\"position:absolute;left:22%;top:46%;width:22%;height:52%\"><div style=\"margin:0 auto;width:52%;aspect-ratio:1;border-radius:50%;background:#e8c4a0;box-shadow:0 -22px 0 6px #b0b0b8\"></div><div style=\"margin:-10px auto 0;width:100%;height:70%;border-radius:120px 120px 20px 20px;background:#2f6db0\"></div></div><div style=\"position:absolute;left:64%;top:40%;width:12%;height:34%\"><div style=\"margin:0 auto;width:55%;aspect-ratio:1;border-radius:50%;background:#d9a77a\"></div><div style=\"width:100%;height:70%;border-radius:60px 60px 10px 10px;background:#ff7a1a\"></div></div><div data-l=\"Clean Up\" style=\"position:absolute;left:58%;top:34%;width:26%;height:48%;border:8px dashed rgba(255,255,255,.9);border-radius:50%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:2040px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>",
+   "tapa": {
+    "Clean Up": {
+     "go": "cleandone"
+    }
+   }
+  },
+  "cleandone": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;height:1500px;overflow:hidden;background:linear-gradient(180deg,#9cc9ec 0 40%,#3f7fae 40% 75%,#c9b48a 75%)\"><div style=\"position:absolute;left:0;right:0;top:36%;height:8%;background:linear-gradient(180deg,#5a8a4a,#3f6b35)\"></div><div style=\"position:absolute;left:22%;top:46%;width:22%;height:52%\"><div style=\"margin:0 auto;width:52%;aspect-ratio:1;border-radius:50%;background:#e8c4a0;box-shadow:0 -22px 0 6px #b0b0b8\"></div><div style=\"margin:-10px auto 0;width:100%;height:70%;border-radius:120px 120px 20px 20px;background:#2f6db0\"></div></div><div data-l=\"Clean Up\" style=\"position:absolute;left:58%;top:34%;width:26%;height:48%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:2040px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>"
+  },
+  "lockai": {
+   "tipo": "lock",
+   "notifs": [
+    {
+     "ic": "messages",
+     "t": "Sunday Dinner · 31 messages",
+     "m": "✦ Mary, Tom and Ruth are planning Sunday dinner at 5; Ruth is bringing apple pie.",
+     "q": "now",
+     "l": "Summary"
+    },
+    {
+     "ic": "L:Rx:#30A050",
+     "t": "Pharmacy",
+     "m": "✦ Your prescription is ready for pickup until 7 PM.",
+     "q": "12m"
+    }
+   ]
+  },
+  "siritype": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#2a3550,#0a0c16 70%)\"></div><div style=\"position:absolute;inset:0;border-radius:150px;box-shadow:inset 0 0 50px 18px rgba(176,92,255,.55),inset 0 0 20px 6px rgba(255,92,138,.5)\"></div><div data-l=\"Type to Siri\" style=\"position:absolute;left:30px;right:30px;top:1560px;height:150px;border-radius:75px;background:rgba(60,60,64,.95);display:flex;align-items:center;padding:0 50px;font:400 48px Inter\">Remind me to call the pharmacy at 3<span style=\"display:inline-block;width:5px;height:56px;background:#0A84FF;margin-left:6px\"></span></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:780px;background:#2b2b2e;display:flex;flex-direction:column;gap:22px;padding:30px 12px;box-sizing:border-box\"><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">q</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">w</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">e</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">r</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">t</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">y</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">u</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">i</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">o</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">p</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">a</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">s</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">d</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">f</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">g</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">h</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">j</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">k</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">l</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">z</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">x</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">c</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">v</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">b</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">n</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">m</div></div></div>"
+  },
+  "genmoji": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div class=\"chat\" style=\"position:absolute;left:0;right:0;top:400px\"><div class=\"when\">Saturday 10:12 AM</div><div class=\"bub in\">Grandpa what are you doing today?</div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:1150px;background:#1c1c1e;border-radius:50px 50px 0 0;padding:40px\"><div style=\"height:120px;border-radius:60px;background:#2c2c2e;display:flex;align-items:center;padding:0 40px;font:400 46px Inter;gap:20px\"><span>✦</span>grandpa fishing in a tiny boat</div><div data-l=\"Genmoji\" style=\"display:flex;gap:40px;justify-content:center;margin-top:60px\"><div style=\"width:260px;height:260px;border-radius:50px;background:#2c2c2e;position:relative;overflow:hidden\"><div style=\"position:absolute;left:10%;right:10%;bottom:16%;height:22%;border-radius:0 0 60px 60px;background:#c0563c\"></div><div style=\"position:absolute;left:38%;bottom:36%;width:26%;aspect-ratio:1;border-radius:50%;background:#f2c9a0;box-shadow:0 -10px 0 2px #6b8f5a\"></div><div style=\"position:absolute;left:62%;top:14%;width:4px;height:52%;background:#c9a46b;transform:rotate(25deg)\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:18%;background:#4fa3e0\"></div></div><div style=\"width:260px;height:260px;border-radius:50px;background:#2c2c2e;position:relative;overflow:hidden\"><div style=\"position:absolute;left:10%;right:10%;bottom:16%;height:22%;border-radius:0 0 60px 60px;background:#d9822b\"></div><div style=\"position:absolute;left:38%;bottom:36%;width:26%;aspect-ratio:1;border-radius:50%;background:#f2c9a0;box-shadow:0 -10px 0 2px #6b8f5a\"></div><div style=\"position:absolute;left:62%;top:14%;width:4px;height:52%;background:#c9a46b;transform:rotate(25deg)\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:18%;background:#4fa3e0\"></div></div><div style=\"width:260px;height:260px;border-radius:50px;background:#2c2c2e;position:relative;overflow:hidden\"><div style=\"position:absolute;left:10%;right:10%;bottom:16%;height:22%;border-radius:0 0 60px 60px;background:#8a5a3c\"></div><div style=\"position:absolute;left:38%;bottom:36%;width:26%;aspect-ratio:1;border-radius:50%;background:#f2c9a0;box-shadow:0 -10px 0 2px #6b8f5a\"></div><div style=\"position:absolute;left:62%;top:14%;width:4px;height:52%;background:#c9a46b;transform:rotate(25deg)\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:18%;background:#4fa3e0\"></div></div></div><div style=\"text-align:center;font:500 40px Inter;color:#8e8e93;margin-top:40px\">Genmoji · tap to add</div></div>"
+  },
+  "mailfixed": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Mail",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px;font:400 44px Inter\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:30px\"><span style=\"color:#0A84FF\">Cancel</span><b>Claim #44817</b><span style=\"width:110px;height:110px;border-radius:55px;background:#0A84FF;display:inline-flex;align-items:center;justify-content:center\">↑</span></div><div style=\"border-bottom:2px solid #2c2c2e;padding:20px 0;color:#8e8e93\">To: <span style=\"color:#0A84FF\">claims@insurance.example</span></div><div style=\"border-bottom:2px solid #2c2c2e;padding:20px 0\">Subject: Claim #44817</div><div style=\"margin-top:30px;line-height:1.5;font:400 46px Inter\"><span>To <span style=\"border-bottom:5px solid #b05cff\">whom</span> it may concern, this is the third time <span style=\"border-bottom:5px solid #b05cff\">I am writing</span> about my claim. <span style=\"border-bottom:5px solid #b05cff\">Nobody has called</span> me back, and <span style=\"border-bottom:5px solid #b05cff\">it has</span> been six weeks. I would <span style=\"border-bottom:5px solid #b05cff\">appreciate an answer</span> this week.</span></div></div><div style=\"position:absolute;left:30px;right:30px;top:1100px;border-radius:50px;background:#2c2c2e;padding:40px;font:500 42px Inter;display:flex;justify-content:space-between\"><span>✓ Proofread · 6 changes</span><span style=\"color:#0A84FF\">Done</span></div>"
+  }
+ },
+ "cartoes": {
+  "day0": {
+   "titulo": "Before Monday",
+   "emo": "📱",
+   "corpo": "Do you have it?<br><b>iPhone 15 Pro</b> or newer",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "mon": {
+   "titulo": "Monday",
+   "emo": "✉️",
+   "corpo": "The <b>letter checker</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "tue": {
+   "titulo": "Tuesday",
+   "emo": "🖼",
+   "corpo": "The <b>eraser</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "wed": {
+   "titulo": "Wednesday",
+   "emo": "🔔",
+   "corpo": "The <b>short version</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "thu": {
+   "titulo": "Thursday",
+   "emo": "⌨️",
+   "corpo": "Typing to <b>Siri</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "fri": {
+   "titulo": "Friday",
+   "emo": "📷",
+   "corpo": "The camera that <b>reads</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "sat": {
+   "titulo": "Saturday",
+   "emo": "🎣",
+   "corpo": "A <b>silly</b> one",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "sun": {
+   "titulo": "Sunday",
+   "emo": "⚖️",
+   "corpo": "The <b>verdict</b>:<br>five of six, kept",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "visual": {
+   "titulo": "Visual Intelligence",
+   "emo": "🥞",
+   "corpo": "Point at the flyer.<br><b>Add to Calendar</b>, one tap.",
+   "rod": "Hold the camera button · or Action button / Control Center",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "friverdict": {
+   "titulo": "Friday",
+   "emo": "📅",
+   "corpo": "Verdict: <b>keep</b>.<br>(And the paper calendar too.)",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "privacy": {
+   "titulo": "Privacy",
+   "emo": "🔒",
+   "corpo": "Apple says most of it happens<br><b>right on the phone</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "One week with Apple Intelligence",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Mon · Writing Tools",
+     "Proofread, Friendly"
+    ],
+    [
+     "Tue · Clean Up",
+     "circle it, it is gone"
+    ],
+    [
+     "Wed · Summaries",
+     "handy, double-check"
+    ],
+    [
+     "Thu · Type to Siri",
+     "tap the bottom edge twice"
+    ],
+    [
+     "Fri · Visual Intelligence",
+     "hold the camera button"
+    ],
+    [
+     "Sat · Genmoji",
+     "just for fun"
+    ]
+   ],
+   "rod": "iPhone 15 Pro and newer",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  }
+ }
+}
