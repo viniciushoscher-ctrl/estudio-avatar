@@ -138,14 +138,23 @@ def pexels_cands(q, chave):
     return out
 
 
+# Clipes que destoam de um canal zen japonês (15/12: "candle dark" trouxe um Papai Noel de vela)
+PROIBIDAS = {"santa", "claus", "christmas", "xmas", "halloween", "pumpkin", "easter", "church", "cross", "nun",
+             "priest", "bible", "logo", "text", "neon", "party", "disco", "beer", "wine", "cocktail", "gun", "zombie"}
+
+
 def acertos(c, termos):
     p = c["palavras"]
+    if p & PROIBIDAS:
+        return 0
     return sum(1 for t in termos if t in p or t.rstrip("s") in p)
 
 
 def nota(c, termos):
     """Quantas palavras da busca aparecem no nome do vídeo (+1 se for do Japão/Ásia)."""
     p = c["palavras"]
+    if p & PROIBIDAS:
+        return -99
     acerto = sum(1 for t in termos if t in p or t.rstrip("s") in p)
     return acerto + (1 if p & {"japan", "japanese", "tokyo", "kyoto", "asian", "okinawa"} else 0) \
         + c["largura"] / 10000

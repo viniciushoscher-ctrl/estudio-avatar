@@ -13,11 +13,14 @@ MODELO = "SG161222/RealVisXL_V4.0_Lightning"
 ESTILO = (", photorealistic documentary photo, natural light, Japan, candid, 35mm lens, "
           "realistic skin texture, sharp focus, high detail")
 NEGATIVO = ("text, letters, subtitles, caption, watermark, logo, signature, cartoon, anime, illustration, "
-            "deformed hands, extra fingers, blurry, western people, christian, cross")
+            "deformed hands, extra fingers, blurry, western people, christian, cross, veil, wimple, headscarf, hood, habit, catholic nun")
 
 
 # o modelo inventa letras quando o pedido tem escrita grande na cena: troca por algo sem texto
 TROCAS = [
+    # "Japanese nun" sai com véu de freira católica (15/12): a monja zen tem a cabeça raspada, sem véu
+    (r"\b(Japanese |Buddhist |Zen )*nuns\b", "Japanese Buddhist nuns with completely shaved bald heads, no veil, in plain grey samue robes"),
+    (r"\b(Japanese |Buddhist |Zen )*nun\b", "Japanese Buddhist nun with a completely shaved bald head, no veil, in a plain grey samue robe"),
     (r"(Japanese )?calligraphy scroll", "ink painting scroll of misty mountains"),
     (r"with (Japanese )?calligraphy", "with a simple ink painting of bamboo"),
     (r"(writing|practicing|starting a) calligraphy( stroke)?", "painting bamboo with an ink brush"),
