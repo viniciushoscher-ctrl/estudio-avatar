@@ -32,7 +32,7 @@ on:
         description: "Kaien: id da execução kaien-falas-audio (as falas dela entram prontas na narração)"
         default: ""
       motor:
-        description: "ditto (grátis, CPU do GitHub), longcat (GPU da Modal), runpod (GPU alugada) ou musetalk"
+        description: "ditto (grátis, CPU do GitHub), longcat (GPU da Modal), runpod (GPU alugada), musetalk ou voz (só a narração, sem GPU)"
         default: ditto
   push:
     branches: [claude/project-thread-f10yr5]
@@ -141,6 +141,7 @@ jobs:
 
   broll:
     needs: audio
+    if: ${{ inputs.motor != 'voz' }}
     runs-on: ubuntu-latest
     timeout-minutes: 100
     steps:

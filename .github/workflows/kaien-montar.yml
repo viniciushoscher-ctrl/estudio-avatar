@@ -64,12 +64,39 @@ jobs:
           echo "NN=$NN" >> $GITHUB_ENV
           echo "ROTEIRO=$(ls roteiros/kaien/$NN-*.txt | head -n1)" >> $GITHUB_ENV
           gh run download $RV -R ${{ github.repository }} -n fala -D .
-          gh run download $RF -R ${{ github.repository }} -p "clipes-lote-*" -D lotes
+          # falas com lipsync: branch kaien-clipes (clipes-NN/NN-linha-XXX.mp4), copiadas do pod
+          git clone -q --depth 1 --branch kaien-clipes "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" kc
           mkdir -p clipes broll
-          cp lotes/*/clipes-$NN/*.mp4 clipes/
+          for c in kc/clipes-$NN/$NN-linha-*.mp4; do cp "$c" "clipes/${c##*/$NN-}"; done
           gh run download $RI -R ${{ github.repository }} -p "img-$NN-*" -D img
           find img -name '*.jpg' -exec cp {} broll/ \;
           echo "clipes: $(ls clipes | wc -l)  imagens: $(ls broll | wc -l)"
+      - name: Cor da boca das falas (CPU)
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q face-alignment opencv-python-headless numpy
+          python3 motor/boca_cor.py clipes clipes || echo "::warning::cor da boca falhou"
+      - name: Falas do banco (comentário e despedida) no lugar
+        run: |
+          # falas do banco (comentário e despedida): clipe pronto, mesmo texto
+          NN_=$NN python3 - <<'PY'
+          import glob, json, os, re, shutil
+          nn = os.environ["NN_"]
+          norm = lambda t: re.sub(r"[^a-z0-9 ]", "", re.sub(r"^\s*\[[^\]]*\]\s*", "", t).lower()).strip()
+          idx = json.load(open("banco/kaien/indice.json"))
+          L = [l for l in open(glob.glob(f"roteiros/kaien/{nn}-*.txt")[0], encoding="utf-8").read().splitlines() if l.strip()]
+          falta = []
+          for i, l in enumerate(L):
+              if l.lstrip().startswith("["):
+                  continue
+              d = f"clipes/linha-{i:03d}.mp4"
+              s = idx.get(norm(l))
+              if not os.path.exists(d) and s and os.path.exists(f"banco/kaien/{s}.mp4"):
+                  shutil.copy(f"banco/kaien/{s}.mp4", d); print("banco:", i, s)
+              if not os.path.exists(d):
+                  falta.append(i)
+          assert not falta, f"falas sem clipe: {falta}"
+          PY
       - name: Clipes reais grátis para as linhas de b-roll (sem as da monja)
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
