@@ -3,9 +3,10 @@
 Formato: "monte seu controle remoto": construção passo a passo da Central de Controle, comparando com o controle da TV de 52 botões; termina com o passo de segurança. Cartão azul-noite "Step N". Molde do título: comparação do dia a dia + número.
 
 ## Título principal
-My TV Remote Has 52 Buttons. I Built a Better One on My iPhone.
+A Thief Can Hide Your Stolen iPhone in 2 Seconds. Lock This Setting Now.
 
 ## Títulos alternativos (teste A/B)
+0. My TV Remote Has 52 Buttons. I Built a Better One on My iPhone.
 1. Build Your Own iPhone Remote: Only the 5 Buttons You Actually Use (Control Center)
 2. A Thief Can Turn Off Your iPhone's Tracking From the Lock Screen. Lock This Now.
 
@@ -29,7 +30,7 @@ Walt's TV remote has 52 buttons and he uses five. Your iPhone has a remote too, 
 Not affiliated with Apple. Walt is an AI-presented character. On iPhone with a Home button, open Control Center by swiping up from the bottom, and the setting is under Touch ID & Passcode. Menus vary by iPhone model and iOS version.
 
 ⏱️ Chapters
-0:00 52 buttons, I use five
+0:00 A thief, a café table, two seconds
 0:40 Step 1: open the remote
 1:10 Step 2: take out what you don't use
 1:50 Step 3: add the buttons you'll use

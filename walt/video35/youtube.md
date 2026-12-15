@@ -3,9 +3,10 @@
 Formato: encenação de 3 ligações ("ouça comigo"), cada uma vira um cartão "Call 1/2/3"; sem passos numerados. Molde do título: situação cotidiana + virada.
 
 ## Título principal
-Your iPhone Can Answer Strangers for You Now (and Wait on Hold)
+Scammers Call From Numbers You Don't Know. Make Your iPhone Answer First.
 
 ## Títulos alternativos (teste A/B)
+0. Your iPhone Can Answer Strangers for You Now (and Wait on Hold)
 1. 3 Phone Calls Your iPhone Handles Better Than You Think
 2. Stop Waiting on Hold: Let Your iPhone Do It (Hold Assist)
 

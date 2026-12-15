@@ -3,9 +3,10 @@
 Formato: encenação no caixa ("vamos às compras juntos"): três compras (mercado, farmácia, loja online) com Walt de cliente, e no fim a pergunta "é seguro?". Cartão azul-petróleo. Molde do título: cena do cotidiano + pergunta de segurança.
 
 ## Título principal
-Paying With Your iPhone: 3 Checkouts, Step by Step (and Is It Really Safe?)
+Is Paying With Your iPhone Safer Than Your Card? Here's What the Store Sees
 
 ## Títulos alternativos (teste A/B)
+0. Paying With Your iPhone: 3 Checkouts, Step by Step (and Is It Really Safe?)
 1. I Pay for Groceries With My Phone Now. Here's Exactly How (Apple Pay for Beginners)
 2. The Ice Cream Man Behind Me Was Sighing. So I Learned Apple Pay.
 

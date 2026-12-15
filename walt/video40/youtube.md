@@ -3,9 +3,10 @@
 Formato: rotina de domingo em tempo real ("faça comigo", com café): seis passos, cartão "Step N" com o minuto da rotina no rodapé. Molde do título: hábito pessoal + comparação com carro/casa.
 
 ## Título principal
-My 10-Minute Sunday Phone Checkup (I Do It Every Week With Coffee)
+Scam Texts Pile Up Every Week. My 10-Minute Sunday Sweep on the iPhone
 
 ## Títulos alternativos (teste A/B)
+0. My 10-Minute Sunday Phone Checkup (I Do It Every Week With Coffee)
 1. Your Car Gets an Oil Change. Your iPhone Needs This Every Sunday.
 2. Do This Every Sunday and Your iPhone Stays Safe, Fast and Backed Up
 
