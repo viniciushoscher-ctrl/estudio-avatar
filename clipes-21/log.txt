@@ -1,0 +1,2 @@
+[longcat] vídeo 21: 11 falas, 56s de fala, 917s de GPU (16.4 s por s)
+[longcat] total 918s
