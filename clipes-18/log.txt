@@ -1,0 +1,2 @@
+[longcat] vídeo 18: 10 falas, 48s de fala, 757s de GPU (15.6 s por s)
+[longcat] total 758s
