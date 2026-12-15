@@ -2,9 +2,8 @@
 [w: fala-1096] So last month, I made myself a deal. One week. One new feature every day. If it was useless, I'd turn it off and tell you so.
 [w: fala-1097] Here's my honest diary, Monday to Sunday. Some of it surprised me. Some of it, I turned right off.
 [w: fala-1098] And Tuesday's feature fixed a picture of my wife that I thought was ruined forever. Stay for that one.
-[a: card day0] [p: Before Monday  Do you have it?] First, does your phone even have it? Apple Intelligence only works on newer iPhones. The iPhone 15 Pro, and everything from the iPhone 16 on.
-[a: go aisiri] To check, open Settings, and look for Apple Intelligence and Siri. Tap it.
-[a: hl Apple Intelligence] If you see a switch called Apple Intelligence, your phone has it. Turn it on, and the phone downloads what it needs. If you don't see it, your phone can't do this, and that's fine. Everything else on this channel still works for you.
+[a: card day0] [p: Before Monday  Do you have it?] First, does your phone even have it? Apple Intelligence only works on newer iPhones. The iPhone 15 Pro, the 15 Pro Max, and every iPhone 16 and newer.
+[a: card models] How do you know? If you have one of those, and your software is up to date, you have it. You'll notice a new Siri app on your Home Screen, and new tools inside Photos and Mail. If your phone is older, that's fine. Everything else on this channel still works for you.
 [a: card mon] [p: Monday  The letter checker] Monday. I wrote an email to my insurance company. I was a little angry, and I type with two fingers.
 [a: go mailtools] I selected the whole message, and a menu came up with Writing Tools. I tapped it, then tapped Proofread.
 [a: tap Proofread] It fixed my spelling and my commas, and underlined each change, so I could see what it did. There's also a button called Friendly. I tapped it. It took the anger out, and kept the point. My verdict for Monday? Keep.
@@ -18,8 +17,8 @@
 [a: go lockai] Now, when a group chat has thirty messages, the Lock Screen shows a short summary instead. Mary, Tom and Ruth are planning Sunday dinner, Ruth is bringing pie.
 [a: hl Summary] It's mostly right. Once it got a joke wrong, and said my grandson was in trouble. He wasn't. So I read the real messages when it matters. Verdict? Keep, but don't trust it with the important stuff.
 [a: card thu] [p: Thursday  Typing to Siri] Thursday. I don't like talking to my phone in the doctor's waiting room. Everybody hears you.
-[a: go siritype] So I tried typing to Siri. Tap the very bottom edge of the screen twice, quickly. A little box appears with a keyboard. Type what you'd say. Remind me to call the pharmacy at three.
-[a: hl Type to Siri] And Siri does it, quietly. Nobody knows. Verdict? Keep. This one's for every waiting room in America.
+[a: go siritype] So I tried typing to Siri. With the newest software, there's a Siri app. Open it, tap the keyboard, and type what you'd say. Remind me to call the pharmacy at three.
+[a: hl Type to Siri] Tap the button to send it, and Siri does it, quietly. Nobody knows. Verdict? Keep. This one's for every waiting room in America.
 [a: card fri] [p: Friday  The camera that reads] Friday. A flyer at the church for a pancake breakfast. Date, time, address. Normally I'd squint and type it all into my calendar.
 [a: card visual] On my phone, I pressed and held the camera button on the side, pointed it at the flyer, and tapped the button to look. It read the flyer, and offered to add the event to my calendar. One tap. On some iPhones, you start it from the Action button, or from Control Center instead.
 [a: card friverdict] Verdict? Keep. Though I'll admit I still wrote it on the paper calendar too. Old habits.
@@ -35,7 +34,7 @@
 [a: reveal 1] Monday. Select your text, Writing Tools, Proofread.
 [a: reveal 2] Tuesday. Photos, edit, Tools, Clean Up. Circle what you want gone.
 [a: reveal 3] Wednesday. Notification summaries. Handy, but double-check.
-[a: reveal 4] Thursday. Tap the bottom edge twice to type to Siri.
+[a: reveal 4] Thursday. Open the Siri app, and type instead of talking.
 [a: reveal 5] Friday. Hold the camera button, point, and tap to look.
 [a: reveal 6] Saturday. Genmoji, just for fun.
 [w: fala-1104] If your phone has it, try Tuesday first. Find that one picture you thought was ruined.

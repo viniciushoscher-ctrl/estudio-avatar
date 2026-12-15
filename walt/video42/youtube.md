@@ -17,11 +17,11 @@ I Ignored Apple Intelligence for a Year. Then I Tried It for One Week.
 ## Descrição
 Walt ignored Apple Intelligence for a year, figuring it wasn't for people like him. So he tried one feature a day for a week, and kept an honest diary.
 
-• Before Monday: Settings › Apple Intelligence & Siri. It needs iPhone 15 Pro or newer.
+• Before Monday: do you have it? iPhone 15 Pro, 15 Pro Max, or any iPhone 16 and newer, with up-to-date software.
 • Monday, the letter checker: select your text › Writing Tools › Proofread (or Friendly).
 • Tuesday, the eraser: Photos › edit › Tools › Clean Up. Circle what you want gone. Reset brings the original back.
 • Wednesday, the short version: notification summaries on the Lock Screen. Handy, but read the real messages when it matters.
-• Thursday, typing to Siri: type your request quietly instead of speaking.
+• Thursday, typing to Siri: open the Siri app, tap the keyboard, and type your request instead of speaking.
 • Friday, the camera that reads: Visual Intelligence. Point at a flyer and add the event to your calendar.
 • Saturday, just for fun: Genmoji.
 • Sunday, the verdict: five of six kept.
@@ -48,7 +48,7 @@ Not affiliated with Apple. Walt is an AI-presented character. Apple Intelligence
 - Use Writing Tools: https://support.apple.com/guide/iphone/writing-tools-write-improve-summarize-iph6f08da1d2/ios
 - Clean up, extend, and reframe photos: https://support.apple.com/guide/iphone/clean-up-extend-and-reframe-photos-xy0grrlxue5w/ios
 - Summarize notifications and reduce interruptions: https://support.apple.com/guide/iphone/summarize-notifications-reduce-interruptions-iph1fbe7d2b9/ios
-- Turn on and activate Siri: https://support.apple.com/guide/iphone/turn-on-and-activate-siri-iph83aad8922/ios
+- Siri AI: Use the Siri app: https://support.apple.com/guide/iphone/siri-ai-use-the-siri-app-p7ny364ngxlj/ios
 - Learn about what's around you with Visual Intelligence: https://support.apple.com/guide/iphone/learn-visual-intelligence-iph12eb1545e/ios
 - Create your own emoji with Genmoji: https://support.apple.com/guide/iphone/create-your-own-emoji-with-genmoji-iph4e76f5667/ios
 - Apple Intelligence and privacy: https://support.apple.com/guide/iphone/apple-intelligence-and-privacy-iphe3f499e0e/ios
