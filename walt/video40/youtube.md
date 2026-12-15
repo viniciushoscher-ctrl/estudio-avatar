@@ -40,11 +40,11 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 5:05 Recap
 
 📚 Sources
-- Back up iPhone: https://support.apple.com/en-us/108366
+- Back up iPhone: https://support.apple.com/guide/iphone/back-up-iphone-iph3ecf67d29/ios
 - Open and close tabs in Safari: https://support.apple.com/guide/iphone/open-and-close-tabs-iph489b9313f/ios
 - Set up Screen Time for yourself: https://support.apple.com/guide/iphone/set-up-screen-time-for-yourself-iphbfa595995/ios
 - Screen and filter texts: https://support.apple.com/guide/iphone/screen-and-filter-texts-iph203ab0be4/ios
-- Force restart / turn iPhone off and on: https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios
+- Turn iPhone on or off: https://support.apple.com/guide/iphone/turn-iphone-on-or-off-iph841379c3d/ios
 - How to clean your Apple products: https://support.apple.com/en-us/103258
 
 ## Primeiro comentário (fixar)
