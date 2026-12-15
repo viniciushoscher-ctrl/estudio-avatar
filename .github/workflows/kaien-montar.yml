@@ -71,6 +71,15 @@ jobs:
           gh run download $RI -R ${{ github.repository }} -p "img-$NN-*" -D img
           find img -name '*.jpg' -exec cp {} broll/ \;
           echo "clipes: $(ls clipes | wc -l)  imagens: $(ls broll | wc -l)"
+      - name: Alongar até 13:10 (respiro nas linhas de b-roll)
+        run: |
+          pip install -q numpy
+          python3 motor/alongar.py "$ROTEIRO" tempos.json fala.wav 772
+          mkdir -p tp && cp tempos.json tp/tempos.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tempos-${{ env.NN }}
+          path: tp/tempos.json
       - name: Tirar letras inventadas pelo LongCat (corta a faixa de baixo das falas que têm)
         run: |
           pip install -q numpy
