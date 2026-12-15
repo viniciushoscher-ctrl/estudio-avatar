@@ -1,0 +1,522 @@
+{
+ "_doc": "Vídeo 38 — Consultório: cinco pacientes (celular lento/travando).",
+ "telas": {
+  "general": {
+   "title": "General",
+   "de": [
+    "settings",
+    "General"
+   ],
+   "hero": {
+    "ic": "general",
+    "t": "General",
+    "d": "Manage your overall setup and preferences for iPhone, such as software updates, device language, CarPlay, AirDrop, and more."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "About",
+       "ic": "about"
+      },
+      {
+       "l": "Software Update",
+       "ic": "softwareupdate",
+       "go": "swupdate"
+      },
+      {
+       "l": "iPhone Storage",
+       "ic": "storage",
+       "go": "storage"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AppleCare & Warranty",
+       "ic": "applecare"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AirDrop",
+       "ic": "airdrop",
+       "go": "airdrop"
+      },
+      {
+       "l": "AirPlay & Continuity",
+       "ic": "airplay"
+      },
+      {
+       "l": "Picture in Picture",
+       "ic": "pip"
+      },
+      {
+       "l": "Screen Capture",
+       "ic": "screencapture"
+      },
+      {
+       "l": "CarPlay",
+       "ic": "carplay"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AutoFill & Passwords",
+       "ic": "autofill",
+       "go": "autofill"
+      },
+      {
+       "l": "Background App Refresh",
+       "ic": "bgrefresh",
+       "go": "bgrefresh"
+      },
+      {
+       "l": "Date & Time",
+       "ic": "datetime"
+      },
+      {
+       "l": "Dictionary",
+       "ic": "dictionary"
+      },
+      {
+       "l": "Fonts",
+       "ic": "fonts"
+      },
+      {
+       "l": "Keyboard",
+       "ic": "keyboard"
+      },
+      {
+       "l": "Language & Region",
+       "ic": "language"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "TV Provider",
+       "ic": "tv"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "VPN & Device Management",
+       "ic": "vpn"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Legal & Regulatory",
+       "ic": "legal"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Transfer or Reset iPhone",
+       "ic": "transfer"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Shut Down",
+       "blue": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "appswitch": {
+   "nonav": true,
+   "over": "<div style=\"position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#3a4a7a,#141a33 60%,#06070d);filter:saturate(.9)\"></div><div style=\"position:absolute;left:-560px;top:520px;width:760px;height:1640px;border-radius:120px;background:#000;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div style=\"position:absolute;left:60px;right:60px;top:200px;height:260px;border-radius:50px;background:#1C1C1E\"></div><div style=\"position:absolute;left:60px;right:60px;top:520px;height:700px;border-radius:50px;background:#1C1C1E\"></div></div><div style=\"position:absolute;left:260px;top:400px;display:flex;align-items:center;gap:22px\"><img src=\"apps/weather.png\" style=\"width:90px;height:90px;border-radius:22px\"><span style=\"font:600 46px Inter;color:#fff\">Weather</span></div><div data-l=\"Weather card\" style=\"position:absolute;left:205px;top:520px;width:760px;height:1640px;border-radius:120px;overflow:hidden;background:linear-gradient(180deg,#3b6fb0,#7fb2e5);box-shadow:0 30px 90px rgba(0,0,0,.7)\"><div style=\"position:absolute;left:0;right:0;top:180px;text-align:center;color:#fff\"><div style=\"font:500 52px Inter\">My Location</div><div style=\"font:200 200px Inter;line-height:1.1\">--°</div><div style=\"font:500 44px Inter;opacity:.9\">Loading…</div></div><div style=\"position:absolute;left:60px;right:60px;top:760px;height:360px;border-radius:50px;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center\"><div style=\"width:90px;height:90px;border-radius:45px;border:10px solid rgba(255,255,255,.4);border-top-color:#fff\"></div></div></div><svg style=\"position:absolute;left:520px;top:300px\" width=\"130\" height=\"90\" viewBox=\"0 0 26 18\"><path d=\"M3 15L13 4l10 11\" stroke=\"#FFD60A\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "storage": {
+   "title": "iPhone Storage",
+   "de": [
+    "general",
+    "iPhone Storage"
+   ],
+   "html": "<div data-l=\"Storage bar\" class=\"grp\" style=\"padding:44px 48px\"><div style=\"display:flex;justify-content:space-between;font:400 44px Inter\"><span>iPhone</span><span style=\"color:#8E8E93\">121.6 GB of 128 GB Used</span></div><div style=\"display:flex;height:46px;border-radius:12px;overflow:hidden;margin:30px 0 24px;background:#3a3a3c\"><i style=\"width:34%;background:#FFD60A\"></i><i style=\"width:18%;background:#30D158\"></i><i style=\"width:22%;background:#FF453A\"></i><i style=\"width:12%;background:#8E8E93\"></i><i style=\"width:9%;background:#636366\"></i></div><div style=\"display:flex;flex-wrap:wrap;gap:14px 36px;font:400 34px Inter;color:#C7C7CC\"><span><b style=\"display:inline-block;width:22px;height:22px;border-radius:11px;background:#FFD60A;margin-right:10px\"></b>Photos</span><span><b style=\"display:inline-block;width:22px;height:22px;border-radius:11px;background:#30D158;margin-right:10px\"></b>Messages</span><span><b style=\"display:inline-block;width:22px;height:22px;border-radius:11px;background:#FF453A;margin-right:10px\"></b>Apps</span><span><b style=\"display:inline-block;width:22px;height:22px;border-radius:11px;background:#8E8E93;margin-right:10px\"></b>iOS</span><span><b style=\"display:inline-block;width:22px;height:22px;border-radius:11px;background:#636366;margin-right:10px\"></b>System Data</span></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "h": "Recommendations",
+     "rows": [
+      {
+       "l": "Offload Unused Apps",
+       "v": "Enable",
+       "sub": "Save 9.8 GB — apps you don't use are removed, documents and data are kept.",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Photos",
+       "v": "41.2 GB"
+      },
+      {
+       "l": "Messages",
+       "v": "21.8 GB"
+      },
+      {
+       "l": "Facebook",
+       "v": "6.4 GB"
+      },
+      {
+       "l": "Chess Puzzles",
+       "v": "2.1 GB",
+       "sub": "Last Used: Never"
+      },
+      {
+       "l": "Mail",
+       "v": "1.9 GB"
+      }
+     ]
+    }
+   ]
+  },
+  "swupdate": {
+   "title": "Software Update",
+   "de": [
+    "general",
+    "Software Update"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Automatic Updates",
+       "v": "Off"
+      },
+      {
+       "l": "Beta Updates",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iOS 27.2",
+       "sub": "Apple Inc. · 1.4 GB",
+       "nochev": 1,
+       "noic": 1
+      }
+     ],
+     "f": "This update includes bug fixes and security updates for your iPhone. <a>Learn more…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Update Now",
+       "blue": 1,
+       "nochev": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "battery": {
+   "title": "Battery",
+   "de": [
+    "settings",
+    "Battery"
+   ],
+   "hero": {
+    "ic": "battery",
+    "t": "Battery",
+    "d": "View battery usage and activity, check battery health, and manage power settings."
+   },
+   "html": "<div class=\"grp\" style=\"padding:44px 48px\"><div style=\"display:flex;align-items:baseline;gap:24px\"><span style=\"font:700 110px Inter;letter-spacing:-2px\">82%</span><span style=\"font:400 42px Inter;color:#8E8E93\">Last charged to 100% · 6:40 AM</span></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Power Mode",
+       "go": "powermode"
+      },
+      {
+       "l": "Battery Health & Charging",
+       "go": "batthealth"
+      }
+     ]
+    },
+    {
+     "h": "Insights and Suggestions",
+     "l": "Insights",
+     "rows": [
+      {
+       "l": "Display Brightness",
+       "sub": "Turn on Auto-Brightness to save battery"
+      }
+     ]
+    },
+    {
+     "h": "Daily Usage",
+     "l": "Daily Usage",
+     "f": "<div style=\"margin:0 -48px;background:#1C1C1E;border-radius:63px;padding:44px 48px 36px\"><div style=\"display:flex;justify-content:space-between;font:400 40px Inter;color:#C7C7CC\"><span>Last 7 Days</span><span>Average 64%</span></div><div style=\"position:relative;height:420px;margin-top:30px;border-bottom:2px solid #48484A\"><div style=\"position:absolute;left:0;right:110px;top:0;border-top:2px dashed #3A3A3C\"></div><div style=\"position:absolute;right:0;top:-24px;font:400 32px Inter;color:#8E8E93\">100%</div><div style=\"position:absolute;left:0;right:110px;top:210px;border-top:2px dashed #3A3A3C\"></div><div style=\"position:absolute;right:0;top:186px;font:400 32px Inter;color:#8E8E93\">50%</div><div style=\"position:absolute;left:20px;right:140px;bottom:0;top:0;display:flex;justify-content:space-between;align-items:flex-end\"><div style=\"width:72px;height:260px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:294px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:231px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:370px;border-radius:14px 14px 4px 4px;background:#30D158\"></div><div style=\"width:72px;height:277px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:202px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:311px;border-radius:14px 14px 4px 4px;background:#34C759\"></div></div></div><div style=\"display:flex;justify-content:space-between;padding:14px 140px 0 20px;font:500 34px Inter;color:#8E8E93\"><span style=\"width:72px;text-align:center\">M</span><span style=\"width:72px;text-align:center\">T</span><span style=\"width:72px;text-align:center\">W</span><span style=\"width:72px;text-align:center\">T</span><span style=\"width:72px;text-align:center\">F</span><span style=\"width:72px;text-align:center\">S</span><span style=\"width:72px;text-align:center\">S</span></div></div>"
+    },
+    {
+     "rows": [
+      {
+       "l": "View All Battery Usage",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Battery Usage",
+     "l": "Battery Usage",
+     "rows": [
+      {
+       "l": "Facebook",
+       "ic": "L:FB:#5E5CE7",
+       "v": "24%",
+       "nochev": 1
+      },
+      {
+       "l": "Home & Lock Screen",
+       "ic": "homescreen",
+       "v": "15%",
+       "nochev": 1
+      },
+      {
+       "l": "Solitaire",
+       "ic": "L:SO:#16A34B",
+       "v": "12%",
+       "nochev": 1
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "9%",
+       "nochev": 1
+      },
+      {
+       "l": "Safari",
+       "ic": "safari",
+       "v": "7%",
+       "nochev": 1
+      },
+      {
+       "l": "Daily Deals",
+       "ic": "L:DD:#F59E0C",
+       "v": "6%",
+       "nochev": 1
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "4%",
+       "nochev": 1
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "v": "3%",
+       "nochev": 1
+      }
+     ],
+     "f": "Shows proportion of battery used by each app in the last 7 days."
+    }
+   ]
+  },
+  "powermode": {
+   "title": "Power Mode",
+   "de": [
+    "battery",
+    "Power Mode"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Low Power Mode",
+       "tog": 0
+      }
+     ],
+     "f": "Low Power Mode temporarily reduces background activity like downloads and mail fetch until you can fully charge your iPhone."
+    },
+    {
+     "rows": [
+      {
+       "l": "Adaptive Power",
+       "tog": 1
+      }
+     ],
+     "f": "When your usage is higher than usual, Adaptive Power makes small performance adjustments to extend battery life, like lowering display brightness slightly or allowing some activities to take a little longer."
+    },
+    {
+     "rows": [
+      {
+       "l": "Adaptive Power Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Get a notification when Adaptive Power is in use."
+    }
+   ]
+  },
+  "batthealth": {
+   "title": "Battery Health",
+   "de": [
+    "battery",
+    "Battery Health & Charging"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Battery Health",
+       "v": "Normal",
+       "nochev": 1
+      }
+     ],
+     "f": "Your battery is performing as expected. <a>Learn more…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Maximum Capacity",
+       "v": "94%",
+       "nochev": 1
+      }
+     ],
+     "f": "This is a measure of battery capacity relative to when it was new. Lower capacity may result in fewer hours of usage between charges."
+    },
+    {
+     "rows": [
+      {
+       "l": "Cycle Count",
+       "v": "287",
+       "nochev": 1
+      },
+      {
+       "l": "Manufacture Date",
+       "v": "August 2025",
+       "nochev": 1
+      },
+      {
+       "l": "First Use",
+       "v": "September 2025",
+       "nochev": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "patient1": {
+   "titulo": "Patient 1",
+   "emo": "🌀",
+   "corpo": "<b>One app</b> is stuck",
+   "rod": "The phone doctor is in",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#0f3b2c,#03120c)"
+  },
+  "patient2": {
+   "titulo": "Patient 2",
+   "emo": "🧊",
+   "corpo": "The <b>whole phone</b> is frozen",
+   "rod": "The phone doctor is in",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#0f3b2c,#03120c)"
+  },
+  "patient3": {
+   "titulo": "Patient 3",
+   "emo": "📦",
+   "corpo": "Slow, and <b>storage almost full</b>",
+   "rod": "The phone doctor is in",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#0f3b2c,#03120c)"
+  },
+  "patient4": {
+   "titulo": "Patient 4",
+   "emo": "🗓",
+   "corpo": "Last update?<br><b>“Updated?”</b>",
+   "rod": "The phone doctor is in",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#0f3b2c,#03120c)"
+  },
+  "patient5": {
+   "titulo": "Patient 5",
+   "emo": "🔋",
+   "corpo": "Dies by <b>lunchtime</b>",
+   "rod": "The phone doctor is in",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#0f3b2c,#03120c)"
+  },
+  "restart": {
+   "tipo": "lista",
+   "titulo": "Deep restart",
+   "num": true,
+   "itens": [
+    [
+     "Volume Up",
+     "press, let go"
+    ],
+    [
+     "Volume Down",
+     "press, let go"
+    ],
+    [
+     "Side button",
+     "hold until the Apple logo"
+    ]
+   ],
+   "revelar": 1,
+   "rod": "Nothing is erased",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#0f3b2c,#03120c)"
+  },
+  "safe": {
+   "titulo": "Up, down, hold",
+   "emo": "📷",
+   "corpo": "Your pictures and messages<br>are <b>all still there</b>",
+   "rod": "A deep restart erases nothing",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#0f3b2c,#03120c)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "The phone doctor",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "One app stuck",
+     "push its card off the top"
+    ],
+    [
+     "Whole phone frozen",
+     "Vol up, Vol down, hold side"
+    ],
+    [
+     "Storage full",
+     "Offload Unused Apps"
+    ],
+    [
+     "Old software",
+     "Automatic Updates on"
+    ],
+    [
+     "Dies by lunch",
+     "Battery Health < 80%"
+    ]
+   ],
+   "rod": "Five prescriptions, all free",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#0f3b2c,#03120c)"
+  }
+ }
+}

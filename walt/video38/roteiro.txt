@@ -1,0 +1,44 @@
+[w: fala-975] Your iPhone is slow. It freezes. An app won't open, or the screen just sits there while you tap and tap.
+[w: fala-976] Before you drive to the store and spend a thousand dollars on a new one, let's play doctor. Come on into my office.
+[w: fala-977] I'll read the symptom, we'll find out what's wrong, and I'll write the prescription. Five patients today. Most of them go home cured, for free.
+[w: fala-978] And patient number five tells you whether your phone really is too old. That's the one most stores won't tell you.
+[a: card patient1] [p: Patient 1  One app is stuck] Patient number one. One app is acting up. The weather won't load, or the news app shows the same page all morning.
+[a: home] Diagnosis. That app got stuck in the background. It happens. It's not broken, it just needs a fresh start.
+[a: go appswitch] Prescription. Swipe up from the very bottom edge of the screen, and stop in the middle. Your open apps appear, like a deck of cards.
+[a: hl Weather card] Find the card of the app that's misbehaving. Push it up, off the top of the screen, like flicking a crumb off the table.
+[a: home] Now open the app again. Nine times out of ten, it's working. You don't need to do this every day. Only when one app is stuck.
+[a: card patient2] [p: Patient 2  The whole phone is frozen] Patient number two. Worse. The whole phone is frozen. Nothing works. Not even the button to turn it off.
+[a: card restart] Diagnosis. The phone needs a deep restart. Here's the prescription, and you'll want to follow along with the phone in your hand.
+[a: reveal 1] Press the volume up button, and let go.
+[a: reveal 2] Press the volume down button, and let go.
+[a: reveal 3] Then press and hold the button on the side. Keep holding. Ignore the slider that says power off. Keep holding, until you see the Apple logo. Then let go. It takes about ten seconds, and it feels longer.
+[a: card safe] Up, down, hold. That's all. It doesn't erase anything. Your pictures and messages are all there when it comes back.
+[w: fala-979] Up, down, hold. I wrote it on a sticky note on the back of my phone case for a while. No shame in that.
+[w: fala-980] [qr] All five prescriptions are in a workbook you print at home, with a box to tick. Point your camera at this square, if you'd like it.
+[a: card patient3] [p: Patient 3  Storage almost full] Patient number three. The phone is slow, and it keeps saying storage almost full. It won't take pictures, or update.
+[a: go storage] Diagnosis. The closet is stuffed. Open Settings, tap General, and tap iPhone Storage. Give it a moment to count.
+[a: hl Storage bar] The colored bar shows what's filling your phone. Usually it's photos, messages, and apps you haven't opened in years.
+[a: hl Offload Unused Apps] Prescription. If you see a suggestion called Offload Unused Apps, tap Enable. The phone puts away apps you don't use, but keeps your documents and data. If you need one again, tap its icon, and it comes back.
+[p: Settings › General › iPhone Storage] Settings. General. iPhone Storage. Pause here.
+[pausa: 4] [a: hl Messages] Look down the list too. If Messages is big, it's often old videos people sent you. You can review those and delete the ones you don't need. Leave at least a little room free. A phone with a full closet is always a slow phone.
+[a: card patient4] [p: Patient 4  It's been a while] Patient number four. The phone is slow, and when I ask when it was last updated, the patient says, updated?
+[a: go swupdate] Diagnosis. Old software. Apple fixes bugs and speed problems in every update. Open Settings, tap General, and tap Software Update.
+[a: hl Update Now] Prescription. If there's an update waiting, plug the phone in, connect to your home Wi-Fi, and tap Update Now. Then go have lunch. It can take a while.
+[a: hl Automatic Updates] And so you never have to remember again, tap Automatic Updates, and turn them on. The phone will update itself at night, while it's charging.
+[w: fala-981] [quadro] Small things, done once, and your phone feels new. That's what my workbook is about too. The Phone Security Guide.
+[w: fala-982] [quadro] It's for iPhone and Android, printed at home, in big letters. The link is in the first comment, and at the top of the description.
+[a: card patient5] [p: Patient 5  Is it just too old?] And patient number five. The phone dies by lunchtime, and it's slow even after everything we just did.
+[a: go battery] Diagnosis. Let's check the heart. The battery. Open Settings, and tap Battery.
+[a: tap Battery Health & Charging] Tap Battery Health and Charging.
+[a: hl Maximum Capacity] Look at Maximum Capacity. A new battery says one hundred percent. If yours is below eighty, the battery is tired, and a tired battery can make the whole phone slower.
+[a: hl Maximum Capacity] Prescription. That doesn't mean a new phone. A new battery is much cheaper, and Apple or an authorized repair shop can replace it. Many phones feel brand new after that.
+[w: fala-983] So when is it really too old? When it can't get the latest updates anymore. Until then, it's usually the battery, the closet, or one stuck app.
+[a: card summary] [p: Recap  The phone doctor] Here are your prescriptions. Take a picture of your screen.
+[a: reveal 1] One app stuck. Swipe up, push its card off the top.
+[a: reveal 2] Whole phone frozen. Volume up, volume down, hold the side button.
+[a: reveal 3] Storage full. General, iPhone Storage, offload unused apps.
+[a: reveal 4] Old software. Software Update, and turn on Automatic Updates.
+[a: reveal 5] Dies by lunch. Battery Health. Below eighty, ask about a new battery.
+[w: fala-984] Check patient number three tonight. Most phones I see have a stuffed closet.
+[w: fala-985] Tell me below. How old is your iPhone? Let's see who has the oldest one still going strong.
+[w: fala-986] [end] The doctor is out. Talk soon. I'm Walt. Take good care of yourself.
