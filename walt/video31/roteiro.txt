@@ -1,0 +1,66 @@
+[w: fala-765] Somewhere this week, a used iPhone will be sold online with the old owner's photos, messages, and bank app still inside.
+[w: fala-766] Not because anybody was careless. Because nobody told them that a factory reset alone isn't the whole job.
+[w: fala-767] If a new iPhone is coming your way for Christmas, your old one is about to leave the house. A drawer, a grandchild, or a trade-in.
+[w: fala-768] Before it goes, it has to pass my gift box rule. Five things stay home. The phone goes in the box. Stay for number four. Almost everybody skips it.
+[a: card box] [p: The gift box rule  five things stay home] Here's the box. Empty for now. Every time we finish a step, one thing comes out of the phone and stays home with you.
+[a: go settings] [p: #1  Your photos and contacts › a fresh backup] Number one. Your photos, your contacts, your messages. Open Settings. That's the gray icon with the gear.
+[a: go appleacct] Tap your name, right at the very top. It's the line with your picture.
+[a: go icloud] Now tap iCloud.
+[a: go icloudbackup] Then tap iCloud Backup. On some phones it says Back Up This iPhone. Same place.
+[a: hl Back Up Now] Let me say that again. Settings. Your name. iCloud. iCloud Backup. And then, Back Up Now.
+[p: Settings › your name › iCloud › iCloud Backup] Pause here, and write that down if you'd like.
+[pausa: 5] [a: tap Back Up Now] Plug the phone in, stay on your home Wi-Fi, and tap Back Up Now. Then look right under the button. It should say Last successful backup, just now.
+[a: hl Back Up Now] That date is the only thing that matters. If it says today, everything you care about is safe, and your new iPhone can pull it all back in during setup.
+[w: fala-769] [a: reveal 1] There you go. Your photos and your people just stayed home. One thing out of the box.
+[a: card quickstart] And here's a little secret. If both phones are sitting right next to each other, the new one can copy the old one directly. Apple calls that Quick Start. You just hold them close and follow the screen.
+[a: hl Back Up Now] Now, what if the backup won't finish? Usually it's because your free iCloud space is full. Don't panic, and don't pay for anything yet. A store employee, or your son or daughter, can copy the phone to a computer instead. The point is simple. Don't erase a phone that hasn't been copied somewhere.
+[w: fala-770] Number two is the one nobody thinks of. It isn't inside the phone at all. It's on your wrist, or in your ears.
+[a: go settings] [p: #2  Your watch and your plan] If you wear an Apple Watch, open the Watch app on your old phone, tap All Watches at the top, tap the little i next to your watch, and choose Unpair before you go any further.
+[a: hl General] Same for AppleCare. If you paid for a plan on the old phone, it doesn't move by itself. You can find it in Settings, General, AppleCare and Warranty.
+[a: go general] Let's look. Tap General.
+[a: hl AppleCare & Warranty] Here it is. AppleCare and Warranty. If you see a plan in there, call Apple, or ask at the store, and they can cancel it or move it.
+[w: fala-771] [qr] This square opens a workbook you print at home. Every step today has a box to tick. Point your camera whenever you like.
+[w: fala-772] [a: reveal 2] Take your time. When you come back, we're on number three. That's the big one.
+[a: root] [p: #3  Your Apple Account › Sign Out] Number three. Your Apple Account. This is your name, your iCloud, your Find My, all tied to this phone.
+[a: go appleacct] Tap your name again, at the top of Settings.
+[a: hl Sign Out] Now scroll all the way to the bottom. Past everything. You'll find Sign Out, written in red.
+[p: Settings › your name › Sign Out] Settings. Your name. Scroll down. Sign Out. Pause here.
+[pausa: 5] [a: tap Sign Out] When you tap it, newer iPhones ask a question. Erase this iPhone, or Sign Out But Don't Erase.
+[a: hl Erase This iPhone] Here's my advice. If the phone is leaving your hands for good, choose the one that signs out and erases. If you just want to sign out today and erase tomorrow, choose the other one. Both are fine, as long as you finish the job.
+[a: hl Sign out of iCloud and Store] If it asks which account, choose the one that signs you out of iCloud and Store. Then type your Apple Account password when it asks.
+[w: fala-773] Why does this matter so much? While you're signed in, that phone is still locked to you. Activation Lock. Nobody else can really use it.
+[a: hl Find My] It also turns off Find My for that phone. That way, it stops showing up on your map, and you won't get a scare one day when your old phone pops up across town in a stranger's pocket.
+[w: fala-774] [a: reveal 3] Sign out first, and the next person gets a clean phone instead of a brick. Three things out of the box.
+[a: card guide] [p: The Phone Security Guide] Quick word while we're here. Everything I'm showing you, and a lot more, is in my workbook, The Phone Security Guide.
+[w: fala-775] [quadro] It's a workbook you print at home, for iPhone and for Android. Every step has a little box to tick.
+[w: fala-776] [quadro] The link is in the first comment, and at the top of the description.
+[a: root] [p: #4  Everything else › Erase All Content and Settings] Now, number four. The one almost everybody skips. People sign out, and think they're done. They're not.
+[a: go general] Your text messages, your notes, your saved passwords, your bank app. They're still sitting on the phone. Let's sweep them out. Tap General.
+[a: hl Transfer or Reset iPhone] Scroll all the way down to Transfer or Reset iPhone, near the bottom.
+[a: go transferreset] Tap it. You'll see two big choices at the top, and two words at the bottom.
+[a: hl Erase All Content and Settings] The one we want is at the very bottom. Erase All Content and Settings.
+[p: Settings › General › Transfer or Reset iPhone › Erase All Content and Settings] Let me say that again. Settings. General. Transfer or Reset iPhone. Erase All Content and Settings.
+[pausa: 5] [a: tap Erase All Content and Settings] Tap it. It'll show you a list of what it's about to remove. Apps, data, your Apple Account, Find My.
+[a: go erasedone] Tap Continue, type your passcode, and let it work. The phone goes dark, shows the Apple logo, and comes back saying Hello, in a lot of languages.
+[a: go erasedone] This can take a few minutes. Go pour a cup of coffee. Don't unplug it, and don't press the buttons while it's working. A long time is normal. A phone full of photos has a lot to sweep.
+[w: fala-777] When you see that Hello screen, that's a brand-new phone. Nothing of yours is left in it. Four things out of the box.
+[w: fala-778] [a: reveal 4] One more warning. Don't skip back to number three. Sign out first, then erase. In that order. Write it big.
+[a: card order] Here's why the order matters. If you erase first and the phone still asks for your Apple Account later, it's because Activation Lock is still on. Signing out first keeps that from happening.
+[w: fala-779] Number five is a little bit hidden, and it lives on your new phone, not the old one.
+[a: go settings] [p: #5  Your list of trusted devices] Open Settings on your new iPhone, and tap your name at the top.
+[a: go appleacct] Now scroll down past iCloud and Family. At the bottom, you'll see a list of every device signed in with your account.
+[a: hl Walt's Old iPhone] If the old phone is still on that list, tap it.
+[a: go olddevice] Then tap Remove from Account, in red, at the bottom.
+[p: Settings › your name › your old iPhone › Remove from Account] Settings. Your name. Your old iPhone. Remove from Account.
+[pausa: 5] [a: tap Remove from Account] Now your account only trusts the phones you actually own. If it was the old one getting your verification codes, this makes sure those codes stop going to it.
+[w: fala-780] [a: reveal 5] Five things out. Your photos, your watch, your account, your messages, and your trusted list. Now the phone goes in the box.
+[a: card sim] One small extra. If your old phone has a little card in its side, the SIM card, take it out before the phone leaves. Most new iPhones use an eSIM instead, and your carrier can move the number for you.
+[a: card sim] And if the old phone is going to someone with an Android phone, not an iPhone, there's one more tiny step. Turn off iMessage in Settings, Apps, Messages, before you erase. Otherwise your texts can get lost for a little while.
+[a: card summary] [p: Recap  The gift box rule] Let's put it all on one card. Number one. Back Up Now, and check the date says today.
+[a: reveal 2] Number two. Unpair the watch, and sort out AppleCare. Number three. Sign Out, from the bottom of your name.
+[a: reveal 4] Number four. Erase All Content and Settings, in General. Then wait for the Hello screen.
+[a: reveal 5] Number five. Remove the old phone from your account list on the new one.
+[w: fala-781] If it's going to a grandchild, they'll thank you. If it's going to a stranger, they'll never know how close they came.
+[w: fala-782] Tell me below. Where is your old phone going this Christmas? A drawer, a trade-in, or somebody you love? I read every comment.
+[w: fala-783] And if there's a drawer of old phones at your house, you know what to do this weekend.
+[w: fala-784] [end] Merry Christmas, from my workshop to your kitchen table. I'm Walt. Take good care of yourself.

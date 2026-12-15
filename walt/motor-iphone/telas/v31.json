@@ -1,0 +1,484 @@
+{
+"_doc": "Vídeo 31 — Before your old iPhone leaves the house (gift box rule).",
+"telas": {
+"icloud": {
+"title": "iCloud",
+"de": [
+"appleacct",
+"iCloud"
+],
+"html": "<div class=\"grp\" data-l=\"iCloud storage\" style=\"padding:44px 52px 46px\"><div style=\"display:flex;justify-content:space-between;align-items:baseline\"><span style=\"font:600 51px Inter\">iCloud</span><span style=\"font:400 44px Inter;color:#8E8E93\">4.9 GB of 5 GB used</span></div><div style=\"display:flex;height:34px;border-radius:10px;overflow:hidden;background:#38383A;margin-top:30px\"><i style=\"width:61%;background:#FFD60A\"></i><i style=\"width:27%;background:#BF5AF2\"></i><i style=\"width:7%;background:#FF9F0A\"></i><i style=\"width:3%;background:#0A84FF\"></i></div><div style=\"display:flex;gap:34px;font:400 36px Inter;color:#8E8E93;margin-top:22px\"><span><b style=\"color:#FFD60A\">●</b> Photos</span><span><b style=\"color:#BF5AF2\">●</b> Backups</span><span><b style=\"color:#FF9F0A\">●</b> Documents</span><span><b style=\"color:#0A84FF\">●</b> Mail</span></div><div style=\"border-top:2px solid #38383A;margin-top:34px;padding-top:30px;display:flex;gap:26px;align-items:flex-start\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\" style=\"flex:none;margin-top:4px\"><path d=\"M10 1L19 18H1z\" fill=\"#FF9F0A\"/><path d=\"M10 7v5\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"10\" cy=\"15\" r=\"1.2\" fill=\"#000\"/></svg><div><div style=\"font:600 46px Inter\">Not Enough Storage</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:6px;line-height:1.3\">This iPhone cannot be backed up because there is not enough iCloud storage available.</div></div></div></div><div class=\"gap\" style=\"height:40px\"></div>",
+"groups": [
+{
+"rows": [
+{
+"l": "Manage Storage",
+"noic": 1
+}
+]
+},
+{
+"h": "Saved to iCloud",
+"rows": [
+{
+"l": "Photos",
+"ic": "photos",
+"v": "Off",
+"go": "icloudphotos"
+},
+{
+"l": "iCloud Drive",
+"ic": "icloud",
+"v": "On"
+},
+{
+"l": "iCloud Mail",
+"ic": "mail",
+"v": "On"
+},
+{
+"l": "Passwords",
+"ic": "passwords",
+"v": "On"
+},
+{
+"l": "Notes",
+"ic": "notes",
+"v": "On"
+},
+{
+"l": "Messages",
+"ic": "messages",
+"v": "Off"
+},
+{
+"l": "See All",
+"go": "icloudall"
+}
+]
+},
+{
+"h": "Device Backups",
+"rows": [
+{
+"l": "iCloud Backup",
+"ic": "icloud",
+"v": "Off",
+"go": "icloudbackup"
+}
+]
+},
+{
+"rows": [
+{
+"l": "Upgrade to iCloud+",
+"blue": 1
+}
+],
+"f": "Get more storage, plus features like Private Relay and Hide My Email."
+},
+{
+"rows": [
+{
+"l": "Advanced Data Protection",
+"v": "Off"
+},
+{
+"l": "Access iCloud Data on the Web",
+"tog": 1
+}
+]
+}
+]
+},
+"icloudbackup": {
+"title": "iCloud Backup",
+"de": [
+"icloud",
+"iCloud Backup"
+],
+"hero": {
+"t": "iCloud Backup",
+"d": "Automatically back up your iPhone so you can restore your data if this iPhone is lost, damaged, or replaced. <a>Learn more…</a>"
+},
+"html": "<style>#s-icloudbackup .pull{margin-top:-86px}#s-icloudbackup .bar{display:none}#s-icloudbackup:has([data-vk=\"bk|prog\"]:not(:empty)) .last{display:none}#s-icloudbackup:has([data-vk=\"bk|prog\"]:not(:empty)) .bar{display:block}</style>",
+"tapa": {
+"Back Up Now": {
+"vk": {
+"bk|prog": "Backing Up… About 10 minutes remaining"
+}
+}
+},
+"groups": [
+{
+"rows": [
+{
+"l": "Back Up This iPhone",
+"tog": 0,
+"vk_on": {
+"icloud|iCloud Backup": "On"
+}
+}
+],
+"f": "Automatically back up your iPhone, such as accounts, documents, Health data, Home configuration, and settings, when this iPhone is connected to power, locked, and on Wi-Fi."
+},
+{
+"rows": [
+{
+"l": "Back Up Over Cellular",
+"tog": 0
+}
+],
+"f": "Back up when Wi-Fi isn’t available. Cellular data charges may apply."
+},
+{
+"rows": [
+{
+"l": "Back Up Now",
+"blue": 1
+}
+]
+},
+{
+"cls": "pull",
+"l": "Last successful backup",
+"f": "<span class=\"last\">Last successful backup: March 14, 2024 at 2:14 AM</span><span class=\"bar\"><span style=\"display:block;height:16px;border-radius:8px;background:#38383A;margin:6px 0 16px;overflow:hidden\"><i style=\"display:block;width:12%;height:100%;background:#0A84FF\"></i></span><span data-vk=\"bk|prog\"></span></span>"
+},
+{
+"h": "All Device Backups",
+"rows": [
+{
+"l": "Walt’s iPhone",
+"ic": "iphone",
+"sub": "This iPhone · 4.2 GB"
+}
+]
+}
+]
+},
+"appleacct": {
+"title": "Apple Account",
+"acct": true,
+"de": [
+"settings",
+"Walt Harper"
+],
+"groups": [
+{
+"rows": [
+{
+"l": "Personal Information",
+"ic": "person"
+},
+{
+"l": "Sign-In & Security",
+"ic": "key",
+"go": "signin"
+},
+{
+"l": "Payment & Shipping",
+"ic": "card",
+"v": "Visa"
+},
+{
+"l": "Subscriptions",
+"ic": "subs",
+"go": "subs"
+}
+]
+},
+{
+"rows": [
+{
+"l": "iCloud",
+"ic": "icloud",
+"v": "50 GB",
+"go": "icloud"
+},
+{
+"l": "Family",
+"ic": "family",
+"v": "Set Up"
+},
+{
+"l": "Find My",
+"ic": "findmy",
+"go": "findmy"
+},
+{
+"l": "Media & Purchases",
+"ic": "media"
+},
+{
+"l": "Sign in with Apple",
+"ic": "siwa"
+}
+]
+},
+{
+"h": "Devices",
+"rows": [
+{
+"l": "Walt's iPhone",
+"ic": "iphone",
+"sub": "This iPhone 17"
+},
+{
+"l": "Walt's Old iPhone",
+"ic": "iphone",
+"sub": "iPhone 12",
+"go": "olddevice"
+}
+]
+},
+{
+"rows": [
+{
+"l": "Sign Out",
+"red": 1,
+"noic": 1,
+"go": "signout"
+}
+]
+}
+]
+},
+"signout": {
+"title": "",
+"abre": "show",
+"de": [
+"appleacct",
+"Sign Out"
+],
+"html": "<div style=\"text-align:center;margin:60px 70px 0\"><div style=\"font:700 70px Inter\">Sign Out?</div><div style=\"font:400 44px Inter;color:#8E8E93;margin-top:30px;line-height:1.35\">Signing out turns off <span data-l=\"Find My\" style=\"color:#fff\">Find My</span> and Activation Lock for this iPhone.</div></div>",
+"groups": [
+{
+"rows": [
+{
+"l": "Erase This iPhone",
+"blue": 1,
+"noic": 1
+},
+{
+"l": "Sign Out But Don't Erase",
+"blue": 1,
+"noic": 1
+}
+]
+},
+{
+"h": "Account",
+"rows": [
+{
+"l": "Sign out of iCloud and Store",
+"ck": 1,
+"noic": 1
+},
+{
+"l": "Sign out of iCloud",
+"ck": 0,
+"noic": 1
+}
+]
+},
+{
+"rows": [
+{
+"l": "Cancel",
+"blue": 1,
+"noic": 1
+}
+]
+}
+]
+},
+"transferreset": {
+"title": "Transfer or Reset iPhone",
+"de": [
+"general",
+"Transfer or Reset iPhone"
+],
+"html": "<div class=\"grp\" style=\"padding:70px 60px;text-align:center\"><svg width=\"190\" height=\"190\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.4\"><rect x=\"3\" y=\"4\" width=\"7\" height=\"14\" rx=\"1.6\"/><rect x=\"14\" y=\"4\" width=\"7\" height=\"14\" rx=\"1.6\"/><path d=\"M10.5 11h3M12.5 9.5 14 11l-1.5 1.5\"/></svg><div style=\"font:700 58px Inter;margin-top:30px\">Prepare for New iPhone</div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:24px;line-height:1.35\">Make sure everything is ready to transfer to a new iPhone, even if you don’t currently have enough iCloud storage to back up.</div><div class=\"btnb\" style=\"margin:50px auto 0;width:520px\">Get Started</div></div>",
+"groups": [
+{
+"rows": [
+{
+"l": "Reset",
+"blue": 1,
+"noic": 1
+},
+{
+"l": "Erase All Content and Settings",
+"blue": 1,
+"noic": 1,
+"go": "erasecheck"
+}
+]
+}
+]
+},
+"erasecheck": {
+"title": "Erase This iPhone",
+"de": [
+"transferreset",
+"Erase All Content and Settings"
+],
+"intro": "This will remove:",
+"groups": [
+{
+"rows": [
+{
+"l": "Apps & Data",
+"ic": "apps"
+},
+{
+"l": "Apple Account",
+"ic": "person",
+"sub": "walt@example.com"
+},
+{
+"l": "Find My",
+"ic": "findmy",
+"sub": "Find My and Activation Lock will be turned off."
+}
+]
+},
+{
+"rows": [
+{
+"l": "Continue",
+"blue": 1,
+"noic": 1,
+"go": "erasedone"
+}
+]
+}
+]
+},
+"erasedone": {
+"title": "",
+"nonav": true,
+"abre": "show",
+"bg": "#000",
+"html": "<div style=\"position:absolute;left:0;right:0;top:0;height:2532px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(90% 60% at 50% 45%,#1b2a4a,#000)\"><div style=\"font:300 230px Inter;color:#fff;letter-spacing:-6px\">hello</div><div style=\"font:400 50px Inter;color:#8E8E93;margin-top:120px\">Swipe up to open</div></div>"
+},
+"olddevice": {
+"title": "Walt's Old iPhone",
+"de": [
+"appleacct",
+"Walt's Old iPhone"
+],
+"html": "<div style=\"text-align:center;margin:30px 0 40px\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#8E8E93\" stroke-width=\"1.2\"><rect x=\"6.5\" y=\"2\" width=\"11\" height=\"20\" rx=\"2.4\"/></svg><div style=\"font:700 56px Inter;margin-top:20px\">Walt's Old iPhone</div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:10px\">iPhone 12</div></div>",
+"groups": [
+{
+"h": "Device Info",
+"rows": [
+{
+"l": "Model",
+"v": "iPhone 12",
+"nochev": 1
+},
+{
+"l": "Version",
+"v": "iOS 18.6",
+"nochev": 1
+}
+]
+},
+{
+"f": "This device is trusted and can receive Apple Account verification codes.",
+"rows": [
+{
+"l": "Remove from Account",
+"red": 1,
+"noic": 1
+}
+]
+}
+],
+"tapa": {
+"Remove from Account": {
+"alert": {
+"t": "Remove Walt's Old iPhone?",
+"m": "It will no longer be able to receive verification codes.",
+"b": [
+"!Remove",
+"Cancel"
+]
+}
+}
+}
+}
+},
+"cartoes": {
+"box": {
+"titulo": "The gift box rule",
+"emo": "🎁",
+"corpo": "Five things <b>stay home</b>.<br>Only the empty phone goes in the box.",
+"rod": "Back up · Watch & AppleCare · Sign Out · Erase · Trusted list"
+},
+"quickstart": {
+"titulo": "Quick Start",
+"emo": "📲",
+"corpo": "Put the <b>new</b> iPhone next to the <b>old</b> one.<br>Follow the screen. It copies everything over.",
+"rod": "Both phones on Wi-Fi and Bluetooth, plugged in"
+},
+"order": {
+"tipo": "lista",
+"titulo": "The order matters",
+"num": true,
+"itens": [
+[
+"Back Up Now",
+"today's date"
+],
+[
+"Sign Out",
+"your name › bottom"
+],
+[
+"Erase All Content and Settings",
+"General › Transfer or Reset"
+]
+],
+"rod": "Sign out FIRST, then erase"
+},
+"sim": {
+"titulo": "The little card",
+"emo": "💳",
+"corpo": "Take out the <b>SIM card</b>.<br>Going to Android? Turn off <b>iMessage</b> first.",
+"rod": "Settings › Apps › Messages › iMessage"
+},
+"summary": {
+"tipo": "lista",
+"titulo": "The gift box rule",
+"sub": "Five things stay home",
+"num": true,
+"revelar": 1,
+"itens": [
+[
+"Back Up Now",
+"date says today"
+],
+[
+"Watch & AppleCare",
+"unpaired · sorted"
+],
+[
+"Sign Out",
+"from your name"
+],
+[
+"Erase All Content and Settings",
+"Hello screen"
+],
+[
+"Old iPhone",
+"removed from account"
+]
+],
+"rod": "Sign out FIRST, then erase"
+}
+},
+"fundo": "radial-gradient(110% 90% at 50% 25%,#5a1d1d,#1a0707)"
+}
