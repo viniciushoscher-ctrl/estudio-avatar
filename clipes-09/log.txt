@@ -1,0 +1,2 @@
+[longcat] vídeo 09: 8 falas, 37s de fala, 605s de GPU (16.2 s por s)
+[longcat] total 606s
