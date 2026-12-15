@@ -1,0 +1,64 @@
+[w: fala-795] Two in the morning. Your phone buzzes on the nightstand. It's an app telling you there's a sale on patio furniture.
+[w: fala-796] You turn it off, and then you lie awake thinking. What if my daughter calls tonight, and I miss it?
+[w: fala-797] That worry is the reason most of us never silence our phones at night. So we sleep badly instead.
+[w: fala-798] Tonight I'm answering the five questions people ask me most about a phone at night. Question four is the one that lets you sleep. Don't miss it.
+[a: card q1] [p: Question 1  How do I make it quiet at night?] Question one. How do I make the phone quiet at night, without turning it off?
+[a: go settings] The answer is called Do Not Disturb. Open Settings. That's the gray icon with the gear.
+[a: go focus] Scroll down a little, and tap Focus. It has a purple moon on it.
+[a: go dnd] Now tap Do Not Disturb. It's usually the first one on the list.
+[a: hl Set a Schedule] Look for Set a Schedule. On some phones it's called Add Schedule. Same thing.
+[p: Settings › Focus › Do Not Disturb › Set a Schedule] Settings. Focus. Do Not Disturb. Set a Schedule. Pause here, and copy that down.
+[pausa: 5] [a: tap Set a Schedule] Tap it, then tap Time. That's how we tell the phone, every night, go quiet at a certain hour, and wake up at another.
+[a: go dndtime] I picked ten at night to seven in the morning. Pick whatever matches your bedtime. And make sure the switch at the top is green.
+[w: fala-799] There you go. Every night at ten, the phone goes quiet all by itself. You don't have to remember a thing.
+[a: card moon] And here's how you'll know it's working. A little moon shows up at the top of the screen, and on the lock screen it says Do Not Disturb.
+[a: card moon] Now, two things people worry about. First, your alarm clock. Your morning alarm still rings in Do Not Disturb. Always. It's not a notification, it's an alarm, and the phone treats it differently.
+[a: card moon] Second, you don't lose anything. Every text and every notification that came in quietly is waiting for you in the morning. Just swipe up on the lock screen, and there they are. The phone just didn't wake you up for them.
+[w: fala-800] Now, I can hear some of you already. Walt, that's exactly what scares me. What about my kids?
+[a: card q2] [p: Question 2  What if my family calls at night?] That's question two. What if my son or daughter calls in the middle of the night?
+[a: go dnd] Go back to the Do Not Disturb screen. Near the top, you'll see People. Tap it.
+[a: go dndpeople] This screen decides who can still reach you, even while the phone is quiet.
+[a: hl Calls From] Find the line that says Calls From. Tap it, and choose Favorites.
+[a: go callsfrom] Favorites means the handful of people you've starred in your phone. Your children, your sister, your doctor. Nobody else.
+[a: check Favorites] Settings. Focus. Do Not Disturb. People. Calls From. Favorites.
+[p: Settings › Focus › Do Not Disturb › People › Calls From › Favorites] Here it is, all in one line. Take your time.
+[pausa: 5] Now, if your phone looks a little different, maybe it says Allow Calls From, or Also Allow. That's alright. Look for the word Calls, and pick Favorites.
+[w: fala-801] [qr] Every step from tonight is in a workbook you print at home. If you'd like it, point your camera at this square.
+[w: fala-802] When you're done, come right back. Because we still haven't put anybody on that Favorites list.
+[a: home] Let's do it. Go to your Home Screen, and open the green Phone app.
+[a: go phonefav] At the bottom, tap Favorites. It has a little star.
+[a: tap Add] At the top, tap the plus sign. Your contacts open up. Pick your daughter, then pick Call.
+[a: go phonefav] That's it. She's on the list. Do the same for anybody you'd want to hear from at three in the morning. Keep it short. Four or five people.
+[a: go phonefav] And here's a little bonus. Those same Favorites show up first whenever you open the Phone app. So it's also the quickest way to call the people you call most. Two taps, and you're talking to your daughter.
+[a: card q3] [p: Question 3  What if it's an emergency?] Question three. What if somebody who's not on my list has an emergency? A neighbor. A hospital. A grandchild calling from a friend's phone.
+[a: go dndpeople] Go back to the People screen in Do Not Disturb. Under Calls From, there's a switch called Allow Repeated Calls.
+[a: on Allow Repeated Calls] Turn it on, so it's green. Here's what it does. If anybody calls twice within three minutes, the second call rings out loud.
+[w: fala-803] Think about it. A salesman calls once and gives up. Somebody in real trouble calls right back. Now that second call wakes you.
+[w: fala-804] It's a small switch, but it's the one I'd want on my mother's phone.
+[a: card guide] [p: The Phone Security Guide] A quick word, while we're on the subject of sleeping well.
+[w: fala-805] [quadro] My workbook, The Phone Security Guide, is the kind you print at home and keep by the phone.
+[w: fala-806] [quadro] It's for iPhone and Android, with a box to tick for every step. The link is in the first comment, and at the top of the description.
+[a: card q4] [p: Question 4  Can one person always get through?] Question four. The one that lets you sleep. Can one person always get through, no matter what? Calls and texts?
+[a: home] Yes. Apple calls it Emergency Bypass, and it lives somewhere strange. Not in Settings. In your Contacts. Open the Phone app again.
+[a: go contactcard] Tap Contacts at the bottom, and find the person. Let's say your daughter, Mary. Tap her name, then tap Edit in the top corner.
+[a: hl Ringtone] Scroll down a little, and tap Ringtone.
+[a: go ringtone] Right at the top, you'll see Emergency Bypass.
+[a: on Emergency Bypass] Turn it on. Now Mary's calls ring out loud, even when the phone is quiet, and even when the little switch on the side is set to silent.
+[p: Phone › Contacts › name › Edit › Ringtone › Emergency Bypass] Phone. Contacts. Her name. Edit. Ringtone. Emergency Bypass. Pause here.
+[pausa: 5] [a: tap Done] Tap Done at the top, and then Done again on her contact card. If you skip that last Done, the phone forgets everything you just did.
+[a: hl Text Tone] Right under Ringtone, there's Text Tone. It has its own Emergency Bypass. Turn that on too, if you want her text messages to come through at night as well.
+[w: fala-807] I'd only give that to one or two people. Somebody who wouldn't text you at midnight unless it really mattered.
+[w: fala-808] That's the one. Now you can turn the noise down, and still be the first to know.
+[a: card q5] [p: Question 5  How do I turn it off?] Question five. How do I turn it off when I want to, and what's that moon?
+[a: card cc] Swipe down from the top right corner of the screen. That's Control Center. You'll see a button that says Focus, or a little moon.
+[a: card cc] Tap it once, and Do Not Disturb turns on or off right now. Handy for a doctor's appointment, a movie, or church on Sunday morning.
+[a: go focus] And one more thing in Settings, Focus. There's a switch called Share Across Devices. If you have an iPad too, leave it on, and the iPad goes quiet at the same time.
+[a: go focus] You'll also see a Focus called Sleep on that list. It's a cousin of Do Not Disturb that follows the bedtime you set in the Health app, and it dims your lock screen. If you already use it, every answer tonight works the same way there. Just tap Sleep instead of Do Not Disturb.
+[w: fala-809] [a: card summary] Alright. Five questions, five answers, one card. Let's go through it quickly.
+[a: reveal 2] Number one. A schedule in Do Not Disturb. Number two. Calls from Favorites, and you fill that Favorites list in the Phone app.
+[a: reveal 4] Number three. Allow Repeated Calls. Number four. Emergency Bypass, inside the contact, for one or two people.
+[a: reveal 5] Number five. Control Center, for the moon, whenever you want it.
+[w: fala-810] Tonight, put your phone on the nightstand like always. The difference is, it'll only wake you for the people who matter.
+[w: fala-811] Tell me below. What's the silliest thing your phone ever woke you up for? I read every comment.
+[w: fala-812] And if you've got a question for the next one of these, leave it down there too.
+[w: fala-813] [end] Sleep well tonight. I'm Walt. Take good care of yourself.

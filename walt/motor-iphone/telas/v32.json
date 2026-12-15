@@ -1,0 +1,425 @@
+{
+"_doc": "Vídeo 32 — Caixa de perguntas: celular à noite (Do Not Disturb).",
+"telas": {
+"focus": {
+"title": "Focus",
+"de": [
+"settings",
+"Focus"
+],
+"navR": "+",
+"groups": [
+{
+"rows": [
+{
+"l": "Do Not Disturb",
+"ic": "focus",
+"v": "On",
+"go": "dnd"
+},
+{
+"l": "Personal",
+"ic": "person",
+"v": "Set Up"
+},
+{
+"l": "Sleep",
+"ic": "focus",
+"v": "Set Up"
+},
+{
+"l": "Work",
+"ic": "general",
+"v": "Set Up"
+}
+]
+},
+{
+"f": "Focus lets you customize your device and silence calls and notifications. Turn it on and off in Control Center.",
+"rows": [
+{
+"l": "Share Across Devices",
+"tog": 1
+}
+]
+},
+{
+"rows": [
+{
+"l": "Focus Status",
+"v": "On"
+}
+]
+}
+]
+},
+"dnd": {
+"title": "Do Not Disturb",
+"de": [
+"focus",
+"Do Not Disturb"
+],
+"html": "<div style=\"text-align:center;margin:10px 0 40px\"><div style=\"width:180px;height:180px;border-radius:50%;background:#5E5CE6;margin:0 auto;display:flex;align-items:center;justify-content:center\"><svg width=\"100\" height=\"100\" viewBox=\"0 0 24 24\"><path d=\"M15 3a9 9 0 1 0 6 15.5A8 8 0 0 1 15 3z\" fill=\"#fff\"/></svg></div></div>",
+"groups": [
+{
+"h": "Allow Notifications",
+"rows": [
+{
+"l": "People",
+"v": "None allowed",
+"go": "dndpeople"
+},
+{
+"l": "Apps",
+"v": "None allowed"
+}
+]
+},
+{
+"rows": [
+{
+"l": "Focus Status",
+"v": "On"
+},
+{
+"l": "Intelligent Breakthrough & Silencing",
+"v": "Off"
+}
+]
+},
+{
+"h": "Customize Screens",
+"rows": [
+{
+"l": "Lock Screen",
+"v": "Dim"
+}
+]
+},
+{
+"h": "Set a Schedule",
+"f": "Have this Focus turn on automatically at a set time, location, or while using a certain app.",
+"rows": [
+{
+"l": "Set a Schedule",
+"blue": 1,
+"noic": 1,
+"go": "dndtime"
+}
+]
+}
+]
+},
+"dndtime": {
+"title": "Time",
+"de": [
+"dnd",
+"Set a Schedule"
+],
+"navR": "Done",
+"groups": [
+{
+"rows": [
+{
+"l": "Schedule",
+"tog": 1
+}
+]
+},
+{
+"rows": [
+{
+"l": "From",
+"v": "10:00 PM",
+"nochev": 1
+},
+{
+"l": "To",
+"v": "7:00 AM",
+"nochev": 1
+}
+]
+},
+{
+"h": "Repeat",
+"rows": [
+{
+"l": "Every Day",
+"v": "S M T W T F S",
+"nochev": 1
+}
+]
+}
+]
+},
+"dndpeople": {
+"title": "People",
+"de": [
+"dnd",
+"People"
+],
+"groups": [
+{
+"h": "Allow Notifications From",
+"rows": [
+{
+"l": "Add People",
+"blue": 1,
+"noic": 1
+}
+]
+},
+{
+"h": "Also Allow",
+"rows": [
+{
+"l": "Calls From",
+"v": "Favorites",
+"go": "callsfrom"
+},
+{
+"l": "Allow Repeated Calls",
+"tog": 0
+}
+],
+"f": "When enabled, a second call from the same person within three minutes will not be silenced."
+}
+]
+},
+"callsfrom": {
+"title": "Calls From",
+"de": [
+"dndpeople",
+"Calls From"
+],
+"groups": [
+{
+"rows": [
+{
+"l": "Everyone",
+"ck": 0,
+"noic": 1
+},
+{
+"l": "Allowed People Only",
+"ck": 1,
+"noic": 1
+},
+{
+"l": "Favorites",
+"ck": 0,
+"noic": 1,
+"vk_on": {
+"dndpeople|Calls From": "Favorites"
+}
+},
+{
+"l": "All Contacts",
+"ck": 0,
+"noic": 1
+}
+]
+}
+],
+"intro": "Allow incoming calls from:"
+},
+"phonefav": {
+"app": "Phone",
+"nonav": true,
+"html": "<div style=\"padding:0 60px\"><div style=\"display:flex;justify-content:space-between;align-items:center;margin:10px 0 30px\"><span style=\"font:700 92px Inter\">Favorites</span><span data-l=\"Add\" style=\"font:400 90px Inter;color:#0A84FF\">+</span></div><div style=\"display:flex;align-items:center;gap:36px;padding:40px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:150px;height:150px;border-radius:50%;background:#636366;display:flex;align-items:center;justify-content:center;font:600 60px Inter\">MH</div><div><div style=\"font:600 64px Inter\">Mary</div><div style=\"font:400 46px Inter;color:#8E8E93\">mobile</div></div></div><div style=\"display:flex;align-items:center;gap:36px;padding:40px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:150px;height:150px;border-radius:50%;background:#636366;display:flex;align-items:center;justify-content:center;font:600 60px Inter\">TH</div><div><div style=\"font:600 64px Inter\">Tom</div><div style=\"font:400 46px Inter;color:#8E8E93\">mobile</div></div></div><div style=\"display:flex;align-items:center;gap:36px;padding:40px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:150px;height:150px;border-radius:50%;background:#636366;display:flex;align-items:center;justify-content:center;font:600 60px Inter\">DB</div><div><div style=\"font:600 64px Inter\">Dr. Bennett</div><div style=\"font:400 46px Inter;color:#8E8E93\">work</div></div></div></div><div style=\"position:absolute;left:0;right:0;bottom:60px;display:flex;justify-content:space-around;font:500 40px Inter;color:#8E8E93\"><span style=\"color:#0A84FF\">★ Favorites</span><span>Recents</span><span>Contacts</span><span>Keypad</span><span>Voicemail</span></div>",
+"tapa": {
+"Add": {
+"alert": {
+"t": "Add Favorite",
+"m": "Choose Mary · Call · mobile",
+"b": [
+"Done"
+]
+}
+}
+}
+},
+"contactcard": {
+"app": "Phone",
+"title": "",
+"navR": "Done",
+"navL": "Cancel",
+"html": "<div style=\"text-align:center;padding-top:40px\"><div style=\"width:240px;height:240px;border-radius:50%;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:700 110px Inter\">MH</div><div style=\"font:600 78px Inter;margin-top:30px\">Mary Harper</div><div style=\"font:400 44px Inter;color:#8E8E93;margin-top:8px\">Daughter</div></div>",
+"groups": [
+{
+"rows": [
+{
+"l": "mobile",
+"v": "(555) 014-2271",
+"nochev": 1
+}
+]
+},
+{
+"rows": [
+{
+"l": "Ringtone",
+"v": "Default",
+"go": "ringtone"
+},
+{
+"l": "Text Tone",
+"v": "Default"
+}
+]
+},
+{
+"rows": [
+{
+"l": "add url",
+"blue": 1,
+"noic": 1
+}
+]
+}
+]
+},
+"ringtone": {
+"title": "Ringtone",
+"de": [
+"contactcard",
+"Ringtone"
+],
+"navR": "Done",
+"navL": "Cancel",
+"groups": [
+{
+"rows": [
+{
+"l": "Emergency Bypass",
+"tog": 0
+}
+],
+"f": "Emergency Bypass allows sounds and vibrations from this person even when Do Not Disturb is on."
+},
+{
+"rows": [
+{
+"l": "Vibration",
+"v": "Default"
+}
+]
+},
+{
+"h": "Ringtones",
+"rows": [
+{
+"l": "Reflection (Default)",
+"ck": 1,
+"noic": 1
+},
+{
+"l": "Apex",
+"ck": 0,
+"noic": 1
+},
+{
+"l": "Beacon",
+"ck": 0,
+"noic": 1
+}
+]
+},
+{
+"rows": [
+{
+"l": "Text Tone",
+"v": "Default",
+"nochev": 1
+}
+]
+}
+],
+"tapa": {
+"Done": {
+"go": "contactcard"
+}
+}
+}
+},
+"cartoes": {
+"q1": {
+"titulo": "Question 1",
+"emo": "✉️",
+"corpo": "How do I make it quiet at night, without turning it off?",
+"rod": "The questions I get most · phone at night",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+},
+"q2": {
+"titulo": "Question 2",
+"emo": "✉️",
+"corpo": "What if my family calls in the middle of the night?",
+"rod": "The questions I get most · phone at night",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+},
+"q3": {
+"titulo": "Question 3",
+"emo": "✉️",
+"corpo": "What if it's a real emergency, from someone not on my list?",
+"rod": "The questions I get most · phone at night",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+},
+"q4": {
+"titulo": "Question 4",
+"emo": "✉️",
+"corpo": "Can ONE person always get through? Calls AND texts?",
+"rod": "The questions I get most · phone at night",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+},
+"q5": {
+"titulo": "Question 5",
+"emo": "✉️",
+"corpo": "How do I turn it off, and what's that moon?",
+"rod": "The questions I get most · phone at night",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+},
+"moon": {
+"titulo": "How you'll know",
+"emo": "🌙",
+"corpo": "A little <b>moon</b> at the top.<br>Your <b>alarm still rings</b>.<br>Nothing is lost: it's all there in the morning.",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+},
+"cc": {
+"titulo": "Control Center",
+"emo": "🎛️",
+"corpo": "Swipe down from the <b>top right corner</b>.<br>Tap <b>Focus</b> (the moon) to turn it on or off.",
+"rod": "Doctor's office · movies · church"
+},
+"summary": {
+"tipo": "lista",
+"titulo": "Your phone at night",
+"sub": "Five questions, five answers",
+"num": true,
+"revelar": 1,
+"itens": [
+[
+"Do Not Disturb",
+"schedule 10 PM–7 AM"
+],
+[
+"Calls From",
+"Favorites"
+],
+[
+"Allow Repeated Calls",
+"ON"
+],
+[
+"Emergency Bypass",
+"1 or 2 people"
+],
+[
+"Control Center",
+"the moon"
+]
+],
+"rod": "Quiet for the world. Loud for your family."
+}
+},
+"fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+}
