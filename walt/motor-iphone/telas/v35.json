@@ -1,0 +1,180 @@
+{
+"_doc": "Vídeo 35 — Três ligações (encenação).",
+"telas": {
+"incoming": {
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">Unknown Caller · mobile</div><div style=\"font:500 96px Inter;margin-top:18px\">(555) 018-4432</div></div><div data-l=\"Decline\" style=\"position:absolute;left:150px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:810px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Answer</div></div>"
+},
+"screening": {
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">Screening · Asked reason for calling</div><div style=\"font:500 96px Inter;margin-top:18px\">(555) 018-4432</div></div><div style=\"position:absolute;left:70px;right:70px;top:620px;border-radius:50px;background:rgba(255,255,255,.12);padding:50px\"><div style=\"font:600 40px Inter;color:#d1d1d6\">Call Screening</div><div style=\"font:400 50px Inter;margin-top:24px;line-height:1.35\">“Hi, this is Linda from Doctor Bennett’s office, about your appointment Thursday.”</div></div><div data-l=\"Decline\" style=\"position:absolute;left:150px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:810px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Answer</div></div><div data-l=\"Ask Reason for Calling\" style=\"position:absolute;left:70px;right:70px;top:620px;height:420px;opacity:0\"></div>",
+"html2": ""
+},
+"phoneset": {
+"title": "Phone",
+"de": [
+"apps",
+"Phone"
+],
+"groups": [
+{
+"rows": [
+{
+"l": "My Number",
+"v": "+1 (555) 010-7731",
+"nochev": 1
+}
+]
+},
+{
+"h": "Calls",
+"rows": [
+{
+"l": "Announce Calls",
+"v": "Never"
+},
+{
+"l": "Call Forwarding"
+},
+{
+"l": "Call Waiting"
+},
+{
+"l": "Show My Caller ID"
+}
+]
+},
+{
+"h": "Screen Unknown Callers",
+"l": "Screen Unknown Callers",
+"rows": [
+{
+"l": "Never",
+"ck": 1,
+"noic": 1
+},
+{
+"l": "Ask Reason for Calling",
+"ck": 0,
+"noic": 1
+},
+{
+"l": "Silence",
+"ck": 0,
+"noic": 1
+}
+],
+"f": "Calls from unknown numbers will be asked for more information before iPhone rings."
+},
+{
+"rows": [
+{
+"l": "Unknown Callers",
+"tog": 0
+}
+],
+"f": "Calls from unknown numbers are removed from your Recents list and sent to the Unknown Callers list."
+},
+{
+"rows": [
+{
+"l": "Live Voicemail",
+"tog": 1
+},
+{
+"l": "Blocked Contacts"
+},
+{
+"l": "SMS/Call Reporting"
+}
+]
+}
+]
+},
+"oncall": {
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">♪ hold music</div><div style=\"font:500 96px Inter;margin-top:18px\">Insurance Co.</div></div><div style=\"position:absolute;top:470px;left:0;right:0;text-align:center;font:400 46px Inter;color:#d1d1d6\">32:14</div><div data-l=\"Speaker\" style=\"position:absolute;left:150px;top:1300px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">🔊</div><div style=\"font:400 40px Inter;margin-top:20px\">Speaker</div></div><div data-l=\"FaceTime\" style=\"position:absolute;left:480px;top:1300px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">🎥</div><div style=\"font:400 40px Inter;margin-top:20px\">FaceTime</div></div><div data-l=\"Mute\" style=\"position:absolute;left:810px;top:1300px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">🎙️</div><div style=\"font:400 40px Inter;margin-top:20px\">Mute</div></div><div data-l=\"More\" style=\"position:absolute;left:150px;top:1750px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">⋯</div><div style=\"font:400 40px Inter;margin-top:20px\">More</div></div><div data-l=\"End\" style=\"position:absolute;left:480px;top:1750px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">End</div></div><div data-l=\"Keypad\" style=\"position:absolute;left:810px;top:1750px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">⌗</div><div style=\"font:400 40px Inter;margin-top:20px\">Keypad</div></div>"
+},
+"oncallmore": {
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">♪ hold music</div><div style=\"font:500 96px Inter;margin-top:18px\">Insurance Co.</div></div><div style=\"position:absolute;top:470px;left:0;right:0;text-align:center;font:400 46px Inter;color:#d1d1d6\">32:14</div><div data-l=\"Speaker\" style=\"position:absolute;left:150px;top:1300px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">🔊</div><div style=\"font:400 40px Inter;margin-top:20px\">Speaker</div></div><div data-l=\"FaceTime\" style=\"position:absolute;left:480px;top:1300px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">🎥</div><div style=\"font:400 40px Inter;margin-top:20px\">FaceTime</div></div><div data-l=\"Mute\" style=\"position:absolute;left:810px;top:1300px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">🎙️</div><div style=\"font:400 40px Inter;margin-top:20px\">Mute</div></div><div data-l=\"More\" style=\"position:absolute;left:150px;top:1750px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">⋯</div><div style=\"font:400 40px Inter;margin-top:20px\">More</div></div><div data-l=\"End\" style=\"position:absolute;left:480px;top:1750px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">End</div></div><div data-l=\"Keypad\" style=\"position:absolute;left:810px;top:1750px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font:400 90px Inter\">⌗</div><div style=\"font:400 40px Inter;margin-top:20px\">Keypad</div></div><div style=\"position:absolute;left:150px;top:820px;width:700px;border-radius:50px;background:rgba(44,44,46,.97);padding:10px 0\"><div data-l=\"Hold Assist\" style=\"height:130px;display:flex;align-items:center;gap:30px;padding:0 50px;font:400 52px Inter;border-bottom:2px solid #48484A\">⏳ Hold Assist</div><div data-l=\"Add Call\" style=\"height:130px;display:flex;align-items:center;gap:30px;padding:0 50px;font:400 52px Inter;border-bottom:2px solid #48484A\">👥 Add Call</div><div data-l=\"Send Message\" style=\"height:130px;display:flex;align-items:center;gap:30px;padding:0 50px;font:400 52px Inter;border-bottom:2px solid #48484A\">✉️ Send Message</div><div data-l=\"Record\" style=\"height:130px;display:flex;align-items:center;gap:30px;padding:0 50px;font:400 52px Inter;border-bottom:2px solid #48484A\">📼 Record</div></div>",
+"tapa": {
+"Hold Assist": {
+"go": "holdready"
+}
+}
+},
+"holdready": {
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">Holding for you…</div><div style=\"font:500 96px Inter;margin-top:18px\">Insurance Co.</div></div><div style=\"position:absolute;top:470px;left:0;right:0;text-align:center;font:400 46px Inter;color:#d1d1d6\">32:14</div><div style=\"position:absolute;left:50px;right:50px;top:620px;border-radius:50px;background:rgba(48,209,88,.22);border:3px solid #30D158;padding:44px;text-align:center\"><div style=\"font:600 56px Inter\">Hold Assist</div><div style=\"font:400 44px Inter;color:#d1d1d6;margin-top:16px;line-height:1.35\">Your iPhone will notify you when someone comes back to the call.</div></div>"
+},
+"livevm": {
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">Live Voicemail</div><div style=\"font:500 96px Inter;margin-top:18px\">Mary</div></div><div data-l=\"Live Voicemail\" style=\"position:absolute;left:70px;right:70px;top:620px;border-radius:50px;background:rgba(255,255,255,.12);padding:50px\"><div style=\"font:600 40px Inter;color:#d1d1d6\">Live Voicemail</div><div style=\"font:400 52px Inter;margin-top:24px;line-height:1.35\">Hi Dad, it’s Mary, the car broke down on Route 9, can you<span style=\"color:#0A84FF\">…</span></div></div><div data-l=\"Answer\" style=\"position:absolute;left:480px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Answer</div></div>"
+}
+},
+"cartoes": {
+"call1": {
+"titulo": "Call 1",
+"emo": "📞",
+"corpo": "Tuesday afternoon.<br>A number you've <b>never seen</b>.",
+"rod": "Three calls we all get",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#2d1b3d,#0e0814)"
+},
+"call2": {
+"titulo": "Call 2",
+"emo": "⏳",
+"corpo": "The insurance company.<br><b>Forty minutes</b> on hold.",
+"rod": "Three calls we all get",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#2d1b3d,#0e0814)"
+},
+"call3": {
+"titulo": "Call 3",
+"emo": "🌱",
+"corpo": "You're out in the <b>garden</b>.<br>The phone rings in the kitchen.",
+"rod": "Three calls we all get",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#2d1b3d,#0e0814)"
+},
+"bonus": {
+"titulo": "Bonus",
+"emo": "🏦",
+"corpo": "A message says it's your bank?<br>Call the number <b>on the back of your card</b>.",
+"rod": "Never the number in the message"
+},
+"summary": {
+"tipo": "lista",
+"titulo": "Three calls, three answers",
+"num": true,
+"revelar": 1,
+"itens": [
+[
+"Screen Unknown Callers",
+"Ask Reason for Calling"
+],
+[
+"On hold",
+"More › Hold Assist"
+],
+[
+"Live Voicemail",
+"read it, pick up"
+]
+],
+"rod": "Settings › Apps › Phone",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#2d1b3d,#0e0814)"
+}
+},
+"fundo": "radial-gradient(110% 90% at 50% 25%,#2d1b3d,#0e0814)"
+}

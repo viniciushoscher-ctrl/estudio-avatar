@@ -1,0 +1,53 @@
+[w: fala-885] Ring, ring. A number you don't know. Is it the pharmacy? A scammer? Your grandson calling from a friend's phone? You have three seconds to decide.
+[w: fala-886] For years, that's how the phone worked. You answered, and hoped for the best. Or you didn't, and worried about it all afternoon.
+[w: fala-887] Today I'm going to play you three phone calls. The kind we all get. And I'll show you how your iPhone handles each one now, so you don't have to guess.
+[w: fala-888] The third call is the one that made me sit down and say, well, I'll be. Stay for it.
+[a: card call1] [p: Call 1  A number you don't know] Call number one. Tuesday afternoon. A number you've never seen. Here's what used to happen.
+[a: go incoming] The phone rings. You answer. A recorded voice says your car's warranty is about to expire. You don't even own that car anymore.
+[a: go incoming] Here's what happens when you turn on one setting. The phone doesn't ring at all, at first. Instead, it picks up for you, quietly, and asks the caller who they are and why they're calling.
+[a: go screening] You see their answer appear on your screen, in words. "Hi, this is Linda from Doctor Bennett's office, about your appointment Thursday." Now you know. Tap to answer, and talk to Linda.
+[a: hl Ask Reason for Calling] And the robot selling car warranties? A machine can't answer the question, so it usually just hangs up. Your phone never even rang.
+[a: go settings] Let's turn it on. Open Settings. That's the gray icon with the gear.
+[a: go apps] Scroll all the way to the bottom, and tap Apps.
+[a: go phoneset] Find Phone in the list, and tap it.
+[a: hl Screen Unknown Callers] Look for the part called Screen Unknown Callers. You'll see three choices.
+[a: check Ask Reason for Calling] Tap Ask Reason for Calling, so the check mark moves there.
+[p: Settings › Apps › Phone › Screen Unknown Callers › Ask Reason for Calling] Settings. Apps. Phone. Screen Unknown Callers. Ask Reason for Calling. Pause here.
+[pausa: 5] [a: hl Silence] There's another choice, called Silence. That one sends every unknown number straight to voicemail, without asking anything. It's stricter. I like Ask Reason, because the doctor's office still gets through.
+[a: hl Unknown Callers] Right below, you may see a switch called Unknown Callers. Turn it on, and calls from numbers you don't know get their own separate list in the Phone app, so your Recents only shows the people you actually know. Nothing is deleted. You can always peek at that list.
+[a: hl Ask Reason for Calling] And what about the people you do know? Anybody saved in your contacts rings right through, like always. That's why it's worth saving the pharmacy, the doctor, and the vet in your contacts. Give them a name, and they're never strangers.
+[w: fala-889] There you go. Strangers have to introduce themselves now. Just like at the front door.
+[w: fala-890] [qr] All three calls, and the settings, are in a workbook you print at home. Point your camera at this square, if you'd like it.
+[w: fala-891] Take your time. Call number two is the one that wastes most of our afternoons.
+[a: card call2] [p: Call 2  On hold for forty minutes] Call number two. You call the insurance company about a bill. A recording says, your call is important to us. Then the music starts.
+[a: go oncall] Twenty minutes. Thirty. You can't put the phone down, because the minute you do, somebody will pick up, and you'll miss them.
+[a: tap More] Here's the new way. While the music is playing, tap the button with three little dots on your call screen. It says More.
+[a: go oncallmore] Look for Hold Assist, and tap it. On some calls, the iPhone even notices the music by itself, and offers it to you.
+[a: tap Hold Assist] Now you can hang up the waiting. Go water the plants. Make a sandwich. The iPhone keeps your place in line, and listens to the music for you.
+[a: go holdready] When a real person finally picks up, your phone rings out loud, and tells them you'll be right there. You come back, and they're waiting for you. Not the other way around.
+[a: go holdready] While you wait, you can still use the phone for other things. Look at a photo, read the news, even send a text. Just don't turn it off. And keep the volume up, so you hear it when they come back.
+[w: fala-892] Forty minutes of elevator music, and I spent them in my garden. That's the best thing my phone has done for me all year.
+[w: fala-893] One honest thing. This works on newer iPhones that are up to date. If you don't see Hold Assist, it's not you. Your phone may be too old for it, or the software needs updating.
+[a: card guide] [p: The Phone Security Guide] A quick word, between calls.
+[w: fala-894] [quadro] My workbook, The Phone Security Guide, is the kind you print at home and keep by the phone. Fitting, today.
+[w: fala-895] [quadro] It's for iPhone and Android, with a box to tick for every step. The link is in the first comment, and at the top of the description.
+[a: card call3] [p: Call 3  You're in the garden] Call number three. You're out back, hands full of dirt. The phone rings in the kitchen. By the time you get there, it's gone to voicemail.
+[a: go livevm] But look at the screen. The words are appearing, one by one, as the person speaks. "Hi Dad, it's Mary, the car broke down on Route nine, can you..."
+[a: hl Live Voicemail] Apple calls it Live Voicemail. You read the message while they're still leaving it. And if it's important, you tap the green button, and pick up right in the middle.
+[a: tap Answer] Mary's still on the line. You answer. "I'm here, sweetheart. Where are you?"
+[a: go livevm] And if it's somebody you don't want to talk to, just let them finish. The message stays in your voicemail, written out in words, so you can read it later with your coffee. No more listening to it three times to catch a phone number. The number is right there on the screen, and you can tap it.
+[w: fala-896] That's the one. The day I saw that work, I had to sit down. It's like reading a letter while someone is still writing it.
+[a: go phoneset] Let's make sure it's on. Same place as before. Settings, Apps, Phone.
+[a: hl Live Voicemail] Find Live Voicemail, and make sure it's green.
+[p: Settings › Apps › Phone › Live Voicemail] Settings. Apps. Phone. Live Voicemail. Pause here, and check yours.
+[pausa: 5] [a: hl Live Voicemail] On most iPhones it's already on. But I've seen phones where somebody turned it off by accident, and then wondered why the trick never happened.
+[a: card bonus] [p: Bonus  Calls that hang up] And one more little thing. When the scammers do leave a message, you'll find it in the Phone app, under Voicemail. Read it, don't call back the number in it. If it says it's your bank, call the number on the back of your card instead.
+[w: fala-897] Three calls. A stranger, a long hold, and somebody you love. Your phone handles all three better than it used to.
+[a: card summary] [p: Recap  Three calls] Here's the card. Write it down, or take a picture of your screen.
+[a: reveal 1] Call one. Screen Unknown Callers, Ask Reason for Calling. Strangers introduce themselves first.
+[a: reveal 2] Call two. On hold? Tap More, then Hold Assist, and go live your life.
+[a: reveal 3] Call three. Live Voicemail, so you can read the message while they're still talking, and pick up.
+[w: fala-898] Turn on number one today. It takes thirty seconds, and you'll notice the difference by Friday.
+[w: fala-899] Tell me below. What's the strangest call you've ever gotten from a number you didn't know? I read every comment.
+[w: fala-900] And if your phone screens a call this week, come back and tell me who it was.
+[w: fala-901] [end] Talk soon. I'm Walt. Take good care of yourself.
