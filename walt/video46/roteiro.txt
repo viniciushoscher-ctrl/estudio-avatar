@@ -1,0 +1,39 @@
+[w: fala-1215] My TV remote has fifty-two buttons. I counted. I use five of them. The other forty-seven just wait for me to press one by accident.
+[w: fala-1216] Your iPhone has a remote too. It's called Control Center. And unlike my TV remote, you can build it yourself, with only the buttons you actually use.
+[w: fala-1217] So today, we're building one together. We'll take out the buttons you never touch, and put in the five I use every single day.
+[w: fala-1218] And the last step locks your remote, so a thief who grabs your phone can't use it to hide your phone from you.
+[a: card open] [p: Step 1  Open the remote] First, let's open it. Put your finger in the top right corner of the screen, right where the battery is, and pull down.
+[a: go cc] There it is. Your remote. Wi-Fi, the flashlight, the brightness, the volume. Tap any button to use it. Swipe up from the bottom, or tap an empty spot, to close it.
+[a: hl Brightness] Some of these you'll use. Others, you've never touched, and that's fine. Let's clean it up.
+[a: card clean] [p: Step 2  Take out what you don't use] Step two. Take out the buttons you don't use.
+[a: go cc] [a: tap Add] Open Control Center, and tap the little plus button at the top left. Everything starts to wiggle a little. That means you're in edit mode.
+[a: go ccedit] Each button now has a little minus in its corner. Tap the minus on a button you never use, and it's gone. Don't worry. Nothing is deleted from your phone. You're just taking the button off the remote.
+[a: hl Remove] I took off three. Things I didn't recognize, and never missed.
+[a: card add] [p: Step 3  Add the buttons you'll use] Step three. Now the fun part. Adding the buttons you'll use every day.
+[a: go ccedit] [a: tap Add a Control] Still in edit mode, tap Add a Control at the bottom. A whole catalog opens, like a menu at a diner.
+[a: go ccgallery] Here are my five. Magnifier, which turns your camera into reading glasses for small print. Text Size, to make the letters bigger in any app, right away.
+[a: hl Magnifier] Alarm, to set a quick alarm for the oven. Calculator, for the restaurant tip. And Low Power Mode, for when the battery is running low.
+[a: tap Magnifier] Tap each one, and it jumps onto your remote. If you can't find one, there's a search box at the top. Type its name.
+[w: fala-1219] Five buttons I use every day, right under my thumb. My TV remote wishes it was this smart.
+[w: fala-1220] [qr] My five buttons, and how to add them, are in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card arrange] [p: Step 4  Put them where your thumb goes] Step four. Arrange them, so the most important ones are easy to reach.
+[a: go ccnew] In edit mode, press and drag a button to a new spot. Some buttons can be bigger, too. Drag the little handle at the bottom right corner of the button, and it grows.
+[a: hl Magnifier] I made Magnifier big, right in the middle. Big button, big help. When you're done, swipe up from the bottom, or tap an empty spot.
+[w: fala-1221] [quadro] Tidy, simple, nothing you don't need. That's how my workbook is built too. The Phone Security Guide.
+[w: fala-1222] [quadro] It's for iPhone and Android, printed at home in big letters. The link is in the first comment, and at the top of the description.
+[a: card lock] [p: Step 5  Lock the remote] And step five. The safety step. Here's something most people don't know.
+[a: card thief] If someone steals your phone, while it's locked, they can sometimes still pull down Control Center, and turn on Airplane Mode. Now your phone is offline, and you can't find it with Find My.
+[a: go facepass] So let's lock the remote. Open Settings, tap Face ID and Passcode, and type your passcode.
+[a: hl Control Center] Scroll down to Allow Access When Locked. Find Control Center.
+[a: off Control Center] Turn it off. Now nobody can open your remote without unlocking your phone first. You still can, the moment you look at it.
+[p: Settings › Face ID & Passcode › Allow Access When Locked › Control Center] Settings. Face ID and Passcode. Allow Access When Locked. Control Center. Pause here.
+[w: fala-1223] Five steps, and now you've got a remote that's yours. Only your buttons, and locked against thieves.
+[a: card summary] [p: Recap  Build your own remote] Here's the whole build. Take a picture of your screen.
+[a: reveal 1] Open it. Pull down from the top right corner.
+[a: reveal 2] Take out. Plus button, then the minus on what you don't use.
+[a: reveal 3] Add. Add a Control. Magnifier, Text Size, Alarm, Calculator, Low Power Mode.
+[a: reveal 4] Arrange. Drag to move, drag the corner to make it bigger.
+[a: reveal 5] Lock it. Face ID and Passcode, Control Center off when locked.
+[w: fala-1224] Do step five today, even if you skip the rest. It takes one minute.
+[w: fala-1225] And tell me below. Which buttons are on your remote? I'm always looking for a good sixth one.
+[w: fala-1226] [end] Talk soon. I'm Walt. Take good care of yourself.
