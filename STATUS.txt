@@ -2,3 +2,4 @@ inicio 00:41:44 videos: 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23
 gpu: NVIDIA GeForce RTX 4090, 24564 MiB, driver 595.112.07, RAM 503 GB
 instalado em 2 min: torch venv 2.14.1+cu130 13.0 [setup 00:42:51] ComfyUI v0.49.0 
 TESTE: 6.75 s/passo (limite 9; Walter ~5,5); avisos 'terrible': 0; [longcat] vídeo 99: 1 falas, 3s de fala, 70s de GPU (22.9 s por s)
+05 ok: 12 clipes em 14 min (01:00) 16.1 s por s
