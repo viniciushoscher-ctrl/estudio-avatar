@@ -1,18 +1,20 @@
 name: Kaien - buscar clipes do pod (branch kaien-clipes)
-# roteiros/kaien/buscar.txt: 1ª linha = id do pod; depois os NN. Copia clipes-NN.tgz da porta 8000 do pod
-# para o branch kaien-clipes (clipes-NN/linha-XXX.mp4) e para o artefato clipes-direto.
+# roteiros/kaien/buscar.txt: 1ª linha = id do pod; depois os NN. Fica de vigia: a cada 2 min olha a porta 8000
+# do pod e copia cada clipes-NN.tgz novo para o branch kaien-clipes (clipes-NN/NN-linha-XXX.mp4), sozinho,
+# até ter todos, o pod avisar FIM/ERRO/LENTO/TEMPO ou sumir.
 on:
   push:
     branches: [claude/kaien-roshi]
     paths: [roteiros/kaien/buscar.txt]
 concurrency:
   group: kaien-clipes
-  cancel-in-progress: false
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
   buscar:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with:
@@ -21,23 +23,33 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           POD=$(head -n1 roteiros/kaien/buscar.txt | tr -d '[:space:]')
+          LISTA=$(tail -n +2 roteiros/kaien/buscar.txt | grep -v '^#' | tr -s ' \n' ' ')
+          B="https://$POD-8000.proxy.runpod.net"
           URL="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"
-          git clone -q --depth 1 --branch kaien-clipes "$URL" out 2>/dev/null || {
-            git init -q out && git -C out checkout -q --orphan kaien-clipes && git -C out remote add origin "$URL"; }
-          curl -sf --max-time 60 "https://$POD-8000.proxy.runpod.net/STATUS.txt" -o out/STATUS.txt || echo "sem STATUS"
-          cat out/STATUS.txt || true
-          for NN in $(tail -n +2 roteiros/kaien/buscar.txt | grep -v '^#'); do
-            if curl -sf --retry 3 --max-time 300 "https://$POD-8000.proxy.runpod.net/clipes-$NN.tgz" -o c.tgz; then
-              rm -rf out/clipes-$NN && mkdir -p out/clipes-$NN && tar xzf c.tgz -C out/clipes-$NN
-              curl -sf --max-time 60 "https://$POD-8000.proxy.runpod.net/log-$NN.txt" -o out/clipes-$NN/log.txt || true
-              echo "$NN: $(ls out/clipes-$NN | wc -l) arquivos, $(du -sh out/clipes-$NN | cut -f1)"
-            else
-              echo "::warning::clipes-$NN.tgz ainda não existe no pod"
+          git clone -q --depth 1 --branch kaien-clipes "$URL" out
+          cd out; INICIO=$(date +%s); SEM=0
+          while [ $(( $(date +%s) - INICIO )) -lt 20400 ]; do
+            if curl -sf --max-time 30 "$B/STATUS.txt" -o STATUS.novo; then SEM=0; mv STATUS.novo STATUS.txt; else SEM=$((SEM+1)); rm -f STATUS.novo; fi
+            FALTA=0
+            for NN in $LISTA; do
+              [ -d clipes-$NN ] && continue
+              FALTA=$((FALTA+1))
+              grep -q "^$NN ok" STATUS.txt 2>/dev/null || continue
+              if curl -sf --retry 3 --max-time 300 "$B/clipes-$NN.tgz" -o /tmp/c.tgz && tar tzf /tmp/c.tgz > /dev/null; then
+                mkdir -p clipes-$NN && tar xzf /tmp/c.tgz -C clipes-$NN
+                curl -sf --max-time 60 "$B/log-$NN.txt" -o clipes-$NN/log.txt || true
+                echo "$NN copiado: $(ls clipes-$NN | wc -l) arquivos"; FALTA=$((FALTA-1))
+              fi
+            done
+            for f in teste.mp4 log-teste.txt comfy-inicio.txt; do [ -f "$f" ] || curl -sf --max-time 60 "$B/$f" -o "$f" || rm -f "$f"; done
+            git add -A
+            if ! git diff --cached --quiet; then
+              git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "clipes do pod $POD"
+              git push -q origin kaien-clipes || { git pull -q --rebase origin kaien-clipes && git push -q origin kaien-clipes; }
             fi
+            [ "$FALTA" = 0 ] && { echo "todos copiados"; break; }
+            grep -qE "^(FIM|LENTO|TEMPO-MAXIMO|ERRO:)" STATUS.txt 2>/dev/null && [ "$SEM" -ge 1 ] && { echo "pod terminou"; break; }
+            [ "$SEM" -ge 25 ] && { echo "pod sem resposta há 50 min"; break; }
+            sleep 120
           done
-          cd out && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "clipes do pod $POD" && git push -q origin kaien-clipes || echo "nada novo"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: clipes-direto
-          path: out/clipes-*
-          retention-days: 90
+          cat STATUS.txt || true
