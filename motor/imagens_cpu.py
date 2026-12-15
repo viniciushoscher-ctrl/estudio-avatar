@@ -13,7 +13,8 @@ MODELO = "SG161222/RealVisXL_V4.0_Lightning"
 ESTILO = (", photorealistic documentary photo, natural light, Japan, candid, 35mm lens, "
           "realistic skin texture, sharp focus, high detail")
 NEGATIVO = ("text, letters, subtitles, caption, watermark, logo, signature, cartoon, anime, illustration, "
-            "deformed hands, extra fingers, blurry, western people, christian, cross, veil, wimple, headscarf, hood, habit, catholic nun")
+            "deformed hands, extra fingers, blurry, western people, christian, cross, veil, wimple, headscarf, hood, habit, catholic nun, "
+            "nude, naked, nudity, bare chest, bare skin, nipples, cleavage, shirtless, topless, underwear")
 
 
 # o modelo inventa letras quando o pedido tem escrita grande na cena: troca por algo sem texto
