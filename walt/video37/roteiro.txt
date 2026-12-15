@@ -1,0 +1,48 @@
+[w: fala-945] My neighbor Ruth called me in tears last spring. She'd deleted the pictures from her husband's seventieth birthday. By accident. All of them.
+[w: fala-946] I walked over, opened one app, and in about a minute, every picture was back. She hugged me like I'd pulled her cat out of a tree.
+[w: fala-947] That app was Photos. The one you open every day. And it has rooms in it most people never walk into.
+[w: fala-948] So today, we're taking a tour. Six rooms in the Photos app. The last one is the room that saved Ruth.
+[a: card room1] [p: Room 1  The front hall] Let's start at the front door. Open the Photos app, the one with the colorful flower.
+[a: go photoslib] This is the front hall. All your pictures, newest at the bottom. Most people stop right here, and scroll, and scroll, looking for one picture from three summers ago.
+[a: hl Collections] But if you push the pictures up, and keep scrolling down past them, the rest of the house appears. Albums, people, trips, and a few rooms with very useful things. We'll visit those.
+[a: card room2] [p: Room 2  The librarian] Room two is the librarian. You can ask it for a picture, in your own words.
+[a: tap Search] Tap the little magnifying glass. It's at the bottom of the screen.
+[a: go photosearch] Now type what's in the picture. Not a date, not a file name. Just what you remember. Birthday cake. Dog on the beach. Red car. Grandma's kitchen.
+[a: hl Results] And there they are. Every birthday cake you've ever photographed, in one place. The phone looked at your pictures and learned what's in them. It all happens on your phone, nobody is looking through them.
+[a: hl Results] You can even type a name, if you've told the phone who's who. Mary at Christmas. It's my favorite room in the house.
+[a: card room3] [p: Room 3  The good shelf] Room three is the good shelf. Where the pictures you love the most live.
+[a: go photo36] Open a picture you love. Your wedding day, a grandchild, the dog as a puppy.
+[a: tap Favorite] At the bottom, tap the little heart. It fills in.
+[a: go photoslib] Now, scroll down in the Photos app, and you'll find a collection called Favorites. Only the hearted pictures. When your sister says, show me the grandkids, you open Favorites, and you're not scrolling past forty pictures of your parking spot.
+[w: fala-949] Three rooms in, and you already know more about this app than most people who use it every day.
+[w: fala-950] [qr] The whole tour, with a box to tick for each room, is in a workbook you print at home. Point your camera at this square, if you'd like it.
+[w: fala-951] Now, room four. This one gives you back space on your phone, for free.
+[a: card room4] [p: Room 4  The closet of doubles] Room four is the closet of doubles. You took the same picture five times, to be sure. We all do.
+[a: go photoslib] Scroll down in Photos, to the part called Utilities. Look for Duplicates.
+[a: tap Duplicates] If you have it, tap it. The phone has found the pictures that are exactly the same, and lined them up for you.
+[a: hl Merge] Next to each pair, there's a button called Merge. Tap it, and the phone keeps the best copy, with all the details, and puts the extra one in Recently Deleted. Nothing is lost by accident. If you don't see Duplicates at all, good news. You don't have any.
+[a: card room5] [p: Room 5  The workshop] Room five is my favorite kind of room. The workshop.
+[a: go photoedit] Open a picture that came out too dark. Tap Edit, at the bottom.
+[a: tap Auto] See the little magic wand? Tap it once. The phone fixes the light and the color for you. One tap.
+[a: hl Revert] And here's the secret. Nothing you do in the workshop is permanent. If you don't like it, even a year from now, open the picture, tap Edit, and tap Revert. The original comes right back.
+[a: hl Revert] So go ahead and play. Crop your thumb out of the corner. Straighten the horizon. You can't break it.
+[w: fala-952] [quadro] That's the idea behind my workbook too. The Phone Security Guide. You can't break anything by following it.
+[w: fala-953] [quadro] It's for iPhone and Android, printed at home, with big letters. The link is in the first comment, and at the top of the description.
+[a: card room6] [p: Room 6  The room that saved Ruth] And now, room six. The one that saved Ruth.
+[a: go photoslib] Scroll down to Utilities again. Look for Recently Deleted.
+[a: tap Recently Deleted] It asks for your face, or your passcode. That's to keep other people out. Then it opens.
+[a: go deleted] Every picture you deleted in the last thirty days is waiting in here. It's like the trash can by your desk, before Tuesday's garbage pickup.
+[a: hl 29 days] Under each picture, it says how many days it has left. After that, it's gone for good.
+[a: tap Recover] Tap Select, choose the pictures, and tap Recover. They go right back where they were. That's what I did for Ruth. Her husband's birthday came home in about a minute.
+[a: hl 29 days] So if you ever delete something by mistake, don't panic. Check this room first. And don't wait a month.
+[w: fala-954] Six rooms. The front hall, the librarian, the good shelf, the closet of doubles, the workshop, and the trash can before garbage day.
+[a: card summary] [p: Recap  The Photos house tour] Here's the map of the house. Take a picture of your screen.
+[a: reveal 1] Room one. Scroll past your pictures to see the whole house.
+[a: reveal 2] Room two. The magnifying glass. Type what's in the picture.
+[a: reveal 3] Room three. Tap the heart, then open Favorites.
+[a: reveal 4] Room four. Utilities, Duplicates, Merge.
+[a: reveal 5] Room five. Edit and Auto. Revert brings back the original.
+[a: reveal 6] Room six. Recently Deleted. Thirty days to change your mind.
+[w: fala-955] Try room two tonight. Type something silly, like hat, and see what comes up. You'll laugh.
+[w: fala-956] Tell me below. What would you type? I'd love to know what's hiding in your pictures.
+[w: fala-957] [end] Talk soon. I'm Walt. Take good care of yourself.
