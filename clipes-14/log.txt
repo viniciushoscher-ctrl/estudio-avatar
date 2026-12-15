@@ -1,0 +1,2 @@
+[longcat] vídeo 14: 12 falas, 60s de fala, 968s de GPU (16.0 s por s)
+[longcat] total 969s
