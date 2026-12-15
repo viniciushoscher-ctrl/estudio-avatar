@@ -14,3 +14,4 @@ roteiros/kaien/27-why-your-mind-feels-tired-zen-cure.txt
 roteiros/kaien/28-walk-like-a-monk-walking-meditation.txt
 roteiros/kaien/29-the-empty-cup-learn-at-any-age.txt
 roteiros/kaien/30-10-zen-sayings-change-how-you-see-life.txt
+# 15 a 30
