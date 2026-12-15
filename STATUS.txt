@@ -17,3 +17,4 @@ TESTE: 6.75 s/passo (limite 9; Walter ~5,5); avisos 'terrible': 0; [longcat] ví
 17 ok: 12 clipes em 16 min (04:03) 16.2 s por s
 18 ok: 10 clipes em 12 min (04:15) 15.6 s por s
 19 ok: 11 clipes em 13 min (04:29) 15.6 s por s
+20 ok: 10 clipes em 12 min (04:41) 16.0 s por s
