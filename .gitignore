@@ -2,3 +2,4 @@ data/
 saida/
 __pycache__/
 .env
+walt/motor-iphone/package-lock.json
