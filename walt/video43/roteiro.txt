@@ -1,0 +1,38 @@
+[w: fala-1125] Last spring, my granddaughter had her first piano recital. Two and a half hours away, in a town I'd never driven to. And my old paper map was from nineteen ninety-eight.
+[w: fala-1126] So I let my iPhone drive. Well, not drive. Navigate. And I learned six things on that trip that I wish somebody had told me years ago.
+[w: fala-1127] Come along for the ride. I'll show you each one, right where it happened on the road.
+[w: fala-1128] And stop number five, out in the hills with no signal, is where most people get lost. I didn't. Here's why.
+[a: card leg1] [p: Before we leave  The kitchen table] We start at my kitchen table, the night before. I opened the Maps app, the one with the little map and the blue arrow.
+[a: go mapsroute] I tapped the search bar at the bottom, typed the name of the school, and tapped Directions. Two routes came up, with the time for each one.
+[a: hl Avoid] Here's the first thing I learned. I don't like highways anymore. Too fast, too many trucks. So I tapped the little options button, and turned on Avoid Highways. And Avoid Tolls, while I was at it.
+[a: hl Avoid] The trip got twenty minutes longer, and a whole lot nicer. Back roads, farm stands, one very slow tractor.
+[a: card leg2] [p: Stop 1  Download the map] Second thing. The night before, still at the table. The road to that town goes through the hills, and my daughter warned me, there's no phone signal out there.
+[a: go mapsoffline] So I downloaded the map. Tap your picture or initials next to the search bar, then Offline Maps, then Download New Map. Move the box over the area of your trip, and tap Download.
+[a: hl Download] Now the map lives on my phone, and the directions keep working, even with no signal at all. It takes up some space, so I deleted it after the trip.
+[a: card leg3] [p: Stop 2  Pulling out of the driveway] Morning. Coffee in the cup holder. I tapped Go, and a calm voice said, in four hundred feet, turn right.
+[a: go mapsnav] Third thing. Before I even reached the corner, I let my daughter know I was on my way, without typing a single word.
+[a: tap Share ETA] I tapped the card at the bottom of the screen, then Share ETA, and chose her name. Now her phone shows when I'll arrive. If I hit traffic, it updates by itself. No more, where are you, Dad?
+[w: fala-1129] That one saved me four phone calls. My daughter calls them check-ins. I call them interruptions.
+[w: fala-1130] [qr] All six road trip tricks are in a workbook you print at home, with a box to tick. Point your camera at this square, if you'd like it.
+[a: card leg4] [p: Stop 3  Gas, and a restroom] An hour in. The gas light comes on. And honestly, I needed a restroom too.
+[a: go mapsstop] Fourth thing. Without stopping the directions, I tapped the card at the bottom, then Add Stop, then Gas Stations. Maps showed me the ones along my route, and how many minutes each one adds.
+[a: tap Add] I picked one, two minutes off the road, and tapped Add. Maps took me there, and after I filled up, it picked right up and took me on to the recital. No starting over.
+[a: card leg5] [p: Stop 4  The hills] Then the hills. My phone said No Service in the corner. This is where people panic and pull over.
+[a: go mapsnav] But I had downloaded the map, remember? The blue arrow kept moving, and the voice kept talking. Turn left on County Road twelve. Like nothing happened.
+[a: hl ETA] If you only remember one thing from this video, it's this one. Download the map before you go somewhere with no signal.
+[w: fala-1131] [quadro] My workbook, The Phone Security Guide, has a whole page for traveling with your phone. For iPhone and Android, printed at home.
+[w: fala-1132] [quadro] The link is in the first comment, and at the top of the description.
+[a: card leg6] [p: Stop 5  Where did I park?] We made it. Ten minutes early. Big parking lot, every car looked like mine.
+[a: go mapsparked] Sixth thing. After the recital, I opened Maps, and there was a little pin that said Parked Car, right where I'd left it. The phone noticed when I turned off the car.
+[a: hl Parked Car] It works when your phone connects to your car's Bluetooth, or CarPlay. If your car doesn't have those, here's my old trick. Take a picture of the row sign, or the nearest lamp post. Works every time.
+[w: fala-1133] She played beautifully, by the way. Two wrong notes, and she smiled right through them. Worth every mile.
+[a: card summary] [p: Recap  The road trip] Here's the map of the trip. Take a picture of your screen.
+[a: reveal 1] One. Directions, then options. Avoid highways and tolls.
+[a: reveal 2] Two. Offline Maps. Download the map before the hills.
+[a: reveal 3] Three. Share ETA, so nobody has to call you.
+[a: reveal 4] Four. Add Stop, for gas or a restroom, without starting over.
+[a: reveal 5] Five. No signal? The downloaded map keeps going.
+[a: reveal 6] Six. Parked Car, or a picture of the row sign.
+[w: fala-1134] Before your next long drive, download the map. It takes one minute at the kitchen table.
+[w: fala-1135] And tell me below. Where's the farthest you've ever driven with your phone giving directions?
+[w: fala-1136] [end] Drive safe. Talk soon. I'm Walt. Take good care of yourself.
