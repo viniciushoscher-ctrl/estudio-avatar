@@ -1,26 +1,27 @@
-# Vídeos 31–48 do Walt: formatos novos (teste até um viralizar)
+# Formatos dos vídeos 31–48 (estado em 15/12/2026)
 
-Pedido do Vinicius (15/12/2026): 30 vídeos seguidos sobre "como usar o celular", cada um num formato diferente;
-quando um formato puxar views, repetir esse formato. Vídeos 19–30 já têm formatos próprios (ver youtube.md/cenas.md).
-Falas do Walt: vídeo N usa fala-(135+30·(N-10)) em diante (31 → fala-765).
+Cada vídeo testa um FORMATO diferente sobre o mesmo tema (como usar o celular). Medir no Studio e repetir o formato vencedor.
 
-| Vídeo | Formato (novo) | Tema |
+| Vídeo | Formato | Assunto |
 |---|---|---|
-| 31 | Regra da caixa de presente (5 coisas ficam em casa, caixa esvaziando) — sazonal | Antes de dar/vender o iPhone velho |
-| 32 | Caixa de perguntas ("the questions I get most"), 5 perguntas reais e curtas | Celular tocando de madrugada: Sleep/Do Not Disturb, Favorites, Repeated Calls, Emergency Bypass |
-| 33 | Níveis 1 a 5 (do iniciante ao avançado) | Câmera: fotos melhores dos netos |
-| 34 | "Wish I knew on day one" (confissões, arrependimentos) | Mensagens: Undo Send, Edit, Send Later, Pin, transcrição de áudio |
-| 35 | Encenação de ligação (rádio-novela: ouvimos a chamada) | Phone do iOS 26: Call Screening, Hold Assist, Live Voicemail |
-| 36 | Speed run: 10 dicas em 10 minutos, relógio na tela | Truques escondidos do dia a dia |
-| 37 | Mergulho em um app ("one app, all its secrets") | Fotos: achar qualquer foto, apagadas, ocultas |
-| 38 | Médico do celular: sintoma → diagnóstico → remédio | iPhone lento/travando/esquentando |
-| 39 | Jeito antigo x jeito novo (antes/depois em pares) | FaceTime com os netos |
-| 40 | Rotina de domingo de 10 min (cronômetro) | Manutenção semanal |
-| 41 | Contagem regressiva de erros | Teclado: ditado, substituição de texto, correção |
-| 42 | Experimento de uma semana (diário) | Apple Intelligence útil: Writing Tools, Clean Up |
-| 43 | História de viagem de carro | Mapas: compartilhar chegada, offline |
-| 44 | Boletim/relatório (nota A–F) | Saúde: o que o iPhone já mede |
-| 45 | Encenação no caixa da loja | Apple Pay e Wallet com segurança |
-| 46 | Montar o "controle remoto" (construir peça por peça) | Central de Controle personalizada |
-| 47 | Um dia na vida (7h às 22h) | Lembretes, alarmes, agenda de remédios |
-| 48 | Antes/depois de fotos de família | Álbuns compartilhados das festas |
+| 31 | Regra da caixa de presente (antes de dar o iPhone velho) | Natal, sazonal |
+| 32 | Caixa de perguntas (silenciar à noite sem perder família) | DND/Foco |
+| 33 | 5 níveis (digitação) | Teclado/ditado |
+| 34 | Queria saber no 1º dia (Mensagens) | Desfazer, editar, agendar |
+| 35 | Encenação de 3 ligações | Triagem, Hold Assist, Live Voicemail |
+| 36 | Speed run: 10 truques em 10 minutos | Variados |
+| 37 | Tour pela casa (app Fotos, 6 cômodos) | Busca, favoritos, duplicadas, apagados |
+| 38 | Consultório (5 pacientes) | Celular lento/travando |
+| 39 | Jeito antigo x novo | FaceTime em família |
+| 40 | Rotina de domingo (10 min com café) | Backup, abas, golpes, reiniciar |
+| 41 | Contagem regressiva de erros (#5→#1) | Conta do celular: Connectivity Assist, roaming |
+| 42 | Experimento de uma semana (diário) | Apple Intelligence, app Siri |
+| 43 | História de viagem | Mapas: offline, ETA, parada |
+| 44 | Boletim escolar | App Saúde: estabilidade, remédios |
+| 45 | Encenação no caixa | Apple Pay |
+| 46 | Monte seu controle remoto | Central de Controle + trava |
+| 47 | Um dia com o Walt (7h–21h) | Alarmes, Lembretes, Calendário |
+| 48 | Álbum de família no Natal | Álbuns Compartilhados, Natal sazonal |
+
+Todos: roteiro.txt, resumo.json, youtube.md (fontes no Guia do iPhone iOS 27) e telas/vNN.json validado (painel.py sem AVISO, fotos conferidas).
+Sazonais: 31 e 48 (Natal), postar entre 20 e 26/12.
