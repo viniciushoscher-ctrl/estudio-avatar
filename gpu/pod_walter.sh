@@ -19,6 +19,11 @@ cd /workspace
 [ -d repo ] || git clone -q --depth 1 -b claude/kaien-roshi $R repo
 [ -d audio ] || git clone -q --depth 1 -b kaien-falas-audio $R audio
 curl -sfL $RAW/claude/walt-video9/runpod/setup_pod.sh -o /workspace/setup_pod.sh || apaga "ERRO: setup do Walter não baixou"
+if [ "${ENSAIO_FILA:-0}" != 1 ]; then
+DRV=$(nvidia-smi --query-gpu=driver_version --format=csv,noheader | head -1); echo "gpu: $(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader | head -1), driver $DRV, RAM $(free -g | awk '/Mem:/{print $2}') GB" >> $S/STATUS.txt
+[ "${DRV%%.*}" -ge 580 ] 2>/dev/null || apaga "ERRO: driver $DRV não aceita CUDA 13 (precisa 580+); pod apagado antes de instalar" 60
+apt-get update -qq > /dev/null 2>&1; apt-get install -y -qq ffmpeg libgl1 libglib2.0-0 python3-venv > /dev/null 2>&1
+command -v ffmpeg > /dev/null || apaga "ERRO: sem ffmpeg" 300
 export OCIOSO_MIN=25 ARMAR_MAX_MIN=60
 bash /workspace/setup_pod.sh > /workspace/setup.log 2>&1 || apaga "ERRO: instalação falhou (setup.log)" 600
 echo "instalado em $(( SECONDS / 60 )) min: $(grep -E 'torch venv|ComfyUI v' /workspace/setup.log | tr '\n' ' ')" >> $S/STATUS.txt
@@ -27,12 +32,17 @@ PY=/workspace/venv/bin/python
 for i in $(seq 1 60); do curl -sf http://127.0.0.1:8188/object_info/LongCatAvatarVideo > /dev/null && break; sleep 5; done
 curl -sf http://127.0.0.1:8188/object_info/LongCatAvatarVideo > /dev/null || apaga "ERRO: ComfyUI/LongCat não subiu (comfy.log)" 600
 cp /workspace/comfy.log $S/comfy-inicio.txt
+fi
 
 roda(){  # $1 = pasta com falas NN-linha-XXX.wav, $2 = pasta de saída, $3 = log
   cd /w/lote
   cp /workspace/repo/avatares/kaien-mesa.png avatar.png
   cp /workspace/repo/avatares/kaien-prompt.txt prompt.txt
   cp /workspace/repo/gpu/runpod_longcat16.py .
+  if [ "${ENSAIO_FILA:-0}" = 1 ]; then  # gerador falso: um mp4 preto com o áudio de cada fala
+    for w in "$1"/*.wav; do ffmpeg -loglevel error -y -f lavfi -i color=black:s=64x36:r=25 -i "$w" -shortest -c:v libx264 -preset ultrafast -c:a aac "$2/$(basename "${w%.wav}").mp4" || return 1; done
+    echo "[ensaio] $(ls "$1" | wc -l) falas" > "$3"; return 0
+  fi
   $PY runpod_longcat16.py --imagem avatar.png --falas "$1" --saida "$2" --prompt prompt.txt > "$3" 2>&1
 }
 pad(){ ffmpeg -loglevel error -y -i "$1" -af apad=pad_dur=0.8 -ac 1 -ar 24000 "$2"; }
@@ -43,6 +53,7 @@ rm -rf /w/lote && mkdir -p /w/lote/teste /w/lote/saida-teste
 CURTA=$(ls -S /workspace/audio/falas-audio-$P/linha-*.wav | tail -1)
 pad "$CURTA" /w/lote/teste/99-linha-000.wav
 roda teste saida-teste $S/log-teste.txt || apaga "ERRO: teste falhou (log-teste.txt)" 600
+[ "${ENSAIO_FILA:-0}" = 1 ] && echo "5.5s/step" > /workspace/comfy.log
 PASSO=$(tr '\r' '\n' < /workspace/comfy.log | grep -oE '[0-9.]+s/(step|it)' | tail -1 | grep -oE '^[0-9.]+')
 TERR=$(grep -ci 'terrible' /workspace/comfy.log)
 cp /w/lote/saida-teste/*.mp4 $S/teste.mp4 2>/dev/null
