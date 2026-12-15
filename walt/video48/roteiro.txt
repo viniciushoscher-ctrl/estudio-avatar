@@ -1,0 +1,38 @@
+[w: fala-1275] Every Christmas, it's the same thing. Twelve people in my living room, twelve phones taking pictures. And then everybody goes home, and the pictures go home with them.
+[w: fala-1276] I end up with three blurry photos of the dog, and my daughter has the one of all four grandkids in matching pajamas. Which I never see.
+[w: fala-1277] This year, we're doing it differently. One album, for the whole family. Everybody puts their pictures in the same place, and everybody can see all of them.
+[w: fala-1278] I'll set it up right now, step by step. And I'll show you the setting that keeps it private, so it stays in the family.
+[a: card s1] [p: Step 1  Turn it on] Step one. Make sure the shared albums are turned on. You only do this once.
+[a: go icloudphotos] Open Settings, tap your name at the top, tap iCloud, and then tap Photos.
+[a: on Shared Albums] Find Shared Albums, and turn it on. Green. That's it for step one.
+[p: Settings › your name › iCloud › Photos › Shared Albums] Settings. Your name. iCloud. Photos. Shared Albums. Pause here.
+[a: card s2] [p: Step 2  Make the album] Step two. Make the family album. Open the Photos app.
+[a: go photoscoll] Tap Collections, then tap Shared Albums.
+[a: tap Add] Tap the plus button. Now give it a name. I called ours Harper Christmas.
+[a: go newshared] Tap Add Photos, and pick a few pictures to start. The tree, the table, the dog in his Santa hat. Tap Done.
+[a: hl Sharing Options] Now tap Sharing Options. This is the important part. Choose People You Choose. That way, only the people you invite can see it. Nobody else.
+[w: fala-1279] There's another choice, called Anyone with the Link. Easier, but if that link ever gets forwarded around, anyone can open it. For family pictures, I pick People You Choose. Every time.
+[w: fala-1280] [qr] The whole family album setup, with a box to tick, is in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card s3] [p: Step 3  Invite the family] Step three. Invite the family. Open your new album.
+[a: go sharedalbum36] Tap the button to manage the album, then tap Invite Participants.
+[a: tap Invite Participants] Pick how to send it, like Messages, and choose the people. Mary, Tom, Aunt Ruth, the grandkids. They get an invitation, and they tap to join.
+[a: hl Can Add Photos] For each person, you can choose what they're allowed to do. I set everybody to Can Add Photos. That way, they can put their own pictures in. Not just look.
+[a: card s4] [p: Step 4  Everybody adds their pictures] Step four. The magic part. Christmas night, everybody adds their pictures.
+[a: go sharedalbum36] On their phones, they open Photos, go to Shared Albums, open Harper Christmas, and add their pictures. Matching pajamas, Grandma's pie, the cousins asleep on the couch.
+[a: hl New Photos] And on my phone, they just appear. A little note says Mary added twelve photos. Tom added eight. I sat in my chair with my coffee, and watched Christmas fill up, from every angle.
+[a: hl New Photos] People can leave little comments, and hearts, on each picture too. My sister commented on every single one. Every one.
+[w: fala-1281] [quadro] Simple, private, and the whole family in one place. That's what my workbook is all about. The Phone Security Guide.
+[w: fala-1282] [quadro] It's for iPhone and Android, printed at home in big letters. The link is in the first comment, and at the top of the description.
+[a: card s5] [p: Step 5  Just for the holidays?] Step five, if you want it. When you make the album, there's a switch called Make Album Temporary.
+[a: go newshared] Turn it on, and the album goes away by itself after thirty days. Good for a party, or a weekend trip. For Christmas, I leave it off. Those pictures, I want forever.
+[a: hl Make Album Temporary] Either way, save your favorites to your own library. Open the picture, and tap Save. Then it's yours, no matter what happens to the album.
+[w: fala-1283] One album, the whole family, every angle. No more three blurry photos of the dog.
+[a: card summary] [p: Recap  The family Christmas album] Here's the recipe. Take a picture of your screen.
+[a: reveal 1] One. Settings, your name, iCloud, Photos. Shared Albums on.
+[a: reveal 2] Two. Photos, Collections, Shared Albums, plus. Name it, add photos.
+[a: reveal 3] Three. Sharing Options, People You Choose. Keep it in the family.
+[a: reveal 4] Four. Invite Participants, and let them add photos.
+[a: reveal 5] Five. Save your favorites to your own library.
+[w: fala-1284] Set it up before the family arrives. Then at dinner, tell everybody, check your messages, and tap join.
+[w: fala-1285] And tell me below. Who takes the most pictures in your family? In mine, it's my sister. By a mile.
+[w: fala-1286] [end] Merry Christmas, from my workshop to your home. I'm Walt. Take good care of yourself.
