@@ -1,6 +1,6 @@
 [w: fala-1215] A thief grabs your iPhone off the café table. It's locked. But in two seconds, he can pull down a menu and turn on Airplane Mode. Now you can't track it.
 [w: fala-1216] That menu is called Control Center. It's the little remote control inside your phone. And on most phones, it works even when the phone is locked.
-[w: fala-1217] Today, we'll lock it, so a thief can't hide your phone from you. Then we'll clean up that remote, so it has only the buttons you actually use.
+[w: fala-1217] Today, we'll clean up that remote, so it has only the buttons you actually use. And at the end, we'll lock it, so a thief can't hide your phone from you.
 [w: fala-1218] My TV remote has fifty-two buttons, and I use five. By the end of this, your phone's remote will be smarter than mine.
 [a: card open] [p: Step 1  Open the remote] First, let's open it. Put your finger in the top right corner of the screen, right where the battery is, and pull down.
 [a: go cc] There it is. Your remote. Wi-Fi, the flashlight, the brightness, the volume. Tap any button to use it. Swipe up from the bottom, or tap an empty spot, to close it.
