@@ -1,0 +1,38 @@
+[w: fala-1185] The line at the grocery store. Bread, milk, eggs, and a man behind me with one carton of ice cream, sighing loudly. And me, digging through my wallet for the right card.
+[w: fala-1186] That was me, two years ago. Now I pay with my phone, in about three seconds, and the ice cream man goes home happy.
+[w: fala-1187] So today, we're going shopping together. Three checkouts, the grocery, the pharmacy, and a store online. I'll be the customer, and you watch my phone.
+[w: fala-1188] And at the end, I'll answer the question everybody asks me. Is paying with your phone actually safe? The answer surprised me.
+[a: card setup] [p: Before we leave  Put your card in the phone] First, before we leave the house. You put your bank card into your phone, once. It lives in an app called Wallet. The black one, with colorful cards peeking out.
+[a: go wallet] Open Wallet, and tap the plus button at the top right.
+[a: tap Add] Choose Debit or Credit Card, and tap Continue. Now hold your card in front of the camera. The phone reads the numbers for you. No typing.
+[a: go walletadd] Your bank may ask you to confirm, with a text message code or a quick call. That's normal. It's your bank making sure it's really you. Then your card appears in Wallet.
+[a: card checkout1] [p: Checkout 1  The grocery store] Now, the grocery store. The cashier rings everything up. Forty-two dollars and eighteen cents. Here's what I do.
+[a: card applepay] Press the button on the right side of the phone twice, quickly. Click, click. My card pops up on the screen.
+[a: go paycard] The phone looks at my face for a second, to make sure it's me. If yours has a home button, you rest your finger on it instead.
+[a: hl Hold Near Reader] Then I hold the top of my phone near the card machine. Not touching. Just close.
+[a: go paydone] A little beep, a check mark, and the word Done. That's it. The cashier hands me my receipt, and the ice cream man is already moving up.
+[w: fala-1189] The first time, I held it near the wrong part of the machine. The cashier smiled and pointed at the little wave symbol. Look for that symbol. That's where the phone goes.
+[w: fala-1190] [qr] All three checkouts, step by step, are in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card checkout2] [p: Checkout 2  The pharmacy] Checkout number two. The pharmacy. I keep two cards in my phone, my bank card, and my health spending card.
+[a: go paycard] Same start. Click, click on the side button. My usual card comes up.
+[a: tap Health Card] But today I want the other one. So I tap the cards at the bottom of the screen, and choose the health card. Then I look at the phone, and hold it near the machine.
+[a: go paydone2] Done. You can keep several cards in the phone, and pick the right one at the counter, without opening a wallet at all.
+[a: card checkout3] [p: Checkout 3  Shopping online] Checkout number three. A store online. I'm ordering new reading glasses, because I sat on the old ones.
+[a: go webpay] When I get to the end, instead of typing my card number, my address, and my email, I see a black button that says Buy with Apple Pay.
+[a: tap Buy with Apple Pay] I tap it. The phone shows my card and my address, all filled in. I double-click the side button, the phone looks at me, and it's paid.
+[a: hl Buy with Apple Pay] No typing a card number into a website I've never heard of. That's the part I like best.
+[w: fala-1191] [quadro] Now, the question everybody asks. Is it safe? My workbook, The Phone Security Guide, has a whole page on it. Printed at home, for iPhone and Android.
+[w: fala-1192] [quadro] The link is in the first comment, and at the top of the description. And here's the short answer.
+[a: card safe] [p: The big question  Is it safe?] When you pay with your phone, the store never sees your real card number. Apple says your phone sends a special code instead, that only works for that one purchase.
+[a: card safe2] And nobody can pay with your phone unless it sees your face, your finger, or your passcode. If somebody steals my plastic card, they can use it at a gas pump. My phone, they can't.
+[a: card lost] And if you ever lose your phone, you can mark it as lost with Find My, from a computer or another phone. That stops Apple Pay on it right away. Your bank card is safe in your drawer.
+[w: fala-1193] Honestly, I feel safer with the phone than with the plastic card now. I didn't expect to say that.
+[a: card summary] [p: Recap  Going shopping] Here's the shopping list. Take a picture of your screen.
+[a: reveal 1] Once at home. Wallet, plus button, hold your card in front of the camera.
+[a: reveal 2] At the counter. Double-click the side button, look at the phone.
+[a: reveal 3] Hold the top of the phone near the machine, by the wave symbol.
+[a: reveal 4] Another card? Tap the cards at the bottom, and choose.
+[a: reveal 5] Online. Tap Buy with Apple Pay. No typing.
+[w: fala-1194] Try it this week on something small. A coffee. A newspaper. Something you won't mind if it takes two tries.
+[w: fala-1195] And tell me below. Have you paid with your phone yet? What stopped you, if not?
+[w: fala-1196] [end] Talk soon. I'm Walt. Take good care of yourself.
