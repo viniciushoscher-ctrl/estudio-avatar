@@ -1,0 +1,320 @@
+{
+"_doc": "Vídeo 33 — Cinco níveis de digitação (escada).",
+"telas": {
+"sounds": {
+"title": "Sounds & Haptics",
+"de": [
+"settings",
+"Sounds & Haptics"
+],
+"hero": {
+"ic": "sounds",
+"t": "Sounds & Haptics",
+"d": "Customize sounds and vibrations for ringtones, alerts, and more."
+},
+"groups": [
+{
+"rows": [
+{
+"l": "Silent Mode",
+"tog": 0
+}
+]
+},
+{
+"h": "Ringtone and Alerts Volume",
+"rows": [
+{
+"l": "Change with Buttons",
+"tog": 1
+}
+]
+},
+{
+"rows": [
+{
+"l": "Ringtone",
+"v": "Reflection"
+},
+{
+"l": "Text Tone",
+"v": "Note"
+},
+{
+"l": "New Voicemail",
+"v": "Tri-tone"
+}
+]
+},
+{
+"rows": [
+{
+"l": "Keyboard Feedback",
+"v": "None",
+"go": "keyfeedback"
+},
+{
+"l": "Lock Sound",
+"tog": 1
+}
+]
+},
+{
+"rows": [
+{
+"l": "Haptics",
+"v": "Always Play"
+}
+]
+}
+]
+},
+"keyfeedback": {
+"title": "Keyboard Feedback",
+"de": [
+"sounds",
+"Keyboard Feedback"
+],
+"groups": [
+{
+"rows": [
+{
+"l": "Sound",
+"tog": 0
+},
+{
+"l": "Haptic",
+"tog": 0,
+"vk_on": {
+"sounds|Keyboard Feedback": "Haptic"
+}
+}
+]
+}
+]
+},
+"keyboard": {
+"title": "Keyboards",
+"de": [
+"general",
+"Keyboard"
+],
+"groups": [
+{
+"rows": [
+{
+"l": "Keyboards",
+"v": "2"
+},
+{
+"l": "Text Replacement",
+"go": "textrepl"
+},
+{
+"l": "One-Handed Keyboard",
+"v": "Off"
+}
+]
+},
+{
+"h": "All Keyboards",
+"rows": [
+{
+"l": "Auto-Capitalization",
+"tog": 1
+},
+{
+"l": "Auto-Correction",
+"tog": 1
+},
+{
+"l": "Check Spelling",
+"tog": 1
+},
+{
+"l": "Enable Caps Lock",
+"tog": 1
+},
+{
+"l": "Predictive Text",
+"tog": 1
+},
+{
+"l": "Slide to Type",
+"tog": 1
+},
+{
+"l": "Character Preview",
+"tog": 1
+},
+{
+"l": "“.” Shortcut",
+"tog": 1
+}
+],
+"f": "Double tapping the space bar will insert a period followed by a space."
+},
+{
+"h": "Dictation",
+"rows": [
+{
+"l": "Enable Dictation",
+"tog": 1
+},
+{
+"l": "Auto-Punctuation",
+"tog": 0
+}
+],
+"f": "Dictation processes many voice inputs on iPhone. <a>About Dictation & Privacy…</a>"
+}
+]
+},
+"dictdemo": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"html": "<div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div style=\"position:fixed\"></div><div style=\"position:absolute;top:-330px;left:0;right:0;text-align:center\"><div style=\"width:120px;height:120px;border-radius:60px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">EM</div><div style=\"font:500 38px Inter;margin-top:10px\">Emma ›</div></div><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">Are you coming Sunday?</div></div><div style=\"position:absolute;left:40px;right:40px;bottom:1040px;min-height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:22px 40px;font:400 50px Inter\">Hi sweetheart, are you coming Sunday?<span style=\"color:#0A84FF\">|</span></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:1010px;background:#2b2b2d;padding:28px 8px 0\"><div data-l=\"Suggestions\" style=\"display:flex;justify-content:space-around;font:400 46px Inter;color:#fff;height:110px;align-items:center;border-bottom:2px solid #3a3a3c;margin:0 20px 22px\"><span>“church”</span><span>Sunday</span><span>dinner</span></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">q</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">w</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">e</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">r</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">t</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">y</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">u</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">i</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">o</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">p</div></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">a</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">s</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">d</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">f</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">g</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">h</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">j</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">k</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">l</div></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:132px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 54px Inter\">⇧</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">z</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">x</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">c</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">v</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">b</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">n</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">m</div><div style=\"width:132px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 50px Inter\">⌫</div></div><div style=\"display:flex;justify-content:center;gap:16px\"><div style=\"width:220px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 46px Inter\">123</div><div style=\"width:560px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 46px Inter\">space</div><div style=\"width:220px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 46px Inter\">return</div></div><div style=\"display:flex;justify-content:space-between;padding:40px 70px 0\"><span style=\"font:400 70px Inter\">☺︎</span><span data-l=\"Mic\" style=\"width:120px;height:120px;border-radius:60px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"80\" viewBox=\"0 0 12 16\"><rect x=\"3.5\" y=\"0.5\" width=\"5\" height=\"10\" rx=\"2.5\" fill=\"#fff\"/><path d=\"M1 7.5a5 5 0 0 0 10 0M6 12.5v3\" stroke=\"#fff\" fill=\"none\" stroke-width=\"1.2\"/></svg></span></div></div>",
+"cstyle": "padding:0;height:2532px;position:relative"
+},
+"autodemo": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"html": "<div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div style=\"position:fixed\"></div><div style=\"position:absolute;top:-330px;left:0;right:0;text-align:center\"><div style=\"width:120px;height:120px;border-radius:60px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">EM</div><div style=\"font:500 38px Inter;margin-top:10px\">Emma ›</div></div><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">What time tomorrow?</div><div class=\"bub out\">See you at <span data-l=\"crunch\" style=\"border-bottom:5px solid #64D2FF\">crunch</span> at 10</div></div><div style=\"position:absolute;left:40px;right:40px;bottom:1040px;min-height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:22px 40px;font:400 50px Inter\">Typing…</div><div style=\"position:absolute;left:0;right:0;bottom:0;height:1010px;background:#2b2b2d;padding:28px 8px 0\"><div data-l=\"Suggestions\" style=\"display:flex;justify-content:space-around;font:400 46px Inter;color:#fff;height:110px;align-items:center;border-bottom:2px solid #3a3a3c;margin:0 20px 22px\"><span>“church”</span><span>Sunday</span><span>dinner</span></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">q</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">w</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">e</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">r</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">t</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">y</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">u</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">i</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">o</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">p</div></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">a</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">s</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">d</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">f</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">g</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">h</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">j</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">k</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">l</div></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:132px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 54px Inter\">⇧</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">z</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">x</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">c</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">v</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">b</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">n</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">m</div><div style=\"width:132px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 50px Inter\">⌫</div></div><div style=\"display:flex;justify-content:center;gap:16px\"><div style=\"width:220px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 46px Inter\">123</div><div style=\"width:560px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 46px Inter\">space</div><div style=\"width:220px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 46px Inter\">return</div></div><div style=\"display:flex;justify-content:space-between;padding:40px 70px 0\"><span style=\"font:400 70px Inter\">☺︎</span><span data-l=\"Mic\" style=\"width:120px;height:120px;border-radius:60px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"80\" viewBox=\"0 0 12 16\"><rect x=\"3.5\" y=\"0.5\" width=\"5\" height=\"10\" rx=\"2.5\" fill=\"#fff\"/><path d=\"M1 7.5a5 5 0 0 0 10 0M6 12.5v3\" stroke=\"#fff\" fill=\"none\" stroke-width=\"1.2\"/></svg></span></div></div>",
+"cstyle": "padding:0;height:2532px;position:relative"
+},
+"textrepl": {
+"title": "Text Replacement",
+"de": [
+"keyboard",
+"Text Replacement"
+],
+"navR": "+",
+"search": "Search",
+"groups": [
+{
+"hc": "letra",
+"h": "O",
+"rows": [
+{
+"l": "On my way!",
+"v": "omw",
+"nochev": 1
+}
+]
+}
+],
+"tapa": {
+"Add": {
+"go": "newrepl"
+},
+"+": {
+"go": "newrepl"
+}
+},
+"html": "<div data-l=\"Add\" style=\"position:absolute;right:50px;top:-210px;width:110px;height:110px;opacity:0\"></div>"
+},
+"newrepl": {
+"title": "Text Replacement",
+"de": [
+"textrepl",
+"Add"
+],
+"abre": "show",
+"navL": "‹ Back",
+"navR": "Save",
+"groups": [
+{
+"rows": [
+{
+"l": "Phrase",
+"v": "12 Maple Street, Springfield",
+"nochev": 1
+},
+{
+"l": "Shortcut",
+"v": "addr",
+"nochev": 1
+}
+],
+"f": "Create a shortcut that will automatically expand into the word or phrase as you type."
+}
+],
+"html": "<div data-l=\"Save\" style=\"position:absolute;right:40px;top:-200px;width:160px;height:110px;opacity:0\"></div>",
+"tapa": {
+"Save": {
+"go": "textrepl"
+}
+}
+}
+},
+"cartoes": {
+"levels": {
+"tipo": "lista",
+"titulo": "Five levels of typing",
+"num": true,
+"itens": [
+[
+"Feel every key",
+"haptic"
+],
+[
+"The quick period",
+"two taps on space"
+],
+[
+"Let your voice type",
+"dictation"
+],
+[
+"Beat the autocorrect",
+"tap the blue word"
+],
+[
+"Four letters, whole address",
+"text replacement"
+]
+],
+"rod": "Climb one level a day",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#123d35,#04130f)"
+},
+"sideways": {
+"titulo": "Bonus: bigger keys",
+"emo": "📱",
+"corpo": "Turn the phone <b>sideways</b>.<br>Won't turn? Swipe down from the top right and tap the <b>lock with the arrow</b>.",
+"rod": "Control Center › Orientation Lock"
+},
+"summary": {
+"tipo": "lista",
+"titulo": "Your typing ladder",
+"num": true,
+"revelar": 1,
+"itens": [
+[
+"Haptic keyboard",
+"feel every tap"
+],
+[
+"Space bar ×2",
+"period + Caps Lock"
+],
+[
+"Dictation",
+"say “comma”, “period”"
+],
+[
+"Autocorrect",
+"tap the blue-underlined word"
+],
+[
+"Text Replacement",
+"addr → your address"
+]
+],
+"rod": "Level one tonight. One level a day.",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#123d35,#04130f)"
+}
+},
+"fundo": "radial-gradient(110% 90% at 50% 25%,#123d35,#04130f)"
+}

@@ -1,0 +1,62 @@
+[w: fala-825] You type "see you at church," and your phone changes it to "see you at crunch." And you hit send before you notice.
+[w: fala-826] Then your granddaughter writes back, with three laughing faces. We've all been there. I've been there twice this week.
+[w: fala-827] Typing on that little glass keyboard isn't hard because you're slow. It's hard because nobody showed you the five levels.
+[w: fala-828] We'll start at level one, for anybody. By level five, you'll type your whole address with four letters. Stay for that one.
+[a: card levels] [p: Level 1  Feel every key] Here's the ladder. Five levels. Level one is the easiest thing in the whole video. Let's make the keyboard tap you back.
+[a: go settings] Open Settings. That's the gray icon with the gear.
+[a: go sounds] Scroll down, and tap Sounds and Haptics. It has a red speaker on it.
+[a: go keyfeedback] Now tap Keyboard Feedback.
+[a: on Haptic] Turn on Haptic, so it's green. Now every time you touch a key, the phone gives you a tiny tap in your finger. You'll feel it.
+[p: Settings › Sounds & Haptics › Keyboard Feedback › Haptic] Settings. Sounds and Haptics. Keyboard Feedback. Haptic. Pause here, and write that down.
+[pausa: 5] [a: hl Sound] There's a Sound switch, too, for a little click. Some people love it, some people find it annoying in church. Your choice.
+[a: hl Haptic] If you don't feel anything, check that the little switch on the side of your phone isn't the reason. Haptic works even on silent, so you should feel it either way. Try typing a few letters in a text to someone, and you'll see what I mean.
+[w: fala-829] Why does that matter? Because now your finger knows it hit something, without you staring at the screen. Fewer double letters, fewer missed ones.
+[a: card levels] [p: Level 2  The quick period] Level two. Two small tricks that save you a lot of hunting.
+[a: go settings] Go back to Settings, and tap General.
+[a: go general] Then tap Keyboard. It's about halfway down.
+[a: go keyboard] This is the control room for your keyboard. We'll come back here three times today, so remember the way. Settings. General. Keyboard.
+[a: hl “.” Shortcut] Find the switch with a little dot in quotes. It's called Period Shortcut. Make sure it's green.
+[p: Settings › General › Keyboard › Period Shortcut] With that on, at the end of a sentence, just tap the space bar twice. The phone puts a period and a space for you. No more hunting for the dot on the other keyboard.
+[pausa: 5] [a: hl Enable Caps Lock] And right above it, Enable Caps Lock. Tap the arrow key twice, quickly, and it stays on. Perfect for typing a name in all capitals, or yelling happy birthday at your brother.
+[a: hl Character Preview] And while you're here, look for Character Preview. When it's on, the letter you touch pops up bigger above your finger, so you can see it before you let go. If you keep hitting the wrong letter, slide your finger to the right one before you lift it. The phone only types the letter when your finger leaves the glass.
+[w: fala-830] [qr] All five levels are in a workbook you print at home. If you'd like it, point your camera at this square.
+[w: fala-831] Take your time. Level three is where your voice does the typing.
+[a: card levels] [p: Level 3  Let your voice type] Level three. Dictation. Your voice becomes your fingers.
+[a: hl Enable Dictation] In the same Keyboard screen, scroll down to Enable Dictation, and make sure it's green.
+[a: on Auto-Punctuation] Right under it, turn on Auto-Punctuation. That lets the phone add commas and periods on its own while you talk.
+[a: go dictdemo] Now open a message to someone. See the little microphone, at the bottom of the keyboard? Tap it, and just talk. Like you're leaving a voicemail.
+[a: hl Mic] Speak normally. Not slow, not loud. When you're done, tap the microphone again, and read it over before you send.
+[w: fala-832] And here's the part almost nobody knows. You can say the punctuation out loud. Comma. Period. Question mark. Exclamation point.
+[a: go dictdemo] So you say, hi sweetheart comma are you coming Sunday question mark. And it writes it exactly right.
+[a: hl Mic] It works for emails and notes, too. Anywhere you see that microphone, the keyboard will listen.
+[a: go dictdemo] If it gets a word wrong, don't start over. Tap the word, and fix just that one. And if it's a noisy room, hold the phone a little closer to your mouth. Like a microphone at a wedding.
+[w: fala-833] I write almost all my texts this way now. My fingers are happy, and my granddaughter can actually read them.
+[a: card guide] [p: The Phone Security Guide] A quick word, while we're halfway up the ladder.
+[w: fala-834] [quadro] My workbook, The Phone Security Guide, is the kind you print at home and keep next to your phone.
+[w: fala-835] [quadro] It's for iPhone and Android, with a box to tick for every step. The link is in the first comment, and at the top of the description.
+[a: card levels] [p: Level 4  Beat the autocorrect] Level four. The "church" and "crunch" problem. Let's fight back.
+[a: go autodemo] When the phone changes a word you didn't want changed, don't delete the whole thing. Look closely. The word it changed has a faint blue line under it.
+[a: hl crunch] Tap that word. A little menu pops up with what you actually typed. Tap your word, and it puts it back.
+[a: hl Suggestions] And look right above the keys. That gray bar shows three guesses while you type. If the right word is there, just tap it. Long words like Thanksgiving or prescription are three letters and one tap.
+[a: go keyboard] If autocorrect keeps fighting you on one word, like a grandchild's name, there's a cure for that, too. It's the same trick as level five. You'll see.
+[a: hl Auto-Correction] Some people turn off Auto-Correction completely, right here. I don't. I'd rather fix one word a day than spell everything myself. But it's your phone.
+[a: card sideways] Here's a bonus while we're at it. Turn your phone sideways. In most apps the keyboard turns with it, and the keys get wider. If the screen won't turn, swipe down from the top right corner and tap the little lock with the circle arrow, so it's no longer red.
+[w: fala-836] Okay. You made it to the top of the ladder. This last one feels like magic the first time.
+[a: card levels] [p: Level 5  Four letters, whole address] Level five. Text Replacement. You teach the phone a short code, and it types the long thing for you.
+[a: go keyboard] In the Keyboard screen, near the top, tap Text Replacement.
+[a: go textrepl] You'll see the phone already knows one. O M W becomes "On my way!" Try it sometime. It's fun.
+[a: tap Add] Tap the plus sign, at the top right corner.
+[a: go newrepl] In the first box, called Phrase, type the long thing. Let's use your home address. Twelve Maple Street, Springfield.
+[a: hl Shortcut] In the second box, called Shortcut, type a short code that isn't a real word. I use the letters A D D R.
+[p: Settings › General › Keyboard › Text Replacement › +] Settings. General. Keyboard. Text Replacement. Then the plus sign. Pause here.
+[pausa: 5] [a: tap Save] Tap Save. Now type A D D R and a space, anywhere. In a text, in a form, in an email. And your whole address appears.
+[a: go textrepl] You can make as many as you like. Your email address. Your doctor's phone number. Your grandson's long name that autocorrect keeps changing. That's the cure I promised.
+[w: fala-837] One thing to be careful with. Don't make one for your passwords, or your bank account number. Those stay in your head.
+[a: card summary] [p: Recap  Five levels] Here's your whole ladder, on one card.
+[a: reveal 2] Level one. Haptic keyboard feedback, so you feel every tap. Level two. Two taps on the space bar for a period, and Caps Lock.
+[a: reveal 3] Level three. Dictation, and say the punctuation out loud.
+[a: reveal 5] Level four. Tap the blue-underlined word to undo autocorrect. Level five. Text Replacement, for your address and anything long.
+[w: fala-838] Do level one tonight. It takes thirty seconds. Then climb one level a day, and by Sunday you'll be the fastest typer at the table.
+[w: fala-839] Tell me below. What's the funniest thing autocorrect ever did to one of your messages? I promise I'll read every one.
+[w: fala-840] And if you try dictation, write your comment with your voice. I'll be able to tell.
+[w: fala-841] [end] Happy typing. I'm Walt. Take good care of yourself.
