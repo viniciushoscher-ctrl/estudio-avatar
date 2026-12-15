@@ -39,13 +39,15 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 8:20 Recap
 
 📚 Sources
-- Turn a Focus on or off, or schedule it, on iPhone: https://support.apple.com/guide/iphone/iph5c3f5b77b/ios
-- Allow or silence notifications for a Focus (people, calls, repeated calls): https://support.apple.com/guide/iphone/iph21d43af5b/ios
-- Turn Sleep Focus on or off on iPhone: https://support.apple.com/guide/iphone/iph7cdb86325/ios
+- Turn a Focus on or off, or schedule it, on iPhone: https://support.apple.com/guide/iphone/turn-a-focus-on-or-off-iph5c3f5b77b/ios
+- Allow or silence notifications for a Focus (people, calls, repeated calls): https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios
+- Set up a Focus on iPhone: https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios
+- Turn Sleep Focus on or off on iPhone: https://support.apple.com/guide/iphone/turn-sleep-focus-on-or-off-iph7cdb86325/ios
+- Edit contacts on iPhone (Ringtone, Emergency Bypass): https://support.apple.com/guide/iphone/edit-contacts-iph89a9c71d8/ios
 
 ## Primeiro comentário (fixar)
 What's the silliest thing your phone ever woke you up for? 🌙 Mine was a coupon for patio furniture at 2 a.m. — Walt
 Every setting from tonight, written out with a box to tick: The Phone Security Guide (print at home): phonesecurityguide.gumroad.com (coupon WALT10)
 
 ## Tags
-do not disturb iphone, iphone quiet at night, emergency bypass iphone, allow repeated calls, iphone favorites calls, focus mode iphone, sleep focus, iphone night settings, silence iphone but allow family, iphone for seniors, iphone tips for seniors, ios 26 tips, iphone do not disturb schedule, missed calls at night, walter harper tips
+do not disturb iphone, iphone quiet at night, emergency bypass iphone, allow repeated calls, iphone favorites calls, focus mode iphone, sleep focus, iphone night settings, silence iphone but allow family, iphone for seniors, iphone tips for seniors, ios 27 tips, iphone do not disturb schedule, missed calls at night, walter harper tips

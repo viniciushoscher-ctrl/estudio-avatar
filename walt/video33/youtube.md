@@ -39,12 +39,15 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 8:20 Recap
 
 📚 Sources
-- Dictate text on iPhone: https://support.apple.com/guide/iphone/iph2c0651d2/ios
-- Use text replacements on iPhone: https://support.apple.com/guide/iphone/iph6d01d862/ios
+- Dictate text on iPhone: https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios
+- Commands for dictating text (punctuation): https://support.apple.com/guide/iphone/commands-for-dictating-text-iph3bf19d7b9/ios
+- Type with the onscreen keyboard on iPhone: https://support.apple.com/guide/iphone/type-with-the-onscreen-keyboard-iph3c50f96e/ios
+- Change typing assistance options (Text Replacement, Auto-Correction): https://support.apple.com/guide/iphone/change-typing-assistance-options-iph6e86c4826/ios
+- Rotate your iPhone screen: https://support.apple.com/guide/iphone/rotate-your-iphone-screen-iph3badf94ec/ios
 
 ## Primeiro comentário (fixar)
 What's the funniest thing autocorrect ever did to one of your messages? 😄 Mine turned "church" into "crunch." — Walt
 All five levels, with a box to tick for each: The Phone Security Guide (print at home): phonesecurityguide.gumroad.com (coupon WALT10)
 
 ## Tags
-iphone typing tips, iphone keyboard tips, iphone dictation, text replacement iphone, iphone autocorrect fix, keyboard haptic feedback, iphone tips for seniors, iphone for seniors, type faster on iphone, double space period iphone, caps lock iphone, ios 26 tips, voice typing iphone, iphone keyboard bigger, walter harper tips
+iphone typing tips, iphone keyboard tips, iphone dictation, text replacement iphone, iphone autocorrect fix, keyboard haptic feedback, iphone tips for seniors, iphone for seniors, type faster on iphone, double space period iphone, caps lock iphone, ios 27 tips, voice typing iphone, iphone keyboard bigger, walter harper tips

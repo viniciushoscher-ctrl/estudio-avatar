@@ -42,6 +42,7 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 8:30 Recap
 
 📚 Sources
+- Sell, give away, or trade in your iPhone (iPhone User Guide): https://support.apple.com/guide/iphone/sell-give-away-or-trade-in-your-iphone-iph415eb3fe5/ios
 - What to do before you sell, give away, or trade in your iPhone or iPad: https://support.apple.com/en-us/109511
 - How to back up your iPhone with iCloud: https://support.apple.com/en-us/108366
 - Use Quick Start to transfer data to a new iPhone: https://support.apple.com/en-us/102659
@@ -54,4 +55,4 @@ Where is your old phone going this Christmas? A drawer, a trade-in, or somebody 
 The full checklist, with a box to tick for every step, is in The Phone Security Guide (print at home): phonesecurityguide.gumroad.com (coupon WALT10)
 
 ## Tags
-before selling iphone, give away old iphone, erase iphone before trade in, factory reset iphone, sign out apple account, activation lock, iphone trade in christmas, new iphone setup, quick start iphone, back up iphone icloud, erase all content and settings, iphone for seniors, iphone tips for seniors, ios 26 tips, walter harper tips
+before selling iphone, give away old iphone, erase iphone before trade in, factory reset iphone, sign out apple account, activation lock, iphone trade in christmas, new iphone setup, quick start iphone, back up iphone icloud, erase all content and settings, iphone for seniors, iphone tips for seniors, ios 27 tips, walter harper tips

@@ -1,0 +1,55 @@
+[w: fala-855] I once sent a text meant for my doctor to my entire family group. All eleven of them. It was about my knee.
+[w: fala-856] For about two minutes, I thought my life was over. Then I found out the iPhone had a way out, the whole time.
+[w: fala-857] Nobody told me. Not the store, not the box, not my kids. So today I'm telling you.
+[w: fala-858] Five things I wish someone had shown me on day one about text messages. The last one is the reason I don't miss birthdays anymore.
+[a: card wish] [p: Wish 1  I wish I'd known I could take it back] Wish number one. I wish I'd known you can take a message back. Apple calls it Undo Send.
+[a: go chatoops] Here's how it works. You send a text to the wrong person. Don't panic. Right away, press and hold your finger on the blue bubble you just sent.
+[a: hold Is your knee still swelling?] A little menu pops up. Look for Undo Send.
+[a: tap Undo Send] Tap it, and the message disappears with a little puff. On their phone, it's gone too.
+[a: card twominutes] There's one catch. You have two minutes. After that, Undo Send goes away, so do it quickly. And it works best when both of you have iPhones that are up to date.
+[w: fala-859] Two minutes. That's all I needed that day. If I'd known, my sister would never have heard about my knee.
+[a: card wish] [p: Wish 2  I wish I'd known I could fix a typo] Wish number two. I wish I'd known you can fix a mistake, without sending a whole new message.
+[a: go chatedit] You send, "Happy birthday Jhon." Oops. Press and hold the bubble again.
+[a: hold Happy birthday Jhon!] This time, tap Edit. The message opens up, and you can fix the letters.
+[a: tap Edit] Fix it, then tap the little blue check mark on the right. Done. It says John now.
+[a: hl Edited] Under the bubble, it'll say Edited, in small gray letters. That's fine. Everybody does it. You have fifteen minutes for this one, a lot more than for Undo Send.
+[w: fala-860] [qr] All five of today's wishes are in a workbook you print at home. If you'd like it, point your camera at this square.
+[w: fala-861] When you're ready, come back. Wish number three saves you from scrolling forever.
+[a: card wish] [p: Wish 3  I wish I'd pinned my favorite people] Wish number three. I wish I'd put my favorite people at the top, where I can always find them.
+[a: go msglist] Open Messages, and look at your list of conversations. If it's long, your daughter's texts get buried under pharmacy reminders and the bank.
+[a: hl Mary] Find the conversation with someone you text a lot. Put your finger on it, and slide it to the right.
+[a: tap Pin] A yellow pin appears. Tap it. Now Mary moves to the top, in a big circle with her picture. She'll stay there forever, no matter how many other texts you get.
+[a: go msgpinned] You can pin up to nine people. I pinned my kids, my sister, and my neighbor who checks on my dog. That's my whole world, right at the top.
+[w: fala-862] And here's a little bonus. If you see a blue dot next to one of those circles, that person sent you something new. You don't even need to read the list.
+[a: card guide] [p: The Phone Security Guide] A quick word, since we're talking about the people you love.
+[w: fala-863] [quadro] My workbook, The Phone Security Guide, is the kind you print at home and keep by the phone.
+[w: fala-864] [quadro] It's for iPhone and Android, with a box to tick for every step. The link is in the first comment, and at the top of the description.
+[a: card wish] [p: Wish 4  I wish I could read the voice messages] Wish number four. I wish I'd known I can read the voice messages, instead of hunting for my glasses and turning up the volume in a doctor's waiting room.
+[a: go chataudio] When someone sends you one of those little audio recordings, look right underneath the wavy line.
+[a: hl transcript] On most iPhones today, the words appear right there, typed out. The phone listens to it for you, and writes down what they said.
+[a: hl transcript] If you don't see the words, tap the little play button once. Sometimes the writing shows up after the first listen. It isn't perfect, but it's usually close enough.
+[w: fala-865] My grandson sends voice messages that are four minutes long. Now I read them in twenty seconds. He doesn't know. Don't tell him.
+[a: card wish] [p: Wish 5  I wish I'd known I could send it later] Wish number five. The birthday one. I wish I'd known I could write a message today, and have the phone send it later.
+[a: go chatlater] Here's the situation. It's ten at night. You remember your brother's birthday is tomorrow. You'll forget again by morning. We all do.
+[a: tap +] Open the conversation with him, and tap the little plus sign, to the left of where you type.
+[a: go plusmenu] A list opens up. Camera, Photos, Stickers, and a few more. Look for Send Later. If you don't see it, tap More at the bottom.
+[a: tap Send Later] Tap Send Later. A little blue bar appears, with a date and time.
+[a: go chatsched] Tap the time. Move it to tomorrow morning, eight o'clock. Then type your message. Happy birthday, little brother. Seventy-one looks good on you.
+[a: hl Tomorrow at 8:00 AM] Tap the arrow to send. But it won't go yet. You'll see it with a dotted line, waiting. Tomorrow at eight, the phone sends it all by itself, even if you're still asleep.
+[p: Messages › + › Send Later] The plus sign. Send Later. Pick the time. Write. Send. Pause here, if you want to write it down.
+[pausa: 5] [a: hl Tomorrow at 8:00 AM] Changed your mind? Press and hold the waiting message, and you can send it now, change the time, or delete it.
+[w: fala-866] I write all my birthday texts on Sunday night now. Every one of them goes out right on time, and I look very organized.
+[w: fala-867] Before the recap, two little extras. People ask me about these every time I show someone their phone.
+[a: go chatedited] Extra number one. Somebody sends you a photo of the new puppy, and you don't know what to write back. Double-tap the bubble. Quickly, two taps.
+[a: hl Happy birthday John!] A row of little faces pops up. A heart, a thumbs up, a laughing face. Tap the heart. It sticks to their message, and they see it right away. No typing needed. Apple calls these Tapbacks.
+[a: go msgsearch] Extra number two. You know somebody texted you an address last spring, but you can't find it. Go to the list of conversations, and pull it down a little from the middle. A search bar appears at the top.
+[a: hl Search] Type one word you remember. Maple, or dentist, or Tuesday. The phone finds every message with that word in it, from every person, going way back. Tap one, and it jumps right to it.
+[w: fala-868] I found my old neighbor's phone number that way, from three years ago. Took me ten seconds.
+[a: card summary] [p: Recap  Five wishes] Here they are, all five, on one card.
+[a: reveal 2] One. Undo Send, press and hold, within two minutes. Two. Edit, press and hold, within fifteen minutes.
+[a: reveal 3] Three. Slide a conversation to the right, and Pin your favorite people to the top.
+[a: reveal 5] Four. Read the voice messages under the wavy line. Five. The plus sign, then Send Later, for birthdays and reminders.
+[w: fala-869] Try number three right now. Pin the person you text most. It takes five seconds, and you'll use it every day.
+[w: fala-870] Tell me below. What's the most embarrassing text you've ever sent to the wrong person? Mine was about my knee. I read every comment.
+[w: fala-871] And if one of these tricks saves you this week, come back and tell me that too.
+[w: fala-872] [end] Happy texting. I'm Walt. Take good care of yourself.

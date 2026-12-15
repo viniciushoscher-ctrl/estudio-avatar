@@ -1,0 +1,187 @@
+{
+"_doc": "Vídeo 34 — Cinco desejos sobre mensagens (confissão).",
+"telas": {
+"chatoops": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">FA</div><div style=\"font:500 40px Inter;margin-top:12px\">Family (11) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 9:40 AM</div><div class=\"bub in\">Who's bringing the rolls Sunday?</div><div class=\"bub out\" data-l=\"Is your knee still swelling?\">Is your knee still swelling?</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div><div data-l=\"Undo Send\" style=\"position:absolute;left:200px;top:920px;width:760px;height:140px;opacity:0\"></div>",
+"menus": {
+"Is your knee still swelling?": [
+"Reply",
+"Edit",
+"Undo Send",
+"Copy",
+"More…"
+]
+},
+"tapa": {
+"Undo Send": {
+"go": "chatundone"
+}
+}
+},
+"chatundone": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">FA</div><div style=\"font:500 40px Inter;margin-top:12px\">Family (11) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 9:40 AM</div><div class=\"bub in\">Who's bringing the rolls Sunday?</div><div class=\"when\" style=\"margin-top:40px\">You unsent a message. Family members may still see it on devices where the software hasn’t been updated.</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>"
+},
+"chatedit": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">JH</div><div style=\"font:500 40px Inter;margin-top:12px\">John ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 8:02 AM</div><div class=\"bub out\" data-l=\"Happy birthday Jhon!\">Happy birthday Jhon!</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div><div data-l=\"Edit\" style=\"position:absolute;left:200px;top:780px;width:760px;height:140px;opacity:0\"></div>",
+"menus": {
+"Happy birthday Jhon!": [
+"Reply",
+"Edit",
+"Undo Send",
+"Copy",
+"More…"
+]
+},
+"tapa": {
+"Edit": {
+"go": "chatedited"
+}
+}
+},
+"chatedited": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">JH</div><div style=\"font:500 40px Inter;margin-top:12px\">John ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 8:02 AM</div><div class=\"bub out\" data-l=\"Happy birthday John!\">Happy birthday John!</div><div data-l=\"Edited\" style=\"text-align:right;font:400 34px Inter;color:#8E8E93;margin:6px 60px 0\">Edited</div><div class=\"bub in\">Thanks Dad! 🎂</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>"
+},
+"msglist": {
+"app": "Messages",
+"nonav": true,
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div data-l=\"Search\" style=\"height:110px;border-radius:30px;background:#1C1C1E;margin:30px 0;display:flex;align-items:center;padding:0 36px;font:400 46px Inter;color:#8E8E93\">🔍 Search</div><div data-l=\"Mary\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">MH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Mary</b><span style=\"font:400 38px Inter;color:#8E8E93\">9:41 AM</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Love you Dad, see you Sunday ❤️</div></div></div><div data-l=\"Pharmacy\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div data-l=\"Tom\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">TH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Tom</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Did you see the game?</div></div></div><div data-l=\"Bank Alerts\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div data-l=\"Dr. Bennett's Office\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div><div data-l=\"Linda (neighbor)\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">LN</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Linda (neighbor)</b><span style=\"font:400 38px Inter;color:#8E8E93\">Sunday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">I fed Buster, all good!</div></div></div></div><div data-l=\"Pin\" style=\"position:absolute;left:0;top:470px;width:220px;height:190px;background:#FFD60A;display:flex;align-items:center;justify-content:center;font:600 40px Inter;color:#000\">📌<br>Pin</div>",
+"tapa": {
+"Pin": {
+"go": "msgpinned"
+}
+}
+},
+"msgpinned": {
+"app": "Messages",
+"nonav": true,
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div style=\"display:flex;justify-content:space-around;margin:50px 0 40px\"><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#BF5AF2;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">MH<span style=\"position:absolute;left:-10px;top:110px;width:34px;height:34px;border-radius:17px;background:#0A84FF\"></span></div><div style=\"font:500 42px Inter;margin-top:16px\">Mary</div></div><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">TH</div><div style=\"font:500 42px Inter;margin-top:16px\">Tom</div></div><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#30D158;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">LN</div><div style=\"font:500 42px Inter;margin-top:16px\">Linda</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div></div>"
+},
+"chataudio": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">JK</div><div style=\"font:500 40px Inter;margin-top:12px\">Jake ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 6:15 PM</div><div class=\"bub out\">How did the interview go? 🤞</div><div class=\"bub in\" style=\"width:640px\"><div style=\"display:flex;align-items:center;gap:24px\"><span style=\"font:600 56px Inter;color:#0A84FF\">▶</span><svg width=\"420\" height=\"70\" viewBox=\"0 0 60 10\"><rect x=\"0\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"2\" y=\"3.0\" width=\"1.2\" height=\"4\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"4\" y=\"1.5\" width=\"1.2\" height=\"7\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"6\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"8\" y=\"1.0\" width=\"1.2\" height=\"8\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"10\" y=\"0.5\" width=\"1.2\" height=\"9\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"12\" y=\"2.5\" width=\"1.2\" height=\"5\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"14\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"16\" y=\"2.0\" width=\"1.2\" height=\"6\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"1.0\" width=\"1.2\" height=\"8\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"20\" y=\"3.0\" width=\"1.2\" height=\"4\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"22\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"24\" y=\"2.5\" width=\"1.2\" height=\"5\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"26\" y=\"1.5\" width=\"1.2\" height=\"7\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"28\" y=\"0.5\" width=\"1.2\" height=\"9\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"30\" y=\"2.0\" width=\"1.2\" height=\"6\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"32\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"34\" y=\"3.0\" width=\"1.2\" height=\"4\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"36\" y=\"2.0\" width=\"1.2\" height=\"6\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"38\" y=\"1.0\" width=\"1.2\" height=\"8\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"40\" y=\"2.5\" width=\"1.2\" height=\"5\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"42\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"44\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"46\" y=\"2.0\" width=\"1.2\" height=\"6\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"48\" y=\"1.5\" width=\"1.2\" height=\"7\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"50\" y=\"3.0\" width=\"1.2\" height=\"4\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"52\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"54\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"56\" y=\"2.5\" width=\"1.2\" height=\"5\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"58\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/></svg><span style=\"font:400 36px Inter;color:#8E8E93\">3:58</span></div><div data-l=\"transcript\" style=\"font:400 42px Inter;color:#d1d1d6;margin-top:24px;line-height:1.35\">Hey Grandpa it’s Jake, so I got the job at the hardware store, I start Monday, and Mom says…</div></div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>"
+},
+"chatlater": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">BH</div><div style=\"font:500 40px Inter;margin-top:12px\">Bob (brother) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Last week</div><div class=\"bub in\">Don't forget the fishing trip!</div><div class=\"bub out\">I won't, see you there</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>",
+"inp": "iMessage"
+},
+"plusmenu": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">BH</div><div style=\"font:500 40px Inter;margin-top:12px\">Bob (brother) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Last week</div><div class=\"bub in\">Don't forget the fishing trip!</div><div class=\"bub out\">I won't, see you there</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div><div style=\"position:absolute;left:40px;bottom:270px;width:720px;border-radius:50px;background:rgba(44,44,46,.97);padding:20px 0\"><div data-l=\"Camera\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">📷</span>Camera</div><div data-l=\"Photos\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">🖼️</span>Photos</div><div data-l=\"Stickers\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">😀</span>Stickers</div><div data-l=\"Cash\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">💵</span>Cash</div><div data-l=\"Audio\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">🎙️</span>Audio</div><div data-l=\"Location\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">📍</span>Location</div><div data-l=\"Send Later\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">🕘</span>Send Later</div><div data-l=\"More\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">⋯</span>More</div></div>",
+"tapa": {
+"Send Later": {
+"go": "chatsched"
+}
+}
+},
+"chatsched": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">BH</div><div style=\"font:500 40px Inter;margin-top:12px\">Bob (brother) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Last week</div><div class=\"bub in\">Don't forget the fishing trip!</div><div class=\"bub out\">I won't, see you there</div><div class=\"bub out\" style=\"background:transparent;border:4px dashed #0A84FF;color:#fff\">Happy birthday, little brother. Seventy-one looks good on you.</div><div style=\"text-align:right;font:400 34px Inter;color:#8E8E93;margin:6px 60px 0\">Sends Tomorrow at 8:00 AM</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:250px;height:90px;border-radius:45px;background:#0A84FF22;border:3px solid #0A84FF;display:flex;align-items:center;justify-content:center;font:500 42px Inter;color:#0A84FF\" data-l=\"Tomorrow at 8:00 AM\">🕘 Tomorrow at 8:00 AM</div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">Happy birthday, little brother…</div></div>"
+},
+"msgsearch": {
+"app": "Messages",
+"nonav": true,
+"abre": "show",
+"cstyle": "padding:0;height:2532px;position:relative",
+"html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div data-l=\"Search\" style=\"height:110px;border-radius:30px;background:#1C1C1E;margin:30px 0;display:flex;align-items:center;padding:0 36px;font:400 46px Inter;color:#8E8E93\">🔍 maple<span style=\"color:#0A84FF\">|</span></div><div data-l=\"Mary\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">MH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Mary</b><span style=\"font:400 38px Inter;color:#8E8E93\">9:41 AM</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Love you Dad, see you Sunday ❤️</div></div></div><div data-l=\"Pharmacy\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div data-l=\"Tom\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">TH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Tom</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Did you see the game?</div></div></div><div data-l=\"Bank Alerts\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div data-l=\"Dr. Bennett's Office\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div><div data-l=\"Linda (neighbor)\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">LN</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Linda (neighbor)</b><span style=\"font:400 38px Inter;color:#8E8E93\">Sunday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">I fed Buster, all good!</div></div></div></div>"
+}
+},
+"cartoes": {
+"wish": {
+"tipo": "lista",
+"titulo": "I wish someone had told me…",
+"num": true,
+"itens": [
+[
+"…I could take it back",
+"Undo Send"
+],
+[
+"…I could fix a typo",
+"Edit"
+],
+[
+"…my people could stay on top",
+"Pin"
+],
+[
+"…I could READ voice messages",
+"transcripts"
+],
+[
+"…I could send it later",
+"Send Later"
+]
+],
+"rod": "Five things about texting, from day one",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0e,#140c03)"
+},
+"twominutes": {
+"titulo": "The catch",
+"emo": "⏱️",
+"corpo": "Undo Send: <b>2 minutes</b>.<br>Edit: <b>15 minutes</b>.",
+"rod": "Works best when everyone's iPhone is up to date"
+},
+"summary": {
+"tipo": "lista",
+"titulo": "Five texting wishes",
+"num": true,
+"revelar": 1,
+"itens": [
+[
+"Undo Send",
+"press and hold · 2 min"
+],
+[
+"Edit",
+"press and hold · 15 min"
+],
+[
+"Pin",
+"slide right · top of the list"
+],
+[
+"Voice messages",
+"read the words"
+],
+[
+"Send Later",
+"+ › Send Later"
+]
+],
+"rod": "Pin your favorite person tonight",
+"fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0e,#140c03)"
+}
+},
+"fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0e,#140c03)"
+}
