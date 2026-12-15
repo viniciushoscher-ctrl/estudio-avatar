@@ -1,0 +1,2 @@
+[longcat] vídeo 26: 11 falas, 54s de fala, 879s de GPU (16.2 s por s)
+[longcat] total 880s
