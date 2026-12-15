@@ -1,0 +1,56 @@
+[w: fala-915] Ten iPhone tricks. Ten minutes. I've got a kitchen timer right here, and I'm starting it now.
+[w: fala-916] No long stories today, I promise. One trick, one minute, then the next. If you blink, there's a recap card at the end.
+[w: fala-917] And number seven is the one people thank me for the most. It stops your screen from going dark while you're reading a recipe.
+[w: fala-918] Ready? Timer's running. Here we go.
+[a: card tip1] [p: Tip 1 of 10  The secret elevator] Tip one. You've scrolled way down a long page. Emails, a news story, a long list in Settings. And now you want to get back to the top.
+[a: go general] Don't swipe, swipe, swipe with your thumb. Look at the very top edge of your screen, where the clock is.
+[a: hl About] Tap once, right up there by the clock. The whole page zooms back to the top, like an elevator. It works in almost every app. Mail, Safari, Messages, Settings.
+[a: card tip2] [p: Tip 2 of 10  Lost an app?] Tip two. You know you have an app somewhere, but you can't find it between all the pages of icons.
+[a: home] Go to your Home Screen. Put your finger in the middle of the screen, not at the very top, and pull down a little.
+[a: go search36] A search box opens, and the keyboard pops up. Type the first few letters. C, A, L. There's your Calculator, right on top. Tap it, and it opens.
+[a: hl Calculator] It finds apps, contacts, messages, even settings. It's the fastest way around the phone, and almost nobody uses it.
+[a: card tip3] [p: Tip 3 of 10  Fix a wrong number] Tip three, since we're in the Calculator anyway.
+[a: go calc] You're adding up the grocery bill. You type twelve hundred and fifty, but you meant one hundred and twenty-five. One digit too many.
+[a: hl Display] You don't have to clear everything and start over. Swipe your finger sideways across the numbers at the top, left or right. Each swipe erases the last digit. On newer iPhones there's also a little delete button with an arrow. Either one works.
+[w: fala-919] Three down. Seven to go. And we're not even three minutes in.
+[w: fala-920] [qr] All ten tricks are in a workbook you print at home, with a box to tick for each one. Point your camera at this square, if you'd like it.
+[a: card tip4] [p: Tip 4 of 10  The hidden trackpad] Tip four. This one feels like magic. You're typing a message, and you made a typo three words back.
+[a: go trackpad] Trying to tap exactly between two tiny letters is nearly impossible. So don't. Press and hold the space bar on the keyboard.
+[a: hl Cursor] The letters disappear, and the whole keyboard turns into a little touch pad. Now slide your finger around, and the blinking line follows you. Put it right where the mistake is, lift your finger, and fix it.
+[a: card tip5] [p: Tip 5 of 10  Two taps, one period] Tip five. When you finish a sentence, you don't have to go hunting for the period key.
+[a: go keyboard] Just tap the space bar twice, quickly. Your iPhone puts a period and a space for you, and gets ready for the next sentence.
+[a: hl “.” Shortcut] If that doesn't happen on your phone, here's where it's turned on. Settings, General, Keyboard. Look for the switch with a period in quotation marks. Make sure it's green.
+[p: Settings › General › Keyboard › “.” Shortcut] Settings. General. Keyboard. Period Shortcut. Pause here.
+[pausa: 4] [a: card tip6] [p: Tip 6 of 10  A picture of your screen] Tip six. You want to save what's on your screen. A recipe, a confirmation number, a funny message from your grandson.
+[a: card shot] Press the side button and the volume up button at the same time, and let go quickly. You'll hear a little click, and a small picture appears in the corner. That's a screenshot. It goes straight into your Photos app.
+[w: fala-921] Halfway there. Six tricks, about five minutes. My coffee's still warm.
+[w: fala-922] Now, number seven. This is the one.
+[a: card tip7] [p: Tip 7 of 10  The screen that goes dark] You're reading a recipe, hands covered in flour, and the screen goes black. Again. You have to wipe your hands and unlock it.
+[a: go display] That's a setting called Auto-Lock. Open Settings, and tap Display and Brightness.
+[a: tap Auto-Lock] Scroll down a little, and tap Auto-Lock. Yours probably says thirty seconds.
+[a: check 5 minutes] Choose five minutes. Now the screen stays on long enough to read a whole step. It still locks by itself, so nobody can snoop if you leave it on the counter.
+[p: Settings › Display & Brightness › Auto-Lock] Settings. Display and Brightness. Auto-Lock. Pause here.
+[pausa: 4] [a: hl 5 minutes] One honest note. A longer time uses a bit more battery. Five minutes is a good middle. I wouldn't pick Never.
+[a: card tip8] [p: Tip 8 of 10  Thicker letters] Tip eight, and we're still in the same place. If the words on your phone look thin and faint, even when they're big enough.
+[a: go display8] Go back to Display and Brightness.
+[a: on Bold Text] Find Bold Text, and turn it on. Every word on the phone gets a little thicker and darker. Menus, messages, all of it. It's the easiest thing you'll do for your eyes today.
+[a: card tip9] [p: Tip 9 of 10  Battery at ten percent] Tip nine. You're out, the battery is low, and you still need the phone to call for a ride home.
+[a: go battery] Open Settings, and tap Battery.
+[a: tap Power Mode] Up top, tap Power Mode.
+[a: on Low Power Mode] Turn on Low Power Mode. The battery icon turns yellow. Your iPhone stops a few things in the background, and the battery lasts quite a bit longer. Calls and messages still work just fine.
+[a: hl Low Power Mode] When you charge it back up past eighty percent, it turns itself off. You don't have to remember.
+[a: card tip10] [p: Tip 10 of 10  Light in the dark] Tip ten. The last one. It's dark, you dropped your keys under the car seat.
+[a: card torch] On the Lock Screen, without even unlocking the phone, there's a little flashlight button in the bottom left corner. Press and hold it until it clicks, and the light comes on. Press and hold again to turn it off.
+[a: card torch] Or just say, Siri, turn on the flashlight. Works when your hands are full too.
+[w: fala-923] [quadro] Ten tricks. And the timer still has a little left on it. That's the workbook's whole idea too. The Phone Security Guide. Short steps you can actually follow.
+[w: fala-924] [quadro] It's for iPhone and Android, printed at home, with big letters and a box to tick. The link is in the first comment, and at the top of the description.
+[a: card summary] [p: Recap  10 tricks in 10 minutes] Here's the card. Take a picture of your screen, so you have them all.
+[a: reveal 1] Tap the clock at the top to jump up. Pull down on the Home Screen to search.
+[a: reveal 2] Swipe the Calculator numbers to erase one. Hold the space bar to move the cursor.
+[a: reveal 3] Two taps on the space bar for a period. Side button and volume up for a screenshot.
+[a: reveal 4] Auto-Lock to five minutes. Bold Text on.
+[a: reveal 5] Low Power Mode when the battery's low. Hold the flashlight button on the Lock Screen.
+[w: fala-925] Try number seven tonight, before you cook. You'll thank me by dessert.
+[w: fala-926] Now tell me in the comments. Which one of the ten did you not know? Just type the number. I read every one.
+[w: fala-927] And if you have a trick I didn't mention, put it down there too. I might borrow it, with credit.
+[w: fala-928] [end] That's the timer. Talk soon. I'm Walt. Take good care of yourself.

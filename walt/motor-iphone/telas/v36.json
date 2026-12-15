@@ -1,0 +1,554 @@
+{
+ "_doc": "Vídeo 36 — Speed run: 10 truques em 10 minutos (cartões Tip N of 10).",
+ "telas": {
+  "search36": {
+   "nonav": true,
+   "abre": "show",
+   "bg": "radial-gradient(100% 70% at 50% 30%,#2a3550,#0a0c16 70%)",
+   "html": "<div style=\"margin:-40px 60px 0\"><div style=\"display:flex;align-items:center;gap:24px;height:120px;border-radius:60px;background:rgba(255,255,255,.14);padding:0 40px;font:400 54px Inter\"><span style=\"color:#C7C7CC\">⌕</span><span>cal</span><span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;margin-left:-18px\"></span></div><div style=\"font:600 44px Inter;color:#C7C7CC;margin:60px 0 30px\">Top Hit</div><div data-l=\"Calculator\" style=\"display:flex;align-items:center;gap:40px;padding:30px;border-radius:50px;background:rgba(255,255,255,.1)\"><div style=\"width:180px;height:180px;border-radius:42px;background:#1c1c1e;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:30px;box-sizing:border-box\"><i style=\"background:#8e8e93;border-radius:50%\"></i><i style=\"background:#FF9F0A;border-radius:50%\"></i><i style=\"background:#8e8e93;border-radius:50%\"></i><i style=\"background:#FF9F0A;border-radius:50%\"></i></div><div><div style=\"font:600 58px Inter\">Calculator</div><div style=\"font:400 40px Inter;color:#C7C7CC;margin-top:6px\">Utilities</div></div></div><div style=\"font:600 44px Inter;color:#C7C7CC;margin:70px 0 20px\">Contacts</div><div style=\"display:flex;align-items:center;gap:30px;padding:30px;border-radius:50px;background:rgba(255,255,255,.1)\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 54px Inter;display:flex;align-items:center;justify-content:center\">C</div><div style=\"font:500 52px Inter\">Cal Johnson</div></div><div style=\"font:600 44px Inter;color:#C7C7CC;margin:70px 0 20px\">Calendar</div><div style=\"padding:30px;border-radius:50px;background:rgba(255,255,255,.1);font:500 52px Inter\">Calendar<div style=\"font:400 40px Inter;color:#C7C7CC;margin-top:6px\">App</div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:780px;background:#2b2b2e;display:flex;flex-direction:column;gap:22px;padding:30px 12px;box-sizing:border-box\"><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">q</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">w</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">e</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">r</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">t</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">y</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">u</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">i</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">o</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">p</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">a</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">s</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">d</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">f</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">g</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">h</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">j</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">k</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">l</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">z</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">x</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">c</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">v</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">b</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">n</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">m</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:700px;height:130px;border-radius:16px;background:#6b6b6f;font:400 44px Inter;display:flex;align-items:center;justify-content:center\">space</div><div style=\"width:240px;height:130px;border-radius:16px;background:#0A84FF;font:500 44px Inter;display:flex;align-items:center;justify-content:center\">go</div></div></div>"
+  },
+  "calc": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:#000\"></div><div data-l=\"Display\" style=\"position:absolute;right:80px;left:80px;top:700px;text-align:right;font:300 230px Inter;letter-spacing:-4px\">1,250<div style=\"font:400 44px Inter;color:#8e8e93;letter-spacing:0;margin-top:10px\">← swipe to erase one digit →</div></div><div style=\"position:absolute;left:60px;right:60px;top:1240px;display:flex;flex-direction:column;gap:34px\"><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#5c5c5f;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">⌫</div><div style=\"width:230px;height:230px;border-radius:115px;background:#5c5c5f;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">AC</div><div style=\"width:230px;height:230px;border-radius:115px;background:#5c5c5f;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">%</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">÷</div></div><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">7</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">8</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">9</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">×</div></div><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">4</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">5</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">6</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">−</div></div><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">1</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">2</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">3</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">+</div></div><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">+/−</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">0</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">.</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">=</div></div></div>"
+  },
+  "trackpad": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:330px;background:#000\"></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:140px;display:flex;flex-direction:column;align-items:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 60px Inter;display:flex;align-items:center;justify-content:center\">M</div><div style=\"font:500 38px Inter;margin-top:12px\">Mary ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">Are we still on for lunch this week?</div><div class=\"bub out\">Yes! Which day works for you?</div><div class=\"bub in\">Thursday is perfect 😊</div></div><div style=\"position:absolute;left:150px;right:40px;top:1530px;min-height:130px;border-radius:65px;border:3px solid #3A3A3C;padding:30px 44px;font:400 50px Inter;line-height:1.3\">See you on <span data-l=\"Cursor\" style=\"position:relative\">Tursday<span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;vertical-align:-10px;margin-left:2px\"></span></span> at the diner</div><div style=\"position:absolute;left:36px;top:1540px;width:100px;height:100px;border-radius:50px;background:#2C2C2E;font:300 76px Inter;line-height:92px;text-align:center;color:#ccc\">+</div><div style=\"position:absolute;left:0;right:0;top:1710px;height:822px;background:#1E1E20\"><div style=\"position:absolute;left:22.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:136.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:250.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:364.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:478.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:592.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:706.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:820.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:934.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:1048.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:79.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:193.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:307.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:421.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:535.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:649.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:763.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:877.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:991.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:193.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:307.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:421.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:535.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:649.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:763.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:877.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:12px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:1023px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:12px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><div data-l=\"Space\" style=\"position:absolute;left:280px;top:498px;width:610px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:908px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><svg style=\"position:absolute;left:80px;top:674px\" width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg><svg style=\"position:absolute;right:80px;top:670px\" width=\"56\" height=\"80\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div>"
+  },
+  "keyboard": {
+   "title": "Keyboards",
+   "de": [
+    "general",
+    "Keyboard"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Keyboards",
+       "v": "2"
+      },
+      {
+       "l": "Text Replacement",
+       "go": "textrepl"
+      },
+      {
+       "l": "One-Handed Keyboard",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "All Keyboards",
+     "rows": [
+      {
+       "l": "Auto-Capitalization",
+       "tog": 1
+      },
+      {
+       "l": "Auto-Correction",
+       "tog": 1
+      },
+      {
+       "l": "Check Spelling",
+       "tog": 1
+      },
+      {
+       "l": "Enable Caps Lock",
+       "tog": 1
+      },
+      {
+       "l": "Predictive Text",
+       "tog": 1
+      },
+      {
+       "l": "Slide to Type",
+       "tog": 1
+      },
+      {
+       "l": "Character Preview",
+       "tog": 1
+      },
+      {
+       "l": "“.” Shortcut",
+       "tog": 1
+      }
+     ],
+     "f": "Double tapping the space bar will insert a period followed by a space."
+    },
+    {
+     "h": "Dictation",
+     "rows": [
+      {
+       "l": "Enable Dictation",
+       "tog": 1
+      },
+      {
+       "l": "Auto-Punctuation",
+       "tog": 0
+      }
+     ],
+     "f": "Dictation processes many voice inputs on iPhone. <a>About Dictation & Privacy…</a>"
+    }
+   ]
+  },
+  "display": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "30 seconds",
+       "go": "autolock"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    }
+   ]
+  },
+  "autolock": {
+   "title": "Auto-Lock",
+   "de": [
+    "display",
+    "Auto-Lock"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "30 seconds",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "1 minute",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "2 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "3 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "4 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "5 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Never",
+       "ck": 0,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "battery": {
+   "title": "Battery",
+   "de": [
+    "settings",
+    "Battery"
+   ],
+   "hero": {
+    "ic": "battery",
+    "t": "Battery",
+    "d": "View battery usage and activity, check battery health, and manage power settings."
+   },
+   "html": "<div class=\"grp\" style=\"padding:44px 48px\"><div style=\"display:flex;align-items:baseline;gap:24px\"><span style=\"font:700 110px Inter;letter-spacing:-2px\">82%</span><span style=\"font:400 42px Inter;color:#8E8E93\">Last charged to 100% · 6:40 AM</span></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Power Mode",
+       "go": "powermode"
+      },
+      {
+       "l": "Battery Health & Charging"
+      }
+     ]
+    },
+    {
+     "h": "Insights and Suggestions",
+     "l": "Insights",
+     "rows": [
+      {
+       "l": "Display Brightness",
+       "sub": "Turn on Auto-Brightness to save battery"
+      }
+     ]
+    },
+    {
+     "h": "Daily Usage",
+     "l": "Daily Usage",
+     "f": "<div style=\"margin:0 -48px;background:#1C1C1E;border-radius:63px;padding:44px 48px 36px\"><div style=\"display:flex;justify-content:space-between;font:400 40px Inter;color:#C7C7CC\"><span>Last 7 Days</span><span>Average 64%</span></div><div style=\"position:relative;height:420px;margin-top:30px;border-bottom:2px solid #48484A\"><div style=\"position:absolute;left:0;right:110px;top:0;border-top:2px dashed #3A3A3C\"></div><div style=\"position:absolute;right:0;top:-24px;font:400 32px Inter;color:#8E8E93\">100%</div><div style=\"position:absolute;left:0;right:110px;top:210px;border-top:2px dashed #3A3A3C\"></div><div style=\"position:absolute;right:0;top:186px;font:400 32px Inter;color:#8E8E93\">50%</div><div style=\"position:absolute;left:20px;right:140px;bottom:0;top:0;display:flex;justify-content:space-between;align-items:flex-end\"><div style=\"width:72px;height:260px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:294px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:231px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:370px;border-radius:14px 14px 4px 4px;background:#30D158\"></div><div style=\"width:72px;height:277px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:202px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:311px;border-radius:14px 14px 4px 4px;background:#34C759\"></div></div></div><div style=\"display:flex;justify-content:space-between;padding:14px 140px 0 20px;font:500 34px Inter;color:#8E8E93\"><span style=\"width:72px;text-align:center\">M</span><span style=\"width:72px;text-align:center\">T</span><span style=\"width:72px;text-align:center\">W</span><span style=\"width:72px;text-align:center\">T</span><span style=\"width:72px;text-align:center\">F</span><span style=\"width:72px;text-align:center\">S</span><span style=\"width:72px;text-align:center\">S</span></div></div>"
+    },
+    {
+     "rows": [
+      {
+       "l": "View All Battery Usage",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Battery Usage",
+     "l": "Battery Usage",
+     "rows": [
+      {
+       "l": "Facebook",
+       "ic": "L:FB:#5E5CE7",
+       "v": "24%",
+       "nochev": 1
+      },
+      {
+       "l": "Home & Lock Screen",
+       "ic": "homescreen",
+       "v": "15%",
+       "nochev": 1
+      },
+      {
+       "l": "Solitaire",
+       "ic": "L:SO:#16A34B",
+       "v": "12%",
+       "nochev": 1
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "9%",
+       "nochev": 1
+      },
+      {
+       "l": "Safari",
+       "ic": "safari",
+       "v": "7%",
+       "nochev": 1
+      },
+      {
+       "l": "Daily Deals",
+       "ic": "L:DD:#F59E0C",
+       "v": "6%",
+       "nochev": 1
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "4%",
+       "nochev": 1
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "v": "3%",
+       "nochev": 1
+      }
+     ],
+     "f": "Shows proportion of battery used by each app in the last 7 days."
+    }
+   ]
+  },
+  "powermode": {
+   "title": "Power Mode",
+   "de": [
+    "battery",
+    "Power Mode"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Low Power Mode",
+       "tog": 0
+      }
+     ],
+     "f": "Low Power Mode temporarily reduces background activity like downloads and mail fetch until you can fully charge your iPhone."
+    },
+    {
+     "rows": [
+      {
+       "l": "Adaptive Power",
+       "tog": 1
+      }
+     ],
+     "f": "When your usage is higher than usual, Adaptive Power makes small performance adjustments to extend battery life, like lowering display brightness slightly or allowing some activities to take a little longer."
+    },
+    {
+     "rows": [
+      {
+       "l": "Adaptive Power Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Get a notification when Adaptive Power is in use."
+    }
+   ]
+  },
+  "display8": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "5 minutes"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "tip1": {
+   "titulo": "Tip 1 of 10",
+   "emo": "🛗",
+   "corpo": "Way down a long page?<br>Tap the <b>clock at the top</b>.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip2": {
+   "titulo": "Tip 2 of 10",
+   "emo": "🔍",
+   "corpo": "Can't find an app?<br><b>Pull down</b> on the Home Screen.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip3": {
+   "titulo": "Tip 3 of 10",
+   "emo": "🧮",
+   "corpo": "Typed one digit too many?<br><b>Swipe</b> the numbers.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip4": {
+   "titulo": "Tip 4 of 10",
+   "emo": "⌨️",
+   "corpo": "Typo three words back?<br><b>Hold the space bar</b>.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip5": {
+   "titulo": "Tip 5 of 10",
+   "emo": "⏺",
+   "corpo": "End of a sentence?<br><b>Two taps</b> on the space bar.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip6": {
+   "titulo": "Tip 6 of 10",
+   "emo": "📸",
+   "corpo": "Save what's on the screen:<br><b>a screenshot</b>.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip7": {
+   "titulo": "Tip 7 of 10",
+   "emo": "🍳",
+   "corpo": "Screen goes dark while<br>you read a <b>recipe</b>?",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip8": {
+   "titulo": "Tip 8 of 10",
+   "emo": "🔠",
+   "corpo": "Letters look thin and faint?<br>Make them <b>bold</b>.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip9": {
+   "titulo": "Tip 9 of 10",
+   "emo": "🪫",
+   "corpo": "Battery at <b>ten percent</b>,<br>far from home?",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip10": {
+   "titulo": "Tip 10 of 10",
+   "emo": "🔦",
+   "corpo": "Dropped your keys<br><b>in the dark</b>?",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "shot": {
+   "titulo": "Screenshot",
+   "emo": "📱",
+   "corpo": "<b>Side button + Volume Up</b><br>press together, let go quickly",
+   "rod": "It goes straight into Photos",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "torch": {
+   "titulo": "Flashlight",
+   "emo": "🔦",
+   "corpo": "Lock Screen, bottom left:<br><b>press and hold</b> until it clicks",
+   "rod": "Or say: “Siri, turn on the flashlight”",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "10 tricks in 10 minutes",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Tap the clock at the top",
+     "Pull down to search"
+    ],
+    [
+     "Swipe Calculator to erase",
+     "Hold the space bar"
+    ],
+    [
+     "Two taps = period",
+     "Side + Volume Up = screenshot"
+    ],
+    [
+     "Auto-Lock: 5 minutes",
+     "Bold Text on"
+    ],
+    [
+     "Low Power Mode",
+     "Hold the flashlight button"
+    ]
+   ],
+   "rod": "Take a picture of this card",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  }
+ }
+}
