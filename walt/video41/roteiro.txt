@@ -1,0 +1,39 @@
+[w: fala-1065] My friend Earl got a phone bill for three hundred and forty dollars. For one month. He hadn't done anything different, he said.
+[w: fala-1066] He had. He just didn't know it. His phone was doing it for him, in the background, with settings nobody ever showed him.
+[w: fala-1067] So today, a countdown. The five mistakes that make your phone bill bigger, from number five, up to number one.
+[w: fala-1068] Number one is the one that got Earl. It happens on vacation, and it can cost more than the trip.
+[a: card m5] [p: Mistake #5  The phone that doesn't trust your Wi-Fi] Mistake number five. Your phone has a helper called Connectivity Assist. When your Wi-Fi is slow, it quietly mixes in your cellular data to help.
+[a: go wifi] Sounds nice. But if your Wi-Fi is weak in the back bedroom, your phone may be using your paid data all evening, while you think you're on Wi-Fi. Open Settings, and tap Wi-Fi.
+[a: hl Connectivity Assist] Scroll down. There it is. Connectivity Assist. On older software, it was called Wi-Fi Assist, and it lived in the Cellular settings. If your plan has a small amount of data, turn it off.
+[a: off Connectivity Assist] Now your phone stays on your Wi-Fi, even when it's a little slow. If your plan is unlimited, you can leave it on. It's your call.
+[a: card m4] [p: Mistake #4  The movie on the bus] Mistake number four. Watching videos away from home. One hour of video can eat a big piece of a small data plan.
+[a: go cellular] Now open Settings, and tap Cellular. Scroll down a bit, to the list of apps. Each app has its own switch, and a number showing how much data it used.
+[a: hl Current Period] At the top, Current Period tells you how much you've used. Under it, the hungriest apps.
+[a: off TV] Turn off the switch for the apps that play movies or videos. Now they only work on Wi-Fi. At home, everything plays like before. On the bus, they wait.
+[a: card m3] [p: Mistake #3  Photos going up the hill] Mistake number three. Your photos. When you take a picture, your phone sends a copy to iCloud. That's good. But it can use your cellular data to do it.
+[a: go photoscell] Open Settings, tap Apps, then Photos, and tap Cellular Data.
+[a: off Cellular Data] Turn the switch off. Now your pictures wait until you're home on Wi-Fi to upload. Nothing is lost. They just take the free road.
+[p: Settings › Apps › Photos › Cellular Data] Settings. Apps. Photos. Cellular Data. Pause here.
+[w: fala-1069] Three down. And none of these change how you use your phone. They just change who pays for it.
+[w: fala-1070] [qr] All five, with a box to tick, are in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card m2] [p: Mistake #2  Home, but not on Wi-Fi] Mistake number two. You're home, but your phone isn't on your Wi-Fi. Maybe the router was unplugged, or somebody changed the password, and the phone never joined again.
+[a: go wifi] Open Settings, and tap Wi-Fi. At the top, you should see the name of your home network, with a blue check mark next to it.
+[a: hl Harper Home] If it's there, you're on the free road. If it isn't, tap your network's name, and type the password. It's usually on a sticker on the bottom of your router.
+[a: hl Harper Home] Take a quick look at the top of your screen too. The little fan-shaped Wi-Fi symbol means you're on Wi-Fi. If you see letters like 5G or LTE instead, you're using your paid data.
+[a: card m1] [p: Mistake #1  The vacation bill] And mistake number one. The one that got Earl. He took a cruise to Mexico, and his phone used data in another country. That's called roaming. And roaming can cost a lot, unless your plan includes it.
+[a: go cellular] Before you travel abroad, open Settings, tap Cellular, and tap Cellular Data Options.
+[a: tap Cellular Data Options] Look for the switch called Data Roaming.
+[a: off Data Roaming] Turn it off before you leave. Your phone won't use data in another country. You can still use Wi-Fi at the hotel, and the ship.
+[p: Settings › Cellular › Cellular Data Options › Data Roaming] Settings. Cellular. Cellular Data Options. Data Roaming. Pause here.
+[pausa: 4] [a: hl Data Roaming] And here's the honest part. Some plans include travel. Call your phone company before the trip, and ask, what happens if I use my phone in Mexico? Two minutes on the phone can save you three hundred dollars.
+[w: fala-1071] [quadro] Earl got most of his money back, by the way. He called, he was polite, and he asked. Always ask.
+[w: fala-1072] [quadro] My workbook, The Phone Security Guide, has a whole page on traveling with your phone. For iPhone and Android, printed at home. The link is in the first comment, and at the top of the description.
+[a: card summary] [p: Recap  Five mistakes, five fixes] Here's the countdown. Take a picture of your screen.
+[a: reveal 1] Five. Connectivity Assist off, if your plan is small.
+[a: reveal 2] Four. Turn off cellular data for the video apps.
+[a: reveal 3] Three. Photos, Cellular Data off.
+[a: reveal 4] Two. At home, check you're on your Wi-Fi.
+[a: reveal 5] One. Data Roaming off before you travel abroad. And call your phone company.
+[w: fala-1073] Check number two right now. It takes five seconds. Look for the little fan at the top of your screen.
+[w: fala-1074] And tell me below. What's the biggest phone bill you ever got? Earl says he's not the only one.
+[w: fala-1075] [end] Talk soon. I'm Walt. Take good care of yourself.

@@ -1,0 +1,260 @@
+{
+ "_doc": "Vídeo 41 — Contagem regressiva: 5 erros que aumentam a conta do celular.",
+ "telas": {
+  "cellular": {
+   "title": "Cellular",
+   "de": [
+    "settings",
+    "Cellular"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Cellular Data",
+       "tog": 1
+      },
+      {
+       "l": "Cellular Data Options",
+       "v": "Roaming On",
+       "go": "cellopts"
+      },
+      {
+       "l": "Personal Hotspot",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Cellular Data",
+     "l": "Current Period",
+     "rows": [
+      {
+       "l": "Current Period",
+       "v": "14.6 GB",
+       "nochev": 1
+      },
+      {
+       "l": "Current Period Roaming",
+       "v": "0 bytes",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "TV",
+       "sub": "6.2 GB",
+       "tog": 1
+      },
+      {
+       "l": "Music",
+       "sub": "2.4 GB",
+       "tog": 1
+      },
+      {
+       "l": "Photos",
+       "sub": "1.9 GB",
+       "tog": 1
+      },
+      {
+       "l": "Safari",
+       "sub": "1.1 GB",
+       "tog": 1
+      },
+      {
+       "l": "Maps",
+       "sub": "640 MB",
+       "tog": 1
+      },
+      {
+       "l": "Messages",
+       "sub": "410 MB",
+       "tog": 1
+      },
+      {
+       "l": "Weather",
+       "sub": "88 MB",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud Drive",
+       "tog": 1
+      }
+     ],
+     "f": "When not connected to Wi-Fi, use cellular network to transfer documents and data."
+    }
+   ]
+  },
+  "cellopts": {
+   "title": "Cellular Data Options",
+   "de": [
+    "cellular",
+    "Cellular Data Options"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Data Roaming",
+       "tog": 1
+      }
+     ],
+     "f": "Turn off cellular data when abroad to avoid substantial roaming charges when using email, web browsing, and other data services."
+    },
+    {
+     "rows": [
+      {
+       "l": "Voice & Data",
+       "v": "5G Auto"
+      },
+      {
+       "l": "Data Mode",
+       "v": "Standard"
+      }
+     ],
+     "f": "Low Data Mode helps reduce cellular data usage."
+    }
+   ]
+  },
+  "photoscell": {
+   "title": "Photos",
+   "de": [
+    "apps",
+    "Photos"
+   ],
+   "groups": [
+    {
+     "h": "Cellular Data",
+     "rows": [
+      {
+       "l": "Cellular Data",
+       "tog": 1
+      },
+      {
+       "l": "Unlimited Updates",
+       "tog": 0
+      }
+     ],
+     "f": "Use cellular network to transfer photos and videos to and from iCloud. Turn on Unlimited Updates to allow updates to and from iCloud whenever you're connected to cellular network."
+    }
+   ]
+  },
+  "wifi": {
+   "title": "Wi-Fi",
+   "de": [
+    "settings",
+    "Wi-Fi"
+   ],
+   "navR": "Edit",
+   "hero": {
+    "ic": "wifi",
+    "t": "Wi-Fi",
+    "d": "Connect to Wi-Fi, view available networks, and manage settings for joining networks and nearby hotspots. <a>Learn more…</a>"
+   },
+   "html": "<div class=\"grp\"><div class=\"row noic\"><div class=\"l\">Wi-Fi</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.25)\"></i></div></div><div class=\"row noic\" data-l=\"Harper Home\"><span style=\"position:absolute;left:44px;top:50%;margin-top:-22px;height:44px\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M3 10.5l4.5 4.5L17 4.5\" stroke=\"#0A84FF\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><div class=\"l\" style=\"left:130px;right:300px\">Harper Home</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div></div><div class=\"gap\"></div><div class=\"hd\">Other Networks</div><div class=\"grp\"><div class=\"row noic\" data-l=\"Johnson Family\"><div class=\"l\" style=\"left:51px;right:300px\">Johnson Family</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Maple St 2.4G\"><div class=\"l\" style=\"left:51px;right:300px\">Maple St 2.4G</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Printer-Setup\"><div class=\"l\" style=\"left:51px;right:300px\">Printer-Setup</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Neighbor-5G\"><div class=\"l\" style=\"left:51px;right:300px\">Neighbor-5G</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Rivera Home\"><div class=\"l\" style=\"left:51px;right:300px\">Rivera Home</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Garage Cam\"><div class=\"l\" style=\"left:51px;right:300px\">Garage Cam</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Neighbor 5G\"><div class=\"l\" style=\"left:51px;right:300px\">Neighbor 5G</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\"><div class=\"l\">Other…</div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Ask to Join Networks",
+       "v": "Notify",
+       "go": "askjoin"
+      }
+     ],
+     "f": "Known networks will be joined automatically. If no known networks are available, you will be notified of available networks."
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Join Hotspot",
+       "v": "Ask to Join"
+      }
+     ],
+     "f": "Allow this device to automatically discover nearby personal hotspots when no Wi-Fi network is available."
+    },
+    {
+     "rows": [
+      {
+       "l": "Connectivity Assist",
+       "tog": 1
+      }
+     ],
+     "f": "Use cellular data in addition to Wi-Fi when Wi-Fi is slow or unusable. You might use more cellular data."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "m5": {
+   "titulo": "Mistake #5",
+   "emo": "📶",
+   "corpo": "The phone that <b>doesn't trust</b><br>your Wi-Fi",
+   "rod": "Five things that make your phone bill bigger",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1520,#160307)"
+  },
+  "m4": {
+   "titulo": "Mistake #4",
+   "emo": "🎬",
+   "corpo": "The <b>movie on the bus</b>",
+   "rod": "Five things that make your phone bill bigger",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1520,#160307)"
+  },
+  "m3": {
+   "titulo": "Mistake #3",
+   "emo": "🖼",
+   "corpo": "Photos uploading<br>on <b>paid data</b>",
+   "rod": "Five things that make your phone bill bigger",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1520,#160307)"
+  },
+  "m2": {
+   "titulo": "Mistake #2",
+   "emo": "🏠",
+   "corpo": "Home, but <b>not on Wi-Fi</b>",
+   "rod": "Five things that make your phone bill bigger",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1520,#160307)"
+  },
+  "m1": {
+   "titulo": "Mistake #1",
+   "emo": "🛳",
+   "corpo": "The <b>vacation bill</b>",
+   "rod": "Five things that make your phone bill bigger",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1520,#160307)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "Five mistakes, five fixes",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "#5 Connectivity Assist",
+     "off, if your plan is small"
+    ],
+    [
+     "#4 Video apps",
+     "cellular data off"
+    ],
+    [
+     "#3 Photos",
+     "Cellular Data off"
+    ],
+    [
+     "#2 At home",
+     "check you are on Wi-Fi"
+    ],
+    [
+     "#1 Traveling abroad",
+     "Data Roaming off + call"
+    ]
+   ],
+   "rod": "And always ask your phone company",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1520,#160307)"
+  }
+ }
+}
