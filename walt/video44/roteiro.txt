@@ -1,0 +1,37 @@
+[w: fala-1155] When I was a boy, report cards came home in a brown envelope, and I'd walk very slowly up the driveway. Some quarters, very slowly.
+[w: fala-1156] Well, my iPhone keeps a report card on me now. It's called the Health app. And this year, I finally opened the envelope.
+[w: fala-1157] So today, I'm grading myself, out loud, subject by subject. And I'll show you how to fix every bad grade, right on the phone.
+[w: fala-1158] Fair warning. One of my grades was a D. And fixing it might be the most useful thing in this whole video.
+[a: card grade1] [p: Subject 1  Walking] Subject one. Walking. Open the Health app, the white one with the red heart.
+[a: go healthsum] Tap Summary at the bottom. If you carry your phone in your pocket, it's been counting your steps all along, without you doing anything.
+[a: hl Steps] Mine says about four thousand a day. My doctor wants six. So, a B minus. But here's the nice part. Tap Steps, and you see the whole week, the whole month. On the days I walk to the hardware store, I'm an A student.
+[a: card grade2] [p: Subject 2  Walking steadiness] Subject two. Steadiness. This one matters more than steps, as we get older.
+[a: go healthme] Your iPhone can notice changes in how you walk, from the way it moves in your pocket. And it can warn you if your risk of falling goes up. Tap your picture or initials at the top of Summary, then tap Health Checklist.
+[a: tap Health Checklist] Look for Walking Steadiness Notifications, and tap Set Up.
+[a: go healthcheck] Follow the steps. It asks a few questions, and that's it. If your steadiness gets low, your phone tells you, and suggests exercises that help. It works best when the phone rides in a pocket near your waist.
+[a: hl Walking Steadiness Notifications] My grade here? Incomplete, until last month. Now it's set up. Pass.
+[w: fala-1159] Nobody talks about this one, and everybody should. A fall is the thing my friends worry about most. This doesn't stop a fall, but it gives you a heads up.
+[w: fala-1160] [qr] All five subjects, with a box to tick, are in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card grade3] [p: Subject 3  Medications] Subject three. Medications. And here's my D. I take three pills a day, and I was using a plastic box and my memory. The box was fine. My memory wasn't.
+[a: go healthbrowse] In the Health app, tap Browse at the bottom, then tap Medications.
+[a: tap Medications] Tap Add a Medication. Type the name of your pill, and tap Add. Then choose the type, the strength, and when you take it. Morning, evening, whatever your doctor said.
+[a: go medslist] Now, at that time every day, your phone reminds you. You tap Taken, and it remembers for you. Did I take my evening pill? Open Medications, and look. No more guessing.
+[a: hl Taken] And in Options, at the bottom, you can turn on Follow Up Reminders. If you forget to log a dose, it reminds you again thirty minutes later. My D is an A now. Well, an A minus. I still forget to tap.
+[a: card grade4] [p: Subject 4  Keeping the family posted] Subject four. Sharing. My daughter Mary worries. She lives three states away.
+[a: go healthshare] In Health, tap Browse, scroll down to Sharing, and tap Show All Health Sharing. Then Share with Someone.
+[a: tap Share with Someone] Pick her from your contacts, choose what to share, maybe steps, walking steadiness and medications, and tap Share. Nothing else. You decide what she sees.
+[a: hl Share with Someone] Now she can glance at her phone and see that Dad walked today, and took his pills, without calling me twice a day. She still calls. But now it's to chat.
+[w: fala-1161] [quadro] Small steps, a box to tick for each one. That's how my workbook works too. The Phone Security Guide.
+[w: fala-1162] [quadro] It's for iPhone and Android, printed at home in big letters. The link is in the first comment, and at the top of the description.
+[a: card grade5] [p: Subject 5  The emergency card] Subject five. The emergency card. If something ever happens, can a stranger see who to call, and what you're allergic to, even with your phone locked?
+[a: go healthme] Tap your picture at the top of Summary again, then tap Medical ID.
+[a: hl Medical ID] Fill in your medications, your allergies, and an emergency contact. Turn on Show When Locked. Paramedics know to look for it. I made a whole video about this one. Grade? A. I did my homework on that one.
+[a: card summary] [p: Recap  My report card] Here's my report card. Take a picture of your screen, and grade yourself.
+[a: reveal 1] Walking. Health, Summary, Steps.
+[a: reveal 2] Steadiness. Health Checklist, Walking Steadiness Notifications.
+[a: reveal 3] Medications. Browse, Medications, Add a Medication.
+[a: reveal 4] Sharing. Browse, Sharing, Share with Someone.
+[a: reveal 5] Emergency card. Medical ID, Show When Locked.
+[w: fala-1163] Start with subject three, if you take any pills at all. It takes five minutes, and it's the one you'll use every day.
+[w: fala-1164] And tell me below. What grade would you give yourself? Be honest. I gave myself a D, in public.
+[w: fala-1165] [end] Talk soon. I'm Walt. Take good care of yourself.

@@ -1,0 +1,118 @@
+{
+ "_doc": "Vídeo 44 — Boletim escolar do app Saúde.",
+ "telas": {
+  "healthsum": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:180px\"><div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:40px\"><div style=\"font:700 96px Inter\">Summary</div><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#8aa0b8,#3d4f63);font:600 54px Inter;display:flex;align-items:center;justify-content:center\">WH</div></div><div style=\"font:600 48px Inter;margin-bottom:24px\">Pinned</div><div data-l=\"Steps\" style=\"background:#1c1c1e;border-radius:40px;padding:36px 40px;margin-bottom:26px\"><div style=\"display:flex;justify-content:space-between;font:600 42px Inter;color:#FF9F0A\"><span>🔥 Steps</span><span style=\"color:#8e8e93;font-weight:400\">Today ›</span></div><div style=\"font:700 80px Inter;margin-top:16px\">4,126 <span style=\"font:500 44px Inter;color:#8e8e93\">steps</span></div><div style=\"font:400 38px Inter;color:#8e8e93\">Daily average this week: 4,380</div><div style=\"display:flex;gap:16px;align-items:flex-end;height:180px;margin-top:20px\"><i style=\"flex:1;height:55%;background:#FF9F0A;border-radius:8px\"></i><i style=\"flex:1;height:70%;background:#FF9F0A;border-radius:8px\"></i><i style=\"flex:1;height:40%;background:#FF9F0A;border-radius:8px\"></i><i style=\"flex:1;height:90%;background:#FF9F0A;border-radius:8px\"></i><i style=\"flex:1;height:62%;background:#FF9F0A;border-radius:8px\"></i><i style=\"flex:1;height:48%;background:#FF9F0A;border-radius:8px\"></i><i style=\"flex:1;height:66%;background:#FF9F0A;border-radius:8px\"></i></div></div><div style=\"background:#1c1c1e;border-radius:40px;padding:36px 40px;margin-bottom:26px\"><div style=\"display:flex;justify-content:space-between;font:600 42px Inter;color:#FF9F0A\"><span>🚶 Walking Steadiness</span><span style=\"color:#8e8e93;font-weight:400\">Today ›</span></div><div style=\"font:700 80px Inter;margin-top:16px\">OK</div><div style=\"font:400 38px Inter;color:#8e8e93\">Last 7 days</div></div><div style=\"background:#1c1c1e;border-radius:40px;padding:36px 40px;margin-bottom:26px\"><div style=\"display:flex;justify-content:space-between;font:600 42px Inter;color:#30B0C7\"><span>💊 Medications</span><span style=\"color:#8e8e93;font-weight:400\">Today ›</span></div><div style=\"font:700 80px Inter;margin-top:16px\">2 of 3</div><div style=\"font:400 38px Inter;color:#8e8e93\">Logged today</div></div></div><div style=\"position:absolute;left:60px;right:60px;top:2280px;height:160px;border-radius:80px;background:rgba(50,50,54,.92);display:flex;align-items:center;justify-content:space-around;font:500 38px Inter\"><span style=\"color:#FF375F;text-align:center\">♥<br>Summary</span><span style=\"color:#aaa;text-align:center\">👥<br>Sharing</span><span data-l=\"Browse\" style=\"color:#aaa;text-align:center\">▦<br>Browse</span></div>"
+  },
+  "healthme": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:180px\"><div style=\"font:700 80px Inter;margin-bottom:40px\">Walt Harper</div><div style=\"text-align:center;margin-bottom:40px\"><div style=\"width:220px;height:220px;border-radius:110px;margin:0 auto;background:linear-gradient(160deg,#8aa0b8,#3d4f63);font:600 90px Inter;display:flex;align-items:center;justify-content:center\">WH</div></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden\"><div style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">👤</span><span style=\"flex:1\">Health Details</span><span style=\"color:#8e8e93;font:500 40px Inter\">›</span></div><div data-l=\"Medical ID\" style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">✳️</span><span style=\"flex:1\">Medical ID</span><span style=\"color:#8e8e93;font:500 40px Inter\">›</span></div><div data-l=\"Health Checklist\" style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">✅</span><span style=\"flex:1\">Health Checklist</span><span style=\"color:#8e8e93;font:500 40px Inter\">›</span></div><div style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">🔔</span><span style=\"flex:1\">Notifications</span><span style=\"color:#8e8e93;font:500 40px Inter\">›</span></div><div style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">🔒</span><span style=\"flex:1\">Privacy</span><span style=\"color:#8e8e93;font:500 40px Inter\">›</span></div></div></div>",
+   "tapa": {
+    "Health Checklist": {
+     "go": "healthcheck"
+    }
+   }
+  },
+  "healthcheck": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:180px\"><div style=\"font:700 80px Inter;margin-bottom:40px\">Health Checklist</div><div style=\"font:400 42px Inter;color:#8e8e93;margin:-20px 0 40px\">Health features available on your iPhone.</div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden\"><div data-l=\"Walking Steadiness Notifications\" style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">🚶</span><span style=\"flex:1\">Walking Steadiness Notifications</span><span style=\"color:#0A84FF;font:500 40px Inter\">Set Up</span></div><div style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">✳️</span><span style=\"flex:1\">Medical ID</span><span style=\"color:#30D158;font:500 40px Inter\">Active</span></div><div style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">🆘</span><span style=\"flex:1\">Emergency SOS</span><span style=\"color:#30D158;font:500 40px Inter\">Active</span></div><div style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">👂</span><span style=\"flex:1\">Headphone Notifications</span><span style=\"color:#30D158;font:500 40px Inter\">Active</span></div><div style=\"display:flex;align-items:center;gap:30px;padding:40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter\"><span style=\"font-size:56px\">📊</span><span style=\"flex:1\">Health Records</span><span style=\"color:#0A84FF;font:500 40px Inter\">Set Up</span></div></div></div>"
+  },
+  "healthbrowse": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:180px\"><div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:40px\"><div style=\"font:700 96px Inter\">Browse</div><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#8aa0b8,#3d4f63);font:600 54px Inter;display:flex;align-items:center;justify-content:center\">WH</div></div><div style=\"height:110px;border-radius:30px;background:#1c1c1e;font:400 44px Inter;color:#8e8e93;display:flex;align-items:center;padding:0 36px;margin-bottom:40px\">⌕ Search</div><div style=\"font:600 48px Inter;margin-bottom:24px\">Health Categories</div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden\"><div style=\"display:flex;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter;color:#FF9F0A\"><span>🔥</span><span style=\"flex:1\">Activity</span><span style=\"color:#5b5b5f\">›</span></div><div style=\"display:flex;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter;color:#FF375F\"><span>❤️</span><span style=\"flex:1\">Heart</span><span style=\"color:#5b5b5f\">›</span></div><div data-l=\"Medications\" style=\"display:flex;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter;color:#30B0C7\"><span>💊</span><span style=\"flex:1\">Medications</span><span style=\"color:#5b5b5f\">›</span></div><div style=\"display:flex;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter;color:#FF9F0A\"><span>🚶</span><span style=\"flex:1\">Mobility</span><span style=\"color:#5b5b5f\">›</span></div><div style=\"display:flex;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter;color:#5E5CE6\"><span>🌙</span><span style=\"flex:1\">Sleep</span><span style=\"color:#5b5b5f\">›</span></div><div style=\"display:flex;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter;color:#0A84FF\"><span>👂</span><span style=\"flex:1\">Hearing</span><span style=\"color:#5b5b5f\">›</span></div><div style=\"display:flex;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e;font:500 46px Inter;color:#64D2FF\"><span>🫁</span><span style=\"flex:1\">Respiratory</span><span style=\"color:#5b5b5f\">›</span></div></div></div><div style=\"position:absolute;left:60px;right:60px;top:2280px;height:160px;border-radius:80px;background:rgba(50,50,54,.92);display:flex;align-items:center;justify-content:space-around;font:500 38px Inter\"><span style=\"color:#aaa;text-align:center\">♥<br>Summary</span><span style=\"color:#aaa;text-align:center\">👥<br>Sharing</span><span data-l=\"Browse\" style=\"color:#FF375F;text-align:center\">▦<br>Browse</span></div>",
+   "tapa": {
+    "Medications": {
+     "go": "medslist"
+    }
+   }
+  },
+  "medslist": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:180px\"><div style=\"font:700 90px Inter\">Medications</div><div style=\"font:400 42px Inter;color:#8e8e93;margin:6px 0 40px\">Tuesday, December 15</div><div style=\"font:600 46px Inter;margin-bottom:20px\">Log</div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden\"><div style=\"display:flex;align-items:center;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e\"><div style=\"width:110px;height:110px;border-radius:55px;background:#2c3e50;display:flex;align-items:center;justify-content:center;font:400 56px Inter\">💊</div><div style=\"flex:1\"><div style=\"font:600 46px Inter\">Blood pressure pill</div><div style=\"font:400 38px Inter;color:#8e8e93\">1 tablet · 8:00 AM</div></div><span style=\"padding:18px 34px;border-radius:30px;background:#30B0C7;font:600 40px Inter\">✓ Taken</span></div><div style=\"display:flex;align-items:center;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e\"><div style=\"width:110px;height:110px;border-radius:55px;background:#2c3e50;display:flex;align-items:center;justify-content:center;font:400 56px Inter\">💊</div><div style=\"flex:1\"><div style=\"font:600 46px Inter\">Vitamin D</div><div style=\"font:400 38px Inter;color:#8e8e93\">1 capsule · 8:00 AM</div></div><span style=\"padding:18px 34px;border-radius:30px;background:#30B0C7;font:600 40px Inter\">✓ Taken</span></div><div style=\"display:flex;align-items:center;gap:30px;padding:36px 40px;border-bottom:2px solid #2c2c2e\"><div style=\"width:110px;height:110px;border-radius:55px;background:#2c3e50;display:flex;align-items:center;justify-content:center;font:400 56px Inter\">💊</div><div style=\"flex:1\"><div style=\"font:600 46px Inter\">Cholesterol pill</div><div style=\"font:400 38px Inter;color:#8e8e93\">1 tablet · 8:00 PM</div></div><span data-l=\"Taken\" style=\"padding:18px 34px;border-radius:30px;background:#2c2c2e;color:#30B0C7;font:600 40px Inter\">Log</span></div></div><div style=\"font:400 38px Inter;color:#8e8e93;margin-top:30px\">Options › Follow Up Reminders: On</div></div>"
+  },
+  "healthshare": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:180px\"><div style=\"font:700 90px Inter;margin-bottom:60px\">Health Sharing</div><div style=\"text-align:center;font:400 160px Inter\">👥</div><div style=\"text-align:center;font:600 56px Inter;margin-top:30px\">Share Your Health Data</div><div style=\"text-align:center;font:400 42px Inter;color:#8e8e93;margin:20px 40px 60px\">Keep friends and family up to date on how you're doing. You choose what to share.</div><div data-l=\"Share with Someone\" style=\"height:150px;border-radius:75px;background:#FF375F;display:flex;align-items:center;justify-content:center;font:600 52px Inter\">Share with Someone</div><div style=\"margin-top:60px;background:#1c1c1e;border-radius:40px;padding:36px 40px;font:400 42px Inter;color:#C7C7CC\">Suggested: <b style=\"color:#fff\">Mary Harper</b> · Steps, Walking Steadiness, Medications</div></div>"
+  }
+ },
+ "cartoes": {
+  "grade1": {
+   "titulo": "Subject 1",
+   "emo": "🚶",
+   "corpo": "<b>Walking</b>",
+   "rod": "My grade: B minus",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1626,#14040a)"
+  },
+  "grade2": {
+   "titulo": "Subject 2",
+   "emo": "⚖️",
+   "corpo": "<b>Steadiness</b>",
+   "rod": "My grade: Incomplete → Pass",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1626,#14040a)"
+  },
+  "grade3": {
+   "titulo": "Subject 3",
+   "emo": "💊",
+   "corpo": "<b>Medications</b>",
+   "rod": "My grade: D → A minus",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1626,#14040a)"
+  },
+  "grade4": {
+   "titulo": "Subject 4",
+   "emo": "👨‍👧",
+   "corpo": "Keeping the <b>family posted</b>",
+   "rod": "My grade: Done",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1626,#14040a)"
+  },
+  "grade5": {
+   "titulo": "Subject 5",
+   "emo": "🆘",
+   "corpo": "The <b>emergency card</b>",
+   "rod": "My grade: A",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1626,#14040a)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "My Health report card",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Walking",
+     "Summary › Steps"
+    ],
+    [
+     "Steadiness",
+     "Health Checklist › notifications"
+    ],
+    [
+     "Medications",
+     "Browse › Add a Medication"
+    ],
+    [
+     "Sharing",
+     "Share with Someone"
+    ],
+    [
+     "Emergency card",
+     "Medical ID › Show When Locked"
+    ]
+   ],
+   "rod": "Grade yourself",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a1626,#14040a)"
+  }
+ }
+}
