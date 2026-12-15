@@ -74,7 +74,7 @@ jobs:
       - name: Alongar até 13:10 (respiro nas linhas de b-roll)
         run: |
           pip install -q numpy
-          python3 motor/alongar.py "$ROTEIRO" tempos.json fala.wav 772
+          python3 motor/alongar.py "$ROTEIRO" tempos.json fala.wav 0
           mkdir -p tp && cp tempos.json tp/tempos.json
       - uses: actions/upload-artifact@v4
         with:
