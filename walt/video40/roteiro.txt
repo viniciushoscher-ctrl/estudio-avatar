@@ -1,0 +1,43 @@
+[w: fala-1035] Every Sunday morning, before church, I pour a cup of coffee and give my phone a little checkup. Ten minutes. That's all.
+[w: fala-1036] My truck gets an oil change. My furnace gets a filter. And the thing that holds every picture of my grandkids gets ten minutes on Sunday.
+[w: fala-1037] Today I'll do my whole routine with you, start to finish. Six steps. Grab your coffee, and your phone.
+[w: fala-1038] And step four catches the scam texts that slipped in during the week, before you tap one by accident.
+[a: card step1] [p: Sunday routine  Step 1 · Did it save?] Step one. Did my phone save a copy of everything this week? Because if it fell in the lake tomorrow, that copy is what brings my pictures back.
+[a: go icloud] Open Settings, tap your name at the very top, then tap iCloud.
+[a: tap iCloud Backup] Scroll down a little, and tap iCloud Backup.
+[a: hl Last successful backup] Look at the line that says Last successful backup. It should say today, or yesterday. That means your phone saved itself overnight, while it was charging.
+[a: hl Back Up Now] If it says two weeks ago, plug your phone in, connect to Wi-Fi, and tap Back Up Now. Then make a note to charge it at night, near the Wi-Fi.
+[p: Settings › your name › iCloud › iCloud Backup] Settings. Your name. iCloud. iCloud Backup. Pause here, and check yours.
+[pausa: 4] [a: card step2] [p: Sunday routine  Step 2 · Close the tabs] Step two. Safari. Every web page you opened all week is still open, stacked up behind the one you're looking at. Recipes, the weather, that article your daughter sent.
+[a: go safaritabs] Open Safari, and look at the bottom right corner. There's a button that looks like two little squares. That's your tabs.
+[a: hold Tabs] Press and hold your finger on it. A little menu pops up.
+[a: go safariclean] Tap Close All Tabs, and confirm. A clean desk for the new week. Anything important, you can always find again.
+[a: card step3] [p: Sunday routine  Step 3 · How much did I use it?] Step three. A peek at the report card. How much time did I spend on this phone last week?
+[a: go screentime] Open Settings, and tap Screen Time.
+[a: hl Daily Average] At the top, you'll see your daily average, and whether it went up or down. Tap it, and it shows which apps took the most time.
+[a: hl Daily Average] No judgment. I just like to know. One week I found out I spent four hours on a card game. Four. That Sunday, I put the card game on the second page.
+[w: fala-1039] Three steps, and my coffee's still hot. Halfway through.
+[w: fala-1040] [qr] My Sunday checklist, all six steps with a box to tick, is in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card step4] [p: Sunday routine  Step 4 · Sweep out the scams] Step four. Sweep out the scams. Open Messages, and scroll through texts from numbers you don't know.
+[a: card scams] They look like this. Your package is waiting, pay a small fee. Your toll is past due. Your account is locked, tap here. Every one of these is a scam.
+[a: go junklist] Don't tap the links. Instead, swipe left on the message, and tap the trash can.
+[a: hl Report Junk] If it says Report Junk, even better. Tap it. That deletes it, and tells Apple and your phone carrier about the number, so they can stop it for everybody.
+[a: hl Report Junk] Real companies don't ask you to pay through a text link. If you're not sure, call the number on your bill, or on the back of your card.
+[a: card step5] [p: Sunday routine  Step 5 · A fresh start] Step five. A fresh start. Turn the phone off, and back on. Once a week. It clears out the little hiccups that build up.
+[a: go general] Open Settings, tap General, and scroll all the way to the bottom.
+[a: tap Shut Down] Tap Shut Down, then slide the power slider to the right.
+[a: card restartwait] Wait about thirty seconds. Take a sip of coffee. Then press and hold the side button until the Apple logo appears. You'll need your passcode once, after a restart. That's normal.
+[a: card step6] [p: Sunday routine  Step 6 · A clean face] And step six, the easiest one. Wipe the screen.
+[a: card wipe] Use a soft cloth, like the one for your glasses. If it's really grimy, you can dampen the cloth a little with water. Don't spray anything right on the phone, and skip the window cleaner.
+[w: fala-1041] [quadro] Six steps, ten minutes, every Sunday. That's what my workbook is built for too. The Phone Security Guide.
+[w: fala-1042] [quadro] It's for iPhone and Android, printed at home, in big letters, with a checklist you can stick on the fridge. The link is in the first comment, and at the top of the description.
+[a: card summary] [p: Recap  The Sunday routine] Here's the whole routine. Take a picture of your screen.
+[a: reveal 1] One. iCloud Backup. Last backup should say today or yesterday.
+[a: reveal 2] Two. Safari. Hold the tabs button, Close All Tabs.
+[a: reveal 3] Three. Screen Time. Peek at your daily average.
+[a: reveal 4] Four. Messages. Delete and report junk. Never tap the links.
+[a: reveal 5] Five. Shut Down, wait, and turn it back on.
+[a: reveal 6] Six. A soft cloth on the screen.
+[w: fala-1043] Try it this Sunday. Set a timer, and tell me how long it took you.
+[w: fala-1044] And tell me below. What's in your own Sunday routine? Maybe I'll add a step.
+[w: fala-1045] [end] Talk soon. I'm Walt. Take good care of yourself.

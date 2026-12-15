@@ -1,0 +1,386 @@
+{
+ "_doc": "Vídeo 40 — Rotina de domingo (10 min com café).",
+ "telas": {
+  "icloud": {
+   "title": "iCloud",
+   "de": [
+    "appleacct",
+    "iCloud"
+   ],
+   "html": "<div class=\"grp\" data-l=\"iCloud storage\" style=\"padding:44px 52px 46px\"><div style=\"display:flex;justify-content:space-between;align-items:baseline\"><span style=\"font:600 51px Inter\">iCloud</span><span style=\"font:400 44px Inter;color:#8E8E93\">4.9 GB of 5 GB used</span></div><div style=\"display:flex;height:34px;border-radius:10px;overflow:hidden;background:#38383A;margin-top:30px\"><i style=\"width:61%;background:#FFD60A\"></i><i style=\"width:27%;background:#BF5AF2\"></i><i style=\"width:7%;background:#FF9F0A\"></i><i style=\"width:3%;background:#0A84FF\"></i></div><div style=\"display:flex;gap:34px;font:400 36px Inter;color:#8E8E93;margin-top:22px\"><span><b style=\"color:#FFD60A\">●</b> Photos</span><span><b style=\"color:#BF5AF2\">●</b> Backups</span><span><b style=\"color:#FF9F0A\">●</b> Documents</span><span><b style=\"color:#0A84FF\">●</b> Mail</span></div><div style=\"border-top:2px solid #38383A;margin-top:34px;padding-top:30px;display:flex;gap:26px;align-items:flex-start\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\" style=\"flex:none;margin-top:4px\"><path d=\"M10 1L19 18H1z\" fill=\"#FF9F0A\"/><path d=\"M10 7v5\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"10\" cy=\"15\" r=\"1.2\" fill=\"#000\"/></svg><div><div style=\"font:600 46px Inter\">Not Enough Storage</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:6px;line-height:1.3\">This iPhone cannot be backed up because there is not enough iCloud storage available.</div></div></div></div><div class=\"gap\" style=\"height:40px\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Manage Storage",
+       "noic": 1
+      }
+     ]
+    },
+    {
+     "h": "Saved to iCloud",
+     "rows": [
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "Off",
+       "go": "icloudphotos"
+      },
+      {
+       "l": "iCloud Drive",
+       "ic": "icloud",
+       "v": "On"
+      },
+      {
+       "l": "iCloud Mail",
+       "ic": "mail",
+       "v": "On"
+      },
+      {
+       "l": "Passwords",
+       "ic": "passwords",
+       "v": "On"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes",
+       "v": "On"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "Off"
+      },
+      {
+       "l": "See All",
+       "go": "icloudall"
+      }
+     ]
+    },
+    {
+     "h": "Device Backups",
+     "rows": [
+      {
+       "l": "iCloud Backup",
+       "ic": "icloud",
+       "v": "On",
+       "go": "icloudbackup"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Upgrade to iCloud+",
+       "blue": 1
+      }
+     ],
+     "f": "Get more storage, plus features like Private Relay and Hide My Email."
+    },
+    {
+     "rows": [
+      {
+       "l": "Advanced Data Protection",
+       "v": "Off"
+      },
+      {
+       "l": "Access iCloud Data on the Web",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "icloudbackup": {
+   "title": "iCloud Backup",
+   "de": [
+    "icloud",
+    "iCloud Backup"
+   ],
+   "hero": {
+    "t": "iCloud Backup",
+    "d": "Automatically back up your iPhone so you can restore your data if this iPhone is lost, damaged, or replaced. <a>Learn more…</a>"
+   },
+   "html": "<style>#s-icloudbackup .pull{margin-top:-86px}#s-icloudbackup .bar{display:none}#s-icloudbackup:has([data-vk=\"bk|prog\"]:not(:empty)) .last{display:none}#s-icloudbackup:has([data-vk=\"bk|prog\"]:not(:empty)) .bar{display:block}</style>",
+   "tapa": {
+    "Back Up Now": {
+     "vk": {
+      "bk|prog": "Backing Up… About 10 minutes remaining"
+     }
+    }
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Back Up This iPhone",
+       "tog": 1,
+       "vk_on": {
+        "icloud|iCloud Backup": "On"
+       }
+      }
+     ],
+     "f": "Automatically back up your iPhone, such as accounts, documents, Health data, Home configuration, and settings, when this iPhone is connected to power, locked, and on Wi-Fi."
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Up Over Cellular",
+       "tog": 0
+      }
+     ],
+     "f": "Back up when Wi-Fi isn’t available. Cellular data charges may apply."
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Up Now",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "cls": "pull",
+     "l": "Last successful backup",
+     "f": "<span class=\"last\">Last successful backup: Today at 3:12 AM</span><span class=\"bar\"><span style=\"display:block;height:16px;border-radius:8px;background:#38383A;margin:6px 0 16px;overflow:hidden\"><i style=\"display:block;width:12%;height:100%;background:#0A84FF\"></i></span><span data-vk=\"bk|prog\"></span></span>"
+    },
+    {
+     "h": "All Device Backups",
+     "rows": [
+      {
+       "l": "Walt’s iPhone",
+       "ic": "iphone",
+       "sub": "This iPhone · 4.2 GB"
+      }
+     ]
+    }
+   ]
+  },
+  "safaritabs": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:40px;right:40px;top:200px;display:grid;grid-template-columns:1fr 1fr;gap:40px\"><div><div style=\"height:560px;border-radius:40px;overflow:hidden;background:#fff;position:relative\"><div style=\"height:200px;background:linear-gradient(135deg,#c96f53,#f2b880)\"></div><div style=\"padding:24px;font:700 40px Inter;color:#111\">Pot Roast Recipe</div><div style=\"margin:0 24px;height:16px;border-radius:8px;background:#ddd\"></div><div style=\"margin:14px 24px;height:16px;width:60%;border-radius:8px;background:#ddd\"></div></div><div style=\"font:500 36px Inter;text-align:center;margin-top:14px\">easyrecipes.example</div></div><div><div style=\"height:560px;border-radius:40px;overflow:hidden;background:#fff;position:relative\"><div style=\"height:200px;background:linear-gradient(135deg,#3f6e8c,#9cc5d8)\"></div><div style=\"padding:24px;font:700 40px Inter;color:#111\">10-Day Forecast</div><div style=\"margin:0 24px;height:16px;border-radius:8px;background:#ddd\"></div><div style=\"margin:14px 24px;height:16px;width:60%;border-radius:8px;background:#ddd\"></div></div><div style=\"font:500 36px Inter;text-align:center;margin-top:14px\">weather.example</div></div><div><div style=\"height:560px;border-radius:40px;overflow:hidden;background:#fff;position:relative\"><div style=\"height:200px;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div><div style=\"padding:24px;font:700 40px Inter;color:#111\">Why Tomatoes Split</div><div style=\"margin:0 24px;height:16px;border-radius:8px;background:#ddd\"></div><div style=\"margin:14px 24px;height:16px;width:60%;border-radius:8px;background:#ddd\"></div></div><div style=\"font:500 36px Inter;text-align:center;margin-top:14px\">gardening.example</div></div><div><div style=\"height:560px;border-radius:40px;overflow:hidden;background:#fff;position:relative\"><div style=\"height:200px;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"padding:24px;font:700 40px Inter;color:#111\">Local News</div><div style=\"margin:0 24px;height:16px;border-radius:8px;background:#ddd\"></div><div style=\"margin:14px 24px;height:16px;width:60%;border-radius:8px;background:#ddd\"></div></div><div style=\"font:500 36px Inter;text-align:center;margin-top:14px\">news.example</div></div><div><div style=\"height:560px;border-radius:40px;overflow:hidden;background:#fff;position:relative\"><div style=\"height:200px;background:linear-gradient(135deg,#e0b04a,#f6e3a1)\"></div><div style=\"padding:24px;font:700 40px Inter;color:#111\">Fishing Report</div><div style=\"margin:0 24px;height:16px;border-radius:8px;background:#ddd\"></div><div style=\"margin:14px 24px;height:16px;width:60%;border-radius:8px;background:#ddd\"></div></div><div style=\"font:500 36px Inter;text-align:center;margin-top:14px\">lakeinfo.example</div></div><div><div style=\"height:560px;border-radius:40px;overflow:hidden;background:#fff;position:relative\"><div style=\"height:200px;background:linear-gradient(135deg,#5b4a8a,#a99ad6)\"></div><div style=\"padding:24px;font:700 40px Inter;color:#111\">Pharmacy Hours</div><div style=\"margin:0 24px;height:16px;border-radius:8px;background:#ddd\"></div><div style=\"margin:14px 24px;height:16px;width:60%;border-radius:8px;background:#ddd\"></div></div><div style=\"font:500 36px Inter;text-align:center;margin-top:14px\">pharmacy.example</div></div></div><div style=\"position:absolute;left:0;right:0;top:2250px;display:flex;justify-content:space-between;align-items:center;padding:0 70px;font:500 46px Inter\"><span style=\"font-size:70px\">＋</span><span class=\"glass\" style=\"padding:20px 50px\">37 Tabs</span><div data-l=\"Tabs\" style=\"width:130px;height:130px;border-radius:65px;background:rgba(90,90,95,.8);display:flex;align-items:center;justify-content:center\"><div style=\"width:44px;height:44px;border:5px solid #fff;border-radius:10px;box-shadow:12px -12px 0 -5px #000,12px -12px 0 0 #fff\"></div></div></div>",
+   "menus": {
+    "Tabs": [
+     "New Tab",
+     "New Private Tab",
+     "!Close All 37 Tabs"
+    ]
+   }
+  },
+  "safariclean": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:1000px;text-align:center\"><div style=\"font:600 64px Inter\">No Open Tabs</div><div style=\"font:400 42px Inter;color:#8e8e93;margin-top:20px\">A clean desk for the new week.</div></div><div style=\"position:absolute;left:0;right:0;top:2250px;display:flex;justify-content:space-between;align-items:center;padding:0 70px;font:500 46px Inter\"><span style=\"font-size:70px\">＋</span><span class=\"glass\" style=\"padding:20px 50px\">0 Tabs</span><div data-l=\"Tabs\" style=\"width:130px;height:130px;border-radius:65px;background:rgba(90,90,95,.8);display:flex;align-items:center;justify-content:center\"><div style=\"width:44px;height:44px;border:5px solid #fff;border-radius:10px;box-shadow:12px -12px 0 -5px #000,12px -12px 0 0 #fff\"></div></div></div>"
+  },
+  "screentime": {
+   "title": "Screen Time",
+   "de": [
+    "settings",
+    "Screen Time"
+   ],
+   "hero": {
+    "ic": "screentime",
+    "t": "Screen Time",
+    "d": "Get insights about your screen time and set limits for what you want to manage."
+   },
+   "html": "<style>#screen:has(#hl[style*=\"display: block\"][style*=\"width: 101\"]) #s-screentime .lim{visibility:visible!important}</style><div class=\"grp\" data-l=\"Daily Average\" style=\"padding:44px 52px 40px\"><div style=\"font:400 42px Inter;color:#8E8E93\">Daily Average</div><div style=\"font:700 84px Inter;margin-top:6px\">3h 12m</div><div style=\"display:flex;align-items:flex-end;gap:26px;height:280px;margin-top:30px;border-bottom:2px solid #38383A\"><div style=\"flex:1;text-align:center\"><div style=\"height:135.20000000000002px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:182.0px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:166.4px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:228.8px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:150.8px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:192.4px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div><div style=\"flex:1;text-align:center\"><div style=\"height:239.20000000000002px;border-radius:10px 10px 0 0;background:linear-gradient(#0A84FF 0 45%,#30B0C7 45% 75%,#FF9F0A 75%)\"></div></div></div><div style=\"display:flex;gap:26px;font:400 34px Inter;color:#8E8E93;margin-top:12px\"><span style=\"flex:1;text-align:center\">S</span><span style=\"flex:1;text-align:center\">M</span><span style=\"flex:1;text-align:center\">T</span><span style=\"flex:1;text-align:center\">W</span><span style=\"flex:1;text-align:center\">T</span><span style=\"flex:1;text-align:center\">F</span><span style=\"flex:1;text-align:center\">S</span></div><div style=\"display:flex;gap:40px;font:400 38px Inter;color:#8E8E93;margin-top:30px\"><span><b style=\"color:#0A84FF\">●</b> Games 48m</span><span><b style=\"color:#30B0C7\">●</b> Social 32m</span><span><b style=\"color:#FF9F0A\">●</b> Photos 21m</span></div><div style=\"border-top:2px solid #38383A;margin-top:34px;padding-top:30px;font:400 46px Inter;color:#0A84FF\">See All App &amp; Website Activity</div></div><div class=\"gap\"></div>",
+   "over": "<div class=\"lim\" style=\"position:absolute;inset:0;visibility:hidden;z-index:30;background:rgba(0,0,0,.5)\"><div style=\"position:absolute;left:0;right:0;top:420px;bottom:0;background:#000;border-radius:70px 70px 0 0;border-top:2px solid #2C2C2E\"><div style=\"position:absolute;left:0;right:0;top:70px;text-align:center;font:600 52px Inter\">Games</div><div style=\"position:absolute;left:48px;right:48px;top:220px;background:#1C1C1E;border-radius:63px;padding:0 51px\"><div style=\"height:156px;line-height:156px;font:400 51px Inter;border-bottom:2px solid #38383A\">Time<span style=\"float:right;color:#0A84FF\">30 min</span></div><div style=\"height:330px;display:flex;align-items:center;justify-content:center;gap:120px;font:400 60px Inter;color:#8E8E93\"><span>0 hours</span><span style=\"color:#fff\">30 min</span></div><div style=\"height:156px;line-height:156px;font:400 51px Inter;border-top:2px solid #38383A\">Customize Days<span style=\"float:right;color:#5B5B5F\">›</span></div></div><div data-l=\"Block at End of Limit\" style=\"position:absolute;left:83px;top:1000px;width:1000px;height:156px;background:#1C1C1E;border-radius:63px;padding:0 51px;font:400 51px Inter;line-height:156px\">Block at End of Limit<div style=\"position:absolute;right:41px;top:36px;width:186px;height:84px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div><div style=\"position:absolute;left:96px;right:96px;top:1190px;font:400 39px Inter;color:#8E8E93;line-height:1.32\">When the limit is reached, games will be blocked until the Screen Time passcode is entered.</div></div></div>",
+   "tapa": {
+    "Lock Screen Time Settings": {
+     "pass": "Screen Time Passcode"
+    }
+   },
+   "groups": [
+    {
+     "h": "Limit Usage",
+     "rows": [
+      {
+       "l": "Downtime",
+       "v": "Off"
+      },
+      {
+       "l": "App Limits",
+       "v": "Games"
+      },
+      {
+       "l": "Always Allowed"
+      },
+      {
+       "l": "Screen Distance"
+      }
+     ]
+    },
+    {
+     "h": "Communication",
+     "rows": [
+      {
+       "l": "Communication Limits"
+      },
+      {
+       "l": "Communication Safety"
+      }
+     ]
+    },
+    {
+     "h": "Restrictions",
+     "rows": [
+      {
+       "l": "Content &amp; Privacy Restrictions"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Lock Screen Time Settings",
+       "blue": 1
+      }
+     ],
+     "f": "Use a passcode to secure Screen Time settings."
+    },
+    {
+     "rows": [
+      {
+       "l": "Share Across Devices",
+       "tog": 1
+      }
+     ],
+     "f": "You can enable this on any device signed in to iCloud to report your combined screen time."
+    },
+    {
+     "rows": [
+      {
+       "l": "Turn Off App &amp; Website Activity",
+       "red": 1
+      }
+     ]
+    }
+   ]
+  },
+  "junklist": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;top:200px\"><div style=\"font:700 96px Inter\">Unknown Senders</div></div><div style=\"position:absolute;left:0;right:0;top:380px\"><div style=\"position:relative;overflow:hidden\"><div style=\"transform:translateX(-520px)\"><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 014-2281</b><span style=\"font:400 38px Inter;color:#8e8e93\">Sat</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">USPS: Your package is on hold. Pay $1.95 to release: usps-redelivery.example</div></div></div></div><div style=\"position:absolute;right:0;top:0;bottom:0;width:520px;display:flex\"><div data-l=\"Report Junk\" style=\"flex:1;background:#FF9F0A;display:flex;align-items:center;justify-content:center;font:600 40px Inter;text-align:center\">Report<br>Junk</div><div style=\"flex:1;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 70px Inter\">🗑</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 019-7740</b><span style=\"font:400 38px Inter;color:#8e8e93\">Fri</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">TOLL NOTICE: Your unpaid toll balance is past due. Avoid fees: pay-tolls.example</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 017-3302</b><span style=\"font:400 38px Inter;color:#8e8e93\">Wed</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your account has been locked. Verify now: secure-verify.example</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 012-9921</b><span style=\"font:400 38px Inter;color:#8e8e93\">Tue</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Congratulations! You've won a $500 gift card. Claim: prize.example</div></div></div></div>"
+  }
+ },
+ "cartoes": {
+  "step1": {
+   "titulo": "Step 1",
+   "emo": "💾",
+   "corpo": "Did my phone <b>save a copy</b><br>this week?",
+   "rod": "☕ Sunday routine · minute 1",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "step2": {
+   "titulo": "Step 2",
+   "emo": "🗂",
+   "corpo": "Close a week of<br><b>open web pages</b>",
+   "rod": "☕ Sunday routine · minute 3",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "step3": {
+   "titulo": "Step 3",
+   "emo": "📊",
+   "corpo": "The <b>report card</b>:<br>how much did I use it?",
+   "rod": "☕ Sunday routine · minute 4",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "step4": {
+   "titulo": "Step 4",
+   "emo": "🧹",
+   "corpo": "Sweep out the <b>scam texts</b>",
+   "rod": "☕ Sunday routine · minute 6",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "step5": {
+   "titulo": "Step 5",
+   "emo": "🔄",
+   "corpo": "A <b>fresh start</b>,<br>once a week",
+   "rod": "☕ Sunday routine · minute 8",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "step6": {
+   "titulo": "Step 6",
+   "emo": "🧽",
+   "corpo": "A <b>clean face</b>",
+   "rod": "☕ Sunday routine · minute 9",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "scams": {
+   "tipo": "msgs",
+   "titulo": "Scams look like this",
+   "tag": "EXAMPLES",
+   "msgs": [
+    {
+     "de": "Unknown · Text Message",
+     "txt": "USPS: Your package is on hold. Pay $1.95 to release it: usps-redelivery.example"
+    },
+    {
+     "de": "Unknown · Text Message",
+     "txt": "TOLL NOTICE: Your unpaid toll balance is past due. Avoid fees now."
+    },
+    {
+     "de": "Unknown · Text Message",
+     "txt": "Your account has been locked. Verify now: secure-verify.example"
+    }
+   ],
+   "rod": "Never tap the link",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "restartwait": {
+   "titulo": "Wait 30 seconds",
+   "emo": "☕",
+   "corpo": "Then <b>hold the side button</b><br>until the Apple logo",
+   "rod": "Your passcode once after a restart is normal",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "wipe": {
+   "titulo": "Wipe the screen",
+   "emo": "👓",
+   "corpo": "A <b>soft cloth</b>, like for glasses.<br>Slightly damp if it's grimy.",
+   "rod": "Never spray anything right on the phone",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "The Sunday routine",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "iCloud Backup",
+     "today or yesterday?"
+    ],
+    [
+     "Safari",
+     "hold Tabs › Close All"
+    ],
+    [
+     "Screen Time",
+     "your daily average"
+    ],
+    [
+     "Messages",
+     "delete and report junk"
+    ],
+    [
+     "Restart",
+     "Shut Down, wait, turn on"
+    ],
+    [
+     "Screen",
+     "a soft cloth"
+    ]
+   ],
+   "rod": "Ten minutes, one cup of coffee",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  }
+ }
+}
