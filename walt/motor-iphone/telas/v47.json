@@ -1,0 +1,123 @@
+{
+ "_doc": "Vídeo 47 — Um dia com o Walt (alarmes, lembretes, calendário).",
+ "telas": {
+  "clockalarms": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:#000\"></div><div style=\"position:absolute;left:0;right:0;top:140px;bottom:0;border-radius:50px 50px 0 0;background:#111;padding:40px 50px\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:40px\"><span style=\"color:#FF9F0A\">Cancel</span><b>Add Alarm</b><span style=\"color:#FF9F0A;font-weight:600\">Save</span></div><div style=\"height:520px;display:flex;align-items:center;justify-content:center;gap:40px;font:300 110px Inter;margin-bottom:40px;position:relative\"><div style=\"position:absolute;left:0;right:0;top:200px;height:120px;border-radius:24px;background:#2c2c2e\"></div><div style=\"position:relative;text-align:center;line-height:120px;color:#555\">5<br><span style=\"color:#fff\">7</span><br>9</div><div style=\"position:relative;text-align:center;line-height:120px;color:#555\">58<br><span style=\"color:#fff\">00</span><br>02</div><div style=\"position:relative;text-align:center;line-height:120px;color:#555;font-size:70px\"><span style=\"color:#fff\">AM</span><br>PM</div></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div data-l=\"Repeat\" style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Repeat</span><span style=\"color:#8e8e93\">Weekdays ›</span></div><div data-l=\"Label\" style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Label</span><span style=\"color:#8e8e93\">Pills with breakfast ›</span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Sound</span><span style=\"color:#8e8e93\">Radar ›</span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Snooze</span><span style=\"color:#8e8e93\">On</span></div></div></div>"
+  },
+  "remnew": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Reminders",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 90px Inter;color:#0A84FF;margin-bottom:40px\">Reminders</div><div style=\"display:flex;gap:30px;align-items:flex-start;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #555;flex:none;margin-top:6px\"></div><div><div style=\"font:400 50px Inter\">Call the pharmacy about the refill</div><div data-l=\"Tomorrow 9:00 AM\" style=\"display:inline-block;margin-top:16px;padding:12px 26px;border-radius:24px;background:rgba(10,132,255,.2);color:#0A84FF;font:500 40px Inter\">📅 Tomorrow, 9:00 AM</div></div></div></div><div style=\"position:absolute;right:60px;top:2260px;font:600 46px Inter;color:#0A84FF\">Done</div>"
+  },
+  "remgrocery": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Reminders",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 90px Inter;color:#30D158;margin-bottom:30px\">🛒 Groceries</div><div data-l=\"Produce\" style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Produce</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Apples</span></div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Bananas</span></div></div><div style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Dairy & Eggs</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Milk</span></div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Eggs</span></div></div><div style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Meat</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Chicken</span></div></div><div style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Beverages</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Coffee</span></div></div><div style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Snacks & Sweets</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Dark chocolate</span></div></div></div>"
+  },
+  "calevent": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:#000\"></div><div style=\"position:absolute;left:0;right:0;top:140px;bottom:0;border-radius:50px 50px 0 0;background:#111;padding:40px 50px\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:40px\"><span style=\"color:#FF453A\">Cancel</span><b>New Event</b><span style=\"color:#FF453A;font-weight:600\">Add</span></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Dentist</span><span style=\"color:#8e8e93\"></span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Main Street Dental</span><span style=\"color:#8e8e93\"></span></div></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Starts</span><span style=\"color:#8e8e93\">Thu, Dec 17   2:00 PM</span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Ends</span><span style=\"color:#8e8e93\">3:00 PM</span></div></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div data-l=\"Alert\" style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Alert</span><span style=\"color:#8e8e93\">1 day before ›</span></div><div data-l=\"Second Alert\" style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Second Alert</span><span style=\"color:#8e8e93\">1 hour before ›</span></div></div></div>"
+  },
+  "clocktimer": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Clock",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 90px Inter;margin-bottom:60px\">Timers</div><div style=\"text-align:center;font:200 220px Inter\">12:00</div><div style=\"display:flex;justify-content:space-between;margin-top:80px\"><div style=\"width:240px;height:240px;border-radius:120px;background:#333;display:flex;align-items:center;justify-content:center;font:500 50px Inter\">Cancel</div><div data-l=\"Start\" style=\"width:240px;height:240px;border-radius:120px;background:#0f3d1c;color:#30D158;display:flex;align-items:center;justify-content:center;font:500 50px Inter\">Start</div></div><div style=\"height:80px\"></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Label</span><span style=\"color:#8e8e93\">Cookies</span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>When Timer Ends</span><span style=\"color:#8e8e93\">Radar ›</span></div></div></div>"
+  },
+  "remtoday": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Reminders",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div data-l=\"Scheduled\" style=\"font:700 90px Inter;color:#FF453A\">Scheduled</div><div style=\"margin-top:40px\"><div style=\"font:700 56px Inter\">Tomorrow</div><div style=\"display:flex;gap:30px;padding:26px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555;flex:none\"></div><div><div style=\"font:400 48px Inter\">Call the pharmacy about the refill</div><div style=\"font:400 38px Inter;color:#FF453A\">9:00 AM</div></div></div><div style=\"display:flex;gap:30px;padding:26px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555;flex:none\"></div><div><div style=\"font:400 48px Inter\">Plumber coming</div><div style=\"font:400 38px Inter;color:#FF453A\">1:00 PM</div></div></div></div><div style=\"margin-top:40px\"><div style=\"font:700 56px Inter\">Friday</div><div style=\"display:flex;gap:30px;padding:26px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555;flex:none\"></div><div><div style=\"font:400 48px Inter\">Mary's birthday: call her</div><div style=\"font:400 38px Inter;color:#FF453A\">All day</div></div></div></div><div style=\"margin-top:40px\"><div style=\"font:700 56px Inter\">Next Week</div><div style=\"display:flex;gap:30px;padding:26px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555;flex:none\"></div><div><div style=\"font:400 48px Inter\">Pay the water bill</div><div style=\"font:400 38px Inter;color:#FF453A\">Mon, 10:00 AM</div></div></div></div></div>"
+  }
+ },
+ "cartoes": {
+  "h7": {
+   "titulo": "7:00 AM",
+   "emo": "⏰",
+   "corpo": "The alarm that<br><b>knows why</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h9": {
+   "titulo": "9:00 AM",
+   "emo": "📝",
+   "corpo": "The note that<br><b>taps your shoulder</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h11": {
+   "titulo": "11:00 AM",
+   "emo": "🛒",
+   "corpo": "The grocery list<br>that <b>sorts itself</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h14": {
+   "titulo": "2:00 PM",
+   "emo": "🦷",
+   "corpo": "<b>Two warnings</b>,<br>not one",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h16": {
+   "titulo": "4:00 PM",
+   "emo": "🍪",
+   "corpo": "The kitchen timer<br><b>in your pocket</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h21": {
+   "titulo": "9:00 PM",
+   "emo": "🌙",
+   "corpo": "Tomorrow,<br><b>at a glance</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "A day with Walt",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "7:00 Alarm",
+     "with a label, repeat"
+    ],
+    [
+     "9:00 Reminder",
+     "type it as you say it"
+    ],
+    [
+     "11:00 Groceries list",
+     "sorts itself by aisle"
+    ],
+    [
+     "2:00 Calendar",
+     "Alert + Second Alert"
+    ],
+    [
+     "4:00 Timer",
+     "goes where you go"
+    ],
+    [
+     "9:00 PM",
+     "Reminders › Scheduled"
+    ]
+   ],
+   "rod": "No more sticky notes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  }
+ }
+}

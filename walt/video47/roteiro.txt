@@ -1,0 +1,39 @@
+[w: fala-1245] I used to run my whole day on sticky notes. On the fridge, on the bathroom mirror, one on the steering wheel. Then the cat knocked the fridge ones off, and I missed a dentist appointment.
+[w: fala-1246] Now my phone remembers for me. Not in a complicated way. Just a few little helpers that tap me on the shoulder at the right time.
+[w: fala-1247] So today, you're spending one whole day with me. From the alarm in the morning to bedtime. And at every hour, I'll show you the helper that does the remembering.
+[w: fala-1248] The two o'clock one is my favorite. It's the reason I haven't missed an appointment in a year.
+[a: card h7] [p: 7:00 AM  The alarm that knows why] Seven in the morning. My alarm goes off. But it doesn't just ring. It says, Pills with breakfast.
+[a: go clockalarms] Here's how. Open the Clock app, tap Alarms at the bottom, and tap the plus button. Pick the time.
+[a: tap Label] Tap Label, and type what the alarm is for. Pills with breakfast. Now, when it rings, the reason is right there on the screen.
+[a: hl Repeat] Tap Repeat, and choose the days. I picked every weekday. Then tap Save. One alarm, set once, and it works every morning.
+[a: card h9] [p: 9:00 AM  The note that taps your shoulder] Nine o'clock. My reminder pops up. Call the pharmacy about the refill.
+[a: go remnew] I made it the night before, in the Reminders app. Tap New Reminder, and just type it the way you'd say it. Call the pharmacy tomorrow at nine A M.
+[a: hl Tomorrow 9:00 AM] The app understands, and fills in the date and the time by itself. Tap Done. At nine sharp, my phone tells me. Better than a sticky note, because the cat can't knock it off.
+[a: card h11] [p: 11:00 AM  The grocery list that sorts itself] Eleven. Time for groceries. And this one is clever.
+[a: go remgrocery] In Reminders, I made a list, and under List Type, I chose Groceries. Now I just type things as I think of them, in any order. Milk. Apples. Coffee. Bananas. Chicken.
+[a: hl Produce] And the list sorts them for me, by aisle. Fruit together, dairy together, meat together. I walk the store once, top to bottom, instead of zigzagging back for the bananas.
+[w: fala-1249] My wife adds things to the same list from her phone. When I'm at the store, her chocolate shows up like magic. I don't ask questions.
+[w: fala-1250] [qr] All the helpers from my day, with a box to tick, are in a workbook you print at home. Point your camera at this square, if you'd like it.
+[a: card h14] [p: 2:00 PM  Two warnings, not one] Two in the afternoon. The dentist. And I'm on time. Here's my trick.
+[a: go calevent] When I put an appointment in the Calendar app, I set two alerts. Open Calendar, tap the plus button, type the name and the time.
+[a: tap Alert] Then tap Alert, and choose one day before. That's my warning to plan the day.
+[a: hl Second Alert] Then tap Second Alert, and choose one hour before. That's my warning to find my keys. Two taps on the shoulder, and I haven't missed an appointment since.
+[a: card h16] [p: 4:00 PM  The kitchen timer in your pocket] Four o'clock. Cookies in the oven. And I'm going out to the garden, so the oven timer is no use to me.
+[a: go clocktimer] Open the Clock app, tap Timers, pick twelve minutes, and tap Start. The phone is in my pocket, so the timer comes to the garden with me.
+[a: hl Start] Or, if my hands are covered in dough, I just say, Siri, set a timer for twelve minutes. Works every time. The cookies survived.
+[w: fala-1251] [quadro] Simple helpers, nothing fancy. That's how my workbook is built too. The Phone Security Guide.
+[w: fala-1252] [quadro] It's for iPhone and Android, printed at home in big letters. The link is in the first comment, and at the top of the description.
+[a: card h21] [p: 9:00 PM  Tomorrow, at a glance] Nine at night. Before bed, I take one look at tomorrow.
+[a: go remtoday] In Reminders, tap Scheduled. Everything with a date is lined up in order. Pharmacy at nine, the plumber at one, Mary's birthday on Friday.
+[a: hl Scheduled] Thirty seconds, and I sleep better, because I know my phone will tap my shoulder for every one of them.
+[w: fala-1253] That's my day. No sticky notes. Well, one. On the fridge. It says, check your phone.
+[a: card summary] [p: Recap  A day with Walt] Here's my day. Take a picture of your screen.
+[a: reveal 1] Seven. Clock, Alarms. Give it a label and repeat it.
+[a: reveal 2] Nine. Reminders. Type it the way you'd say it.
+[a: reveal 3] Eleven. A Groceries list sorts itself by aisle.
+[a: reveal 4] Two. Calendar. Alert, and a second alert.
+[a: reveal 5] Four. A timer that goes where you go.
+[a: reveal 6] Nine at night. Scheduled, to see tomorrow.
+[w: fala-1254] Start with the seven o'clock one tonight. One alarm with a label. You'll see what I mean in the morning.
+[w: fala-1255] And tell me below. What's the one thing you always forget? Let's find the right helper for it.
+[w: fala-1256] [end] Talk soon. I'm Walt. Take good care of yourself.
