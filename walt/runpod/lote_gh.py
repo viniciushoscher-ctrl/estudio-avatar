@@ -116,8 +116,8 @@ def preparar():
 
 # 3. pod
 def ligar(voz_zip):
-    gpu = {"id": "NVIDIA GeForce RTX 4090", "count": 1, "minCudaVersion": "13.0", "minRamPerGpu": 48, "minVcpuCountPerGpu": 16}
-    base = {"name": f"walt-v{V}", "image": IMG, "cloud": "SECURE", "disk": 90, "ports": ["8188/http"], "gpu": gpu,
+    gpu = {"id": "NVIDIA GeForce RTX 4090", "count": 1, "minCudaVersion": "13.0", "minRamPerGpu": 64, "minVcpuCountPerGpu": 16}
+    base = {"name": f"walt-v{V}", "image": IMG, "cloud": "SECURE", "disk": 100, "ports": ["8188/http"], "gpu": gpu,
             "args": json.dumps({"entrypoint": ["/bin/bash", "-c"], "cmd": [f"curl -fsSL {BOOT} | bash -s {V}"]}),
             "env": {"OCIOSO_MIN": "15", "MODO": "walt", "VOZ_ZIP": voz_zip}}   # mesmo corpo do noite.py (lote 10–18)
     ult = None
