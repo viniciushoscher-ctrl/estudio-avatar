@@ -9,7 +9,7 @@ on:
     branches: [claude/kaien-roshi]
     paths: [roteiros/kaien/montar.txt]
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   lista:
@@ -154,3 +154,17 @@ jobs:
           name: kaien-${{ env.NN }}-final
           path: kaien-*-final.mp4
           retention-days: 90
+      - name: Link direto + legenda + tempos na release kaien-videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          R=${{ github.repository }}
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 kaien-$NN-final.mp4)
+          python3 motor/legenda_srt.py "$ROTEIRO" tempos.json $(cat corte.txt) $D kaien-$NN-legendas-en.srt
+          cp tempos.json kaien-$NN-tempos.json
+          echo "{\"corte\": $(cat corte.txt), \"final\": $D}" > kaien-$NN-info.json
+          gh release view kaien-videos -R $R > /dev/null 2>&1 || gh release create kaien-videos -R $R --target claude/kaien-roshi --title "Vídeos da Kaien Roshi" --notes "Vídeos finais em 4K."
+          gh release upload kaien-videos kaien-$NN-final.mp4 kaien-$NN-legendas-en.srt kaien-$NN-tempos.json kaien-$NN-info.json -R $R --clobber
+          echo "https://github.com/$R/releases/download/kaien-videos/kaien-$NN-final.mp4"
+          exit 0
