@@ -18,6 +18,7 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -73,15 +74,35 @@ def baixar(url, destino):
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) estudio-avatar"}
 
 
+_CACHE = {}
+
+
 def _get(url):
+    """Busca educada: guarda o que já veio, espera ~1,5 s entre pedidos e, no 429, espera o que o site pede."""
+    if url in _CACHE:
+        return _CACHE[url]
     req = urllib.request.Request(url, headers=UA)
-    for tentativa in range(3):
+    for tentativa in range(5):
+        time.sleep(1.5)
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8", "ignore")
+                _CACHE[url] = r.read().decode("utf-8", "ignore")
+                return _CACHE[url]
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                break
+            espera = 20 * (tentativa + 1)
+            if e.code == 429:
+                try:
+                    espera = max(espera, int(e.headers.get("Retry-After", "0")))
+                except ValueError:
+                    pass
+            print(f"[broll] {url}: {e} (espera {espera}s)", flush=True)
+            time.sleep(min(espera, 120))
         except Exception as e:
             print(f"[broll] {url}: {e}", flush=True)
-            time.sleep(3 * (tentativa + 1))
+            time.sleep(5 * (tentativa + 1))
+    _CACHE[url] = ""
     return ""
 
 

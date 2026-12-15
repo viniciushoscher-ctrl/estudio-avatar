@@ -29,7 +29,13 @@ D=$(python3 -c "import subprocess;print(round(float(subprocess.check_output(['ff
 ffmpeg -y -loglevel error -loop 1 -framerate $FPS -t $D -i assets/kaien/chamada-guia.jpg -i "$CTA" -filter_complex \
   "[0]scale=${W}x${H},zoompan=z='1+0.0004*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=${W}x${H}:fps=$FPS,fade=in:st=0:d=0.4,fade=out:st=$(python3 -c "print($D-0.4)"):d=0.4,format=yuv420p[v];[1]adelay=700|700,apad=whole_dur=$D,aresample=$AR,aformat=channel_layouts=stereo[a]" \
   -map "[v]" -map "[a]" -t $D -c:v libx264 -preset veryfast -crf 17 -c:a pcm_s16le meio.mkv
-ffmpeg -y -loglevel error -i "$V" -i meio.mkv -filter_complex \
-  "[0:v]trim=0:$T,setpts=PTS-STARTPTS[v1];[0:a]atrim=0:$T,asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo[a1];[0:v]trim=start=$T,setpts=PTS-STARTPTS[v2];[0:a]atrim=start=$T,asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo[a2];[1:v]setpts=PTS-STARTPTS[vm];[1:a]asetpts=PTS-STARTPTS[am];[v1][a1][vm][am][v2][a2]concat=n=3:v=1:a=1[v][a]" \
-  -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$OUT"
+# Em 3 pedaços codificados do mesmo jeito e emendados sem recodificar (o filtro trim+concat num 4K de 13 min
+# guardava quadros na memória e o runner era morto: 15/12).
+CV="-c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -r $FPS -c:a aac -b:a 192k -ar $AR -ac 2"
+ffmpeg -y -loglevel error -i "$V" -t $T -map 0:v:0 -map 0:a:0 $CV p1.mp4
+ffmpeg -y -loglevel error -i meio.mkv -map 0:v:0 -map 0:a:0 $CV p2.mp4
+ffmpeg -y -loglevel error -ss $T -i "$V" -map 0:v:0 -map 0:a:0 $CV p3.mp4
+printf "file 'p1.mp4'\nfile 'p2.mp4'\nfile 'p3.mp4'\n" > partes.txt
+ffmpeg -y -loglevel error -f concat -safe 0 -i partes.txt -c copy -movflags +faststart "$OUT"
+rm -f p1.mp4 p2.mp4 p3.mp4 partes.txt
 echo "chamada em $T s ($D s); final $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT") s"
