@@ -129,6 +129,26 @@ jobs:
           bash motor/inserir_chamada.sh base.mp4 cta.wav "" kaien-$NN-final.mp4
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 kaien-$NN-final.mp4)
           python3 -c "d=$D; print(f'duração {int(d//60)}:{int(d%60):02d}'); import sys; sys.exit(0 if 780<=d<=880 else print('::warning::fora de 13:00-14:40') or 0)"
+      # Cartão "Today's practice" antes da despedida (aprovado 15/12): só entra se existir
+      # roteiros/kaien/praticas/NN.txt (linha 1 = frase na tela com |; linha 2 opcional = o que ela fala).
+      # Sem o arquivo nada muda. Se falhar, o vídeo segue sem o cartão.
+      - uses: actions/cache@v4
+        if: hashFiles(format('roteiros/kaien/praticas/{0}.txt', env.NN)) != ''
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-v1
+      - name: Cartão da prática do dia
+        if: hashFiles(format('roteiros/kaien/praticas/{0}.txt', env.NN)) != ''
+        run: |
+          set +e
+          P=roteiros/kaien/praticas/$NN.txt
+          ( pip install -q qwen-tts soundfile > /dev/null 2>&1; sudo apt-get install -y -qq sox > /dev/null 2>&1
+            FALA=$(sed -n 2p "$P"); [ -z "$FALA" ] && FALA="Today's practice. $(sed -n 1p "$P" | tr '|' ' ')"
+            echo "$FALA" > pfala.txt
+            VOZ=kaien python motor/voz_hiroshi.py pfala.txt pdir && cp "$(ls pdir/*.wav | head -n1)" pratica.wav
+            bash motor/inserir_pratica.sh kaien-$NN-final.mp4 "$P" pratica.wav com-pratica.mp4 ) && mv com-pratica.mp4 kaien-$NN-final.mp4 \
+            || echo "::warning::cartão da prática falhou; vídeo segue sem ele"
+          exit 0
       - uses: actions/upload-artifact@v4
         with:
           name: kaien-${{ env.NN }}-final
