@@ -25,12 +25,12 @@ jobs:
           grep -v '^\s*#' roteiros/kaien/remendo.txt | while read NN INI FIM TF; do
             [ -z "$TF" ] && continue
             F=kaien-$NN-final.mp4
-            gh release download kaien-videos -R $R -p $F --clobber
-            ffmpeg -y -loglevel error -ss $TF -i $F -frames:v 1 fonte.png
+            gh release download kaien-videos -R $R -p $F --clobber < /dev/null
+            ffmpeg -nostdin -y -loglevel error -ss $TF -i $F -frames:v 1 fonte.png
             D=$(python3 -c "print(round($FIM-$INI,3))")
-            ffmpeg -y -loglevel error -i $F -loop 1 -t $D -i fonte.png -filter_complex \
+            ffmpeg -nostdin -y -loglevel error -i $F -loop 1 -t $D -i fonte.png -filter_complex \
               "[1]scale=3840:2160,zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=3840x2160:fps=25,setpts=PTS+$INI/TB[z];[0:v][z]overlay=enable='between(t,$INI,$FIM)':eof_action=pass,format=yuv420p[v]" \
               -map "[v]" -map 0:a -c:v libx264 -preset veryfast -crf 18 -c:a copy -movflags +faststart novo.mp4
             ffprobe -v error -show_entries format=duration -of csv=p=0 novo.mp4
-            mv novo.mp4 $F && gh release upload kaien-videos $F -R $R --clobber && echo "ok $NN"
+            mv novo.mp4 $F && gh release upload kaien-videos $F -R $R --clobber < /dev/null && echo "ok $NN"
           done
