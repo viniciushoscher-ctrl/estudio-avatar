@@ -24,13 +24,13 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 
 ⏱️ Chapters
 0:00 The flashlight app and your photos
-0:30 #1 Photos
-1:45 #2 Contacts
-2:45 #3 Paste from Other Apps
-3:50 #4 Local Network
-4:45 #5 Discoverable by Others
-5:45 #6 App Privacy Report
-6:30 Recap
+0:43 #1 Photos
+2:18 #2 Contacts
+3:36 #3 Paste from Other Apps
+4:40 #4 Local Network
+5:49 #5 Discoverable by Others
+6:57 #6 App Privacy Report
+8:16 Recap
 
 📚 Sources
 - Control access to information in apps (Photos, Contacts, Local Network): https://support.apple.com/guide/iphone/control-access-to-information-in-apps-iph251e92810/ios

@@ -4,49 +4,63 @@
 [w: fala-1518] And stay to the very end. There's one switch you should turn on, so your phone tells you every time it checks where you are.
 [a: root] [p: Getting there] First, let's find it. Open Settings. That's the gray icon with the gear. Tap Privacy and Security.
 [a: go privacy] At the top, tap Location Services.
+[a: go locservices] [a: hl Location Services] One warning first. See the big switch at the very top, Location Services? Leave that one on. If you turn it off, Find My stops working, Maps can't find you, and in an emergency, your phone can't share where you are.
+We're not going to turn off everything. We're going to turn off just the right things. That's much smarter.
 [a: go locservices] Now scroll all the way to the bottom, past all your apps. The very last line says System Services. Tap it.
 [a: go systemservices] [p: Settings › Privacy & Security › Location Services › System Services] Here it is. Settings. Privacy and Security. Location Services. System Services. Pause here, and get there with me.
 [pausa: 5] Take your time. I'll wait.
 [a: hl Emergency Calls & SOS] A quick word before we start. Nothing on this screen breaks your phone. If you ever turn off the wrong one, just come back and turn it on. Nothing is lost.
 [w: fala-1519] Don't let the long list scare you. We'll sort it into three piles. Turn off. Leave on. And it depends.
+[w: fala-1520] Why are they all on? Because the phone came that way. Apple turns most of them on, and lets you decide later.
+[w: fala-1521] Most people never decide. Today, you will. And it takes less time than a cup of coffee.
 [a: card pile1] [p: Pile 1  Safe to turn off] Pile one. Things that are safe to turn off. Your phone works the same without them.
 [a: go systemservices] [a: off Apple Pay Merchant Identification] Apple Pay Merchant Identification. It uses your location to show a store's proper name in your Wallet. Off. Your purchases still work. The name might just look a little less tidy.
 [a: off Suggestions & Search] Suggestions and Search. It uses where you are to suggest apps and places. Off. Search still works fine.
 [a: off Significant Locations & Routes] Significant Locations and Routes. Your phone's diary of where you go. Tap it, turn it off, and Clear History. I showed this one in another video, and people were shocked.
+[a: go sigloc] [a: hl Doctor's Office] Here's why. Inside, it shows the places you visit most. Home. Church. The grocery store. The doctor's office. How often, and when.
+[a: hl Clear History] Tap Clear History at the bottom, so the old pages are gone too. Then come back to System Services.
+[a: back] There. Back on the long list.
 [a: off iPhone Analytics] Now scroll down to Product Improvement. iPhone Analytics. Off. This shares location data with your daily reports to Apple.
 [a: off Routing & Traffic] Routing and Traffic. Off. It helps Apple's traffic maps, using your trips. Your directions still work.
 [a: off Improve Maps] Improve Maps. If it's on, off. Same idea. Apple uses your frequent places to make its maps better. Let them use somebody else's.
-[w: fala-1520] That's pile one. Six switches, and you won't miss a single one of them.
-[w: fala-1521] [qr] The whole list, with what to turn off and what to keep, is in a workbook you print at home. Point your camera at this square.
-[w: fala-1522] Take your time with the camera. It's in the description too. Now, pile two.
+[w: fala-1522] That's pile one. Six switches, and you won't miss a single one of them.
+[w: fala-1523] And a small bonus. With fewer things checking where you are, your battery may last a little longer. Not a miracle. A little.
+[w: fala-1524] [qr] The whole list, with what to turn off and what to keep, is in a workbook you print at home. Point your camera at this square.
+[w: fala-1525] Take your time with the camera. It's in the description too. Now, pile two.
 [a: card pile2] [p: Pile 2  Leave these ON] Pile two. Leave these on. Please. These are the ones that can help you in an emergency.
 [a: go systemservices] [a: hl Emergency Calls & SOS] Emergency Calls and SOS. When you call nine one one, this sends your location to the operator. Leave it on. Always.
 [a: hl Find My iPhone] Find My iPhone. If your phone is lost or stolen, this is how you find it. Leave it on.
 [a: hl Satellite Connection] Satellite Connection. On newer iPhones, this helps you text for help where there's no signal at all. Leave it on.
+On an iPhone fourteen or newer, if you break down on a country road with no bars, you can still text nine one one through a satellite. Your phone shows you where to point it. This switch helps them find you.
 [a: hl Wi-Fi Calling] Wi-Fi Calling. If you call for help over Wi-Fi, this helps your phone send where you are. Leave it on.
 [a: hl Setting Time Zone] Setting Time Zone. This fixes your clock when you travel. Turn it off, and you'll miss your flight home. Leave it.
 [a: hl Compass Calibration] Compass Calibration and Motion Calibration. These keep your map arrow pointing the right way, and your steps counted. Leave them on.
 [a: hl Device Management] Device Management. If your phone came from work, your company may need this. If it's your own phone, it doesn't hurt to leave it. I leave it alone.
-[w: fala-1523] Here's my rule. If a switch can help a stranger find me in an emergency, it stays on.
-[w: fala-1524] [quadro] If you'd like this list on paper, it's in my workbook, The Phone Security Guide.
-[w: fala-1525] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
+[w: fala-1526] Here's my rule. If a switch can help a stranger find me in an emergency, it stays on.
+[w: fala-1527] My friend Earl slid into a ditch last winter, way out past the reservoir. No signal. Satellite texting got the tow truck there.
+[w: fala-1528] [quadro] If you'd like this list on paper, it's in my workbook, The Phone Security Guide.
+[w: fala-1529] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
 [a: card pile3] [p: Pile 3  It depends] Pile three. It depends on you.
 [a: go systemservices] [a: hl Share My Location] Share My Location. If your family follows you in Find My, leave it on. If you don't share with anyone, you can turn it off.
 [a: hl HomeKit] HomeKit. Do you have smart lights, or a smart door lock, that turn on when you get home? If not, off.
+If you do use them, leave it on, or your porch light won't know you're home. That's the whole idea of pile three. Your house, your call.
 [a: hl Alerts & Shortcuts Automations] Alerts and Shortcuts Automations. Do you use reminders like, remind me when I get home? If not, off.
+I do use one. Remind me to take my pills when I get home. So mine stays on. If you never set one, you'll never miss it.
 [a: hl System Customization] System Customization. This one helps things like Night Shift know when the sun sets where you live. I leave it on. It's harmless.
 [a: hl Networking & Wireless] And Networking and Wireless, and Cell Network Search. Some people turn these off, and then their Wi-Fi or signal gets worse. I leave them on.
-[w: fala-1526] Now the one I promised you. Not a switch to turn off. One to turn on.
+[w: fala-1530] Now the one I promised you. Not a switch to turn off. One to turn on.
 [a: on Status Bar Icon] [p: Bonus  Status Bar Icon] Scroll to the very bottom. Status Bar Icon. Turn it on.
 [a: card arrow] Now, every time one of these system services checks your location, a small arrow shows up at the top of your screen, next to the time. No more secrets.
 [a: go systemservices] If you see that arrow all day long, come back here, and see what's still on.
+[a: back] [a: hl Weather] And while you're back on the app list, look for any app that says Always. Weather, a shopping app, a game. Tap it, and pick While Using the App. That's the other half of the job.
+[a: go systemservices] Then come back here whenever you like.
 [a: hl Status Bar Icon] One more thing. The arrow is small, so look right next to the time. Back in Location Services, the list of apps has little arrows too, so you can see which app asked most recently.
-[w: fala-1527] That's every switch. You just did something most iPhone owners never do in their whole life.
+[w: fala-1531] That's every switch. You just did something most iPhone owners never do in their whole life.
 [a: card summary] [p: Recap  System Services] Here's the whole list. Take a picture of your screen.
 [a: reveal 1] Off. Apple Pay Merchant Identification, Suggestions and Search, Significant Locations, iPhone Analytics, Routing and Traffic, Improve Maps.
 [a: reveal 2] On. Emergency Calls and SOS, Find My iPhone, Satellite Connection, Wi-Fi Calling, Time Zone, Compass and Motion.
 [a: reveal 3] Your choice. Share My Location, HomeKit, Alerts and Shortcuts Automations.
 [a: reveal 4] And Status Bar Icon, on.
-[w: fala-1528] Do pile one tonight. It takes three minutes.
-[w: fala-1529] And tell me below. How many of those switches were on, on your phone? I read every comment.
-[w: fala-1530] [end] Talk soon. I'm Walt. Take good care of yourself.
+[w: fala-1532] Do pile one tonight. It takes three minutes.
+[w: fala-1533] And tell me below. How many of those switches were on, on your phone? I read every comment.
+[w: fala-1534] [end] Talk soon. I'm Walt. Take good care of yourself.

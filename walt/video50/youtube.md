@@ -27,16 +27,16 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 
 ⏱️ Chapters
 0:00 It's not you, it's 13 settings
-0:30 #1 Bold Text · #2 Text Size
-1:40 #3 Auto-Lock
-2:05 #4 Battery Percentage · #5 Charge Limit
-3:10 #6 Keyboard Haptic
-3:35 #7 Screen Unknown Callers
-4:30 #8 Ask to Join · #9 AirDrop
-5:30 #10 Medical ID
-6:20 #11 Prevent Lock to End Call
-6:50 #12 Shake to Undo · #13 Back Tap
-7:40 Recap
+0:32 #1 Bold Text · #2 Text Size
+1:55 #3 Auto-Lock
+2:14 #4 Battery Percentage · #5 Charge Limit
+3:37 #6 Keyboard Haptic
+4:01 #7 Screen Unknown Callers
+5:14 #8 Ask to Join · #9 AirDrop
+6:15 #10 Medical ID
+7:14 #11 Prevent Lock to End Call
+7:35 #12 Shake to Undo · #13 Back Tap
+8:42 Recap
 
 📚 Sources
 - Make text bigger and bolder: https://support.apple.com/en-us/102453

@@ -1,57 +1,74 @@
 [w: fala-1395] Your iPhone updated itself last night. Now the buttons look like wet glass, and your phone remembers every place you stopped for coffee.
 [w: fala-1396] The newest iPhone software turned on some new things by itself. A few are nice. A few, you never asked for.
 [w: fala-1397] Today we'll turn off six of them, together, slowly. Nothing breaks, and you can switch any of them back.
-[w: fala-1398] Stay for number two. It's a new list of every place you've visited, and it's hiding in the Maps settings.
+[w: fala-1398] First, a word about the update itself. Keep it. It fixes security holes that thieves already know about.
+[w: fala-1399] We're not undoing the update. We're just choosing which of its new habits we want to keep.
+[w: fala-1400] Stay for number two. It's a new list of every place you've visited, and it's hiding in the Maps settings.
 [a: root] [p: #1  The see-through glass look] Number one. Open Settings. That's the gray icon with the gear. Tap Display and Brightness.
 [a: go display] Find Liquid Glass, and tap it. That's Apple's name for the new see-through look on your buttons and menus.
 [a: go liquidglass] Right now it says Clear. Clear looks pretty, but words can get lost on top of your pictures.
+[a: hl Clear] Look at the menus over a busy photo, or the clock over your grandkids' picture on the lock screen. With Clear, the letters float over everything behind them, and some days you just can't read them.
 [a: check Tinted] Pick Tinted. Now buttons and menus get a solid background, and the words stand out. Much easier on the eyes.
 [p: Settings › Display & Brightness › Liquid Glass › Tinted] Let me say that again. Settings. Display and Brightness. Liquid Glass. Tinted. Pause here, and do it with me.
 [pausa: 5] Take your time. I'll wait.
 [a: hl Tinted] Want even more? In Settings, Accessibility, Display and Text Size, there's Reduce Transparency. That makes menus solid gray, no glass at all. Try Tinted first, and see if it's enough.
-[w: fala-1399] That one alone made my phone feel like my phone again.
+[w: fala-1401] That one alone made my phone feel like my phone again.
+[a: root] [a: go display] And while we're on this screen, two quick extras from my other videos. Bold Text, on. Every word gets thicker.
+[a: on Bold Text] There. Glass on top, bold letters underneath. Now you can actually read what the glass is covering.
 [a: root] [p: #2  Visited Places in Maps] Number two. The one I promised. Back to Settings. Scroll down to Apps, and tap Maps.
 [a: go mapsapp] Tap Location.
 [a: go maps-loc] Here it is. Visited Places. When it's on, Maps keeps a list of the restaurants, stores, and offices you've been to, so it can suggest them later.
 [a: off Visited Places] Turn it off. Maps still gives you directions, the same as always. It just stops keeping the list.
+[a: hl While Using the App or Widgets] And look at the top of this screen. If Maps says Always, change it to While Using the App or Widgets. Maps only needs to know where you are while you're using it.
+[a: check While Using the App or Widgets] There. Maps still gets you to the doctor's office. It just stops watching where you go in between.
 [a: hl Precise Location] If the switch won't move, turn Precise Location off and back on, then try again. That trick works for a lot of people.
 [p: Settings › Apps › Maps › Location › Visited Places] Settings. Apps. Maps. Location. Visited Places. Off.
 [a: hl Visited Places] Let me be fair. Apple says this list is locked so even Apple can't read it. But anybody who knows your passcode can open Maps and scroll through it. A nosy relative. Someone who took your phone.
 [a: card clearvisited] And the list it already made? Open the Maps app, tap Places, then Visited Places, and scroll to the bottom. Tap Clear History.
 [pausa: 5] Pause here. This one is worth the extra minute.
-[w: fala-1400] Apple says that list is private, and only on your devices. Still. My barber doesn't need a diary, and neither does my map.
-[w: fala-1401] [qr] All six of these, with a box to check for each, are in a workbook you print at home. Point your camera at this square.
-[w: fala-1402] Take your time with the camera. It's in the description too. Number three.
+[a: card clearvisited] If you like the idea of Maps remembering a favorite restaurant, don't use this list for it. Just open the place in Maps, and tap the plus button, or save it to your Favorites. You decide what goes on the list, not the phone.
+[w: fala-1402] Apple says that list is private, and only on your devices. Still. My barber doesn't need a diary, and neither does my map.
+[w: fala-1403] [qr] All six of these, with a box to check for each, are in a workbook you print at home. Point your camera at this square.
+[w: fala-1404] Take your time with the camera. It's in the description too. Number three.
 [a: root] [p: #3  Notification summaries] Number three. In Settings, tap Notifications, then Summarize Notifications.
 [a: go summarize] On phones with Apple Intelligence, your phone can shorten a pile of messages into one line. Sounds handy. But sometimes the short version gets it wrong.
 [a: card summarywrong] Imagine your daughter writes, I'm fine, but the car isn't. The summary might just say, car accident. That's how you get a heart attack before breakfast.
 [a: off Summarize Notifications] Turn Summarize Notifications off. Now you see the real words people sent you, nothing rewritten.
 [p: Settings › Notifications › Summarize Notifications] Settings. Notifications. Summarize Notifications. Off.
 [a: hl Mail] If you like summaries for long emails, you can leave Mail on, and turn just Messages off. Tap Choose Notifications to Summarize, and pick.
-[w: fala-1403] I'd rather read my granddaughter's whole message. Typos and all.
+[a: back] [a: hl Scheduled Summary] Now, don't confuse it with this one, right above. Scheduled Summary. That one holds some of your notifications and hands them to you in a bundle, a couple of times a day.
+That's how people miss a text from the pharmacy, or a reminder from the doctor's office, for hours. If you turned it on by accident, tap it, and turn it off.
+[w: fala-1405] I'd rather read my granddaughter's whole message. Typos and all.
+[w: fala-1406] And if the summaries ever scare you, read the full message before you call anybody in a panic. Then breathe.
 [a: root] [p: #4  Improve Siri & Apple Intelligence] Number four. In Settings, tap Privacy and Security. Scroll to the very bottom, and tap Analytics and Improvements.
 [a: go analytics] With the newest software, there's a switch called Improve Siri and Apple Intelligence. If it's on, you agreed to let Apple keep samples of what you say and type to Siri, to help improve it.
 [a: off Improve Siri & Apple Intelligence] Turn it off. And while you're here, turn off Improve Siri and Dictation too.
 [a: off Improve Siri & Dictation] Siri works exactly the same. It just stops learning from your kitchen.
+[a: off Share iPhone Analytics] And while we're here, the one at the top. Share iPhone Analytics. Off. That's the daily report your phone sends about how you use it. Your phone runs the same without it.
 [p: Settings › Privacy & Security › Analytics & Improvements] Settings. Privacy and Security. Analytics and Improvements.
-[w: fala-1404] [quadro] If you'd like these six on paper, they're in my workbook, The Phone Security Guide.
-[w: fala-1405] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
+[w: fala-1407] [quadro] If you'd like these six on paper, they're in my workbook, The Phone Security Guide.
+[w: fala-1408] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
 [a: root] [p: #5  Siri learning from your bank] Number five. In Settings, tap Siri, then App Access.
 [a: go siriapps] Here's every app on your phone. Siri quietly learns how you use each one, so it can make suggestions.
 [a: hl Harbor Bank] For your bank app, your pharmacy, your health apps, that's more than I want. Tap your bank.
 [a: go siriapp-bank] Turn off Learn from this App. Then turn off the suggestions below it too.
 [a: off Learn from this App] Now Siri leaves your bank alone. Do the same for any app you'd call private.
 [a: back] [a: hl CareRx Pharmacy] Then go back, and do the same for your pharmacy, your doctor's app, and anything with a password you'd never say out loud.
+[a: hl Health] Health too. Siri doesn't need to learn from your blood pressure readings to set a kitchen timer.
 [p: Settings › Siri › App Access] Settings. Siri. App Access. Your bank. Learn from this App, off.
 [a: back] [p: #6  Siri suggestion pop-ups] And number six. Go back to the Siri screen.
 [a: go siri] Scroll down to Suggestions. Turn off Allow Notifications.
 [a: off Allow Notifications] That stops those little suggestion pop-ups on your lock screen, telling you to open an app you didn't ask about.
+[a: hl Show When Sharing] And right below, Show When Sharing. When you tap share on a picture, Siri guesses who you want to send it to, and puts faces at the top. If you've ever sent a photo to the wrong person by accident, turn it off.
+[a: off Show When Sharing] Off. Now you pick the person yourself, from your contacts, every time.
 [p: Settings › Siri › Suggestions › Allow Notifications] Settings. Siri. Allow Notifications. Off.
-[w: fala-1406] That's all six. Your phone has the new software, without the new surprises.
+[w: fala-1409] That's all six. Your phone has the new software, without the new surprises.
+[w: fala-1410] And here's what I did NOT turn off. Find My iPhone. Automatic security updates. Your emergency settings. Those protect you.
+[w: fala-1411] Turning off the right things, and keeping the right things on. That's the whole game.
 [a: card summary] [p: Recap  6 new settings to turn off] Here's the whole list. Take a picture of your screen.
 [a: reveal 2] Liquid Glass, Tinted. Visited Places in Maps, off, and Clear History.
 [a: reveal 4] Summarize Notifications, off. Improve Siri and Apple Intelligence, off.
 [a: reveal 6] Learn from this App, off for your bank. And Siri suggestion notifications, off.
-[w: fala-1407] Do number two tonight. Then go look at that list before you clear it. You'll see what I mean.
-[w: fala-1408] And tell me below. What surprised you most after the update? I read every comment.
-[w: fala-1409] [end] Talk soon. I'm Walt. Take good care of yourself.
+[w: fala-1412] Do number two tonight. Then go look at that list before you clear it. You'll see what I mean.
+[w: fala-1413] And tell me below. What surprised you most after the update? I read every comment.
+[w: fala-1414] [end] Talk soon. I'm Walt. Take good care of yourself.

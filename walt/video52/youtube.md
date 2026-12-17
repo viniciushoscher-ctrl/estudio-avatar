@@ -24,13 +24,13 @@ Not affiliated with Apple. Walt is an AI-presented character. Apple Intelligence
 
 ⏱️ Chapters
 0:00 The update changed things
-0:30 #1 Liquid Glass
-1:35 #2 Visited Places in Maps
-3:15 #3 Notification summaries
-4:20 #4 Improve Siri & Apple Intelligence
-5:10 #5 Siri learning from your bank
-6:10 #6 Siri suggestion pop-ups
-6:40 Recap
+0:48 #1 Liquid Glass
+2:19 #2 Visited Places in Maps
+4:32 #3 Notification summaries
+5:53 #4 Improve Siri & Apple Intelligence
+6:57 #5 Siri learning from your bank
+7:49 #6 Siri suggestion pop-ups
+8:49 Recap
 
 📚 Sources
 - Change Siri settings on iPhone (iOS 27): https://support.apple.com/guide/iphone/change-siri-settings-iphc28624b81abc/27/ios/27

@@ -24,13 +24,13 @@ Not affiliated with Apple. Walt is an AI-presented character. On older software,
 
 ⏱️ Chapters
 0:00 The mattress ad
-0:30 #1 How Siri listens
-1:40 #2 Recordings sent to Apple
-2:50 #3 Apps with your microphone
-4:20 #4 Speech Recognition
-5:10 #5 The orange dot
-6:30 Bonus: Excluded Apps
-7:00 Recap
+0:36 #1 How Siri listens
+1:54 #2 Recordings sent to Apple
+3:16 #3 Apps with your microphone
+5:11 #4 Speech Recognition
+6:09 #5 The orange dot
+7:38 Bonus: Excluded Apps
+8:25 Recap
 
 📚 Sources
 - Change Siri settings on iPhone (iOS 27): https://support.apple.com/guide/iphone/change-siri-settings-iphc28624b81abc/27/ios/27

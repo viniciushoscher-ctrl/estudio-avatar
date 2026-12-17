@@ -7,20 +7,25 @@
 [a: root] [p: Sign 2  Apps that always see you] Sign two. Apps that can always see your location. Open Settings, Privacy and Security, Location Services.
 [a: go locservices] Look down the right side. Always means the app sees you even when it's closed. Tap anything with Always you don't trust, and pick While Using the App, or Never.
 [a: hl Weather] Weather on Always is common, and usually fine. A coupon app on Always is not.
+[a: hl System Services] And at the very bottom, System Services. That's your phone's own location settings. I made a whole video about that list. Today, just remember it's there.
 [a: hl Share My Location] [p: Sign 3  Share My Location] Sign three, on the same screen. Share My Location. Tap it.
 [a: home] [p: Sign 3  Share My Location] Then open the Find My app, and tap People at the bottom. Everyone in this list can see where you are.
 [a: go findmypeople] Mary, my daughter. Fine. But who's Dave? If you see a name you don't recognize, or someone you don't want anymore, tap their name.
 [a: go findmyperson] Then tap Stop Sharing My Location. They won't get a message. They just stop seeing you.
+[a: hl Remove Dave Miller] And if you never want them back on the list, tap Remove, right below. A grandchild who shared once for a ballgame years ago can stay. A stranger can't.
 [w: fala-1459] That's the first three. They take two minutes, and they're the ones people find most often.
 [a: card airtag] [p: Sign 4  Item Found Moving With You] Sign four. A message that says an item was found moving with you. That's a tracker, like an AirTag, traveling with you that isn't yours.
 [a: card airtag] Don't ignore it. Tap the message, tap Play Sound to find it, and look in your bag, your coat, or your car. If you feel unsafe, call the police. Bring the phone.
+Newer iPhones also warn you about some trackers made by other companies, not just Apple's. They can be as small as a quarter, and they like to hide in a coat lining, under a car seat, or in a purse pocket.
+[w: fala-1460] If you find one and you feel scared, don't throw it in a river. Bring it to the police. It's evidence.
 [a: root] [p: Sign 5  A device you don't own] Sign five. A phone or computer signed in as you. In Settings, tap your name at the very top.
 [a: go acct] Scroll down to your list of devices. Your iPhone, your iPad. But what's this one? DESKTOP seven K two. I don't own that.
 [a: hl DESKTOP-7K2] If you don't recognize a device, tap it, and tap Remove from Account. Then change your Apple Account password right away.
 [a: go signin] [p: Sign 6  A phone number that isn't yours] Sign six. In the same place, tap Sign-In and Security.
 [a: hl Email & Phone Numbers] Tap Email and Phone Numbers. These numbers get your security codes. If one isn't yours, or your family's, remove it.
-[w: fala-1460] [qr] All fifteen signs, with a box to check for each one, are in a workbook you print at home. Point your camera at this square.
-[w: fala-1461] Take your time with the camera. It's in the description too. Sign seven.
+[a: hl Two-Factor Authentication] And while you're here, check that Two-Factor Authentication says On. That's the lock that sends you a code when someone signs in somewhere new. Without it, a stolen password is all a thief needs.
+[w: fala-1461] [qr] All fifteen signs, with a box to check for each one, are in a workbook you print at home. Point your camera at this square.
+[w: fala-1462] Take your time with the camera. It's in the description too. Sign seven.
 [a: root] [p: Sign 7  A profile you didn't install] Sign seven. In Settings, tap General, then scroll down to VPN and Device Management.
 [a: go vpndm] Most people's phones have nothing here at all. If you see a profile you didn't install, and your job didn't give you this phone, that's a red flag.
 [a: hl Profile] Tap it, and tap Remove Profile. A profile like that can watch what your phone does.
@@ -30,7 +35,8 @@
 [a: root] [p: Sign 9  A Bluetooth device you don't know] Sign nine. Settings, Bluetooth. Look at My Devices.
 [a: go bluetooth] Your hearing aids, your car, your headphones. If there's one you've never heard of, tap the little i, and tap Forget This Device.
 [a: hl Unknown Accessory] That one, I'd forget.
-[w: fala-1462] We're past halfway. Six more, and the last one is the screen I promised you.
+[a: hl Ford Truck] Your truck, your kitchen speaker, your hearing aids. Those are fine. You know where those came from.
+[w: fala-1463] We're past halfway. Six more, and the last one is the screen I promised you.
 [a: card apps] [p: Sign 10  An app you didn't install] Sign ten. An app you don't remember installing. Swipe left past your last Home Screen, to the App Library, and look through it.
 [a: card apps] Tracking apps often have boring names, like System Service or Phone Helper. If you didn't put it there, press and hold it, and delete it.
 [a: root] [p: Sign 11  Battery draining fast] Sign eleven. A battery that suddenly dies by lunch. In Settings, tap Battery.
@@ -38,10 +44,12 @@
 [a: hl Daily Deals] Daily Deals. Six percent of my battery, and I never open it.
 [a: card msgs] [p: Sign 12  Codes you didn't ask for] Sign twelve. Security codes or password reset emails you didn't ask for. Someone may be trying to get into your account.
 [a: card msgs] Never share that code with anyone, not even someone who says they're from Apple or the bank. And change your password.
+[w: fala-1464] Apple will never call you and ask for a code. Neither will your bank. If someone asks, it's a thief. Hang up.
 [a: root] [p: Sign 13  Data you didn't use] Sign thirteen. Your phone uses a lot of cellular data while it sits on the table. In Settings, tap Cellular.
 [a: go cellular] Scroll down. Each app shows how much data it used. Something big you never use? Turn its switch off, or delete it.
-[w: fala-1463] [quadro] If you'd like these fifteen on paper, they're in my workbook, The Phone Security Guide.
-[w: fala-1464] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
+[a: hl Current Period] At the top, Current Period shows how much data you used since you last reset it. If the bill jumped this month and you didn't stream any movies, look here first.
+[w: fala-1465] [quadro] If you'd like these fifteen on paper, they're in my workbook, The Phone Security Guide.
+[w: fala-1466] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
 [a: root] [p: Sign 14  Sharing you didn't set up] Sign fourteen. Albums, notes, or calendars shared with someone you don't know. And sign fifteen. Apps with access to your camera, photos, or location that you never meant to allow.
 [a: go privacy] Here's the screen I promised. It checks most of these at once. In Settings, tap Privacy and Security, and scroll down to Safety Check.
 [a: go safetycheck] [p: Sign 15  Safety Check] Tap Manage Sharing and Access. Your phone walks you through every person and every app that can see your things, one at a time.
@@ -49,11 +57,15 @@
 [a: go safetycheck] And if you ever feel in danger, Emergency Reset stops all sharing at once. There's also a Quick Exit button at the top, if someone walks in.
 [p: Settings › Privacy & Security › Safety Check] Settings. Privacy and Security. Safety Check. Pause here, and write it down.
 [pausa: 5] It's worth knowing it's there.
-[w: fala-1465] That's all fifteen. Most phones will have one or two. Now you know how to fix them.
+[a: go sharingpeople] [a: hl Dave Miller] One more thing about Safety Check. When you stop sharing with someone, they don't get a message. But they may notice later that they can't see you anymore. So if that person scares you, have a plan first.
+[w: fala-1467] That's all fifteen. Most phones will have one or two. Now you know how to fix them.
+[w: fala-1468] And if you find something that frightens you, you're not alone. There are people whose whole job is helping with this.
+[w: fala-1469] In the US, call the National Domestic Violence Hotline. One eight hundred, seven nine nine, seven two three three.
+[w: fala-1470] They help people of every age, day and night. And they know a lot about phones.
 [a: card summary] [p: Recap  15 signs] Here's the whole list. Take a picture of your screen.
 [a: reveal 5] Dots, Always location, Share My Location, a tracker moving with you, a strange device.
 [a: reveal 10] A strange phone number, a profile, forwarded texts, Bluetooth, an app you didn't install.
 [a: reveal 15] Battery, codes you didn't ask for, data, sharing, and Safety Check to fix it all.
-[w: fala-1466] If you only do one thing tonight, open Safety Check.
-[w: fala-1467] And tell me below. Did you find anything on your phone? I read every comment.
-[w: fala-1468] [end] Talk soon. I'm Walt. Take good care of yourself.
+[w: fala-1471] If you only do one thing tonight, open Safety Check.
+[w: fala-1472] And tell me below. Did you find anything on your phone? I read every comment.
+[w: fala-1473] [end] Talk soon. I'm Walt. Take good care of yourself.

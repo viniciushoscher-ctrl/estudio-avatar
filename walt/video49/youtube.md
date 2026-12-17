@@ -25,14 +25,14 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 
 ⏱️ Chapters
 0:00 Your iPhone's diary
-0:35 #1 Share iPhone Analytics
-1:55 #2 Personalized Ads
-2:40 #3 Request to Track
-3:35 #4 Significant Locations & Routes
-5:15 #5 Show Previews
-6:05 #6 Precise Location
-7:00 #7 Siri when locked
-8:10 Recap
+0:36 #1 Share iPhone Analytics
+2:05 #2 Personalized Ads
+2:42 #3 Request to Track
+4:08 #4 Significant Locations & Routes
+5:21 #5 Show Previews
+6:24 #6 Precise Location
+7:33 #7 Siri when locked
+8:48 Recap
 
 📚 Sources
 - Analytics & Privacy: https://www.apple.com/legal/privacy/data/en/device-analytics/

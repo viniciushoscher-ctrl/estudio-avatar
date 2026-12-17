@@ -24,12 +24,12 @@ Not affiliated with Apple. Walt is an AI-presented character. The list of switch
 
 ⏱️ Chapters
 0:00 Twenty switches you've never seen
-0:30 How to get there
-1:30 Pile 1: safe to turn off
-3:10 Pile 2: leave these on
-4:45 Pile 3: it depends
-5:45 Bonus: Status Bar Icon
-6:30 Recap
+0:37 How to get there
+2:10 Pile 1: safe to turn off
+4:03 Pile 2: leave these on
+6:00 Pile 3: it depends
+7:16 Bonus: Status Bar Icon
+8:17 Recap
 
 📚 Sources
 - Location Services & Privacy (System Services explained): https://support.apple.com/en-us/102515

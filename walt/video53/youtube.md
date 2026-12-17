@@ -31,14 +31,14 @@ Not affiliated with Apple. Walt is an AI-presented character. Works on any recen
 
 ⏱️ Chapters
 0:00 A new iPhone under the tree
-0:30 #1 Update
-1:15 #2 Stolen Device Protection
-2:30 #3 Bigger text · #4 iCloud Backup
-3:45 #5 Find My · #6 Medical ID · #7 Recovery Contact
-5:15 #8 Unknown callers · #9 Action Button
-6:15 #10 Charge limit · #11 Tracking · #12 Previews
-7:00 #13 Remove your old iPhone
-7:35 Recap
+0:37 #1 Update
+1:17 #2 Stolen Device Protection
+2:41 #3 Bigger text · #4 iCloud Backup
+4:06 #5 Find My · #6 Medical ID · #7 Recovery Contact
+5:55 #8 Unknown callers · #9 Action Button
+6:49 #10 Charge limit · #11 Tracking · #12 Previews
+7:49 #13 Remove your old iPhone
+8:42 Recap
 
 📚 Sources
 - Update iPhone: https://support.apple.com/en-us/118575

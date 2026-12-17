@@ -24,13 +24,13 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 
 ⏱️ Chapters
 0:00 Your phone knows your routine
-0:30 #1 Your phone's diary
-1:50 #2 Apps that always see you
-3:00 #3 Apps that scan around you
-3:45 #4 Where your photos were taken
-5:00 #5 Apps that can listen
-5:50 #6 Siri always waiting
-6:25 Recap
+0:43 #1 Your phone's diary
+2:35 #2 Apps that always see you
+4:26 #3 Apps that scan around you
+5:05 #4 Where your photos were taken
+6:41 #5 Apps that can listen
+7:34 #6 Siri always waiting
+8:35 Recap
 
 📚 Sources
 - Control the location information you share on iPhone: https://support.apple.com/guide/iphone/control-the-location-information-you-share-iph3dd5f9be/ios

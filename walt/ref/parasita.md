@@ -20,7 +20,7 @@ Pedido do Vinicius: refazer com o Walt os vídeos de 1M+ de criadores com rosto 
 | 57 | iOS 26 SCARY Privacy Settings To Turn Off Now! (Payette Forward, 1,6M) | wQE-OBW9hkk | iOS 27 SCARY Privacy Settings To Turn Off Now! (Seniors Edition) | p10-scary-privacy |
 
 O 31 (roteiro e voz já prontos: apagar o iPhone antigo antes de dar) só troca título e thumb.
-49–57: roteiros novos e validados (painel.py sem AVISO), youtube.md com fontes; falas a partir de 765+30·(N-31) (49 = fala-1305). Vozes disparadas 17/12. Calendário: walt/runpod/calendario-ate-10-01.md.
+49–57: roteiros novos e validados (painel.py sem AVISO), youtube.md com fontes; falas a partir de 765+30·(N-31) (49 = fala-1305). 17/12 tarde: alongados para passar de 8 min (anúncios no meio): 1270–1420 palavras, ~8:50–9:40 pela voz real (0,384 s/palavra + 0,45 s por linha, medido no vídeo 20). 31 tem ~9:50. Vozes regeradas depois do alongamento. Calendário: walt/runpod/calendario-ate-10-01.md.
 
 ## Conteúdo de cada roteiro (para não repetir entre si)
 - 49: os 7 clássicos (Analytics, anúncios personalizados, pedir para rastrear, Locais Importantes, prévias na tela bloqueada, Localização Exata por app, Siri com o iPhone bloqueado).

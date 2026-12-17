@@ -34,15 +34,16 @@ Not affiliated with Apple. Walt is an AI-presented character. Menus vary by iPho
 
 ⏱️ Chapters
 0:00 Would you know?
-0:30 Signs 1–3: dots, location, Find My
-2:10 Sign 4: a tracker moving with you
-2:40 Signs 5–6: devices and phone numbers
-3:45 Signs 7–9: profiles, forwarded texts, Bluetooth
-5:00 Signs 10–13: apps, battery, codes, data
-6:30 Signs 14–15: Safety Check
-7:40 Recap
+0:34 Signs 1–3: dots, location, Find My
+2:17 Sign 4: a tracker moving with you
+3:05 Signs 5–6: devices and phone numbers
+4:12 Signs 7–9: profiles, forwarded texts, Bluetooth
+5:22 Signs 10–13: apps, battery, codes, data
+7:16 Signs 14–15: Safety Check
+9:04 Recap
 
 📚 Sources
+- National Domestic Violence Hotline (US): https://www.thehotline.org
 - About the orange and green indicators: https://support.apple.com/en-us/102657
 - Use Safety Check on iPhone: https://support.apple.com/guide/personal-safety/use-safety-check-ips2aad835e1/web
 - What to do if you get an alert that an AirTag is with you: https://support.apple.com/en-us/119874

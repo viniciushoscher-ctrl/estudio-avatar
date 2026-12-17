@@ -8,6 +8,7 @@
 [a: go sirireq] Here's how Siri listens. If it says Siri or Hey Siri, your phone is always waiting to hear those words. It listens on the phone itself, but it never stops waiting.
 [a: check Off] If you never say Hey Siri, pick Off. You can still use Siri. Just hold the side button, and talk.
 [a: hl Press Side Button for Siri] Make sure Press Side Button for Siri stays on. That's your Siri now. It only listens when you press.
+[a: hl “Hey Siri”] On some phones you'll also see Hey Siri by itself. Same idea. It waits for two words. Off means it waits for nothing, and only wakes when you press and hold the button.
 [p: Settings › Siri › Requests] Let me say that again. Settings. Siri. Requests. Off. Pause here, and do it with me.
 [pausa: 5] Take your time. I'll wait.
 [w: fala-1369] There you go. Now Siri only listens when you ask it to. Like a good waiter.
@@ -15,6 +16,7 @@
 [a: go privacy] Scroll all the way to the bottom, and tap Analytics and Improvements.
 [a: go analytics] Look for Improve Siri and Dictation. When it's on, you agree to let Apple keep recordings and words from what you say to Siri, and use them to improve it.
 [a: off Improve Siri & Dictation] Turn it off. Siri keeps working exactly the same. It just stops sharing your voice to help train it.
+[a: hl Share iPhone Analytics] And if Share iPhone Analytics at the top is still green, turn it off too. We covered it in my seven settings video. It's the daily report your phone sends about how you use it.
 [a: off Improve Siri & Apple Intelligence] On newer software, there's also Improve Siri and Apple Intelligence, right next to it. Turn that one off too.
 [p: Settings › Privacy & Security › Analytics & Improvements] Settings. Privacy and Security. Analytics and Improvements. Both Improve Siri switches, off.
 [w: fala-1370] Apple says those recordings aren't tied to your name. Still, my voice is my business. And yours is yours.
@@ -31,33 +33,42 @@
 [a: hl Weather Radar Pro] A weather app with the microphone? Off. Weather Radar doesn't need to hear the rain. It can see it.
 [a: off Weather Radar Pro] Every switch you turn off here is one less ear in your house.
 [w: fala-1373] When I did this the first time, I found eleven apps. I needed three.
+[w: fala-1374] Now, the question everybody asks me. Is my phone really listening to sell me a mattress? Here's what we actually know.
+[w: fala-1375] Researchers tested thousands of apps for this. They didn't find apps secretly recording conversations to show ads.
+[w: fala-1376] But one marketing company did brag to advertisers that it could do it. So turning these switches off is smart.
+[w: fala-1377] And most of those spooky ads come from something else. Your searches, your location, and apps that follow you. That's tracking, not listening.
+[w: fala-1378] I have a whole video on turning tracking off. Do both, and the mattress ads lose their magic.
 [a: back] [p: #4  Speech Recognition] Number four. Go back one screen. Right next to Microphone, tap Speech Recognition.
 [a: go speech] This is different. These are apps that can turn what you say into text, and some send your words to be processed online.
 [a: off Shopping Pal] Same rule. If you don't talk to the app, it doesn't need this. Turn it off.
+[a: hl Notes Plus] A notes app where you dictate your grocery list? That one can stay. You talk to it on purpose. The rule is simple. You talk to it, it can listen. You don't, it can't.
 [p: Settings › Privacy & Security › Speech Recognition] Settings. Privacy and Security. Speech Recognition.
-[w: fala-1374] [quadro] If you'd like these on paper, they're in my workbook, The Phone Security Guide.
-[w: fala-1375] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
-[w: fala-1376] Now number five. The dot I promised you at the start.
+[w: fala-1379] [quadro] If you'd like these on paper, they're in my workbook, The Phone Security Guide.
+[w: fala-1380] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
+[w: fala-1381] Now number five. The dot I promised you at the start.
 [a: card dot] [p: #5  The orange dot] Look at the very top of your screen, next to the time and the battery. When any app is using your microphone, a little orange dot shows up.
 [a: card dotgreen] A green dot means the camera is on. And it usually means the microphone too.
 [a: home] So, if you see the orange dot, and you're not on a call or talking to Siri, something is listening.
 [a: card ccdot] Here's how to catch it. Swipe down from the top right corner, where the battery is. Control Center opens, and at the very top, it tells you which app is using the microphone. Right now, or a moment ago.
 [a: card ccdot] Then go back to Settings, Privacy and Security, Microphone, and turn that app off. Case closed.
+[a: card dotgreen] And if you ever see the green dot while you're just reading the news, do the same thing. Swipe down, see the name, and go turn it off.
 [a: root] Want the full history? Go to Settings, Privacy and Security, and scroll down to App Privacy Report.
 [a: go privacy] [a: hl App Privacy Report] Turn it on, and after a few days it shows every app that used your microphone, your camera, or your location, and when. Like a guest book for your phone.
 [p: Settings › Privacy & Security › App Privacy Report] Settings. Privacy and Security. App Privacy Report. Turn On App Privacy Report.
-[w: fala-1377] I check for that dot like I check the stove before bed. Takes one second.
+[w: fala-1382] I check for that dot like I check the stove before bed. Takes one second.
 [a: root] [p: Bonus  Excluded Apps] And a quick bonus. Back to Settings. Tap Siri again.
 [a: go siri] Scroll down to Excluded Apps. This keeps Siri away from an app completely. No suggestions, no peeking.
 [a: hl Excluded Apps] Add your bank app, or anything private. Tap Add Apps, and pick it from the list.
+[a: hl Allow Notifications] One more, on this same screen. Allow Notifications. That lets Siri pop up suggestions on your lock screen, built from what you do. If you don't want those, turn it off.
+[a: off Allow Notifications] Off. Siri still answers when you call it. It just stops tapping you on the shoulder.
 [p: Settings › Siri › Excluded Apps] Settings. Siri. Excluded Apps. Add Apps.
-[w: fala-1378] That's all five, and a bonus. Your phone just got a lot better at minding its own business.
+[w: fala-1383] That's all five, and a bonus. Your phone just got a lot better at minding its own business.
 [a: card summary] [p: Recap  Your phone is listening] Here's the whole list. Take a picture of your screen.
 [a: reveal 1] One. Siri Requests, Off. Use the side button instead.
 [a: reveal 2] Two. Improve Siri and Dictation, off. And Improve Siri and Apple Intelligence.
 [a: reveal 3] Three. Microphone. Turn off apps that don't need to hear you.
 [a: reveal 4] Four. Speech Recognition. Same rule.
 [a: reveal 5] Five. The orange dot. Swipe down, see who's listening.
-[w: fala-1379] Do number three tonight. You'll be surprised what's on that list.
-[w: fala-1380] And tell me below. How many apps had your microphone? I read every comment.
-[w: fala-1381] [end] Talk soon. I'm Walt. Take good care of yourself.
+[w: fala-1384] Do number three tonight. You'll be surprised what's on that list.
+[w: fala-1385] And tell me below. How many apps had your microphone? I read every comment.
+[w: fala-1386] [end] Talk soon. I'm Walt. Take good care of yourself.
