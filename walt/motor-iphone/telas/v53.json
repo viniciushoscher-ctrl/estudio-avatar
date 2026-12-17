@@ -1,0 +1,1418 @@
+{
+ "telas": {
+  "general": {
+   "title": "General",
+   "de": [
+    "settings",
+    "General"
+   ],
+   "hero": {
+    "ic": "general",
+    "t": "General",
+    "d": "Manage your overall setup and preferences for iPhone, such as software updates, device language, CarPlay, AirDrop, and more."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "About",
+       "ic": "about"
+      },
+      {
+       "l": "Software Update",
+       "ic": "softwareupdate",
+       "go": "swupdate"
+      },
+      {
+       "l": "iPhone Storage",
+       "ic": "storage",
+       "go": "storage"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AppleCare & Warranty",
+       "ic": "applecare"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AirDrop",
+       "ic": "airdrop",
+       "go": "airdrop"
+      },
+      {
+       "l": "AirPlay & Continuity",
+       "ic": "airplay"
+      },
+      {
+       "l": "Picture in Picture",
+       "ic": "pip"
+      },
+      {
+       "l": "Screen Capture",
+       "ic": "screencapture"
+      },
+      {
+       "l": "CarPlay",
+       "ic": "carplay"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AutoFill & Passwords",
+       "ic": "autofill",
+       "go": "autofill"
+      },
+      {
+       "l": "Background App Refresh",
+       "ic": "bgrefresh",
+       "go": "bgrefresh"
+      },
+      {
+       "l": "Date & Time",
+       "ic": "datetime"
+      },
+      {
+       "l": "Dictionary",
+       "ic": "dictionary"
+      },
+      {
+       "l": "Fonts",
+       "ic": "fonts"
+      },
+      {
+       "l": "Keyboard",
+       "ic": "keyboard"
+      },
+      {
+       "l": "Language & Region",
+       "ic": "language"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "TV Provider",
+       "ic": "tv"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "VPN & Device Management",
+       "ic": "vpn"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Legal & Regulatory",
+       "ic": "legal"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Transfer or Reset iPhone",
+       "ic": "transfer"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Shut Down",
+       "blue": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "swupdate": {
+   "title": "Software Update",
+   "de": [
+    "general",
+    "Software Update"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Automatic Updates",
+       "v": "Off"
+      },
+      {
+       "l": "Beta Updates",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iOS 27.2",
+       "sub": "Apple Inc. · 1.4 GB",
+       "nochev": 1,
+       "noic": 1
+      }
+     ],
+     "f": "This update includes bug fixes and security updates for your iPhone. <a>Learn more…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Update Now",
+       "blue": 1,
+       "nochev": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "facepass": {
+   "title": "Face ID & Passcode",
+   "de": [
+    "settings",
+    "Face ID & Passcode"
+   ],
+   "groups": [
+    {
+     "h": "Use Face ID For:",
+     "rows": [
+      {
+       "l": "iPhone Unlock",
+       "tog": 1
+      },
+      {
+       "l": "iTunes & App Store",
+       "tog": 1
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "tog": 1
+      },
+      {
+       "l": "Password AutoFill",
+       "tog": 1
+      },
+      {
+       "l": "Other Apps",
+       "v": "4 Apps"
+      }
+     ],
+     "f": "iPhone can recognize the unique, three-dimensional features of your face to allow secure access to apps and payments. <a>About Face ID &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Set Up an Alternate Appearance",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Reset Face ID",
+       "red": 1
+      }
+     ]
+    },
+    {
+     "h": "Attention",
+     "rows": [
+      {
+       "l": "Require Attention for Face ID",
+       "tog": 1
+      },
+      {
+       "l": "Attention Aware Features",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Turn Passcode Off",
+       "blue": 1
+      },
+      {
+       "l": "Change Passcode",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Stolen Device Protection",
+       "v": "Off",
+       "go": "sdp"
+      }
+     ],
+     "f": "When your iPhone is away from familiar locations, some actions and settings changes require Face ID. <a>Learn more…</a>"
+    },
+    {
+     "h": "Allow Access When Locked:",
+     "rows": [
+      {
+       "l": "Today View and Search",
+       "tog": 1
+      },
+      {
+       "l": "Notification Center",
+       "tog": 1
+      },
+      {
+       "l": "Control Center",
+       "tog": 1
+      },
+      {
+       "l": "Lock Screen Widgets",
+       "tog": 1
+      },
+      {
+       "l": "Live Activities",
+       "tog": 1
+      },
+      {
+       "l": "Siri",
+       "tog": 0
+      },
+      {
+       "l": "Reply with Message",
+       "tog": 0
+      },
+      {
+       "l": "Home Control",
+       "tog": 1
+      },
+      {
+       "l": "Wallet",
+       "tog": 1
+      },
+      {
+       "l": "Return Missed Calls",
+       "tog": 1
+      },
+      {
+       "l": "Accessories",
+       "tog": 0
+      }
+     ],
+     "f": "Unlock iPhone to allow accessories to connect when it has been more than an hour since your iPhone was locked."
+    },
+    {
+     "rows": [
+      {
+       "l": "Erase Data",
+       "tog": 0
+      }
+     ],
+     "f": "Erase all data on this iPhone after 10 failed passcode attempts."
+    }
+   ]
+  },
+  "sdp": {
+   "title": "Stolen Device Protection",
+   "de": [
+    "facepass",
+    "Stolen Device Protection"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Stolen Device Protection",
+       "tog": 0,
+       "vk_on": {
+        "facepass|Stolen Device Protection": "On"
+       }
+      }
+     ],
+     "f": "When iPhone is away from familiar locations, some actions and settings changes require Face ID, and a security delay applies to some changes. <a>Learn more…</a>"
+    },
+    {
+     "h": "Require Security Delay",
+     "rows": [
+      {
+       "l": "Away from Familiar Locations",
+       "ck": 1
+      },
+      {
+       "l": "Always",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "display": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "30 seconds",
+       "go": "autolock"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    }
+   ]
+  },
+  "icloud": {
+   "title": "iCloud",
+   "de": [
+    "appleacct",
+    "iCloud"
+   ],
+   "html": "<div class=\"grp\" data-l=\"iCloud storage\" style=\"padding:44px 52px 46px\"><div style=\"display:flex;justify-content:space-between;align-items:baseline\"><span style=\"font:600 51px Inter\">iCloud</span><span style=\"font:400 44px Inter;color:#8E8E93\">4.9 GB of 5 GB used</span></div><div style=\"display:flex;height:34px;border-radius:10px;overflow:hidden;background:#38383A;margin-top:30px\"><i style=\"width:61%;background:#FFD60A\"></i><i style=\"width:27%;background:#BF5AF2\"></i><i style=\"width:7%;background:#FF9F0A\"></i><i style=\"width:3%;background:#0A84FF\"></i></div><div style=\"display:flex;gap:34px;font:400 36px Inter;color:#8E8E93;margin-top:22px\"><span><b style=\"color:#FFD60A\">●</b> Photos</span><span><b style=\"color:#BF5AF2\">●</b> Backups</span><span><b style=\"color:#FF9F0A\">●</b> Documents</span><span><b style=\"color:#0A84FF\">●</b> Mail</span></div><div style=\"border-top:2px solid #38383A;margin-top:34px;padding-top:30px;display:flex;gap:26px;align-items:flex-start\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\" style=\"flex:none;margin-top:4px\"><path d=\"M10 1L19 18H1z\" fill=\"#FF9F0A\"/><path d=\"M10 7v5\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"10\" cy=\"15\" r=\"1.2\" fill=\"#000\"/></svg><div><div style=\"font:600 46px Inter\">Not Enough Storage</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:6px;line-height:1.3\">This iPhone cannot be backed up because there is not enough iCloud storage available.</div></div></div></div><div class=\"gap\" style=\"height:40px\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Manage Storage",
+       "noic": 1
+      }
+     ]
+    },
+    {
+     "h": "Saved to iCloud",
+     "rows": [
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "Off",
+       "go": "icloudphotos"
+      },
+      {
+       "l": "iCloud Drive",
+       "ic": "icloud",
+       "v": "On"
+      },
+      {
+       "l": "iCloud Mail",
+       "ic": "mail",
+       "v": "On"
+      },
+      {
+       "l": "Passwords",
+       "ic": "passwords",
+       "v": "On"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes",
+       "v": "On"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "Off"
+      },
+      {
+       "l": "See All",
+       "go": "icloudall"
+      }
+     ]
+    },
+    {
+     "h": "Device Backups",
+     "rows": [
+      {
+       "l": "iCloud Backup",
+       "ic": "icloud",
+       "v": "Off",
+       "go": "icloudbackup"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Upgrade to iCloud+",
+       "blue": 1
+      }
+     ],
+     "f": "Get more storage, plus features like Private Relay and Hide My Email."
+    },
+    {
+     "rows": [
+      {
+       "l": "Advanced Data Protection",
+       "v": "Off"
+      },
+      {
+       "l": "Access iCloud Data on the Web",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "icloudbackup": {
+   "title": "iCloud Backup",
+   "de": [
+    "icloud",
+    "iCloud Backup"
+   ],
+   "hero": {
+    "t": "iCloud Backup",
+    "d": "Automatically back up your iPhone so you can restore your data if this iPhone is lost, damaged, or replaced. <a>Learn more…</a>"
+   },
+   "html": "<style>#s-icloudbackup .pull{margin-top:-86px}#s-icloudbackup .bar{display:none}#s-icloudbackup:has([data-vk=\"bk|prog\"]:not(:empty)) .last{display:none}#s-icloudbackup:has([data-vk=\"bk|prog\"]:not(:empty)) .bar{display:block}</style>",
+   "tapa": {
+    "Back Up Now": {
+     "vk": {
+      "bk|prog": "Backing Up… About 10 minutes remaining"
+     }
+    }
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Back Up This iPhone",
+       "tog": 0,
+       "vk_on": {
+        "icloud|iCloud Backup": "On"
+       }
+      }
+     ],
+     "f": "Automatically back up your iPhone, such as accounts, documents, Health data, Home configuration, and settings, when this iPhone is connected to power, locked, and on Wi-Fi."
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Up Over Cellular",
+       "tog": 0
+      }
+     ],
+     "f": "Back up when Wi-Fi isn’t available. Cellular data charges may apply."
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Up Now",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "cls": "pull",
+     "l": "Last successful backup",
+     "f": "<span class=\"last\">Last successful backup: March 14, 2024 at 2:14 AM</span><span class=\"bar\"><span style=\"display:block;height:16px;border-radius:8px;background:#38383A;margin:6px 0 16px;overflow:hidden\"><i style=\"display:block;width:12%;height:100%;background:#0A84FF\"></i></span><span data-vk=\"bk|prog\"></span></span>"
+    },
+    {
+     "h": "All Device Backups",
+     "rows": [
+      {
+       "l": "Walt’s iPhone",
+       "ic": "iphone",
+       "sub": "This iPhone · 4.2 GB"
+      }
+     ]
+    }
+   ]
+  },
+  "findmy": {
+   "title": "Find My",
+   "de": [
+    "appleacct",
+    "Find My"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Find My iPhone",
+       "v": "On",
+       "go": "findmyiphone"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "findmyiphone": {
+   "title": "Find My iPhone",
+   "de": [
+    "findmy",
+    "Find My iPhone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Find My iPhone",
+       "tog": 1
+      }
+     ],
+     "f": "Locate, lock, or erase this iPhone and supported accessories. This iPhone cannot be erased and reactivated without your password."
+    },
+    {
+     "rows": [
+      {
+       "l": "Find My network",
+       "tog": 1
+      }
+     ],
+     "f": "Participating in the Find My network lets you locate this iPhone even when it’s offline."
+    },
+    {
+     "rows": [
+      {
+       "l": "Send Last Location",
+       "tog": 0
+      }
+     ],
+     "f": "Automatically send the location of this iPhone to Apple when the battery is critically low."
+    }
+   ]
+  },
+  "sos": {
+   "title": "Emergency SOS",
+   "de": [
+    "settings",
+    "Emergency SOS"
+   ],
+   "hero": {
+    "ic": "sos",
+    "t": "Emergency SOS",
+    "d": "Quickly call emergency services, alert your emergency contacts, and share your location when you need help. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call with Hold and Release",
+       "tog": 0
+      }
+     ],
+     "f": "Hold the side and either volume button to start a countdown to call emergency services. When the countdown ends, release the buttons to call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call with 5 Button Presses",
+       "tog": 0
+      }
+     ],
+     "f": "Rapidly press the side button 5 times to start a countdown to call emergency services."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Quietly",
+       "tog": 0
+      }
+     ],
+     "f": "Warning alarms, flashes, and VoiceOver audio will be silenced when you start a call with Hold and Release or 5 Button Presses."
+    },
+    {
+     "h": "Emergency Contacts",
+     "l": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Set Up Emergency Contacts in Health",
+       "lh": "<span style=\"font-size:47px\">Set Up Emergency Contacts in Health</span>",
+       "blue": 1,
+       "go": "medicalid"
+      }
+     ],
+     "f": "When an emergency call ends, iPhone will alert your emergency contacts with a text message, unless you choose to cancel. iPhone will send your current location and, for a period of time after you enter SOS mode, send updates to your emergency contacts when your location changes. <a>About Emergency SOS &amp; Privacy…</a>"
+    },
+    {
+     "h": "Crash Detection",
+     "rows": [
+      {
+       "l": "Call After Severe Crash",
+       "tog": 1
+      }
+     ],
+     "f": "iPhone will automatically contact emergency services if you are in a severe car crash and do not respond to an alert after 20 seconds."
+    },
+    {
+     "h": "Emergency SOS via Satellite",
+     "l": "satellite",
+     "rows": [
+      {
+       "l": "Try Demo",
+       "blue": 1
+      }
+     ],
+     "f": "When you don’t have cellular or Wi-Fi coverage, you can text emergency services using satellite. Try a demo to see how it works, without contacting emergency services."
+    }
+   ]
+  },
+  "medicalid": {
+   "title": "Medical ID",
+   "de": [
+    "sos",
+    "Set Up Emergency Contacts in Health"
+   ],
+   "navL": "Cancel",
+   "navR": "Done",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt Harper",
+       "av": "WH",
+       "sub": "Age 74",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Date of Birth",
+       "v": "March 14, 1951",
+       "nochev": 1
+      },
+      {
+       "l": "Medical Conditions",
+       "sub": "High blood pressure",
+       "nochev": 1
+      },
+      {
+       "l": "Medications",
+       "sub": "Lisinopril 10 mg, once a day",
+       "nochev": 1
+      },
+      {
+       "l": "Allergies & Reactions",
+       "sub": "Penicillin",
+       "nochev": 1
+      },
+      {
+       "l": "Blood Type",
+       "v": "O+",
+       "nochev": 1
+      },
+      {
+       "l": "Organ Donor",
+       "v": "Yes",
+       "nochev": 1
+      },
+      {
+       "l": "Weight",
+       "v": "172 lb",
+       "nochev": 1
+      },
+      {
+       "l": "Height",
+       "v": "5′ 10″",
+       "nochev": 1
+      },
+      {
+       "l": "Primary Language",
+       "v": "English",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#FF3B30\"/><path d=\"M6.5 12h11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Mary Harper",
+       "v": "daughter",
+       "nochev": 1
+      },
+      {
+       "l": "add emergency contact",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#30D158\"/><path d=\"M6.5 12h11M12 6.5v11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>add emergency contact",
+       "nochev": 1
+      }
+     ],
+     "f": "Your emergency contacts will receive a message saying you have called emergency services when you use Emergency SOS."
+    },
+    {
+     "h": "Emergency Access",
+     "rows": [
+      {
+       "l": "Show When Locked",
+       "tog": 0
+      },
+      {
+       "l": "Share During Emergency Call",
+       "tog": 1
+      }
+     ],
+     "f": "Your Medical ID can be viewed when iPhone is locked by tapping Emergency, then Medical ID."
+    }
+   ]
+  },
+  "recovery": {
+   "title": "Recovery Contacts",
+   "de": [
+    "signin",
+    "Recovery Contacts"
+   ],
+   "intro": "A recovery contact is someone you trust who can help you get back into your account if you ever forget your password.",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Add Recovery Contact",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "phoneset": {
+   "title": "Phone",
+   "de": [
+    "apps",
+    "Phone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "My Number",
+       "v": "+1 (555) 010-7731",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Announce Calls",
+       "v": "Never"
+      },
+      {
+       "l": "Call Forwarding"
+      },
+      {
+       "l": "Call Waiting"
+      },
+      {
+       "l": "Show My Caller ID"
+      }
+     ]
+    },
+    {
+     "h": "Screen Unknown Callers",
+     "l": "Screen Unknown Callers",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "Ask Reason for Calling",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Silence",
+       "ck": 0,
+       "noic": 1
+      }
+     ],
+     "f": "Calls from unknown numbers will be asked for more information before iPhone rings."
+    },
+    {
+     "rows": [
+      {
+       "l": "Unknown Callers",
+       "tog": 0
+      }
+     ],
+     "f": "Calls from unknown numbers are removed from your Recents list and sent to the Unknown Callers list."
+    },
+    {
+     "rows": [
+      {
+       "l": "Live Voicemail",
+       "tog": 1
+      },
+      {
+       "l": "Blocked Contacts"
+      },
+      {
+       "l": "SMS/Call Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "actionbutton": {
+   "title": "Action Button",
+   "de": [
+    "settings",
+    "Action Button"
+   ],
+   "cstyle": "padding-top:300px;height:2532px",
+   "html": "<div style=\"position:relative;height:1300px\"><div style=\"position:absolute;left:390px;top:80px;width:520px;height:1100px;border-radius:110px;border:16px solid #3a3a3e;background:linear-gradient(160deg,#1a1a1d,#0c0c0e)\"><div style=\"position:absolute;left:150px;top:420px\"><svg width=\"190\" height=\"320\" viewBox=\"0 0 14 24\"><path d=\"M2 1h10v5l-2 3v14H4V9L2 6z\" fill=\"#fff\"/><rect x=\"6\" y=\"11\" width=\"2\" height=\"5\" rx=\"1\" fill=\"#1a1a1d\"/></svg></div></div><div style=\"position:absolute;left:356px;top:330px;width:26px;height:120px;border-radius:13px;background:#FFD60A;box-shadow:0 0 40px 10px rgba(255,214,10,.6)\"></div><div style=\"position:absolute;left:350px;top:500px;width:20px;height:150px;border-radius:10px;background:#3a3a3e\"></div><div style=\"position:absolute;left:350px;top:680px;width:20px;height:150px;border-radius:10px;background:#3a3a3e\"></div></div><div style=\"text-align:center\"><div data-l=\"Flashlight\" style=\"display:inline-block;font:700 80px Inter;letter-spacing:-.5px;padding:0 30px\">Flashlight</div><div style=\"font:400 46px Inter;color:#98989F;margin:22px 120px 0;line-height:1.35\">Turn on extra light when you need it.</div></div><div style=\"display:flex;justify-content:center;align-items:center;gap:0;margin-top:70px\"><div data-l=\"Silent Mode\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Focus\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Camera\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Visual Intelligence\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Flashlight\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:34px;height:22px;border-radius:11px;background:#fff\"></div></div><div data-l=\"Voice Memo\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Recognize Music\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Translate\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Magnifier\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Controls\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Shortcut\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Accessibility\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"No Action\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div></div>"
+  },
+  "battery": {
+   "title": "Battery",
+   "de": [
+    "settings",
+    "Battery"
+   ],
+   "hero": {
+    "ic": "battery",
+    "t": "Battery",
+    "d": "View battery level and usage, and manage charging, battery health, and power settings."
+   },
+   "html": "<div class=\"grp\" style=\"padding:46px 56px 52px\"><div style=\"display:flex;align-items:baseline;justify-content:space-between\"><span style=\"font:700 104px Inter;letter-spacing:-2px\">76%</span><span style=\"font:400 44px Inter;color:#8E8E93\">About 14 hr left</span></div><div style=\"height:30px;border-radius:15px;background:#38383A;margin-top:26px;overflow:hidden\"><div style=\"width:76%;height:100%;border-radius:15px;background:#30D158\"></div></div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:30px\">Last charged to 100% · 6:12 AM</div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Battery Percentage",
+       "tog": 0
+      },
+      {
+       "l": "Battery Health",
+       "v": "Normal",
+       "go": "batthealth"
+      },
+      {
+       "l": "Charging",
+       "v": "100%",
+       "go": "charging"
+      }
+     ]
+    },
+    {
+     "h": "Power Mode",
+     "rows": [
+      {
+       "l": "Low Power Mode",
+       "tog": 0
+      },
+      {
+       "l": "Adaptive Power",
+       "tog": 1
+      }
+     ],
+     "f": "Adaptive Power makes small performance adjustments to extend battery life when your usage is higher than usual."
+    },
+    {
+     "h": "Last 24 Hours",
+     "f": "<div style=\"margin:30px -96px 0;background:#1C1C1E;border-radius:63px;padding:44px 50px 34px\"><div style=\"font:600 40px Inter;color:#fff;margin-bottom:24px\">Battery Level</div><div style=\"display:flex;align-items:flex-end;gap:12px;height:300px;border-bottom:2px solid #38383A\"><i style=\"flex:1;height:22%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:30%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:18%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:12%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:8%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:6%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:5%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:5%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:6%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:40%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:70%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:88%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:92%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:86%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:80%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:74%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:68%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:60%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:55%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:50%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:46%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:40%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:34%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:28%;background:#30D158;border-radius:6px 6px 0 0\"></i></div><div style=\"display:flex;justify-content:space-between;font:400 32px Inter;color:#8E8E93;margin-top:14px\"><span>12 PM</span><span>6 PM</span><span>12 AM</span><span>6 AM</span></div></div>"
+    }
+   ]
+  },
+  "charging": {
+   "title": "Charging",
+   "de": [
+    "battery",
+    "Charging"
+   ],
+   "html": "<style>#s-charging .ckhid{display:none}#s-charging .slc{margin:0 48px;background:#1C1C1E;border-radius:63px;padding:46px 64px 40px}#s-charging .slc .tt{display:flex;justify-content:space-between;font:400 51px Inter}#s-charging .slc .cur{color:#98989F}#s-charging .trk{position:relative;height:84px;margin:44px 38px 0}#s-charging .trk .bg{position:absolute;left:0;right:0;top:36px;height:12px;border-radius:6px;background:#48484A}#s-charging .trk .fill{position:absolute;left:0;top:36px;height:12px;border-radius:6px;background:#30D158;width:100%}#s-charging .trk .th{position:absolute;top:0;width:84px;height:84px;margin-left:-42px;border-radius:42px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.35);left:100%}#s-charging .tks{position:relative;height:70px;margin:26px 38px 0}#s-charging .tks span{position:absolute;top:0;transform:translateX(-50%);font:400 40px Inter;color:#98989F;padding:6px 10px}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .trk .th{left:0%}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .trk .fill{width:0%}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .slc .cur::after{content:'80%'}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .trk .th{left:25%}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .trk .fill{width:25%}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .slc .cur::after{content:'85%'}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .trk .th{left:50%}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .trk .fill{width:50%}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .slc .cur::after{content:'90%'}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .trk .th{left:75%}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .trk .fill{width:75%}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .slc .cur::after{content:'95%'}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .trk .th{left:100%}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .trk .fill{width:100%}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .slc .cur::after{content:'100%'}#s-charging:has([data-c=\"charging|100%\"][style*=\"hidden\"]) .optg{display:none}</style><div class=\"slc\" data-l=\"Charge Limit\"><div class=\"tt\"><span>Charge Limit</span><span class=\"cur\"></span></div><div class=\"trk\"><div class=\"bg\"></div><div class=\"fill\"></div><div class=\"th\"></div></div><div class=\"tks\"><span style=\"left:0%\" data-l=\"80%\">80%</span><span style=\"left:25%\" data-l=\"85%\">85%</span><span style=\"left:50%\" data-l=\"90%\">90%</span><span style=\"left:75%\" data-l=\"95%\">95%</span><span style=\"left:100%\" data-l=\"100%\">100%</span></div></div><div class=\"ft\">iPhone will only charge up to the limit you set. Occasionally, iPhone may charge to 100% to maintain accurate battery estimates.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "cls": "optg",
+     "rows": [
+      {
+       "l": "Optimized Battery Charging",
+       "tog": 0
+      }
+     ],
+     "f": "To reduce battery aging, iPhone learns from your daily charging routine so it can wait to finish charging past 80% until you need to use it."
+    },
+    {
+     "cls": "ckhid",
+     "rows": [
+      {
+       "l": "80%",
+       "ck": 0
+      },
+      {
+       "l": "85%",
+       "ck": 0
+      },
+      {
+       "l": "90%",
+       "ck": 0
+      },
+      {
+       "l": "95%",
+       "ck": 0
+      },
+      {
+       "l": "100%",
+       "ck": 1
+      }
+     ]
+    }
+   ]
+  },
+  "tracking": {
+   "title": "Tracking",
+   "de": [
+    "privacy",
+    "Tracking"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Allow Apps to Request to Track",
+       "tog": 1
+      }
+     ],
+     "f": "Allow apps to ask to track your activity across other companies’ apps and websites. When this is off, all new app tracking requests are automatically denied. <a>Learn more…</a>"
+    },
+    {
+     "l": "Apps that have asked",
+     "rows": [
+      {
+       "l": "Coupon Hub",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#2E9E5B",
+       "tog": 0
+      },
+      {
+       "l": "Daily Puzzles",
+       "ic": "L:DP:#5B6CFF",
+       "tog": 1
+      }
+     ],
+     "f": "Apps that have asked for permission to track your activity will appear here."
+    }
+   ]
+  },
+  "notifications": {
+   "title": "Notifications",
+   "de": [
+    "settings",
+    "Notifications"
+   ],
+   "hero": {
+    "ic": "notifications",
+    "t": "Notifications",
+    "d": "Choose how notifications appear on iPhone, and turn them on or off for each app."
+   },
+   "html": "<div class=\"hd\">Display As</div><div class=\"grp\" style=\"padding:44px 20px 40px;display:flex;justify-content:space-around\"><div data-l=\"Count\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><text x=\"80\" y=\"262\" font-family=\"Inter\" font-size=\"17\" fill=\"#C7C7CC\" text-anchor=\"middle\">3 Notifications</text></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">Count</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|Count\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"Stack\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"30\" y=\"236\" width=\"100\" height=\"10\" rx=\"5\" fill=\"#5A5A5E\"/><rect x=\"22\" y=\"196\" width=\"116\" height=\"36\" rx=\"10\" fill=\"#8E8E93\"/></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">Stack</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|Stack\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"List\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"18\" y=\"140\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"178\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"216\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"254\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">List</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|List\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div></div><div class=\"ft\">Choose how notifications appear on the Lock Screen.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Scheduled Summary",
+       "v": "Off"
+      },
+      {
+       "l": "Summarize Notifications",
+       "v": "On"
+      },
+      {
+       "l": "Show Previews",
+       "v": "Always",
+       "go": "previews"
+      },
+      {
+       "l": "Screen Sharing",
+       "v": "Notifications Off"
+      }
+     ]
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Announce Notifications",
+       "v": "On",
+       "go": "announce"
+      },
+      {
+       "l": "Siri Suggestions"
+      }
+     ]
+    },
+    {
+     "h": "Notification Style",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Hometown Bank",
+       "ic": "L:HB:#1F5FC2",
+       "sub": "Banners, Sounds",
+       "go": "appnotif"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Main Street Pharmacy",
+       "ic": "L:Rx:#E5484E",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Valley Family Practice",
+       "ic": "L:VF:#0F9D8B",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "sub": "Banners"
+      }
+     ]
+    }
+   ]
+  },
+  "previews": {
+   "title": "Show Previews",
+   "de": [
+    "notifications",
+    "Show Previews"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Always",
+       "ck": 1
+      },
+      {
+       "l": "When Unlocked",
+       "ck": 0,
+       "vk_on": {
+        "notifications|Show Previews": "When Unlocked"
+       }
+      },
+      {
+       "l": "Never",
+       "ck": 0
+      }
+     ],
+     "f": "Notification previews will be shown whether iPhone is locked or unlocked."
+    }
+   ]
+  },
+  "olddevice": {
+   "title": "Walt's Old iPhone",
+   "de": [
+    "appleacct",
+    "Walt's Old iPhone"
+   ],
+   "html": "<div style=\"text-align:center;margin:30px 0 40px\"><svg width=\"200\" height=\"200\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#8E8E93\" stroke-width=\"1.2\"><rect x=\"6.5\" y=\"2\" width=\"11\" height=\"20\" rx=\"2.4\"/></svg><div style=\"font:700 56px Inter;margin-top:20px\">Walt's Old iPhone</div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:10px\">iPhone 12</div></div>",
+   "groups": [
+    {
+     "h": "Device Info",
+     "rows": [
+      {
+       "l": "Model",
+       "v": "iPhone 12",
+       "nochev": 1
+      },
+      {
+       "l": "Version",
+       "v": "iOS 18.6",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "f": "This device is trusted and can receive Apple Account verification codes.",
+     "rows": [
+      {
+       "l": "Remove from Account",
+       "red": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ],
+   "tapa": {
+    "Remove from Account": {
+     "alert": {
+      "t": "Remove Walt's Old iPhone?",
+      "m": "It will no longer be able to receive verification codes.",
+      "b": [
+       "!Remove",
+       "Cancel"
+      ]
+     }
+    }
+   }
+  },
+  "appleacct": {
+   "title": "Apple Account",
+   "acct": true,
+   "de": [
+    "settings",
+    "Walt Harper"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Personal Information",
+       "ic": "person"
+      },
+      {
+       "l": "Sign-In & Security",
+       "ic": "key",
+       "go": "signin"
+      },
+      {
+       "l": "Payment & Shipping",
+       "ic": "card",
+       "v": "Visa"
+      },
+      {
+       "l": "Subscriptions",
+       "ic": "subs",
+       "go": "subs"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "v": "50 GB",
+       "go": "icloud"
+      },
+      {
+       "l": "Family",
+       "ic": "family",
+       "v": "Set Up"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "go": "findmy"
+      },
+      {
+       "l": "Media & Purchases",
+       "ic": "media"
+      },
+      {
+       "l": "Sign in with Apple",
+       "ic": "siwa"
+      }
+     ]
+    },
+    {
+     "h": "Devices",
+     "rows": [
+      {
+       "l": "Walt's iPhone",
+       "ic": "iphone",
+       "sub": "This iPhone 17"
+      },
+      {
+       "l": "Walt's Old iPhone",
+       "ic": "iphone",
+       "sub": "iPhone 12",
+       "go": "olddevice"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Sign Out",
+       "red": 1,
+       "noic": 1,
+       "go": "signout"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "lista",
+   "titulo": "First 13 things to do",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Software Update",
+     "Automatic Updates ON"
+    ],
+    [
+     "Stolen Device Protection",
+     "ON"
+    ],
+    [
+     "Bold Text + Text Size",
+     "BIGGER"
+    ],
+    [
+     "iCloud Backup",
+     "ON"
+    ],
+    [
+     "Find My + Send Last Location",
+     "ON"
+    ],
+    [
+     "Medical ID",
+     "SHOW WHEN LOCKED"
+    ],
+    [
+     "Recovery Contact",
+     "ADD ONE"
+    ],
+    [
+     "Screen Unknown Callers",
+     "ASK REASON"
+    ],
+    [
+     "Action Button",
+     "FLASHLIGHT"
+    ],
+    [
+     "Charge Limit",
+     "80%"
+    ],
+    [
+     "Allow Apps to Request to Track",
+     "OFF"
+    ],
+    [
+     "Show Previews",
+     "WHEN UNLOCKED"
+    ],
+    [
+     "Old iPhone",
+     "REMOVE FROM ACCOUNT"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Start with number 2"
+  }
+ }
+}
