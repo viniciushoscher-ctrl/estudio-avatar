@@ -1,0 +1,9 @@
+[
+  ["Share iPhone Analytics", "OFF"],
+  ["Personalized Ads", "OFF"],
+  ["Allow Apps to Request to Track", "OFF"],
+  ["Significant Locations & Routes", "OFF + Clear History"],
+  ["Show Previews", "WHEN UNLOCKED"],
+  ["Precise Location (apps)", "OFF"],
+  ["Siri when locked", "OFF"]
+]

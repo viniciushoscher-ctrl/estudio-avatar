@@ -1,0 +1,70 @@
+[w: fala-1305] Right now, your iPhone keeps a list of the places you go most. Your home, your church, your doctor. With dates and times.
+[w: fala-1306] And that's just one of seven settings that came turned on the day you took your phone out of the box.
+[w: fala-1307] Today we'll turn off all seven, slowly, one screen at a time. None of them will break anything on your phone.
+[w: fala-1308] Stay with me to number seven. It's the one that lets a stranger talk to your phone, while it's locked, in your pocket.
+[a: root] [p: #1  Share iPhone Analytics] Number one. Open Settings. That's the gray icon with the gear.
+[a: go privacy] Scroll down and tap Privacy and Security. It has a blue hand on it.
+[a: hl Analytics & Improvements] Now scroll all the way to the bottom, and tap Analytics and Improvements.
+[a: go analytics] Here's the first one. Share iPhone Analytics. Every day, your phone sends Apple a report about how you use it. Which apps crash, how the battery behaves, and sometimes, where you were.
+[a: off Share iPhone Analytics] Tap the switch, so it turns gray. The phone may ask if you're sure. Tap OK. The phone works exactly the same. It just stops sending the daily report.
+[a: hl Improve Siri & Dictation] While you're here, look for Improve Siri and Dictation. If it's on, turn it off too. That one can share recordings of what you say to Siri.
+[p: Settings › Privacy & Security › Analytics & Improvements] Let me say that again. Settings. Privacy and Security. Analytics and Improvements. Pause here, and do it with me.
+[pausa: 5] Take your time. I'll wait.
+[w: fala-1309] There you go. One down. Your phone just got a little quieter.
+[a: back] [p: #2  Personalized Ads] Number two. Go back one screen, to Privacy and Security.
+[a: hl Apple Advertising] Right below Analytics, there's a line called Apple Advertising. Tap it.
+[a: go advertising] You'll see Personalized Ads. When this is on, Apple uses what you do in its apps, the App Store, News, and Stocks, to pick which ads you see.
+[a: off Personalized Ads] Turn it off. You'll still see some ads. They just won't be built from your habits anymore.
+[p: Settings › Privacy & Security › Apple Advertising] Settings. Privacy and Security. Apple Advertising. Personalized Ads, off.
+[w: fala-1310] I like my ads like I like my mail carrier. Polite, and not reading my diary.
+[a: back] [p: #3  Allow Apps to Request to Track] Number three. Back to Privacy and Security. Near the top, tap Tracking.
+[a: go tracking] This is the switch that controls those pop-ups. Allow this app to track your activity across other companies' apps and websites.
+[a: off Allow Apps to Request to Track] Turn off Allow Apps to Request to Track. Now every new app gets an automatic no. You'll never see that question again.
+[a: hl Apps that have asked] And if you see apps in the list below with a green switch, those are apps you said yes to, maybe years ago. You can turn each one off right here.
+[p: Settings › Privacy & Security › Tracking] Settings. Privacy and Security. Tracking. Pause here.
+[pausa: 5] Turn off the big switch at the top first. Then any green ones below.
+[w: fala-1311] Three down, four to go. And the next one is the list I told you about at the start.
+[w: fala-1312] [qr] Before we go on. Every one of these seven, with a box to check, is in a workbook you print at home. Point your camera at this square.
+[w: fala-1313] Take your time with the camera. The link is in the description too. Now, number four.
+[a: back] [p: #4  Significant Locations & Routes] Back to Privacy and Security. At the very top, tap Location Services.
+[a: go locservices] Now scroll all the way down to the bottom. The last line says System Services. Tap it.
+[a: go systemservices] Scroll down again. Near the bottom, you'll find Significant Locations and Routes. Tap it, and use Face ID or your passcode.
+[a: go sigloc] And here it is. Your phone's diary. Home. Church. The grocery store. The doctor. How many times, and when.
+[a: hl Summary] Apple says this list is encrypted and stays private. That's good. But you didn't ask for a diary, and anyone who opens your phone can read it.
+[a: off Significant Locations & Routes] Turn the switch off. Then scroll down, and tap Clear History. That erases the diary it already wrote.
+[p: Settings › Privacy & Security › Location Services › System Services › Significant Locations & Routes] Let me say it again, slowly. Settings. Privacy and Security. Location Services. System Services. Significant Locations and Routes.
+[pausa: 5] Pause here. This one is worth the extra minute.
+[w: fala-1314] The first time I saw that list, I put my coffee down. It knew how often I go to the hardware store. Which is a lot.
+[a: root] [p: #5  Show Previews] Number five. Let's go back to the start of Settings, and tap Notifications.
+[a: go notifications] At the top, tap Show Previews.
+[a: go previews] Right now it probably says Always. That means your messages show up on the lock screen, for anybody standing next to your phone on the kitchen counter. Bank codes, doctor's results, family news.
+[a: check When Unlocked] Choose When Unlocked. Now the phone only shows the message after it sees your face. Everybody else just sees the word Message.
+[p: Settings › Notifications › Show Previews › When Unlocked] Settings. Notifications. Show Previews. When Unlocked.
+[w: fala-1315] Your phone still tells you something came in. It just stops reading it out loud to the room.
+[a: root] [p: #6  Precise Location] Number six. Back to Settings. Privacy and Security. Location Services, just like before.
+[a: go locservices] Here's every app that can see where you are. Let's take the Weather app. Tap it.
+[a: go loc-weather] See Precise Location at the bottom? When it's on, the app knows your exact house. The weather doesn't need your house. It needs your town.
+[a: off Precise Location] Turn Precise Location off. The forecast stays the same. The app just gets a rough area, a few miles wide.
+[a: hl While Using the App] And while you're here, if it says Always, change it to While Using the App. Do this for any app that doesn't need to know your front door.
+[p: Settings › Privacy & Security › Location Services › Weather › Precise Location] Settings. Privacy and Security. Location Services. Pick the app. Precise Location, off. Keep it on for Maps and Find My. Those need it.
+[w: fala-1316] Now, number seven. The one I promised. And I saved it for last for a reason.
+[a: root] [p: #7  Siri When Locked] Back to Settings. Scroll down, and tap Face ID and Passcode. Type your passcode.
+[a: go facepass] Scroll down to a list called Allow Access When Locked. These are the things anybody can use, without unlocking your phone.
+[a: hl Siri] Find Siri. If it's green, anybody who picks up your phone can ask Siri to call someone, send a text, or read things off your phone. Without your face. Without your code.
+[a: off Siri] Turn it off. You can still use Siri all day long. It just waits until the phone knows it's you.
+[a: hl Reply with Message] Right below, check Reply with Message too. Off means nobody can answer your texts from the lock screen.
+[p: Settings › Face ID & Passcode › Allow Access When Locked › Siri] Settings. Face ID and Passcode. Allow Access When Locked. Siri, off. Pause here.
+[pausa: 5] That's the last one.
+[w: fala-1317] [quadro] That's all seven. If you'd like them on paper, they're in my workbook, The Phone Security Guide.
+[w: fala-1318] [quadro] It's printed at home in big letters, for iPhone and Android, with a box to check for each step.
+[w: fala-1319] [quadro] The link is in the first comment, and at the top of the description.
+[a: card summary] [p: Recap  7 settings to turn off] Here are all seven, in one place. Take a picture of your screen.
+[a: reveal 2] One. Share iPhone Analytics, off. Two. Personalized Ads, off.
+[a: reveal 3] Three. Allow Apps to Request to Track, off.
+[a: reveal 4] Four. Significant Locations and Routes, off, and Clear History.
+[a: reveal 5] Five. Show Previews, When Unlocked.
+[a: reveal 6] Six. Precise Location, off, for apps that don't need your house.
+[a: reveal 7] And seven. Siri when locked, off.
+[w: fala-1320] If you only do one tonight, do number four. Then come back for the rest.
+[w: fala-1321] And tell me below. Which one was already on, on your phone? I read every comment.
+[w: fala-1322] [end] Talk soon. I'm Walt. Take good care of yourself.
