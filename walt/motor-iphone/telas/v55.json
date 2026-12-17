@@ -1,0 +1,644 @@
+{
+ "telas": {
+  "locservices": {
+   "title": "Location Services",
+   "de": [
+    "privacy",
+    "Location Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "tog": 1
+      }
+     ],
+     "f": "Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and cell tower locations to determine your approximate location. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Location Alerts"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location"
+      }
+     ],
+     "f": "This iPhone is being used for location sharing."
+    },
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "v": "While Using"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "While Using"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "While Using",
+       "go": "loc-camera"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "v": "While Using"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps",
+       "v": "While Using"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "While Using"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "While Using"
+      },
+      {
+       "l": "Safari Websites",
+       "ic": "safari",
+       "v": "Ask"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "v": "While Using"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "Always",
+       "go": "loc-weather"
+      },
+      {
+       "l": "System Services",
+       "ic": "settings",
+       "go": "systemservices"
+      }
+     ]
+    }
+   ]
+  },
+  "systemservices": {
+   "title": "System Services",
+   "de": [
+    "locservices",
+    "System Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Alerts & Shortcuts Automations",
+       "tog": 1
+      },
+      {
+       "l": "Cell Network Search",
+       "tog": 1
+      },
+      {
+       "l": "Compass Calibration",
+       "tog": 1
+      },
+      {
+       "l": "Emergency Calls & SOS",
+       "tog": 1
+      },
+      {
+       "l": "Find My iPhone",
+       "tog": 1
+      },
+      {
+       "l": "HomeKit",
+       "tog": 1
+      },
+      {
+       "l": "Motion Calibration & Distance",
+       "tog": 1
+      },
+      {
+       "l": "Networking & Wireless",
+       "tog": 1
+      },
+      {
+       "l": "Setting Time Zone",
+       "tog": 1
+      },
+      {
+       "l": "Share My Location",
+       "tog": 1
+      },
+      {
+       "l": "System Customization",
+       "tog": 1
+      },
+      {
+       "l": "Significant Locations & Routes",
+       "v": "On",
+       "go": "sigloc"
+      }
+     ]
+    },
+    {
+     "h": "Product Improvement",
+     "rows": [
+      {
+       "l": "iPhone Analytics",
+       "tog": 1
+      },
+      {
+       "l": "Routing & Traffic",
+       "tog": 1
+      },
+      {
+       "l": "Improve Maps",
+       "tog": 0
+      }
+     ],
+     "f": "Allow Apple to use your frequent location information to improve Maps. <a>About Improve Maps &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Status Bar Icon",
+       "tog": 0
+      }
+     ],
+     "f": "Show the Location Services icon in the status bar when the services above request your location."
+    }
+   ]
+  },
+  "sigloc": {
+   "title": "Significant Locations & Routes",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Significant Locations & Routes",
+       "tog": 1
+      }
+     ],
+     "f": "Allow your iPhone and other iCloud-connected devices to learn places significant to you, as well as routes you take often, to provide useful location-related information in Maps, Calendar, Photos, and more. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "h": "Summary",
+     "rows": [
+      {
+       "l": "Home",
+       "v": "214 Records"
+      },
+      {
+       "l": "Church",
+       "v": "52 Records"
+      },
+      {
+       "l": "Grocery Store",
+       "v": "47 Records"
+      },
+      {
+       "l": "Doctor's Office",
+       "v": "9 Records"
+      }
+     ],
+     "l": "Summary"
+    },
+    {
+     "rows": [
+      {
+       "l": "Clear History",
+       "red": 1
+      }
+     ]
+    }
+   ],
+   "de": [
+    "systemservices",
+    "Significant Locations & Routes"
+   ]
+  },
+  "loc-weather": {
+   "title": "Weather",
+   "de": [
+    "locservices",
+    "Weather"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App",
+       "ck": 0,
+       "vk_on": {
+        "locservices|Weather": "While Using"
+       }
+      },
+      {
+       "l": "While Using the App or Widgets",
+       "ck": 0
+      },
+      {
+       "l": "Always",
+       "ck": 1
+      }
+     ],
+     "f": "App explanation: “Your location is used to show local weather and send you alerts about severe weather where you are.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ],
+     "f": "Allows apps to use your specific location. With this setting off, apps can only determine your approximate location."
+    }
+   ]
+  },
+  "loc-camera": {
+   "title": "Camera",
+   "de": [
+    "locservices",
+    "Camera"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App",
+       "ck": 1
+      }
+     ],
+     "f": "App explanation: “Camera uses your location to tag photos and videos with where they were taken.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ],
+     "f": "Allows apps to use your specific location. With this setting off, apps can only determine your approximate location."
+    }
+   ]
+  },
+  "bluetooth-priv": {
+   "title": "Bluetooth",
+   "de": [
+    "privacy",
+    "Bluetooth"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Bathroom Scale",
+       "ic": "L:BS:#00A3A3",
+       "tog": 1
+      },
+      {
+       "l": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "FitBand",
+       "ic": "L:FB:#E67E22",
+       "tog": 1
+      },
+      {
+       "l": "Hearing Aid",
+       "ic": "L:HA:#1ABC9C",
+       "tog": 1
+      },
+      {
+       "l": "MyCar",
+       "ic": "L:MC:#34495E",
+       "tog": 1
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "tog": 1
+      }
+     ],
+     "f": "Apps that have requested the ability to use Bluetooth will appear here."
+    }
+   ]
+  },
+  "photo": {
+   "app": "Photos",
+   "nonav": true,
+   "bg": "#000",
+   "over": "<div style=\"position:absolute;left:0;top:486px\"><svg width=\"1170\" height=\"1560\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"fsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"fgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"ffe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#fsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#ffe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#fgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"34\" height=\"56\" viewBox=\"0 0 17 28\"><path d=\"M14 2L3 14l11 12\" stroke=\"#fff\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:158px;text-align:center;z-index:22\"><div style=\"font:600 50px Inter\">Sunday</div><div style=\"font:400 38px Inter;color:#C7C7CC;margin-top:4px\">November 30, 2025 · 3:42 PM</div></div><div data-l=\"More\" style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"70\" height=\"16\" viewBox=\"0 0 70 16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"35\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"62\" cy=\"8\" r=\"7\" fill=\"#fff\"/></svg></div><div data-l=\"Share\" style=\"position:absolute;left:60px;top:2250px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"56\" height=\"70\" viewBox=\"0 0 28 35\"><path d=\"M14 2v20M7 9l7-7 7 7\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M9 14H5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V16a2 2 0 0 0-2-2h-4\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:300px;width:570px;top:2250px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:space-around;z-index:22\"><span style=\"display:flex\"><svg width=\"66\" height=\"58\" viewBox=\"0 0 33 29\"><path d=\"M16.5 27S2 18.5 2 9.5A7 7 0 0 1 16.5 6a7 7 0 0 1 14.5 3.5C31 18.5 16.5 27 16.5 27z\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\"/></svg></span><span data-l=\"Info\" style=\"display:flex;padding:20px\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 32 32\"><circle cx=\"16\" cy=\"16\" r=\"14\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\"/><circle cx=\"16\" cy=\"9.5\" r=\"2\" fill=\"#fff\"/><path d=\"M16 14v10\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><span style=\"display:flex\"><svg width=\"64\" height=\"60\" viewBox=\"0 0 32 30\"><path d=\"M3 7h26M3 15h26M3 23h26\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"7\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/><circle cx=\"10\" cy=\"15\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/><circle cx=\"22\" cy=\"23\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/></svg></span></div><div style=\"position:absolute;right:60px;top:2250px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"56\" height=\"64\" viewBox=\"0 0 28 32\"><path d=\"M3 7h22M10 7V3h8v4M6 7l1.6 22h12.8L22 7\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div>"
+  },
+  "sharesheet": {
+   "de": [
+    "photo",
+    "Share"
+   ],
+   "nonav": true,
+   "bg": "#000",
+   "cstyle": "padding-top:300px",
+   "html": "<div style=\"background:#1C1C1E;border-radius:70px 70px 0 0;padding:70px 0 40px;min-height:2300px\"><div style=\"display:flex;align-items:center;gap:36px;margin:0 60px\"><div style=\"flex:none;width:150px;height:150px;border-radius:24px;overflow:hidden\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"tssky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"tsgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"tsfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#tssky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#tsfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#tsgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"flex:1\"><div style=\"font:600 48px Inter\">1 Photo Selected</div><div data-l=\"Options\" data-go=\"shareoptions\" style=\"display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:10px 30px;border-radius:40px;background:rgba(120,120,128,.24);font:500 40px Inter;color:#fff\">Options<svg width=\"16\" height=\"28\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div><div style=\"flex:none;width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 18 18\"><path d=\"M3 3l12 12M15 3L3 15\" stroke=\"#C7C7CC\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div><div style=\"height:2px;background:#38383A;margin:50px 0 46px\"></div><div style=\"display:flex;gap:30px;padding:0 40px;overflow:hidden\"><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:40px;overflow:hidden\"><img src=\"icones/airdrop.png\" style=\"width:170px;height:170px\"></div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">AirDrop</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#c9a27e,#8a6a4f);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">MH</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Mary Harper</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#a3b18a,#588157);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">SC</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Sam Cole</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">RD</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Ruth Davis</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#e9c46a,#bc6c25);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">JN</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Joan Nash</div></div></div><div style=\"height:2px;background:#38383A;margin:46px 0\"></div><div style=\"display:flex;gap:30px;padding:0 40px;overflow:hidden\"><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/messages.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Messages</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/mail.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Mail</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/notes.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Notes</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"icones/files.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Files</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"icones/reminders.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Reminders</div></div></div><div style=\"height:50px\"></div><div class=\"grp\" style=\"background:#2C2C2E\"><div class=\"row noic nochev\"><div class=\"l \">Copy</div></div><div class=\"row noic nochev\"><div class=\"l \">Add to Shared Album</div></div><div class=\"row noic nochev\"><div class=\"l \">Add to Album</div></div><div class=\"row noic nochev\"><div class=\"l \">Duplicate</div></div><div class=\"row noic nochev\"><div class=\"l \">Hide</div></div><div class=\"row noic nochev\"><div class=\"l \">Slideshow</div></div><div class=\"row noic nochev\"><div class=\"l \">AirPlay</div></div><div class=\"row noic nochev\"><div class=\"l \">Use as Wallpaper</div></div><div class=\"row noic nochev\"><div class=\"l \">Copy iCloud Link</div></div><div class=\"row noic nochev\"><div class=\"l \">Save to Files</div></div><div class=\"row noic nochev\"><div class=\"l \">Print</div></div></div></div>"
+  },
+  "shareoptions": {
+   "title": "Options",
+   "root": true,
+   "de": [
+    "sharesheet",
+    "Options"
+   ],
+   "navR": "Done",
+   "html": "<div style=\"display:flex;align-items:center;gap:36px;margin:0 60px\"><div style=\"flex:none;width:150px;height:150px;border-radius:24px;overflow:hidden\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"tvsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"tvgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"tvfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#tvsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#tvfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#tvgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"flex:1\"><div style=\"font:600 48px Inter\">1 Photo Selected</div><div data-l=\"Location Not Included\" style=\"height:52px;min-width:400px;width:fit-content;font:400 38px Inter;color:#8E8E93;margin-top:6px\"><span data-vk=\"v11-locnote\"></span></div><div data-l=\"Options\" style=\"display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:10px 30px;border-radius:40px;background:rgba(120,120,128,.24);font:500 40px Inter;color:#fff\">Options<svg width=\"16\" height=\"28\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div><div style=\"flex:none;width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 18 18\"><path d=\"M3 3l12 12M15 3L3 15\" stroke=\"#C7C7CC\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "h": "Include",
+     "rows": [
+      {
+       "l": "Location",
+       "tog": 1,
+       "vk_off": {
+        "v11-locnote": "Location Not Included"
+       }
+      },
+      {
+       "l": "All Photos Data",
+       "tog": 0
+      }
+     ],
+     "f": "All Photos Data includes the original file with its metadata, edit history, and depth information."
+    },
+    {
+     "h": "Send As",
+     "rows": [
+      {
+       "l": "Automatic",
+       "ck": 1
+      },
+      {
+       "l": "Individual Photos",
+       "ck": 0
+      },
+      {
+       "l": "iCloud Link",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "mic": {
+   "title": "Microphone",
+   "de": [
+    "privacy",
+    "Microphone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Coupon Hub",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "Daily Puzzles",
+       "ic": "L:DP:#5B6CFF",
+       "tog": 1
+      },
+      {
+       "l": "FaceTime",
+       "ic": "facetime",
+       "tog": 1
+      },
+      {
+       "l": "Hearing Helper",
+       "ic": "L:HH:#2E9E5B",
+       "tog": 1
+      },
+      {
+       "l": "Shopping Pal",
+       "ic": "L:SP:#F59E0B",
+       "tog": 1
+      },
+      {
+       "l": "Voice Memos",
+       "ic": "L:VM:#3A3A3C",
+       "tog": 1
+      },
+      {
+       "l": "Weather Radar Pro",
+       "ic": "L:WR:#0A84FF",
+       "tog": 1
+      }
+     ],
+     "f": "Applications that have requested access to the microphone will appear here."
+    }
+   ]
+  },
+  "siri": {
+   "title": "Siri",
+   "de": [
+    "settings",
+    "Siri"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Requests",
+       "v": "“Siri” or “Hey Siri”",
+       "go": "sirireq"
+      },
+      {
+       "l": "Language",
+       "v": "English (United States)"
+      },
+      {
+       "l": "Voice",
+       "v": "American (Voice 4)"
+      },
+      {
+       "l": "Responses"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "My Information",
+       "v": "Walt Harper"
+      }
+     ]
+    },
+    {
+     "h": "Visual Intelligence",
+     "rows": [
+      {
+       "l": "Automatic Visual Look Up",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Excluded Apps",
+       "v": "None"
+      }
+     ],
+     "f": "Siri, Search, and suggestions won’t use the apps you add here."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Allow Notifications",
+       "tog": 1
+      },
+      {
+       "l": "Show in App Library",
+       "tog": 1
+      },
+      {
+       "l": "Show When Sharing",
+       "tog": 1
+      },
+      {
+       "l": "Show Listening Suggestions",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "sirireq": {
+   "title": "Requests",
+   "de": [
+    "siri",
+    "Requests"
+   ],
+   "groups": [
+    {
+     "h": "Listen for",
+     "rows": [
+      {
+       "l": "“Siri” or “Hey Siri”",
+       "ck": 1
+      },
+      {
+       "l": "“Hey Siri”",
+       "ck": 0
+      },
+      {
+       "l": "Off",
+       "ck": 0,
+       "vk_on": {
+        "siri|Requests": "Off"
+       }
+      }
+     ],
+     "f": "Siri can be activated when you say “Siri” or “Hey Siri.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Press Side Button for Siri",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "dot": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "html": "<div style='position:absolute;left:160px;right:160px;top:520px;height:380px;border-radius:190px;background:#000;border:14px solid #2c2c2e'><div style='position:absolute;left:120px;top:110px;font:600 130px Inter;color:#fff'>9:41</div><div style='position:absolute;left:600px;top:100px;width:420px;height:150px;border-radius:75px;background:#111'></div><div style='position:absolute;left:1070px;top:140px;width:70px;height:70px;border-radius:35px;background:#FF9500;box-shadow:0 0 0 22px rgba(255,149,0,.25)'></div></div><div style='position:absolute;left:0;right:0;top:1060px;text-align:center;font:800 120px Inter;color:#FF9F0A'>Orange dot</div><div style='position:absolute;left:0;right:0;top:1230px;text-align:center;font:500 80px Inter;color:#fff'>= the microphone is on</div>"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "Tracking & listening",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Significant Locations & Routes",
+     "OFF + Clear History"
+    ],
+    [
+     "Location: Always",
+     "WHILE USING / NEVER"
+    ],
+    [
+     "Bluetooth (apps)",
+     "OFF if not needed"
+    ],
+    [
+     "Photo location when sharing",
+     "OFF"
+    ],
+    [
+     "Microphone (apps)",
+     "OFF if not needed"
+    ],
+    [
+     "Siri Requests",
+     "OFF"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Do number 1 tonight"
+  }
+ },
+ "remendos": {
+  "settings": {
+   "Apple Intelligence & Siri": {
+    "l": "Siri",
+    "go": "siri"
+   }
+  },
+  "privacy": {
+   "Microphone": {
+    "go": "mic"
+   },
+   "Bluetooth": {
+    "go": "bluetooth-priv"
+   }
+  }
+ }
+}
