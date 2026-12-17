@@ -1,0 +1,306 @@
+{
+ "telas": {
+  "locservices": {
+   "title": "Location Services",
+   "de": [
+    "privacy",
+    "Location Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "tog": 1
+      }
+     ],
+     "f": "Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and cell tower locations to determine your approximate location. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Location Alerts"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location"
+      }
+     ],
+     "f": "This iPhone is being used for location sharing."
+    },
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "v": "While Using"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "While Using"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "While Using"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "v": "While Using"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps",
+       "v": "While Using"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "While Using"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "While Using"
+      },
+      {
+       "l": "Safari Websites",
+       "ic": "safari",
+       "v": "Ask"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "v": "While Using"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "Always",
+       "go": "loc-weather"
+      },
+      {
+       "l": "System Services",
+       "ic": "settings",
+       "go": "systemservices"
+      }
+     ]
+    }
+   ]
+  },
+  "sigloc": {
+   "title": "Significant Locations & Routes",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Significant Locations & Routes",
+       "tog": 1
+      }
+     ],
+     "f": "Allow your iPhone and other iCloud-connected devices to learn places significant to you, as well as routes you take often, to provide useful location-related information in Maps, Calendar, Photos, and more. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "h": "Summary",
+     "rows": [
+      {
+       "l": "Home",
+       "v": "214 Records"
+      },
+      {
+       "l": "Church",
+       "v": "52 Records"
+      },
+      {
+       "l": "Grocery Store",
+       "v": "47 Records"
+      },
+      {
+       "l": "Doctor's Office",
+       "v": "9 Records"
+      }
+     ],
+     "l": "Summary"
+    },
+    {
+     "rows": [
+      {
+       "l": "Clear History",
+       "red": 1
+      }
+     ]
+    }
+   ],
+   "de": [
+    "systemservices",
+    "Significant Locations & Routes"
+   ]
+  },
+  "systemservices": {
+   "title": "System Services",
+   "de": [
+    "locservices",
+    "System Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Alerts & Shortcuts Automations",
+       "tog": 1
+      },
+      {
+       "l": "Apple Pay Merchant Identification",
+       "tog": 1
+      },
+      {
+       "l": "Cell Network Search",
+       "tog": 1
+      },
+      {
+       "l": "Compass Calibration",
+       "tog": 1
+      },
+      {
+       "l": "Device Management",
+       "tog": 1
+      },
+      {
+       "l": "Emergency Calls & SOS",
+       "tog": 1
+      },
+      {
+       "l": "Find My iPhone",
+       "tog": 1
+      },
+      {
+       "l": "HomeKit",
+       "tog": 1
+      },
+      {
+       "l": "Motion Calibration & Distance",
+       "tog": 1
+      },
+      {
+       "l": "Networking & Wireless",
+       "tog": 1
+      },
+      {
+       "l": "Satellite Connection",
+       "tog": 1
+      },
+      {
+       "l": "Setting Time Zone",
+       "tog": 1
+      },
+      {
+       "l": "Share My Location",
+       "tog": 1
+      },
+      {
+       "l": "Suggestions & Search",
+       "tog": 1
+      },
+      {
+       "l": "System Customization",
+       "tog": 1
+      },
+      {
+       "l": "Wi-Fi Calling",
+       "tog": 1
+      },
+      {
+       "l": "Significant Locations & Routes",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Product Improvement",
+     "rows": [
+      {
+       "l": "iPhone Analytics",
+       "tog": 1
+      },
+      {
+       "l": "Routing & Traffic",
+       "tog": 1
+      },
+      {
+       "l": "Improve Maps",
+       "tog": 1
+      }
+     ],
+     "f": "Allow Apple to use your frequent location information to improve Maps. <a>About Improve Maps &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Status Bar Icon",
+       "tog": 0
+      }
+     ],
+     "f": "Show the Location Services icon in the status bar when the services above request your location."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "pile1": {
+   "titulo": "Pile 1",
+   "emo": "🔕",
+   "corpo": "<b>Safe to turn OFF</b><br>Your phone works the same",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "pile2": {
+   "titulo": "Pile 2",
+   "emo": "🚑",
+   "corpo": "<b>Leave these ON</b><br>They help in an emergency",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "pile3": {
+   "titulo": "Pile 3",
+   "emo": "🤔",
+   "corpo": "<b>It depends on you</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "arrow": {
+   "titulo": "The little arrow",
+   "emo": "➤",
+   "corpo": "Next to the time:<br><b>a system service just checked where you are</b>",
+   "rod": "Settings › Privacy & Security › Location Services › System Services › Status Bar Icon",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "System Services, sorted",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "OFF",
+     "Merchant ID · Suggestions & Search · Significant Locations · iPhone Analytics · Routing & Traffic · Improve Maps"
+    ],
+    [
+     "KEEP ON",
+     "Emergency Calls & SOS · Find My iPhone · Satellite · Wi-Fi Calling · Time Zone · Compass & Motion"
+    ],
+    [
+     "YOUR CHOICE",
+     "Share My Location · HomeKit · Alerts & Shortcuts"
+    ],
+    [
+     "TURN ON",
+     "Status Bar Icon"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Do pile 1 tonight"
+  }
+ }
+}
