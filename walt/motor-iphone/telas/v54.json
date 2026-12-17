@@ -1,0 +1,827 @@
+{
+ "telas": {
+  "locservices": {
+   "title": "Location Services",
+   "de": [
+    "privacy",
+    "Location Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "tog": 1
+      }
+     ],
+     "f": "Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and cell tower locations to determine your approximate location. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Location Alerts"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location"
+      }
+     ],
+     "f": "This iPhone is being used for location sharing."
+    },
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "v": "While Using"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "While Using"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "While Using"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "v": "While Using"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps",
+       "v": "While Using"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "While Using"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "While Using"
+      },
+      {
+       "l": "Safari Websites",
+       "ic": "safari",
+       "v": "Ask"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "v": "While Using"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "Always"
+      },
+      {
+       "l": "System Services",
+       "ic": "settings",
+       "go": "systemservices"
+      }
+     ]
+    }
+   ]
+  },
+  "findmypeople": {
+   "app": "Find My",
+   "nonav": true,
+   "cstyle": "padding-top:0",
+   "html": "<div style=\"position:relative;height:1050px;overflow:hidden;background:#1f2630\"><svg width=\"1170\" height=\"1050\" style=\"position:absolute;left:0;top:0\"><g stroke=\"#3b4656\" stroke-width=\"22\" fill=\"none\"><path d=\"M-20 260 C300 230 700 330 1200 280\"/><path d=\"M-20 620 L1200 560\"/><path d=\"M260 -20 L330 1050\"/><path d=\"M820 -20 C760 300 900 600 860 1050\"/></g><g stroke=\"#2f3846\" stroke-width=\"10\" fill=\"none\"><path d=\"M-20 430 L1200 450\"/><path d=\"M560 -20 L600 1050\"/><path d=\"M-20 820 L1200 760\"/></g><path d=\"M640 120 h260 v120 h-260z\" fill=\"#24402f\"/><path d=\"M80 700 h180 v90 h-180z\" fill=\"#24402f\"/></svg><div style=\"position:absolute;left:340px;top:330px;width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9fb6d6,#5c7598);border:6px solid #fff;font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">DM</div><div style=\"position:absolute;left:760px;top:520px;width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);border:6px solid #fff;font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">MH</div></div><div style=\"position:relative;margin-top:-60px;border-radius:70px 70px 0 0;background:#1C1C1E;padding:24px 0 500px\"><div style=\"width:120px;height:14px;border-radius:7px;background:#48484A;margin:0 auto 30px\"></div><div style=\"display:flex;justify-content:space-between;align-items:center;padding:0 50px 20px\"><span style=\"font:700 76px Inter;color:#fff\">People</span><span class=\"glass\" style=\"width:110px;height:110px;border-radius:55px;display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M10 3v14M3 10h14\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></span></div><div data-l=\"Mary Harper\" style=\"position:relative;display:flex;align-items:center;gap:36px;padding:30px 50px;border-bottom:2px solid #38383A\"><span style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center;flex:none\">MH</span><div style=\"flex:1\"><div style=\"font:600 50px Inter;color:#fff\">Mary Harper</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:4px\">Columbus, OH · Now</div></div><div style=\"font:400 40px Inter;color:#8E8E93\">2 mi</div></div><div data-l=\"Dave Miller\" data-go=\"findmyperson\" style=\"position:relative;display:flex;align-items:center;gap:36px;padding:30px 50px;border-bottom:2px solid #38383A\"><span style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9fb6d6,#5c7598);font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center;flex:none\">DM</span><div style=\"flex:1\"><div style=\"font:600 50px Inter;color:#fff\">Dave Miller</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:4px\">Tampa, FL · 2 hr ago</div></div><div style=\"font:400 40px Inter;color:#8E8E93\">960 mi</div></div><div data-l=\"Tom Becker\" style=\"position:relative;display:flex;align-items:center;gap:36px;padding:30px 50px;border-bottom:2px solid #38383A\"><span style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9fd6b0,#4f8f6a);font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center;flex:none\">TB</span><div style=\"flex:1\"><div style=\"font:600 50px Inter;color:#fff\">Tom Becker</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:4px\">No location found</div></div><div style=\"font:400 40px Inter;color:#8E8E93\"></div></div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(rgba(0,0,0,0),#000 35%);z-index:8\"></div><div style=\"position:absolute;left:60px;right:60px;bottom:80px;height:190px;border-radius:95px;background:rgba(48,48,52,.95);border:2px solid rgba(255,255,255,.1);z-index:9;display:flex;justify-content:space-around;align-items:center\"><div data-l=\"People\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;background:rgba(255,255,255,.1);\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#0A84FF\"><circle cx=\"9\" cy=\"8\" r=\"3.4\"/><circle cx=\"16.5\" cy=\"9\" r=\"2.8\"/><path d=\"M2.5 19c.6-3.6 3.3-5.6 6.5-5.6s5.9 2 6.5 5.6zM15 13.6c3 0 5.4 1.7 6 5.4h-4\"/></svg><div style=\"font:600 32px Inter;color:#0A84FF;margin-top:4px\">People</div></div><div data-l=\"Devices\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><rect x=\"4\" y=\"3\" width=\"10\" height=\"17\" rx=\"2.4\"/><rect x=\"15.5\" y=\"9\" width=\"5.5\" height=\"11\" rx=\"1.6\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">Devices</div></div><div data-l=\"Items\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">Items</div></div><div data-l=\"Me\" style=\"text-align:center;width:220px;padding:14px 0;border-radius:80px;\"><svg width=\"70\" height=\"62\" viewBox=\"0 0 24 22\" fill=\"#fff\"><circle cx=\"12\" cy=\"8.5\" r=\"3.8\"/><path d=\"M4.5 20c.8-4.2 3.8-6.5 7.5-6.5s6.7 2.3 7.5 6.5z\"/></svg><div style=\"font:600 32px Inter;color:#fff;margin-top:4px\">Me</div></div></div>"
+  },
+  "findmyperson": {
+   "de": [
+    "findmypeople",
+    "Dave Miller"
+   ],
+   "title": "",
+   "navbg": "linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0))",
+   "cstyle": "padding-top:0;padding-bottom:40px",
+   "html": "<div style=\"position:relative;height:700px;overflow:hidden;background:#1f2630\"><svg width=\"1170\" height=\"700\" style=\"position:absolute;left:0;top:0\"><g stroke=\"#3b4656\" stroke-width=\"22\" fill=\"none\"><path d=\"M-20 260 C300 230 700 330 1200 280\"/><path d=\"M-20 620 L1200 560\"/><path d=\"M260 -20 L330 700\"/><path d=\"M820 -20 C760 300 900 600 860 700\"/></g><g stroke=\"#2f3846\" stroke-width=\"10\" fill=\"none\"><path d=\"M-20 430 L1200 450\"/><path d=\"M560 -20 L600 700\"/><path d=\"M-20 820 L1200 760\"/></g><path d=\"M640 120 h260 v120 h-260z\" fill=\"#24402f\"/><path d=\"M80 700 h180 v90 h-180z\" fill=\"#24402f\"/></svg><div style=\"position:absolute;left:340px;top:330px;width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9fb6d6,#5c7598);border:6px solid #fff;font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">DM</div><div style=\"position:absolute;left:760px;top:520px;width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);border:6px solid #fff;font:600 44px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">MH</div></div><div style=\"position:relative;margin-top:-60px;border-radius:70px 70px 0 0;background:#000;padding:24px 0 30px\"><div style=\"width:120px;height:14px;border-radius:7px;background:#48484A;margin:0 auto 30px\"></div><div style=\"padding:0 60px\"><div style=\"font:700 76px Inter;color:#fff\">Dave Miller</div><div style=\"font:400 44px Inter;color:#8E8E93;margin-top:8px\">Tampa, FL · 2 hr ago</div></div><div style=\"display:flex;gap:30px;padding:46px 48px 0\"><div style=\"flex:1;height:190px;border-radius:50px;background:#1C1C1E;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px\"><svg width=\"66\" height=\"66\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"8.5\" r=\"3.8\" fill=\"#0A84FF\"/><path d=\"M4.5 20c.8-4.2 3.8-6.5 7.5-6.5s6.7 2.3 7.5 6.5z\" fill=\"#0A84FF\"/></svg><span style=\"font:600 40px Inter;color:#0A84FF\">Contact</span></div><div style=\"flex:1;height:190px;border-radius:50px;background:#1C1C1E;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px\"><svg width=\"66\" height=\"66\" viewBox=\"0 0 24 24\"><path d=\"M12 2l9 9-9 9-9-9z\" fill=\"#0A84FF\"/><path d=\"M9 14v-3h5M12 8.5l2.5 2.5-2.5 2.5\" stroke=\"#fff\" stroke-width=\"1.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><span style=\"font:600 40px Inter;color:#0A84FF\">Directions</span></div></div></div><div class=\"gap\" style=\"height:60px\"></div>",
+   "groups": [
+    {
+     "h": "Notifications",
+     "rows": [
+      {
+       "l": "Add",
+       "blue": 1
+      }
+     ],
+     "f": "Get notified when Dave arrives at or leaves a place."
+    },
+    {
+     "rows": [
+      {
+       "l": "Add Dave to Favorites",
+       "blue": 1
+      },
+      {
+       "l": "Edit Location Name",
+       "blue": 1
+      },
+      {
+       "l": "Hide Location",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Stop Sharing My Location",
+       "red": 1
+      },
+      {
+       "l": "Remove Dave Miller",
+       "red": 1
+      }
+     ]
+    }
+   ]
+  },
+  "acct": {
+   "title": "Apple Account",
+   "acct": true,
+   "de": [
+    "settings",
+    "Walt Harper"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Personal Information",
+       "ic": "person"
+      },
+      {
+       "l": "Sign-In & Security",
+       "ic": "key",
+       "go": "signin"
+      },
+      {
+       "l": "Payment & Shipping",
+       "ic": "card",
+       "v": "Visa"
+      },
+      {
+       "l": "Subscriptions",
+       "ic": "subs",
+       "go": "subs"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "v": "50 GB",
+       "go": "icloud"
+      },
+      {
+       "l": "Family",
+       "ic": "family",
+       "v": "Set Up"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "go": "findmy"
+      },
+      {
+       "l": "Media & Purchases",
+       "ic": "media"
+      },
+      {
+       "l": "Sign in with Apple",
+       "ic": "siwa"
+      }
+     ]
+    },
+    {
+     "h": "Devices",
+     "rows": [
+      {
+       "l": "Walt's iPhone",
+       "ic": "iphone",
+       "sub": "This iPhone 17"
+      },
+      {
+       "l": "Walt's iPad",
+       "ic": "L:iPad:#48484A",
+       "sub": "iPad Air"
+      },
+      {
+       "l": "MacBook Air",
+       "ic": "L:Mac:#48484A",
+       "sub": "MacBook Air 13″"
+      },
+      {
+       "l": "Old iPhone",
+       "ic": "iphone",
+       "sub": "iPhone 11",
+       "go": "device"
+      },
+      {
+       "l": "DESKTOP-7K2",
+       "ic": "L:PC:#48484A",
+       "sub": "Windows"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Sign Out",
+       "red": 1,
+       "ctr": 1
+      }
+     ]
+    }
+   ]
+  },
+  "signin": {
+   "title": "Sign-In & Security",
+   "de": [
+    "acct",
+    "Sign-In & Security"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Email & Phone Numbers",
+       "noic": 1,
+       "sub": "walt@example.com"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Change Password",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Account Security",
+     "rows": [
+      {
+       "l": "Two-Factor Authentication",
+       "v": "On"
+      },
+      {
+       "l": "Recovery Contacts",
+       "go": "recovery"
+      },
+      {
+       "l": "Legacy Contact",
+       "go": "legacy"
+      }
+     ],
+     "f": "A recovery contact can help you get back into your account if you forget your password."
+    },
+    {
+     "rows": [
+      {
+       "l": "Sign in with Apple"
+      }
+     ]
+    }
+   ]
+  },
+  "safetycheck": {
+   "title": "",
+   "de": [
+    "privacy",
+    "Safety Check"
+   ],
+   "navR": "Quick Exit",
+   "html": "<div style=\"text-align:center;padding:0 90px\"><img src=\"icones/safetycheck.png\" style=\"width:180px;height:180px;border-radius:40px\"><div style=\"font:700 80px Inter;color:#fff;margin-top:36px\">Safety Check</div><div style=\"font:400 46px Inter;color:#8E8E93;line-height:1.35;margin-top:20px\">If your personal safety is at risk, you can use Safety Check to quickly stop sharing your information, or to review and update sharing with individual people and apps.</div></div><div class=\"gap\"></div><div class=\"grp\" data-l=\"Emergency Reset\" style=\"padding:50px 150px 54px 56px;position:relative\"><div style=\"font:600 54px Inter;color:#fff\">Emergency Reset</div><div style=\"font:400 42px Inter;color:#8E8E93;line-height:1.32;margin-top:14px\">Immediately reset access for all people and apps, and review your account security.</div><svg style=\"position:absolute;right:58px;top:50%;margin-top:-17px\" width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"height:40px\"></div><div class=\"grp\" data-l=\"Manage Sharing & Access\" style=\"padding:50px 150px 54px 56px;position:relative\"><div style=\"font:600 54px Inter;color:#fff\">Manage Sharing & Access</div><div style=\"font:400 42px Inter;color:#8E8E93;line-height:1.32;margin-top:14px\">Customize which people and apps can access your information, and review your account security.</div><svg style=\"position:absolute;right:58px;top:50%;margin-top:-17px\" width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"height:40px\"></div>",
+   "groups": [
+    {
+     "f": "<a>About Safety Check…</a>",
+     "rows": []
+    }
+   ]
+  },
+  "sharingpeople": {
+   "title": "Sharing with People",
+   "de": [
+    "safetycheck",
+    "Manage Sharing & Access"
+   ],
+   "intro": "Select people to review what you share with them.",
+   "over": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:360px;background:linear-gradient(rgba(0,0,0,0),#000 40%)\"></div><div class=\"btnb\" data-l=\"Continue\" style=\"position:absolute;left:84px;right:84px;bottom:100px;text-align:center;height:150px;line-height:150px;border-radius:75px\">Continue</div>",
+   "groups": [
+    {
+     "h": "People",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "av": "MH",
+       "sub": "Location, Shared Album",
+       "ck": 0
+      },
+      {
+       "l": "Dave Miller",
+       "av": "DM",
+       "sub": "Location",
+       "ck": 0
+      },
+      {
+       "l": "Karen (Church Trip)",
+       "av": "KC",
+       "sub": "Shared Album",
+       "ck": 0
+      },
+      {
+       "l": "Tom Becker",
+       "av": "TB",
+       "sub": "Calendar, Notes",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Apps",
+     "l": "Apps",
+     "rows": [
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "sub": "Location"
+      },
+      {
+       "l": "Puzzle Cards",
+       "ic": "L:PC:#FF9F0A",
+       "sub": "Photos, Camera"
+      },
+      {
+       "l": "Chatter",
+       "ic": "L:CH:#5E5CE6",
+       "sub": "Camera, Microphone, Photos"
+      },
+      {
+       "l": "Coupons Plus",
+       "ic": "L:C+:#E5484D",
+       "sub": "Location, Photos"
+      }
+     ],
+     "f": "Apps can access this information only with your permission."
+    }
+   ]
+  },
+  "vpndm": {
+   "title": "VPN & Device Management",
+   "de": [
+    "general",
+    "VPN & Device Management"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "VPN",
+       "v": "Not Connected"
+      }
+     ]
+    },
+    {
+     "h": "Configuration Profile",
+     "rows": [
+      {
+       "l": "Profile",
+       "sub": "Phone Helper Service",
+       "ic": "settings"
+      }
+     ]
+    }
+   ]
+  },
+  "msgsettings": {
+   "title": "Messages",
+   "de": [
+    "apps",
+    "Messages"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "iMessage",
+       "tog": 1
+      },
+      {
+       "l": "Send & Receive",
+       "v": "2 Addresses"
+      },
+      {
+       "l": "Text Message Forwarding",
+       "go": "msgfwd"
+      }
+     ]
+    }
+   ]
+  },
+  "msgfwd": {
+   "title": "Text Message Forwarding",
+   "de": [
+    "msgsettings",
+    "Text Message Forwarding"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt's iPad",
+       "tog": 1
+      },
+      {
+       "l": "DESKTOP-7K2",
+       "tog": 1
+      }
+     ],
+     "f": "Allow these devices to send and receive text messages from this iPhone."
+    }
+   ]
+  },
+  "bluetooth": {
+   "title": "Bluetooth",
+   "de": [
+    "settings",
+    "Bluetooth"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Bluetooth",
+       "tog": 1
+      }
+     ],
+     "f": "This iPhone is discoverable as “Walt's iPhone” while Bluetooth Settings is open."
+    },
+    {
+     "h": "My Devices",
+     "rows": [
+      {
+       "l": "Walt's Hearing Aids",
+       "v": "Connected"
+      },
+      {
+       "l": "Ford Truck",
+       "v": "Not Connected"
+      },
+      {
+       "l": "Kitchen Speaker",
+       "v": "Not Connected"
+      },
+      {
+       "l": "Unknown Accessory",
+       "v": "Not Connected"
+      }
+     ]
+    }
+   ]
+  },
+  "battery": {
+   "title": "Battery",
+   "de": [
+    "settings",
+    "Battery"
+   ],
+   "hero": {
+    "ic": "battery",
+    "t": "Battery",
+    "d": "View battery usage and activity, check battery health, and manage power settings."
+   },
+   "html": "<div class=\"grp\" style=\"padding:44px 48px\"><div style=\"display:flex;align-items:baseline;gap:24px\"><span style=\"font:700 110px Inter;letter-spacing:-2px\">82%</span><span style=\"font:400 42px Inter;color:#8E8E93\">Last charged to 100% · 6:40 AM</span></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Power Mode",
+       "go": "powermode"
+      },
+      {
+       "l": "Battery Health & Charging"
+      }
+     ]
+    },
+    {
+     "h": "Insights and Suggestions",
+     "l": "Insights",
+     "rows": [
+      {
+       "l": "Display Brightness",
+       "sub": "Turn on Auto-Brightness to save battery"
+      }
+     ]
+    },
+    {
+     "h": "Daily Usage",
+     "l": "Daily Usage",
+     "f": "<div style=\"margin:0 -48px;background:#1C1C1E;border-radius:63px;padding:44px 48px 36px\"><div style=\"display:flex;justify-content:space-between;font:400 40px Inter;color:#C7C7CC\"><span>Last 7 Days</span><span>Average 64%</span></div><div style=\"position:relative;height:420px;margin-top:30px;border-bottom:2px solid #48484A\"><div style=\"position:absolute;left:0;right:110px;top:0;border-top:2px dashed #3A3A3C\"></div><div style=\"position:absolute;right:0;top:-24px;font:400 32px Inter;color:#8E8E93\">100%</div><div style=\"position:absolute;left:0;right:110px;top:210px;border-top:2px dashed #3A3A3C\"></div><div style=\"position:absolute;right:0;top:186px;font:400 32px Inter;color:#8E8E93\">50%</div><div style=\"position:absolute;left:20px;right:140px;bottom:0;top:0;display:flex;justify-content:space-between;align-items:flex-end\"><div style=\"width:72px;height:260px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:294px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:231px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:370px;border-radius:14px 14px 4px 4px;background:#30D158\"></div><div style=\"width:72px;height:277px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:202px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:311px;border-radius:14px 14px 4px 4px;background:#34C759\"></div></div></div><div style=\"display:flex;justify-content:space-between;padding:14px 140px 0 20px;font:500 34px Inter;color:#8E8E93\"><span style=\"width:72px;text-align:center\">M</span><span style=\"width:72px;text-align:center\">T</span><span style=\"width:72px;text-align:center\">W</span><span style=\"width:72px;text-align:center\">T</span><span style=\"width:72px;text-align:center\">F</span><span style=\"width:72px;text-align:center\">S</span><span style=\"width:72px;text-align:center\">S</span></div></div>"
+    },
+    {
+     "rows": [
+      {
+       "l": "View All Battery Usage",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Battery Usage",
+     "l": "Battery Usage",
+     "rows": [
+      {
+       "l": "Facebook",
+       "ic": "L:FB:#5E5CE7",
+       "v": "24%",
+       "nochev": 1
+      },
+      {
+       "l": "Home & Lock Screen",
+       "ic": "homescreen",
+       "v": "15%",
+       "nochev": 1
+      },
+      {
+       "l": "Solitaire",
+       "ic": "L:SO:#16A34B",
+       "v": "12%",
+       "nochev": 1
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "9%",
+       "nochev": 1
+      },
+      {
+       "l": "Safari",
+       "ic": "safari",
+       "v": "7%",
+       "nochev": 1
+      },
+      {
+       "l": "Daily Deals",
+       "ic": "L:DD:#F59E0C",
+       "v": "6%",
+       "nochev": 1
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "4%",
+       "nochev": 1
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "v": "3%",
+       "nochev": 1
+      }
+     ],
+     "f": "Shows proportion of battery used by each app in the last 7 days."
+    }
+   ]
+  },
+  "cellular": {
+   "title": "Cellular",
+   "de": [
+    "settings",
+    "Cellular"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Cellular Data",
+       "tog": 1
+      },
+      {
+       "l": "Cellular Data Options",
+       "v": "Roaming On",
+       "go": "cellopts"
+      },
+      {
+       "l": "Personal Hotspot",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Cellular Data",
+     "l": "Current Period",
+     "rows": [
+      {
+       "l": "Current Period",
+       "v": "14.6 GB",
+       "nochev": 1
+      },
+      {
+       "l": "Current Period Roaming",
+       "v": "0 bytes",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "TV",
+       "sub": "6.2 GB",
+       "tog": 1
+      },
+      {
+       "l": "Music",
+       "sub": "2.4 GB",
+       "tog": 1
+      },
+      {
+       "l": "Photos",
+       "sub": "1.9 GB",
+       "tog": 1
+      },
+      {
+       "l": "Safari",
+       "sub": "1.1 GB",
+       "tog": 1
+      },
+      {
+       "l": "Maps",
+       "sub": "640 MB",
+       "tog": 1
+      },
+      {
+       "l": "Messages",
+       "sub": "410 MB",
+       "tog": 1
+      },
+      {
+       "l": "Weather",
+       "sub": "88 MB",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud Drive",
+       "tog": 1
+      }
+     ],
+     "f": "When not connected to Wi-Fi, use cellular network to transfer documents and data."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "dot": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "html": "<div style='position:absolute;left:160px;right:160px;top:520px;height:380px;border-radius:190px;background:#000;border:14px solid #2c2c2e'><div style='position:absolute;left:120px;top:110px;font:600 130px Inter;color:#fff'>9:41</div><div style='position:absolute;left:600px;top:100px;width:420px;height:150px;border-radius:75px;background:#111'></div><div style='position:absolute;left:1070px;top:140px;width:70px;height:70px;border-radius:35px;background:#FF9500;box-shadow:0 0 0 22px rgba(255,149,0,.25)'></div></div><div style='position:absolute;left:0;right:0;top:1060px;text-align:center;font:800 120px Inter;color:#FF9F0A'>Orange dot</div><div style='position:absolute;left:0;right:0;top:1230px;text-align:center;font:500 80px Inter;color:#fff'>= the microphone is on</div>"
+  },
+  "ccdot": {
+   "titulo": "Who is using it?",
+   "emo": "🎙️",
+   "corpo": "Swipe down from the <b>top right</b>.<br>Control Center shows the app:<br><b style='color:#FF9F0A'>Microphone · Phone Helper</b>",
+   "rod": "Don't know the app? Delete it.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "airtag": {
+   "titulo": "Item Found Moving With You",
+   "emo": "📍",
+   "corpo": "An unknown tracker is <b>traveling with you</b>.<br>Tap the alert → <b>Play Sound</b>.<br>Check your bag, coat, and car.",
+   "rod": "Feel unsafe? Call the police, and bring the phone.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "apps": {
+   "titulo": "An app you didn't install?",
+   "emo": "📱",
+   "corpo": "Swipe left to the <b>App Library</b>.<br>Look for boring names:<br><b>System Service · Phone Helper</b>",
+   "rod": "Didn't put it there? Press and hold → Delete App",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "msgs": {
+   "tipo": "msgs",
+   "titulo": "Codes you didn't ask for",
+   "tag": "EXAMPLE",
+   "msgs": [
+    {
+     "de": "Text Message",
+     "txt": "Your Apple Account code is: 482 913. Don't share it with anyone."
+    },
+    {
+     "de": "Mail · Apple",
+     "txt": "Password reset requested for your Apple Account."
+    }
+   ],
+   "rod": "Never share the code. Change your password.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "15 signs someone is tracking you",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "A dot you didn't turn on",
+     "orange / green"
+    ],
+    [
+     "Location: Always",
+     "While Using"
+    ],
+    [
+     "Share My Location",
+     "Find My › People"
+    ],
+    [
+     "Item Found Moving With You",
+     "Play Sound"
+    ],
+    [
+     "A device you don't own",
+     "Remove from Account"
+    ],
+    [
+     "A phone number not yours",
+     "Sign-In & Security"
+    ],
+    [
+     "A profile you didn't install",
+     "VPN & Device Management"
+    ],
+    [
+     "Texts forwarded",
+     "Text Message Forwarding"
+    ],
+    [
+     "Unknown Bluetooth",
+     "Forget This Device"
+    ],
+    [
+     "An app you didn't install",
+     "App Library"
+    ],
+    [
+     "Battery draining fast",
+     "Settings › Battery"
+    ],
+    [
+     "Codes you didn't ask for",
+     "never share"
+    ],
+    [
+     "Data you didn't use",
+     "Settings › Cellular"
+    ],
+    [
+     "Sharing you didn't set up",
+     "Safety Check"
+    ],
+    [
+     "Apps with your camera, photos",
+     "Safety Check"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Tonight: open Safety Check"
+  }
+ },
+ "remendos": {
+  "general": {
+   "VPN & Device Management": {
+    "go": "vpndm"
+   }
+  },
+  "apps": {
+   "Messages": {
+    "go": "msgsettings"
+   }
+  },
+  "privacy": {
+   "Safety Check": {
+    "go": "safetycheck"
+   }
+  },
+  "locservices": {}
+ }
+}
