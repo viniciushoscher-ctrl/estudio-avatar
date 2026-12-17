@@ -74,8 +74,15 @@ jobs:
           N=$(echo "${{ inputs.linhas }}" | wc -w)
           if [ "$N" -gt 0 ] && [ "$N" -le "${{ matrix.parte }}" ]; then echo "nada nesta parte"; exit 0; fi
           PARTES=12; [ "$N" -gt 0 ] && [ "$N" -lt 12 ] && PARTES=$N
-          LINHAS="${{ inputs.linhas }}" TAKES=${{ inputs.linhas && 16 || 8 }} SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
-            python motor/voz_hiroshi.py "walt/video$V/roteiro.txt" saida --parte ${{ matrix.parte }} --partes $PARTES
+          # o Hugging Face devolve 429 quando muitas partes pedem o modelo juntas:
+          # 1a tentativa usa só o cache; depois tenta online, esperando mais a cada vez
+          for TENTA in 1 2 3 4 5; do
+            OFF=0; [ "$TENTA" = 1 ] && [ -d ~/.cache/huggingface/hub ] && OFF=1
+            if HF_HUB_OFFLINE=$OFF LINHAS="${{ inputs.linhas }}" TAKES=${{ inputs.linhas && 16 || 8 }} SIM_REF=vozes/walt-aprovada-longa.wav SIM_MIN=0.74 ALVO_HZ=145.4 CLIPES=1 VOZ=walt-c VOZ_MISTURA=walt-b:0.5 \
+              python motor/voz_hiroshi.py "walt/video$V/roteiro.txt" saida --parte ${{ matrix.parte }} --partes $PARTES; then break; fi
+            [ "$TENTA" = 5 ] && exit 1
+            echo "tentativa $TENTA falhou; esperando $((TENTA*45 + RANDOM % 60)) s"; sleep $((TENTA*45 + RANDOM % 60))
+          done
       - name: Tom -0,7 e ritmo 0,88 (rubberband, formantes preservados)
         run: |
           shopt -s nullglob
