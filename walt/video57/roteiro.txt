@@ -1,0 +1,55 @@
+[w: fala-1545] A free flashlight app on your phone may be able to see every picture you've ever taken. Every grandchild, every doctor's letter you photographed.
+[w: fala-1546] Not because it's hacking you. Because one day, years ago, a box popped up, and you tapped Allow.
+[w: fala-1547] Today I'll show you six privacy settings that sound boring, and turn out to be a little scary. And how to fix each one.
+[w: fala-1548] Stay for number five. Your phone may be telling strangers nearby that you're close, and you'd never know.
+[a: root] [p: #1  Apps that see all your photos] Number one. Open Settings. That's the gray icon with the gear. Tap Privacy and Security, then Photos.
+[a: go photos] Look at the right side. Full Access means the app can see every single photo and video on your phone. Thousands of them.
+[a: go photosapp] Tap any app that says Full Access. A photo printing app? Pick Limited Access, and choose only the pictures you want to print.
+[a: check Limited Access] Anything that doesn't need your pictures at all? Pick None.
+[a: hl Edit Selected Photos] With Limited Access, the app only sees the pictures you hand it. Like giving the print shop one envelope, instead of the whole shoebox.
+[p: Settings › Privacy & Security › Photos] Settings. Privacy and Security. Photos. Go down the whole list. Pause here.
+[pausa: 5] Take your time. I'll wait.
+[w: fala-1549] Think about what's in your photo album. Your driver's license. Your prescriptions. Your grandkids' faces. That's worth five minutes.
+[a: root] [p: #2  Apps that copied your address book] Number two. Back to Privacy and Security, and tap Contacts.
+[a: go contacts] Full Access here means the app can read every name, phone number, address, and birthday in your phone. Your whole family.
+[a: go contactsapp] Tap an app with Full Access. A word game doesn't need your sister's address. Pick None.
+[a: check None] If an app needs one or two people, pick Limited Access, and choose just them.
+[p: Settings › Privacy & Security › Contacts] Settings. Privacy and Security. Contacts.
+[w: fala-1550] Your friends trusted you with their phone numbers. Not the word game.
+[w: fala-1551] [qr] All six of these, with a box to check for each, are in a workbook you print at home. Point your camera at this square.
+[w: fala-1552] Take your time with the camera. It's in the description too. Number three.
+[a: root] [p: #3  Apps that read what you copy] Number three. When you copy something, like a bank code or a password, other apps can ask to read it. In Settings, tap Apps.
+[a: go applist] Pick an app you don't fully trust, and tap it. Then tap Paste from Other Apps.
+[a: hl Coupon Hunter] Here's why this matters. Say you copy the code your bank texted you, and then open a coupon app. If that app is allowed to read what you copied, it can see your code.
+[a: go pasteperm] Pick Ask. Now the app has to ask you, every time, before it reads what you copied.
+[a: check Ask] Or pick Deny, and it can never peek. You can still paste things yourself, by pressing and holding.
+[p: Settings › Apps › the app › Paste from Other Apps] Settings. Apps. Pick the app. Paste from Other Apps. Ask.
+[a: root] [p: #4  Apps that map your house] Number four. Settings, Privacy and Security, Local Network.
+[a: go localnet] These apps can look around your home Wi-Fi, at your TV, your printer, your doorbell camera. That's a map of your house.
+[a: off Coupon Hunter] A coupon app on my home network? Off.
+[a: off Word Garden] A word game? Off. Leave on your TV, your printer, and your camera apps. They need it.
+[a: hl Doorbell Cam] If your TV app or your printer stops working after this, just come back and turn that one on again. Nothing is lost.
+[p: Settings › Privacy & Security › Local Network] Settings. Privacy and Security. Local Network.
+[w: fala-1553] [quadro] If you'd like these six on paper, they're in my workbook, The Phone Security Guide.
+[w: fala-1554] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
+[w: fala-1555] Now number five. The one I promised you at the start.
+[a: root] [p: #5  Discoverable by Others] In Settings, tap Privacy and Security, and scroll to Journaling Suggestions.
+[a: go journaling] This helps Apple's Journal app suggest things to write about. But look at this switch. Discoverable by Others.
+[a: off Discoverable by Others] When it's on, people nearby who have you in their contacts, and use these journaling suggestions, can be told that you were close by. Most folks don't keep a journal on their phone. Turn it off.
+[p: Settings › Privacy & Security › Journaling Suggestions › Discoverable by Others] Settings. Privacy and Security. Journaling Suggestions. Discoverable by Others. Off. Pause here.
+[pausa: 5] That's the scary one done.
+[a: off Prefer Suggestions with Others] And the switch below it, Prefer Suggestions with Others. If you don't use the Journal app, turn that off too.
+[w: fala-1556] Nothing was stolen. You just closed a door you didn't know was open.
+[a: root] [p: #6  See what apps really do] And number six. Not a switch to turn off. One to turn on. Privacy and Security, App Privacy Report.
+[a: go privacy] [a: hl App Privacy Report] Turn on App Privacy Report. After a few days, it shows you every time an app opened your photos, contacts, camera, microphone, or location. And which websites the apps talk to.
+[a: card report] It's like a security camera for your apps. If something looks wrong, you'll see it, and you can go back and change it.
+[p: Settings › Privacy & Security › App Privacy Report] Settings. Privacy and Security. App Privacy Report. Turn On.
+[a: card report] Check it once a month, with your coffee. Any app that touches your photos at three in the morning has some explaining to do.
+[w: fala-1557] That's all six. Your phone just got a lot less nosy.
+[a: card summary] [p: Recap  6 scary privacy settings] Here's the whole list. Take a picture of your screen.
+[a: reveal 2] Photos, Limited or None. Contacts, Limited or None.
+[a: reveal 4] Paste from Other Apps, Ask. Local Network, off for apps that don't need it.
+[a: reveal 6] Discoverable by Others, off. And App Privacy Report, on.
+[w: fala-1558] Do number one tonight. You'll be surprised who can see your pictures.
+[w: fala-1559] And tell me below. Which app had Full Access on your phone? I read every comment.
+[w: fala-1560] [end] Talk soon. I'm Walt. Take good care of yourself.
