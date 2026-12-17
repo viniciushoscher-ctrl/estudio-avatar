@@ -1,0 +1,74 @@
+[w: fala-1335] You squint at a text, you hang up on your daughter by accident, and your battery dies before supper. Sound familiar?
+[w: fala-1336] None of that is you. It's thirteen settings your iPhone came with, set for a twenty-five-year-old with perfect eyes.
+[w: fala-1337] Today we'll change all thirteen. Most take ten seconds. Nothing gets deleted, and you can always switch them back.
+[w: fala-1338] Stay with me to number eleven. It's the one that stops you from hanging up on people with your cheek.
+[a: root] [p: #1  Bold Text] Number one. Open Settings. That's the gray icon with the gear. Then tap Display and Brightness.
+[a: go display] Find Bold Text, and turn it on.
+[a: on Bold Text] Look at that. Every word on your phone just got thicker and easier to read. Messages, Mail, Settings. All of it.
+[p: Settings › Display & Brightness › Bold Text] Settings. Display and Brightness. Bold Text. On.
+[pausa: 5] Pause here, and turn it on with me.
+[a: hl Text Size] [p: #2  Text Size] Number two, on the same screen. Tap Text Size, and drag the slider to the right, one step at a time, until reading feels easy. Don't be shy.
+[p: Settings › Display & Brightness › Text Size] If you want it even bigger than the slider goes, there's a way. Settings. Accessibility. Display and Text Size. Larger Text. But try this slider first.
+[w: fala-1339] My rule is simple. If I need my reading glasses to read my phone, the text is too small.
+[a: go autolock] [p: #3  Auto-Lock] Number three. Still in Display and Brightness, tap Auto-Lock.
+[a: check 2 minutes] It's probably set to thirty seconds. That's why the screen goes dark while you're still reading a recipe. Pick two minutes.
+[p: Settings › Display & Brightness › Auto-Lock] Settings. Display and Brightness. Auto-Lock. Two minutes. Not Never. Never wastes the battery, and leaves the phone open.
+[a: root] [p: #4  Battery Percentage] Number four. Back to Settings, and tap Battery.
+[a: go battery] Turn on Battery Percentage. Now the little battery at the top shows a number, so you know if you have forty percent or four.
+[a: on Battery Percentage] There it is, up in the corner. No more guessing before a long drive.
+[a: go charging] [p: #5  Charge Limit] Number five, on newer iPhones. Tap Charging.
+[a: hl Charge Limit] Here you can tell the phone to stop at eighty percent. Batteries last more years if they aren't filled to the top every night.
+[a: check 80%] If one day of battery is plenty for you, pick eighty. If you're out all day, leave it at one hundred. Either is fine.
+[p: Settings › Battery › Charging] Settings. Battery. Charging. Pause here.
+[pausa: 5] Take your time.
+[w: fala-1340] Five down, eight to go. Here's where it starts getting good.
+[w: fala-1341] [qr] All thirteen, with a box to check for each one, are in a workbook you print at home. Point your camera at this square.
+[w: fala-1342] Take your time with the camera. It's in the description too. Number six.
+[a: root] [p: #6  Keyboard Haptic] Number six. In Settings, tap Sounds and Haptics, then Keyboard Feedback.
+[a: go keyfeedback] Turn on Haptic. Now the phone gives a tiny tap under your finger with every letter, so you know the key really went in.
+[a: on Haptic] It's like typing on a real keyboard again. Fewer typos, less going back.
+[p: Settings › Sounds & Haptics › Keyboard Feedback › Haptic] Settings. Sounds and Haptics. Keyboard Feedback. Haptic, on.
+[a: root] [p: #7  Screen Unknown Callers] Number seven. In Settings, scroll down to Apps, and tap Phone.
+[a: go phoneset] Find Screen Unknown Callers. Right now it says Never, so every stranger rings straight through.
+[a: check Ask Reason for Calling] Pick Ask Reason for Calling. Now your phone answers numbers you don't know, and asks who they are. You see their answer, and decide.
+[p: Settings › Apps › Phone › Screen Unknown Callers] Settings. Apps. Phone. Screen Unknown Callers. Ask Reason for Calling. Your family and friends in Contacts still ring right through.
+[a: hl Unknown Callers] Doctors' offices and pharmacies answer the question too. So you won't miss the call about your prescription.
+[pausa: 5] Pause here if you need to.
+[w: fala-1343] Real people say who they are. Robots usually just hang up. I love that one.
+[a: root] [p: #8  Ask to Join Networks] Number eight. Back in Settings, tap Wi-Fi.
+[a: go wifi] Scroll down to Ask to Join Networks, and tap it.
+[a: go askjoin] Pick Ask. Now your phone won't quietly connect to some free Wi-Fi at the airport. It asks you first.
+[a: check Ask] Your home Wi-Fi still connects on its own, like always.
+[a: root] [p: #9  AirDrop] Number nine. In Settings, tap General, then AirDrop.
+[a: go airdrop] AirDrop lets people nearby send pictures to your phone. Pick Contacts Only.
+[a: check Contacts Only] Now only people in your contacts can send you things. No surprise pictures from strangers on the bus.
+[p: Settings › General › AirDrop › Contacts Only] Settings. General. AirDrop. Contacts Only.
+[w: fala-1344] [quadro] If you'd like these thirteen on paper, they're in my workbook, The Phone Security Guide.
+[w: fala-1345] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
+[a: root] [p: #10  Medical ID] Number ten. In Settings, tap Emergency SOS, then Set Up Emergency Contacts in Health.
+[a: go medicalid] This is your Medical ID. Your medicines, your allergies, and who to call. Fill it in, and turn on Show When Locked.
+[a: on Show When Locked] Now a paramedic can see it from your lock screen, without your passcode. This one could save your life.
+[a: hl Medications] Take your time filling it in. Medications, allergies, blood type if you know it, and one or two emergency contacts. Tap Edit at the top right to start.
+[p: Settings › Emergency SOS › Medical ID › Show When Locked] Settings. Emergency SOS. Medical ID. Show When Locked. On. And Share During Emergency Call, on too.
+[w: fala-1346] Now number eleven. The one I promised you at the start.
+[a: root] [p: #11  Prevent Lock to End Call] In Settings, tap Accessibility, then Touch.
+[a: go touch] Find Prevent Lock to End Call.
+[a: on Prevent Lock to End Call] Turn it on. Now if your cheek or your hand presses the side button during a call, the call keeps going. No more hanging up on your sister.
+[p: Settings › Accessibility › Touch › Prevent Lock to End Call] Settings. Accessibility. Touch. Prevent Lock to End Call. On.
+[a: hl Shake to Undo] [p: #12  Shake to Undo] Number twelve, same screen. Shake to Undo. That's why a box pops up asking to Undo Typing when you walk with your phone. Turn it off.
+[a: off Shake to Undo] Gone. You can still undo with three fingers if you ever need to.
+[a: go backtap] [p: #13  Back Tap] And number thirteen. Scroll down on the same screen, and tap Back Tap.
+[a: go backtaplist] Tap Double Tap, and pick Screenshot. Now two taps on the back of your phone take a picture of the screen.
+[a: check Screenshot] No more pressing two buttons at the same time. Just tap, tap, with one finger.
+[p: Settings › Accessibility › Touch › Back Tap › Double Tap] Settings. Accessibility. Touch. Back Tap. Double Tap. Screenshot.
+[w: fala-1347] That's all thirteen. Your phone just started working for you, instead of the other way around.
+[a: card summary] [p: Recap  13 settings to change] Here are all thirteen. Take a picture of your screen.
+[a: reveal 3] Bold Text on. Text Size bigger. Auto-Lock, two minutes.
+[a: reveal 5] Battery Percentage on. Charge Limit, if you like.
+[a: reveal 7] Keyboard haptic on. Unknown callers, Ask Reason for Calling.
+[a: reveal 9] Ask to Join Networks, Ask. AirDrop, Contacts Only.
+[a: reveal 11] Medical ID on the lock screen. Prevent Lock to End Call.
+[a: reveal 13] Shake to Undo off. And Back Tap for screenshots.
+[w: fala-1348] Do number eleven tonight. Your family will thank you.
+[w: fala-1349] And tell me below. Which one made the biggest difference on your phone? I read every comment.
+[w: fala-1350] [end] Talk soon. I'm Walt. Take good care of yourself.
