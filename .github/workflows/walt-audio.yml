@@ -132,7 +132,13 @@ jobs:
           DS_BUILD_OPS=0 pip install -q resemble-enhance
       - if: steps.baixa.outcome == 'success'
         name: Resemble Enhance (CPU)
-        run: resemble-enhance bruto realcado --device cpu
+        run: |
+          # o clone do modelo no Hugging Face pode voltar 429 com muitas partes juntas
+          for TENTA in 1 2 3 4 5; do
+            resemble-enhance bruto realcado --device cpu && break
+            [ "$TENTA" = 5 ] && exit 1
+            S=$((TENTA*45 + RANDOM % 60)); echo "tentativa $TENTA falhou; esperando $S s"; sleep $S
+          done
       - if: steps.baixa.outcome == 'success'
         name: EQ leve, 48 kHz, -16 LUFS
         run: |
