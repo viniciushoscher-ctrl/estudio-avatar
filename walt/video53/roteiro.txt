@@ -1,0 +1,78 @@
+[w: fala-1425] So there's a brand new iPhone in your hands. Maybe it was under the tree. Maybe the grandkids set it up for you, and then went home.
+[w: fala-1426] Before you get comfortable, there are thirteen things to do in the first week. A few keep thieves out. A few just make life easier.
+[w: fala-1427] We'll do all thirteen together, slowly. You don't need to know anything about phones. Just follow my finger.
+[w: fala-1428] And stay for number thirteen. If you had an old iPhone, there's one thing almost everybody forgets to do with it.
+[a: root] [p: #1  Update the software] Number one. Open Settings. That's the gray icon with the gear. Tap General, then Software Update.
+[a: go swupdate] New phones often sit in a warehouse for months. If you see an update, tap Update Now, and let it finish while the phone charges.
+[a: hl Automatic Updates] Then tap Automatic Updates, and turn everything on. Now your phone fixes itself at night, while you sleep.
+Inside, you'll see Security Responses and System Files. Make sure that one is on too. It lets Apple patch an urgent security hole in minutes, without waiting for a big update.
+[p: Settings › General › Software Update] Settings. General. Software Update. Pause here if you see one.
+[a: root] [p: #2  Stolen Device Protection] Number two. The most important one. In Settings, tap Face ID and Passcode, and type your passcode.
+[a: go facepass] Scroll down to Stolen Device Protection. If it says Off, tap it, and turn it on.
+[a: go sdp] Now, if a thief watches you type your passcode and grabs your phone, he still can't change your password or empty your accounts. The phone wants your face.
+[a: on Stolen Device Protection] There. On. You'll barely notice it at home.
+[a: back] [a: hl Change Passcode] And while you're on this screen, a word about your passcode. If it's your birthday, your address, or one two three four five six, change it. Tap Change Passcode.
+Pick six numbers that mean something only to you. An old phone number, or a date nobody else would guess. A thief tries birthdays first.
+[a: go sdp] Now back to Stolen Device Protection for a second.
+[a: hl Away from Familiar Locations] Away from home, some big changes also make you wait an hour, and use your face twice. A thief doesn't have an hour. At home, at your familiar places, nothing changes.
+[p: Settings › Face ID & Passcode › Stolen Device Protection] Settings. Face ID and Passcode. Stolen Device Protection. On. Pause here.
+[pausa: 5] Take your time.
+[w: fala-1429] If you only do one thing from this video, do number two. I mean it.
+[a: root] [p: #3  Bigger text] Number three. In Settings, tap Display and Brightness. Turn on Bold Text.
+[a: go display] [a: on Bold Text] Then tap Text Size, and slide it to the right until reading is easy. Your new phone, your eyes.
+[a: hl Text Size] [p: Settings › Display & Brightness › Text Size] Settings. Display and Brightness. Bold Text, and Text Size. If you need it bigger still, there's Larger Text in Accessibility. I covered that one in another video.
+[a: root] [p: #4  iCloud Backup] Number four. Tap your name at the top of Settings. Then iCloud, then iCloud Backup.
+[a: go icloudbackup] Turn on Back Up This iPhone. Now every night, while it charges on Wi-Fi, your photos and contacts get copied somewhere safe.
+[a: on Back Up This iPhone] If you drop this phone in the lake, nothing is lost.
+[a: hl Back Up Now] Tap Back Up Now once, today, so you don't wait for tonight. Apple gives you five gigabytes free. If the phone says your iCloud is full, the next size up costs about a dollar a month in the US. For all your photos, that's money well spent.
+[p: Settings › your name › iCloud › iCloud Backup] Settings. Your name. iCloud. iCloud Backup. On.
+[w: fala-1430] Four down. Those four are the foundation. The rest is the furniture.
+[w: fala-1431] [qr] All thirteen, with a box to check for each one, are in a workbook you print at home. Point your camera at this square.
+[w: fala-1432] Take your time with the camera. It's in the description too. Number five.
+[a: root] [p: #5  Find My iPhone] Number five. Tap your name again, then Find My, then Find My iPhone.
+[a: go findmyiphone] Make sure Find My iPhone is on. And turn on Send Last Location. If the battery is about to die somewhere, the phone sends its location first.
+[a: on Send Last Location] Now you can find it from any computer, or from your family's phone.
+[a: hl Find My network] And leave Find My network on. That lets other people's iPhones nearby help find yours, even if it's turned off, without them ever knowing. It's private, and it works.
+[a: root] [p: #6  Medical ID] Number six. In Settings, tap Emergency SOS, then your Medical ID.
+[a: go medicalid] Add your medicines, allergies, and an emergency contact. Then turn on Show When Locked, so a paramedic can see it without your passcode.
+[a: on Show When Locked] This page could speak for you, on a day you can't.
+[a: back] [a: hl Call After Severe Crash] And on the Emergency SOS screen, look for Call After Severe Crash. Leave it on. If you're ever in a bad car accident and can't move, the phone calls 911 for you.
+[a: root] [p: #7  Recovery Contact] Number seven. Tap your name, then Sign-In and Security, then Recovery Contacts.
+[a: go recovery] Pick someone you trust. A son, a daughter, an old friend. If you ever forget your password, they can help you get back in.
+[a: hl Add Recovery Contact] They can't see your things. They just hold a spare key.
+[w: fala-1433] My daughter is my recovery contact. It took two minutes. Now I can't lock myself out of my own pictures.
+[w: fala-1434] [quadro] If you'd like these thirteen on paper, they're in my workbook, The Phone Security Guide.
+[w: fala-1435] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
+[a: root] [p: #8  Unknown callers] Number eight. In Settings, tap Apps, then Phone. Find Screen Unknown Callers.
+[a: go phoneset] Pick Ask Reason for Calling. Now strangers have to say who they are before your phone rings.
+[a: check Ask Reason for Calling] Your contacts still ring right through.
+[a: hl Live Voicemail] And leave Live Voicemail on, right below. When someone leaves you a message, you can read the words on the screen while they talk.
+[a: root] [p: #9  Action Button] Number nine. Your new phone has a button on the left side, above the volume. In Settings, tap Action Button.
+[a: go actionbutton] Swipe through the choices, and stop on Flashlight. Now a long press on that button turns on the light. In the dark driveway, that's a gift.
+[a: hl Flashlight] Some people pick Magnifier instead, for menus and small print. Your choice.
+[p: Settings › Action Button] Settings. Action Button. If your phone doesn't have this button, don't worry. Skip to number ten.
+[a: root] [p: #10  Charge limit] Number ten. In Settings, tap Battery, then Charging.
+[a: go charging] Set the limit to eighty percent, if one day of battery is enough for you. The battery stays healthy for more years.
+[a: check 80%] And back on the Battery screen, turn on Battery Percentage, so you always see the number.
+[a: root] [p: #11  Ask apps not to track] Number eleven. Settings, Privacy and Security, Tracking.
+[a: go tracking] Turn off Allow Apps to Request to Track. New apps get an automatic no, and you never see the question.
+[a: off Allow Apps to Request to Track] Done.
+[a: root] [p: #12  Show Previews] Number twelve. Settings, Notifications, Show Previews. Pick When Unlocked.
+[a: go previews] Now your messages don't show on the lock screen for anyone at the counter to read.
+[a: check When Unlocked] Only you see them, after the phone sees your face.
+[w: fala-1436] And a word about chargers. Use the cable that came with it, or a good brand. Cheap gas station chargers can damage a new battery.
+[w: fala-1437] And now, number thirteen. The one everybody forgets.
+[a: root] [p: #13  Remove your old iPhone] Tap your name at the top of Settings, and scroll down to your devices.
+[a: go olddevice] See your old phone still on the list? If it's going to a grandchild, a drawer, or a trade-in, tap it, and tap Remove from Account. Erase it first. I made a whole video about that.
+[a: hl Remove from Account] Now it can't get your messages, or codes meant for you.
+[w: fala-1438] Please don't sell or give away an old phone before you erase it. It still has your pictures, your messages, sometimes your bank.
+[p: Settings › your name › your old iPhone › Remove from Account] Settings. Your name. Your old iPhone. Remove from Account. Pause here.
+[pausa: 5] Only if that phone is leaving your hands.
+[w: fala-1439] That's all thirteen. Your new phone is safer than most phones in America tonight.
+[a: card summary] [p: Recap  First 13 things] Here's the whole list. Take a picture of your screen.
+[a: reveal 4] Update. Stolen Device Protection. Bigger text. iCloud Backup.
+[a: reveal 7] Find My with Last Location. Medical ID. A Recovery Contact.
+[a: reveal 10] Unknown callers. The Action Button. A charge limit.
+[a: reveal 13] No tracking. Private previews. And remove the old phone.
+[w: fala-1440] And tell me below. Which one did the grandkids forget? I read every comment.
+[w: fala-1441] [end] Merry Christmas, and talk soon. I'm Walt. Take good care of yourself.

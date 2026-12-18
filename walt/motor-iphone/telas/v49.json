@@ -1,0 +1,730 @@
+{
+ "telas": {
+  "analytics": {
+   "title": "Analytics & Improvements",
+   "de": [
+    "privacy",
+    "Analytics & Improvements"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Share iPhone Analytics",
+       "tog": 1,
+       "junto": [
+        "Share With App Developers"
+       ]
+      },
+      {
+       "l": "Share With App Developers",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services by automatically sending daily diagnostic and usage data. Data may include location information. <a>About Analytics &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Improve Safety Features",
+       "tog": 0
+      },
+      {
+       "l": "Improve Siri & Dictation",
+       "tog": 1
+      },
+      {
+       "l": "Improve AssistiveTouch",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share iCloud Analytics",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services, including Siri and other intelligent features, by allowing analytics of usage and data from your iCloud account."
+    },
+    {
+     "rows": [
+      {
+       "l": "Analytics Data"
+      }
+     ]
+    }
+   ]
+  },
+  "advertising": {
+   "title": "Apple Advertising",
+   "de": [
+    "privacy",
+    "Apple Advertising"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Personalized Ads",
+       "tog": 1
+      }
+     ],
+     "f": "Turning off Personalized Ads will limit Apple’s ability to deliver relevant ads to you. It may not decrease the number of ads you receive. <a>About Apple Advertising &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "View Ad Targeting Information"
+      }
+     ]
+    }
+   ]
+  },
+  "tracking": {
+   "title": "Tracking",
+   "de": [
+    "privacy",
+    "Tracking"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Allow Apps to Request to Track",
+       "tog": 1
+      }
+     ],
+     "f": "Allow apps to ask to track your activity across other companies’ apps and websites. When this is off, all new app tracking requests are automatically denied. <a>Learn more…</a>"
+    },
+    {
+     "l": "Apps that have asked",
+     "rows": [
+      {
+       "l": "Coupon Hub",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#2E9E5B",
+       "tog": 0
+      },
+      {
+       "l": "Daily Puzzles",
+       "ic": "L:DP:#5B6CFF",
+       "tog": 1
+      }
+     ],
+     "f": "Apps that have asked for permission to track your activity will appear here."
+    }
+   ]
+  },
+  "locservices": {
+   "title": "Location Services",
+   "de": [
+    "privacy",
+    "Location Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "tog": 1
+      }
+     ],
+     "f": "Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and cell tower locations to determine your approximate location. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Location Alerts"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location"
+      }
+     ],
+     "f": "This iPhone is being used for location sharing."
+    },
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "v": "While Using"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "While Using"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "While Using"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "v": "While Using"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps",
+       "v": "While Using"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "While Using"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "While Using"
+      },
+      {
+       "l": "Safari Websites",
+       "ic": "safari",
+       "v": "Ask"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "v": "While Using"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "Always",
+       "go": "loc-weather"
+      },
+      {
+       "l": "System Services",
+       "ic": "settings",
+       "go": "systemservices"
+      }
+     ]
+    }
+   ]
+  },
+  "systemservices": {
+   "title": "System Services",
+   "de": [
+    "locservices",
+    "System Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Alerts & Shortcuts Automations",
+       "tog": 1
+      },
+      {
+       "l": "Cell Network Search",
+       "tog": 1
+      },
+      {
+       "l": "Compass Calibration",
+       "tog": 1
+      },
+      {
+       "l": "Emergency Calls & SOS",
+       "tog": 1
+      },
+      {
+       "l": "Find My iPhone",
+       "tog": 1
+      },
+      {
+       "l": "HomeKit",
+       "tog": 1
+      },
+      {
+       "l": "Motion Calibration & Distance",
+       "tog": 1
+      },
+      {
+       "l": "Networking & Wireless",
+       "tog": 1
+      },
+      {
+       "l": "Setting Time Zone",
+       "tog": 1
+      },
+      {
+       "l": "Share My Location",
+       "tog": 1
+      },
+      {
+       "l": "System Customization",
+       "tog": 1
+      },
+      {
+       "l": "Significant Locations & Routes",
+       "v": "On",
+       "go": "sigloc"
+      }
+     ]
+    },
+    {
+     "h": "Product Improvement",
+     "rows": [
+      {
+       "l": "iPhone Analytics",
+       "tog": 1
+      },
+      {
+       "l": "Routing & Traffic",
+       "tog": 1
+      },
+      {
+       "l": "Improve Maps",
+       "tog": 0
+      }
+     ],
+     "f": "Allow Apple to use your frequent location information to improve Maps. <a>About Improve Maps &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Status Bar Icon",
+       "tog": 0
+      }
+     ],
+     "f": "Show the Location Services icon in the status bar when the services above request your location."
+    }
+   ]
+  },
+  "sigloc": {
+   "title": "Significant Locations & Routes",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Significant Locations & Routes",
+       "tog": 1
+      }
+     ],
+     "f": "Allow your iPhone and other iCloud-connected devices to learn places significant to you, as well as routes you take often, to provide useful location-related information in Maps, Calendar, Photos, and more. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "h": "Summary",
+     "rows": [
+      {
+       "l": "Home",
+       "v": "214 Records"
+      },
+      {
+       "l": "Church",
+       "v": "52 Records"
+      },
+      {
+       "l": "Grocery Store",
+       "v": "47 Records"
+      },
+      {
+       "l": "Doctor's Office",
+       "v": "9 Records"
+      }
+     ],
+     "l": "Summary"
+    },
+    {
+     "rows": [
+      {
+       "l": "Clear History",
+       "red": 1
+      }
+     ]
+    }
+   ],
+   "de": [
+    "systemservices",
+    "Significant Locations & Routes"
+   ]
+  },
+  "notifications": {
+   "title": "Notifications",
+   "de": [
+    "settings",
+    "Notifications"
+   ],
+   "hero": {
+    "ic": "notifications",
+    "t": "Notifications",
+    "d": "Choose how notifications appear on iPhone, and turn them on or off for each app."
+   },
+   "html": "<div class=\"hd\">Display As</div><div class=\"grp\" style=\"padding:44px 20px 40px;display:flex;justify-content:space-around\"><div data-l=\"Count\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><text x=\"80\" y=\"262\" font-family=\"Inter\" font-size=\"17\" fill=\"#C7C7CC\" text-anchor=\"middle\">3 Notifications</text></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">Count</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|Count\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"Stack\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"30\" y=\"236\" width=\"100\" height=\"10\" rx=\"5\" fill=\"#5A5A5E\"/><rect x=\"22\" y=\"196\" width=\"116\" height=\"36\" rx=\"10\" fill=\"#8E8E93\"/></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">Stack</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|Stack\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"List\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"18\" y=\"140\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"178\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"216\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"254\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">List</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|List\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div></div><div class=\"ft\">Choose how notifications appear on the Lock Screen.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Scheduled Summary",
+       "v": "Off"
+      },
+      {
+       "l": "Summarize Notifications",
+       "v": "On"
+      },
+      {
+       "l": "Show Previews",
+       "v": "Always",
+       "go": "previews"
+      },
+      {
+       "l": "Screen Sharing",
+       "v": "Notifications Off"
+      }
+     ]
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Announce Notifications",
+       "v": "On",
+       "go": "announce"
+      },
+      {
+       "l": "Siri Suggestions"
+      }
+     ]
+    },
+    {
+     "h": "Notification Style",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Hometown Bank",
+       "ic": "L:HB:#1F5FC2",
+       "sub": "Banners, Sounds",
+       "go": "appnotif"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Main Street Pharmacy",
+       "ic": "L:Rx:#E5484E",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Valley Family Practice",
+       "ic": "L:VF:#0F9D8B",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "sub": "Banners"
+      }
+     ]
+    }
+   ]
+  },
+  "previews": {
+   "title": "Show Previews",
+   "de": [
+    "notifications",
+    "Show Previews"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Always",
+       "ck": 1
+      },
+      {
+       "l": "When Unlocked",
+       "ck": 0,
+       "vk_on": {
+        "notifications|Show Previews": "When Unlocked"
+       }
+      },
+      {
+       "l": "Never",
+       "ck": 0
+      }
+     ],
+     "f": "Notification previews will be shown whether iPhone is locked or unlocked."
+    }
+   ]
+  },
+  "loc-weather": {
+   "title": "Weather",
+   "de": [
+    "locservices",
+    "Weather"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App",
+       "ck": 0,
+       "vk_on": {
+        "locservices|Weather": "While Using"
+       }
+      },
+      {
+       "l": "While Using the App or Widgets",
+       "ck": 0
+      },
+      {
+       "l": "Always",
+       "ck": 1
+      }
+     ],
+     "f": "App explanation: “Your location is used to show local weather and send you alerts about severe weather where you are.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ],
+     "f": "Allows apps to use your specific location. With this setting off, apps can only determine your approximate location."
+    }
+   ]
+  },
+  "facepass": {
+   "title": "Face ID & Passcode",
+   "de": [
+    "settings",
+    "Face ID & Passcode"
+   ],
+   "groups": [
+    {
+     "h": "Use Face ID For:",
+     "rows": [
+      {
+       "l": "iPhone Unlock",
+       "tog": 1
+      },
+      {
+       "l": "iTunes & App Store",
+       "tog": 1
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "tog": 1
+      },
+      {
+       "l": "Password AutoFill",
+       "tog": 1
+      },
+      {
+       "l": "Other Apps",
+       "v": "4 Apps"
+      }
+     ],
+     "f": "iPhone can recognize the unique, three-dimensional features of your face to allow secure access to apps and payments. <a>About Face ID &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Set Up an Alternate Appearance",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Reset Face ID",
+       "red": 1
+      }
+     ]
+    },
+    {
+     "h": "Attention",
+     "rows": [
+      {
+       "l": "Require Attention for Face ID",
+       "tog": 1
+      },
+      {
+       "l": "Attention Aware Features",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Turn Passcode Off",
+       "blue": 1
+      },
+      {
+       "l": "Change Passcode",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Stolen Device Protection",
+       "v": "On"
+      }
+     ],
+     "f": "When your iPhone is away from familiar locations, some actions and settings changes require Face ID. <a>Learn more…</a>"
+    },
+    {
+     "h": "Allow Access When Locked:",
+     "rows": [
+      {
+       "l": "Today View and Search",
+       "tog": 1
+      },
+      {
+       "l": "Notification Center",
+       "tog": 1
+      },
+      {
+       "l": "Control Center",
+       "tog": 1
+      },
+      {
+       "l": "Lock Screen Widgets",
+       "tog": 1
+      },
+      {
+       "l": "Live Activities",
+       "tog": 1
+      },
+      {
+       "l": "Siri",
+       "tog": 1
+      },
+      {
+       "l": "Reply with Message",
+       "tog": 1
+      },
+      {
+       "l": "Home Control",
+       "tog": 1
+      },
+      {
+       "l": "Wallet",
+       "tog": 1
+      },
+      {
+       "l": "Return Missed Calls",
+       "tog": 1
+      },
+      {
+       "l": "Accessories",
+       "tog": 0
+      }
+     ],
+     "f": "Unlock iPhone to allow accessories to connect when it has been more than an hour since your iPhone was locked."
+    },
+    {
+     "rows": [
+      {
+       "l": "Erase Data",
+       "tog": 0
+      }
+     ],
+     "f": "Erase all data on this iPhone after 10 failed passcode attempts."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "lista",
+   "titulo": "7 settings to turn off",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Share iPhone Analytics",
+     "OFF"
+    ],
+    [
+     "Personalized Ads",
+     "OFF"
+    ],
+    [
+     "Allow Apps to Request to Track",
+     "OFF"
+    ],
+    [
+     "Significant Locations & Routes",
+     "OFF + Clear History"
+    ],
+    [
+     "Show Previews",
+     "WHEN UNLOCKED"
+    ],
+    [
+     "Precise Location (apps)",
+     "OFF"
+    ],
+    [
+     "Siri when locked",
+     "OFF"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Do number 4 tonight"
+  }
+ }
+}

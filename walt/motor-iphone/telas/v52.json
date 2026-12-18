@@ -1,0 +1,684 @@
+{
+ "telas": {
+  "display": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "30 seconds",
+       "go": "autolock"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    },
+    {
+     "rows": [
+      {
+       "l": "Liquid Glass",
+       "v": "Clear",
+       "go": "liquidglass"
+      }
+     ]
+    }
+   ]
+  },
+  "liquidglass": {
+   "title": "Liquid Glass",
+   "de": [
+    "display",
+    "Liquid Glass"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Clear",
+       "ck": 1
+      },
+      {
+       "l": "Tinted",
+       "ck": 0,
+       "vk_on": {
+        "display|Liquid Glass": "Tinted"
+       }
+      }
+     ],
+     "f": "Choose your preferred look for Liquid Glass. Clear is more transparent, revealing the content beneath. Tinted increases opacity and adds more contrast."
+    }
+   ]
+  },
+  "mapsapp": {
+   "title": "Maps",
+   "de": [
+    "apps",
+    "Maps"
+   ],
+   "groups": [
+    {
+     "h": "Allow Maps to Access",
+     "rows": [
+      {
+       "l": "Location",
+       "ic": "location",
+       "v": "While Using",
+       "go": "maps-loc"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "sub": "Banners, Sounds"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Preferred Type of Travel",
+       "v": "Driving"
+      }
+     ]
+    }
+   ]
+  },
+  "maps-loc": {
+   "title": "Location",
+   "de": [
+    "mapsapp",
+    "Location"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App or Widgets",
+       "ck": 1
+      },
+      {
+       "l": "Always",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Visited Places",
+       "tog": 1
+      }
+     ],
+     "f": "Maps can remember places you visit so you can easily find them later. Visited places are end-to-end encrypted and can’t be read by Apple."
+    }
+   ]
+  },
+  "notifs": {
+   "title": "Notifications",
+   "de": [
+    "settings",
+    "Notifications"
+   ],
+   "hero": {
+    "ic": "notifications",
+    "t": "Notifications",
+    "d": "Choose how notifications appear on iPhone, and turn them on or off for each app."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Display As",
+       "v": "Stack"
+      },
+      {
+       "l": "Scheduled Summary",
+       "v": "Off"
+      },
+      {
+       "l": "Summarize Notifications",
+       "v": "On",
+       "go": "summarize"
+      },
+      {
+       "l": "Show Previews",
+       "v": "Always"
+      },
+      {
+       "l": "Screen Sharing",
+       "v": "Notifications Off"
+      }
+     ]
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Announce Notifications",
+       "v": "Off"
+      },
+      {
+       "l": "Siri Suggestions"
+      }
+     ]
+    },
+    {
+     "h": "Notification Style",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Harbor Bank",
+       "ic": "L:HB:#1F5FBF",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "sub": "Banners, Sounds, Badges"
+      }
+     ]
+    }
+   ]
+  },
+  "summarize": {
+   "title": "Summarize Notifications",
+   "de": [
+    "notifs",
+    "Summarize Notifications"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Summarize Notifications",
+       "tog": 1,
+       "vk_off": {
+        "notifs|Summarize Notifications": "Off"
+       }
+      }
+     ],
+     "f": "Summaries of your notifications are created with Apple Intelligence. Summarization may change the meaning of the original notifications."
+    },
+    {
+     "rows": [
+      {
+       "l": "Choose Notifications to Summarize"
+      }
+     ]
+    },
+    {
+     "h": "Apps",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "tog": 1
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "tog": 1
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "tog": 1
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "analytics": {
+   "title": "Analytics & Improvements",
+   "de": [
+    "privacy",
+    "Analytics & Improvements"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Share iPhone Analytics",
+       "tog": 1,
+       "junto": [
+        "Share With App Developers"
+       ]
+      },
+      {
+       "l": "Share With App Developers",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services by automatically sending daily diagnostic and usage data. Data may include location information. <a>About Analytics &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Improve Safety Features",
+       "tog": 0
+      },
+      {
+       "l": "Improve Siri & Dictation",
+       "tog": 1
+      },
+      {
+       "l": "Improve Siri & Apple Intelligence",
+       "tog": 1
+      },
+      {
+       "l": "Improve AssistiveTouch",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share iCloud Analytics",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services, including Siri and other intelligent features, by allowing analytics of usage and data from your iCloud account."
+    },
+    {
+     "rows": [
+      {
+       "l": "Analytics Data"
+      }
+     ]
+    }
+   ]
+  },
+  "siri": {
+   "title": "Siri",
+   "de": [
+    "settings",
+    "Siri"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Requests",
+       "v": "“Siri” or “Hey Siri”",
+       "go": "sirireq"
+      },
+      {
+       "l": "Language",
+       "v": "English (United States)"
+      },
+      {
+       "l": "Voice",
+       "v": "American (Voice 4)"
+      },
+      {
+       "l": "Responses"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "My Information",
+       "v": "Walt Harper"
+      }
+     ]
+    },
+    {
+     "h": "Visual Intelligence",
+     "rows": [
+      {
+       "l": "Automatic Visual Look Up",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "App Access",
+       "go": "siriapps"
+      },
+      {
+       "l": "Excluded Apps",
+       "v": "None"
+      }
+     ],
+     "f": "Siri, Search, and suggestions won’t use the apps you add here."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Allow Notifications",
+       "tog": 1
+      },
+      {
+       "l": "Show in App Library",
+       "tog": 1
+      },
+      {
+       "l": "Show When Sharing",
+       "tog": 1
+      },
+      {
+       "l": "Show Listening Suggestions",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "siriapps": {
+   "title": "App Access",
+   "de": [
+    "siri",
+    "App Access"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore"
+      },
+      {
+       "l": "Books",
+       "ic": "books"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "CareRx Pharmacy",
+       "ic": "L:Rx:#E5484D"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts"
+      },
+      {
+       "l": "FaceTime",
+       "ic": "facetime"
+      },
+      {
+       "l": "Harbor Bank",
+       "ic": "L:HB:#1F5FBF",
+       "go": "siriapp-bank"
+      },
+      {
+       "l": "Health",
+       "ic": "health"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "go": "siriapp-messages"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos"
+      },
+      {
+       "l": "Safari",
+       "ic": "safari"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather"
+      }
+     ]
+    }
+   ]
+  },
+  "siriapp-bank": {
+   "title": "Harbor Bank",
+   "de": [
+    "siriapps",
+    "Harbor Bank"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Learn from this App",
+       "tog": 1
+      }
+     ],
+     "f": "Allow Siri to learn from how you use “Messages” to make suggestions across apps."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Show in App",
+       "tog": 1
+      },
+      {
+       "l": "Show on Home Screen",
+       "tog": 1
+      },
+      {
+       "l": "Suggest App",
+       "tog": 1
+      },
+      {
+       "l": "Suggest Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Allow suggestions and content from “Messages” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summarywrong": {
+   "tipo": "msgs",
+   "titulo": "When the summary gets it wrong",
+   "tag": "EXAMPLE",
+   "msgs": [
+    {
+     "de": "Mary · Messages",
+     "txt": "I'm fine, Dad! But the car isn't. Fender bender in the lot. Call you tonight ❤️"
+    },
+    {
+     "txt": "Summary: Car accident; will call tonight",
+     "lado": "ntf"
+    }
+   ],
+   "rod": "Turn summaries off, read the real words",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "clearvisited": {
+   "titulo": "Clear the old list",
+   "emo": "🗺️",
+   "corpo": "Open <b>Maps</b> › <b>Places</b><br>› <b>Visited Places</b><br>Scroll down › <b>Clear History</b>",
+   "rod": "Turning it off doesn't erase what's already there",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "6 new settings to turn off",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Liquid Glass",
+     "TINTED"
+    ],
+    [
+     "Maps › Visited Places",
+     "OFF + Clear History"
+    ],
+    [
+     "Summarize Notifications",
+     "OFF"
+    ],
+    [
+     "Improve Siri & Apple Intelligence",
+     "OFF"
+    ],
+    [
+     "Learn from this App (bank)",
+     "OFF"
+    ],
+    [
+     "Siri suggestion notifications",
+     "OFF"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Do number 2 tonight"
+  }
+ },
+ "remendos": {
+  "settings": {
+   "Apple Intelligence & Siri": {
+    "l": "Siri",
+    "go": "siri"
+   },
+   "Notifications": {
+    "go": "notifs"
+   }
+  },
+  "apps": {
+   "Maps": {
+    "go": "mapsapp"
+   }
+  }
+ }
+}

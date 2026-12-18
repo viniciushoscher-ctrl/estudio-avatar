@@ -1,0 +1,7 @@
+{"telas":{
+ "sigloc":{"title":"Significant Locations & Routes","groups":[
+   {"rows":[{"l":"Significant Locations & Routes","tog":1}],"f":"Allow your iPhone and other iCloud-connected devices to learn places significant to you, as well as routes you take often, to provide useful location-related information in Maps, Calendar, Photos, and more. <a>About Location Services &amp; Privacy…</a>"},
+   {"h":"Summary","rows":[{"l":"Home","v":"214 Records"},{"l":"Church","v":"52 Records"},{"l":"Grocery Store","v":"47 Records"},{"l":"Doctor's Office","v":"9 Records"}]},
+   {"rows":[{"l":"Clear History","red":1}]}]},
+ "hello":{"nonav":true,"abre":"show","bg":"#000","html":"<div style='position:absolute;left:0;top:0;width:1170px;height:2532px;background:radial-gradient(120% 80% at 20% 20%,#ff7a59 0,#ff3d7f 30%,transparent 60%),radial-gradient(100% 70% at 85% 75%,#3a7bff 0,#7b3cff 40%,transparent 70%),linear-gradient(160deg,#ffb36b,#ff4f8b 45%,#5b4bff);filter:blur(30px)'></div><div style='position:absolute;left:0;right:0;top:1060px;text-align:center;font:italic 300 230px Georgia,serif;color:#fff'>hello</div><div style='position:absolute;left:0;right:0;top:1950px;text-align:center;font:500 46px Inter;color:#fff'>Swipe up to open</div>"}
+}}

@@ -1,0 +1,1177 @@
+{
+ "telas": {
+  "display": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "30 seconds",
+       "go": "autolock"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    }
+   ]
+  },
+  "autolock": {
+   "title": "Auto-Lock",
+   "de": [
+    "display",
+    "Auto-Lock"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "30 seconds",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "1 minute",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "2 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "3 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "4 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "5 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Never",
+       "ck": 0,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "battery": {
+   "title": "Battery",
+   "de": [
+    "settings",
+    "Battery"
+   ],
+   "hero": {
+    "ic": "battery",
+    "t": "Battery",
+    "d": "View battery level and usage, and manage charging, battery health, and power settings."
+   },
+   "html": "<div class=\"grp\" style=\"padding:46px 56px 52px\"><div style=\"display:flex;align-items:baseline;justify-content:space-between\"><span style=\"font:700 104px Inter;letter-spacing:-2px\">76%</span><span style=\"font:400 44px Inter;color:#8E8E93\">About 14 hr left</span></div><div style=\"height:30px;border-radius:15px;background:#38383A;margin-top:26px;overflow:hidden\"><div style=\"width:76%;height:100%;border-radius:15px;background:#30D158\"></div></div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:30px\">Last charged to 100% · 6:12 AM</div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Battery Percentage",
+       "tog": 0
+      },
+      {
+       "l": "Battery Health",
+       "v": "Normal",
+       "go": "batthealth"
+      },
+      {
+       "l": "Charging",
+       "v": "100%",
+       "go": "charging"
+      }
+     ]
+    },
+    {
+     "h": "Power Mode",
+     "rows": [
+      {
+       "l": "Low Power Mode",
+       "tog": 0
+      },
+      {
+       "l": "Adaptive Power",
+       "tog": 1
+      }
+     ],
+     "f": "Adaptive Power makes small performance adjustments to extend battery life when your usage is higher than usual."
+    },
+    {
+     "h": "Last 24 Hours",
+     "f": "<div style=\"margin:30px -96px 0;background:#1C1C1E;border-radius:63px;padding:44px 50px 34px\"><div style=\"font:600 40px Inter;color:#fff;margin-bottom:24px\">Battery Level</div><div style=\"display:flex;align-items:flex-end;gap:12px;height:300px;border-bottom:2px solid #38383A\"><i style=\"flex:1;height:22%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:30%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:18%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:12%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:8%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:6%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:5%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:5%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:6%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:40%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:70%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:88%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:92%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:86%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:80%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:74%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:68%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:60%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:55%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:50%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:46%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:40%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:34%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:28%;background:#30D158;border-radius:6px 6px 0 0\"></i></div><div style=\"display:flex;justify-content:space-between;font:400 32px Inter;color:#8E8E93;margin-top:14px\"><span>12 PM</span><span>6 PM</span><span>12 AM</span><span>6 AM</span></div></div>"
+    }
+   ]
+  },
+  "charging": {
+   "title": "Charging",
+   "de": [
+    "battery",
+    "Charging"
+   ],
+   "html": "<style>#s-charging .ckhid{display:none}#s-charging .slc{margin:0 48px;background:#1C1C1E;border-radius:63px;padding:46px 64px 40px}#s-charging .slc .tt{display:flex;justify-content:space-between;font:400 51px Inter}#s-charging .slc .cur{color:#98989F}#s-charging .trk{position:relative;height:84px;margin:44px 38px 0}#s-charging .trk .bg{position:absolute;left:0;right:0;top:36px;height:12px;border-radius:6px;background:#48484A}#s-charging .trk .fill{position:absolute;left:0;top:36px;height:12px;border-radius:6px;background:#30D158;width:100%}#s-charging .trk .th{position:absolute;top:0;width:84px;height:84px;margin-left:-42px;border-radius:42px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.35);left:100%}#s-charging .tks{position:relative;height:70px;margin:26px 38px 0}#s-charging .tks span{position:absolute;top:0;transform:translateX(-50%);font:400 40px Inter;color:#98989F;padding:6px 10px}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .trk .th{left:0%}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .trk .fill{width:0%}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .slc .cur::after{content:'80%'}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .trk .th{left:25%}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .trk .fill{width:25%}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .slc .cur::after{content:'85%'}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .trk .th{left:50%}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .trk .fill{width:50%}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .slc .cur::after{content:'90%'}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .trk .th{left:75%}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .trk .fill{width:75%}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .slc .cur::after{content:'95%'}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .trk .th{left:100%}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .trk .fill{width:100%}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .slc .cur::after{content:'100%'}#s-charging:has([data-c=\"charging|100%\"][style*=\"hidden\"]) .optg{display:none}</style><div class=\"slc\" data-l=\"Charge Limit\"><div class=\"tt\"><span>Charge Limit</span><span class=\"cur\"></span></div><div class=\"trk\"><div class=\"bg\"></div><div class=\"fill\"></div><div class=\"th\"></div></div><div class=\"tks\"><span style=\"left:0%\" data-l=\"80%\">80%</span><span style=\"left:25%\" data-l=\"85%\">85%</span><span style=\"left:50%\" data-l=\"90%\">90%</span><span style=\"left:75%\" data-l=\"95%\">95%</span><span style=\"left:100%\" data-l=\"100%\">100%</span></div></div><div class=\"ft\">iPhone will only charge up to the limit you set. Occasionally, iPhone may charge to 100% to maintain accurate battery estimates.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "cls": "optg",
+     "rows": [
+      {
+       "l": "Optimized Battery Charging",
+       "tog": 0
+      }
+     ],
+     "f": "To reduce battery aging, iPhone learns from your daily charging routine so it can wait to finish charging past 80% until you need to use it."
+    },
+    {
+     "cls": "ckhid",
+     "rows": [
+      {
+       "l": "80%",
+       "ck": 0
+      },
+      {
+       "l": "85%",
+       "ck": 0
+      },
+      {
+       "l": "90%",
+       "ck": 0
+      },
+      {
+       "l": "95%",
+       "ck": 0
+      },
+      {
+       "l": "100%",
+       "ck": 1
+      }
+     ]
+    }
+   ]
+  },
+  "sounds": {
+   "title": "Sounds & Haptics",
+   "de": [
+    "settings",
+    "Sounds & Haptics"
+   ],
+   "hero": {
+    "ic": "sounds",
+    "t": "Sounds & Haptics",
+    "d": "Customize sounds and vibrations for ringtones, alerts, and more."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Silent Mode",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Ringtone and Alerts Volume",
+     "rows": [
+      {
+       "l": "Change with Buttons",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Ringtone",
+       "v": "Reflection"
+      },
+      {
+       "l": "Text Tone",
+       "v": "Note"
+      },
+      {
+       "l": "New Voicemail",
+       "v": "Tri-tone"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Keyboard Feedback",
+       "v": "None",
+       "go": "keyfeedback"
+      },
+      {
+       "l": "Lock Sound",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptics",
+       "v": "Always Play"
+      }
+     ]
+    }
+   ]
+  },
+  "keyfeedback": {
+   "title": "Keyboard Feedback",
+   "de": [
+    "sounds",
+    "Keyboard Feedback"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Sound",
+       "tog": 0
+      },
+      {
+       "l": "Haptic",
+       "tog": 0,
+       "vk_on": {
+        "sounds|Keyboard Feedback": "Haptic"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "phoneset": {
+   "title": "Phone",
+   "de": [
+    "apps",
+    "Phone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "My Number",
+       "v": "+1 (555) 010-7731",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Announce Calls",
+       "v": "Never"
+      },
+      {
+       "l": "Call Forwarding"
+      },
+      {
+       "l": "Call Waiting"
+      },
+      {
+       "l": "Show My Caller ID"
+      }
+     ]
+    },
+    {
+     "h": "Screen Unknown Callers",
+     "l": "Screen Unknown Callers",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "Ask Reason for Calling",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Silence",
+       "ck": 0,
+       "noic": 1
+      }
+     ],
+     "f": "Calls from unknown numbers will be asked for more information before iPhone rings."
+    },
+    {
+     "rows": [
+      {
+       "l": "Unknown Callers",
+       "tog": 0
+      }
+     ],
+     "f": "Calls from unknown numbers are removed from your Recents list and sent to the Unknown Callers list."
+    },
+    {
+     "rows": [
+      {
+       "l": "Live Voicemail",
+       "tog": 1
+      },
+      {
+       "l": "Blocked Contacts"
+      },
+      {
+       "l": "SMS/Call Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "wifi": {
+   "title": "Wi-Fi",
+   "de": [
+    "settings",
+    "Wi-Fi"
+   ],
+   "navR": "Edit",
+   "hero": {
+    "ic": "wifi",
+    "t": "Wi-Fi",
+    "d": "Connect to Wi-Fi, view available networks, and manage settings for joining networks and nearby hotspots. <a>Learn more…</a>"
+   },
+   "html": "<div class=\"grp\"><div class=\"row noic\"><div class=\"l\">Wi-Fi</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.25)\"></i></div></div><div class=\"row noic\" data-l=\"Harper Home\"><span style=\"position:absolute;left:44px;top:50%;margin-top:-22px;height:44px\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M3 10.5l4.5 4.5L17 4.5\" stroke=\"#0A84FF\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><div class=\"l\" style=\"left:130px;right:300px\">Harper Home</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div></div><div class=\"gap\"></div><div class=\"hd\">Other Networks</div><div class=\"grp\"><div class=\"row noic\" data-l=\"Free Airport WiFi\"><div class=\"l\" style=\"left:51px;right:300px\">Free Airport WiFi</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Free Internet\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Free Internet</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Grand Plaza Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Grand Plaza Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"GrandPlaza-Free\"><div class=\"l\" style=\"left:51px;right:300px\">GrandPlaza-Free</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Plaza Staff\"><div class=\"l\" style=\"left:51px;right:300px\">Plaza Staff</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Neighbor 5G\"><div class=\"l\" style=\"left:51px;right:300px\">Neighbor 5G</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\"><div class=\"l\">Other…</div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Ask to Join Networks",
+       "v": "Notify",
+       "go": "askjoin"
+      }
+     ],
+     "f": "Known networks will be joined automatically. If no known networks are available, you will be notified of available networks."
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Join Hotspot",
+       "v": "Ask to Join"
+      }
+     ],
+     "f": "Allow this device to automatically discover nearby personal hotspots when no Wi-Fi network is available."
+    }
+   ]
+  },
+  "askjoin": {
+   "title": "Ask to Join Networks",
+   "de": [
+    "wifi",
+    "Ask to Join Networks"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Off",
+       "ck": 0
+      },
+      {
+       "l": "Notify",
+       "ck": 1
+      },
+      {
+       "l": "Ask",
+       "ck": 0,
+       "vk_on": {
+        "wifi|Ask to Join Networks": "Ask"
+       }
+      }
+     ],
+     "f": "Known networks will be joined automatically. If no known networks are available, you will be asked before joining a new network."
+    }
+   ]
+  },
+  "airdrop": {
+   "title": "AirDrop",
+   "de": [
+    "general",
+    "AirDrop"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Receiving Off",
+       "ck": 0
+      },
+      {
+       "l": "Contacts Only",
+       "ck": 0
+      },
+      {
+       "l": "Everyone for 10 Minutes",
+       "ck": 1
+      }
+     ],
+     "f": "AirDrop lets you share instantly with people nearby. You can be discoverable in AirDrop to receive from everyone or only people in your contacts. <a>About AirDrop &amp; Privacy…</a>"
+    },
+    {
+     "h": "Start Sharing By",
+     "rows": [
+      {
+       "l": "Bringing Devices Together",
+       "tog": 1
+      }
+     ],
+     "f": "Easily swap numbers with NameDrop, share photos, and more by holding the top of your iPhone close to another iPhone."
+    },
+    {
+     "h": "Out of Range",
+     "rows": [
+      {
+       "l": "Use Cellular Data",
+       "tog": 1
+      }
+     ],
+     "f": "Continue sharing content over the internet when AirDrop is out of range."
+    }
+   ]
+  },
+  "sos": {
+   "title": "Emergency SOS",
+   "de": [
+    "settings",
+    "Emergency SOS"
+   ],
+   "hero": {
+    "ic": "sos",
+    "t": "Emergency SOS",
+    "d": "Quickly call emergency services, alert your emergency contacts, and share your location when you need help. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call with Hold and Release",
+       "tog": 0
+      }
+     ],
+     "f": "Hold the side and either volume button to start a countdown to call emergency services. When the countdown ends, release the buttons to call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call with 5 Button Presses",
+       "tog": 0
+      }
+     ],
+     "f": "Rapidly press the side button 5 times to start a countdown to call emergency services."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Quietly",
+       "tog": 0
+      }
+     ],
+     "f": "Warning alarms, flashes, and VoiceOver audio will be silenced when you start a call with Hold and Release or 5 Button Presses."
+    },
+    {
+     "h": "Emergency Contacts",
+     "l": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Set Up Emergency Contacts in Health",
+       "lh": "<span style=\"font-size:47px\">Set Up Emergency Contacts in Health</span>",
+       "blue": 1,
+       "go": "medicalid"
+      }
+     ],
+     "f": "When an emergency call ends, iPhone will alert your emergency contacts with a text message, unless you choose to cancel. iPhone will send your current location and, for a period of time after you enter SOS mode, send updates to your emergency contacts when your location changes. <a>About Emergency SOS &amp; Privacy…</a>"
+    },
+    {
+     "h": "Crash Detection",
+     "rows": [
+      {
+       "l": "Call After Severe Crash",
+       "tog": 1
+      }
+     ],
+     "f": "iPhone will automatically contact emergency services if you are in a severe car crash and do not respond to an alert after 20 seconds."
+    },
+    {
+     "h": "Emergency SOS via Satellite",
+     "l": "satellite",
+     "rows": [
+      {
+       "l": "Try Demo",
+       "blue": 1
+      }
+     ],
+     "f": "When you don’t have cellular or Wi-Fi coverage, you can text emergency services using satellite. Try a demo to see how it works, without contacting emergency services."
+    }
+   ]
+  },
+  "medicalid": {
+   "title": "Medical ID",
+   "de": [
+    "sos",
+    "Set Up Emergency Contacts in Health"
+   ],
+   "navL": "Cancel",
+   "navR": "Done",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt Harper",
+       "av": "WH",
+       "sub": "Age 74",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Date of Birth",
+       "v": "March 14, 1951",
+       "nochev": 1
+      },
+      {
+       "l": "Medical Conditions",
+       "sub": "High blood pressure",
+       "nochev": 1
+      },
+      {
+       "l": "Medications",
+       "sub": "Lisinopril 10 mg, once a day",
+       "nochev": 1
+      },
+      {
+       "l": "Allergies & Reactions",
+       "sub": "Penicillin",
+       "nochev": 1
+      },
+      {
+       "l": "Blood Type",
+       "v": "O+",
+       "nochev": 1
+      },
+      {
+       "l": "Organ Donor",
+       "v": "Yes",
+       "nochev": 1
+      },
+      {
+       "l": "Weight",
+       "v": "172 lb",
+       "nochev": 1
+      },
+      {
+       "l": "Height",
+       "v": "5′ 10″",
+       "nochev": 1
+      },
+      {
+       "l": "Primary Language",
+       "v": "English",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#FF3B30\"/><path d=\"M6.5 12h11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Mary Harper",
+       "v": "daughter",
+       "nochev": 1
+      },
+      {
+       "l": "add emergency contact",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#30D158\"/><path d=\"M6.5 12h11M12 6.5v11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>add emergency contact",
+       "nochev": 1
+      }
+     ],
+     "f": "Your emergency contacts will receive a message saying you have called emergency services when you use Emergency SOS."
+    },
+    {
+     "h": "Emergency Access",
+     "rows": [
+      {
+       "l": "Show When Locked",
+       "tog": 0
+      },
+      {
+       "l": "Share During Emergency Call",
+       "tog": 1
+      }
+     ],
+     "f": "Your Medical ID can be viewed when iPhone is locked by tapping Emergency, then Medical ID."
+    }
+   ]
+  },
+  "accessibility": {
+   "title": "Accessibility",
+   "de": [
+    "settings",
+    "Accessibility"
+   ],
+   "hero": {
+    "ic": "accessibility",
+    "t": "Accessibility",
+    "d": "Personalize iPhone in ways that work best for you with features for vision, hearing, physical and motor, speech, and more. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "h": "Vision",
+     "rows": [
+      {
+       "l": "VoiceOver",
+       "v": "Off",
+       "ic": "voiceover"
+      },
+      {
+       "l": "Zoom",
+       "v": "Off",
+       "ic": "zoom"
+      },
+      {
+       "l": "Display & Text Size",
+       "ic": "textsize"
+      },
+      {
+       "l": "Motion",
+       "ic": "motion_a"
+      },
+      {
+       "l": "Read & Speak",
+       "ic": "readspeak"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off",
+       "ic": "audiodesc"
+      }
+     ]
+    },
+    {
+     "h": "Physical and Motor",
+     "rows": [
+      {
+       "l": "Touch",
+       "ic": "touch"
+      },
+      {
+       "l": "Face ID & Attention",
+       "ic": "faceid"
+      },
+      {
+       "l": "Switch Control",
+       "v": "Off",
+       "ic": "switchctl"
+      },
+      {
+       "l": "Voice Control",
+       "v": "Off",
+       "ic": "voicectl"
+      },
+      {
+       "l": "Eye Tracking",
+       "v": "Off",
+       "ic": "L:◎:#0A84FF"
+      },
+      {
+       "l": "Side Button",
+       "ic": "sidebutton"
+      },
+      {
+       "l": "Control Nearby Devices",
+       "ic": "nearbydev"
+      },
+      {
+       "l": "Apple TV Remote",
+       "ic": "L:▮:#8E8E93"
+      },
+      {
+       "l": "Keyboards & Typing",
+       "ic": "keyboards_a"
+      }
+     ]
+    },
+    {
+     "h": "Hearing",
+     "rows": [
+      {
+       "l": "Hearing Devices",
+       "ic": "hearing"
+      },
+      {
+       "l": "Hearing Control Center",
+       "ic": "hearingcc"
+      },
+      {
+       "l": "Sound Recognition",
+       "v": "Off",
+       "ic": "soundrec"
+      },
+      {
+       "l": "Audio & Visual",
+       "ic": "audiovisual"
+      },
+      {
+       "l": "Subtitles & Captioning",
+       "ic": "subtitles"
+      },
+      {
+       "l": "Live Captions",
+       "ic": "captions"
+      },
+      {
+       "l": "Music Haptics",
+       "v": "Off",
+       "ic": "L:♫:#FF2D55"
+      }
+     ]
+    },
+    {
+     "h": "Speech",
+     "rows": [
+      {
+       "l": "Live Speech",
+       "v": "Off",
+       "ic": "L:💬:#0A84FF"
+      },
+      {
+       "l": "Vocal Shortcuts",
+       "v": "Off",
+       "ic": "L:⌁:#0A84FF"
+      },
+      {
+       "l": "Personal Voice",
+       "ic": "L:◉:#0A84FF"
+      }
+     ]
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "Guided Access",
+       "v": "Off",
+       "ic": "guidedaccess"
+      },
+      {
+       "l": "Assistive Access",
+       "ic": "L:☺:#0A84FF"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off",
+       "ic": "a11yshortcut"
+      },
+      {
+       "l": "Per-App Settings",
+       "ic": "L:⚙:#0A84FF"
+      }
+     ]
+    }
+   ]
+  },
+  "touch": {
+   "title": "Touch",
+   "de": [
+    "accessibility",
+    "Touch"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "v": "Off",
+       "go": "assistivetouch"
+      }
+     ],
+     "f": "AssistiveTouch allows you to use your iPhone if you have difficulty touching the screen or if you require an adaptive accessory."
+    },
+    {
+     "rows": [
+      {
+       "l": "Reachability",
+       "tog": 1
+      }
+     ],
+     "f": "Swipe down on the bottom edge of the screen to bring the top into reach."
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptic Touch"
+      },
+      {
+       "l": "Touch Accommodations",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Tap or Swipe to Wake",
+       "tog": 1
+      }
+     ],
+     "f": "Wake the screen when you tap on the display or swipe up from the bottom."
+    },
+    {
+     "rows": [
+      {
+       "l": "Shake to Undo",
+       "tog": 1
+      }
+     ],
+     "f": "If you tend to shake your iPhone by accident, you can disable Shake to Undo to prevent the Undo alert from appearing."
+    },
+    {
+     "rows": [
+      {
+       "l": "Vibration",
+       "tog": 1
+      }
+     ],
+     "f": "When this switch is off, all vibration on your iPhone will be disabled, including those for earthquake, tsunami, and other emergency alerts."
+    },
+    {
+     "rows": [
+      {
+       "l": "Prevent Lock to End Call",
+       "tog": 0
+      }
+     ],
+     "f": "Prevent the side button from ending the current call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Audio Routing",
+       "v": "Automatic"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Tap",
+       "v": "Off",
+       "go": "backtap"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ]
+  },
+  "backtap": {
+   "title": "Back Tap",
+   "de": [
+    "touch",
+    "Back Tap"
+   ],
+   "html": "<style>#s-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Screenshot\"}</style>",
+   "over": "<div data-l=\"Choose Action\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>",
+   "groups": [
+    {
+     "l": "Back Tap",
+     "rows": [
+      {
+       "l": "Double Tap",
+       "v": "None",
+       "go": "backtaplist"
+      },
+      {
+       "l": "Triple Tap",
+       "v": "None"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ]
+  },
+  "backtaplist": {
+   "title": "<span class=\"t1\">Double Tap</span><span class=\"t2\">Triple Tap</span>",
+   "de": [
+    "backtap",
+    "Choose Action"
+   ],
+   "html": "<style>#s-backtaplist .t2{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t1{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t2{display:inline}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) .chk[data-c=\"backtaplist|None\"]{visibility:hidden!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])):not(:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"])) .chk[data-c=\"backtaplist|None\"]{visibility:visible!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .chk[data-c=\"backtaplist|Magnifier\"]{visibility:hidden!important}</style>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "None",
+       "ck": 1
+      }
+     ]
+    },
+    {
+     "h": "System",
+     "rows": [
+      {
+       "l": "App Switcher",
+       "ck": 0
+      },
+      {
+       "l": "Camera",
+       "ck": 0
+      },
+      {
+       "l": "Control Center",
+       "ck": 0
+      },
+      {
+       "l": "Home",
+       "ck": 0
+      },
+      {
+       "l": "Lock Rotation",
+       "ck": 0
+      },
+      {
+       "l": "Lock Screen",
+       "ck": 0
+      },
+      {
+       "l": "Mute",
+       "ck": 0
+      },
+      {
+       "l": "Notification Center",
+       "ck": 0
+      },
+      {
+       "l": "Reachability",
+       "ck": 0
+      },
+      {
+       "l": "Screenshot",
+       "ck": 0
+      },
+      {
+       "l": "Shake",
+       "ck": 0
+      },
+      {
+       "l": "Siri",
+       "ck": 0
+      },
+      {
+       "l": "Spotlight",
+       "ck": 0
+      },
+      {
+       "l": "Volume Down",
+       "ck": 0
+      },
+      {
+       "l": "Volume Up",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Accessibility",
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "ck": 0
+      },
+      {
+       "l": "Background Sounds",
+       "ck": 0
+      },
+      {
+       "l": "Classic Invert",
+       "ck": 0
+      },
+      {
+       "l": "Color Filters",
+       "ck": 0
+      },
+      {
+       "l": "Magnifier",
+       "ck": 0
+      },
+      {
+       "l": "Reduce White Point",
+       "ck": 0
+      },
+      {
+       "l": "Smart Invert",
+       "ck": 0
+      },
+      {
+       "l": "Speak Screen",
+       "ck": 0
+      },
+      {
+       "l": "VoiceOver",
+       "ck": 0
+      },
+      {
+       "l": "Zoom",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Scroll Gestures",
+     "rows": [
+      {
+       "l": "Scroll Down",
+       "ck": 0
+      },
+      {
+       "l": "Scroll Up",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "lista",
+   "titulo": "13 settings to change",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Bold Text",
+     "ON"
+    ],
+    [
+     "Text Size",
+     "BIGGER"
+    ],
+    [
+     "Auto-Lock",
+     "2 MINUTES"
+    ],
+    [
+     "Battery Percentage",
+     "ON"
+    ],
+    [
+     "Charge Limit",
+     "80% (optional)"
+    ],
+    [
+     "Keyboard Haptic",
+     "ON"
+    ],
+    [
+     "Screen Unknown Callers",
+     "ASK REASON"
+    ],
+    [
+     "Ask to Join Networks",
+     "ASK"
+    ],
+    [
+     "AirDrop",
+     "CONTACTS ONLY"
+    ],
+    [
+     "Medical ID",
+     "SHOW WHEN LOCKED"
+    ],
+    [
+     "Prevent Lock to End Call",
+     "ON"
+    ],
+    [
+     "Shake to Undo",
+     "OFF"
+    ],
+    [
+     "Back Tap",
+     "SCREENSHOT"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Do number 11 tonight"
+  }
+ }
+}

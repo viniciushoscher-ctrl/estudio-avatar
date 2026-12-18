@@ -1,0 +1,576 @@
+{
+ "telas": {
+  "photos": {
+   "title": "Photos",
+   "de": [
+    "privacy",
+    "Photos"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Full Access",
+       "lh": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "v": "Full Access"
+      },
+      {
+       "l": "FamilyChat",
+       "ic": "L:FC:#30A46C",
+       "v": "Limited Access"
+      },
+      {
+       "l": "Flashlight Pro",
+       "ic": "L:FL:#F5A623",
+       "v": "None"
+      },
+      {
+       "l": "Pharmacy Plus",
+       "ic": "L:P+:#16A085",
+       "v": "Add Photos Only"
+      },
+      {
+       "l": "Photo Print Shop",
+       "ic": "L:PP:#2E86DE",
+       "v": "Full Access",
+       "go": "photosapp"
+      }
+     ],
+     "f": "Apps that have requested access to your photos will appear here."
+    }
+   ]
+  },
+  "photosapp": {
+   "title": "Photo Print Shop",
+   "de": [
+    "photos",
+    "Photo Print Shop"
+   ],
+   "html": "<style>#s-photosapp .lasel{display:none}#s-photosapp:has(.chk[data-c=\"photosapp|Limited Access\"][style*=\"visible\"]) .lasel{display:block}</style>",
+   "groups": [
+    {
+     "h": "Photo Library Access",
+     "rows": [
+      {
+       "l": "None",
+       "ck": 0
+      },
+      {
+       "l": "Limited Access",
+       "ck": 0
+      },
+      {
+       "l": "Full Access",
+       "ck": 1
+      }
+     ],
+     "f": "With Limited Access, Photo Print Shop can only see the photos you choose. Everything else stays in your library."
+    },
+    {
+     "cls": "lasel",
+     "h": "2 Photos Selected",
+     "rows": [
+      {
+       "l": "Edit Selected Photos",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "contacts": {
+   "title": "Contacts",
+   "de": [
+    "privacy",
+    "Contacts"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Full Access",
+       "lh": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "v": "Full Access"
+      },
+      {
+       "l": "FamilyChat",
+       "ic": "L:FC:#30A46C",
+       "v": "Limited Access"
+      },
+      {
+       "l": "Flashlight Pro",
+       "ic": "L:FL:#F5A623",
+       "v": "Full Access"
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "v": "Full Access",
+       "go": "contactsapp"
+      }
+     ],
+     "f": "Apps that have requested access to your contacts will appear here."
+    }
+   ]
+  },
+  "contactsapp": {
+   "title": "Word Garden",
+   "de": [
+    "contacts",
+    "Word Garden"
+   ],
+   "html": "<style>#s-contactsapp .lasel{display:none}#s-contactsapp:has(.chk[data-c=\"contactsapp|Limited Access\"][style*=\"visible\"]) .lasel{display:block}</style>",
+   "groups": [
+    {
+     "h": "Contacts Access",
+     "rows": [
+      {
+       "l": "None",
+       "ck": 0
+      },
+      {
+       "l": "Limited Access",
+       "ck": 0
+      },
+      {
+       "l": "Full Access",
+       "ck": 1
+      }
+     ],
+     "f": "With Limited Access, Word Garden can only see the contacts you choose. With Full Access, it can see all of your contacts, including names, phone numbers, addresses, and birthdays."
+    },
+    {
+     "cls": "lasel",
+     "h": "3 Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "av": "MH"
+      },
+      {
+       "l": "Edit Selected Contacts",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "localnet": {
+   "title": "Local Network",
+   "de": [
+    "privacy",
+    "Local Network"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "Doorbell Cam",
+       "ic": "L:DC:#3A7BD5",
+       "tog": 1
+      },
+      {
+       "l": "Living Room TV",
+       "ic": "L:TV:#5856D6",
+       "tog": 1
+      },
+      {
+       "l": "PrintHelper",
+       "ic": "L:PH:#8E44AD",
+       "tog": 1
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "tog": 1
+      }
+     ],
+     "f": "Apps that have requested access to find and connect to devices on your local network will appear here."
+    }
+   ]
+  },
+  "applist": {
+   "title": "Apps",
+   "de": [
+    "settings",
+    "Apps"
+   ],
+   "idx": true,
+   "search": "Search Apps",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Default Apps",
+       "ic": "L:✓:#8E8E93",
+       "sub": "Manage default apps on iPhone"
+      }
+     ]
+    },
+    {
+     "h": "A",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Airline Trips",
+       "ic": "L:AT:#0A6CFF"
+      },
+      {
+       "l": "App Store",
+       "ic": "appstore"
+      }
+     ]
+    },
+    {
+     "h": "B",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Bathroom Scale",
+       "ic": "L:BS:#00A3A3"
+      },
+      {
+       "l": "Books",
+       "ic": "books"
+      }
+     ]
+    },
+    {
+     "h": "C",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts"
+      },
+      {
+       "l": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "go": "pasteperm"
+      }
+     ]
+    },
+    {
+     "h": "D",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Doorbell Cam",
+       "ic": "L:DC:#3A7BD5"
+      }
+     ]
+    },
+    {
+     "h": "F",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "FaceTime",
+       "ic": "facetime"
+      },
+      {
+       "l": "FamilyChat",
+       "ic": "L:FC:#30A46C"
+      },
+      {
+       "l": "Files",
+       "ic": "files"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy"
+      },
+      {
+       "l": "FitBand",
+       "ic": "L:FB:#E67E22"
+      },
+      {
+       "l": "Flashlight Pro",
+       "ic": "L:FL:#F5A623"
+      }
+     ]
+    },
+    {
+     "h": "H",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Health",
+       "ic": "health"
+      },
+      {
+       "l": "Hearing Aid",
+       "ic": "L:HA:#1ABC9C"
+      }
+     ]
+    },
+    {
+     "h": "L",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Living Room TV",
+       "ic": "L:TV:#5856D6"
+      }
+     ]
+    },
+    {
+     "h": "M",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Mail",
+       "ic": "mail"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages"
+      },
+      {
+       "l": "Music",
+       "ic": "music"
+      },
+      {
+       "l": "MyCar",
+       "ic": "L:MC:#34495E"
+      }
+     ]
+    },
+    {
+     "h": "N",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Notes",
+       "ic": "notes"
+      }
+     ]
+    },
+    {
+     "h": "P",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Passwords",
+       "ic": "passwords"
+      },
+      {
+       "l": "Pharmacy Plus",
+       "ic": "L:P+:#16A085"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone"
+      },
+      {
+       "l": "Photo Print Shop",
+       "ic": "L:PP:#2E86DE"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos"
+      },
+      {
+       "l": "PrintHelper",
+       "ic": "L:PH:#8E44AD"
+      }
+     ]
+    },
+    {
+     "h": "S",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Safari",
+       "ic": "safari"
+      }
+     ]
+    },
+    {
+     "h": "T",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "TableTime",
+       "ic": "L:TT:#D35400"
+      },
+      {
+       "l": "Translate",
+       "ic": "translate"
+      }
+     ]
+    },
+    {
+     "h": "W",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Wallet",
+       "ic": "walletapp"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather"
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "go": "appperm"
+      }
+     ]
+    }
+   ]
+  },
+  "pasteperm": {
+   "title": "Coupon Hunter",
+   "de": [
+    "applist",
+    "Coupon Hunter"
+   ],
+   "groups": [
+    {
+     "h": "Allow Coupon Hunter to Access",
+     "rows": [
+      {
+       "l": "Location",
+       "ic": "location",
+       "v": "While Using"
+      },
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Background App Refresh",
+       "ic": "bgrefresh",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Paste from Other Apps",
+     "rows": [
+      {
+       "l": "Ask",
+       "ck": 0
+      },
+      {
+       "l": "Deny",
+       "ck": 0
+      },
+      {
+       "l": "Allow",
+       "ck": 1
+      }
+     ]
+    }
+   ]
+  },
+  "journaling": {
+   "title": "Journaling Suggestions",
+   "de": [
+    "privacy",
+    "Journaling Suggestions"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Discoverable by Others",
+       "tog": 1
+      }
+     ],
+     "f": "Allow people nearby who have you in their contacts to be notified when you're with them, to improve their journaling suggestions."
+    },
+    {
+     "h": "Journaling Suggestions",
+     "rows": [
+      {
+       "l": "Prefer Suggestions with Others",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "report": {
+   "titulo": "App Privacy Report",
+   "emo": "📹",
+   "corpo": "Coupon Hunter · <b>Photos</b> · 14 times<br>Word Garden · <b>Contacts</b> · 6 times<br>Daily Puzzles · <b>Location</b> · 31 times",
+   "rod": "Like a security camera for your apps",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "6 scary privacy settings",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Photos",
+     "LIMITED or NONE"
+    ],
+    [
+     "Contacts",
+     "LIMITED or NONE"
+    ],
+    [
+     "Paste from Other Apps",
+     "ASK"
+    ],
+    [
+     "Local Network",
+     "OFF if not needed"
+    ],
+    [
+     "Discoverable by Others",
+     "OFF"
+    ],
+    [
+     "App Privacy Report",
+     "ON"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Do number 1 tonight"
+  }
+ },
+ "remendos": {
+  "privacy": {
+   "Journaling Suggestions": {
+    "go": "journaling"
+   }
+  },
+  "settings": {
+   "Apps": {
+    "go": "applist"
+   }
+  }
+ }
+}

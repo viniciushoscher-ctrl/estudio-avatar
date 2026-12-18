@@ -2,14 +2,18 @@
 
 Formato: "regra da caixa de presente" (5 coisas ficam em casa, a caixa vai esvaziando na tela), sazonal de Natal. Molde do título: situação sazonal + ordem direta. Postar entre 22 e 27/12.
 
-## Título principal
-Upgrading for Christmas? Do This Before Your Old iPhone Leaves the House
+## Título principal (método parasita, 17/12: original Howfinity 4,1M + marca)
+How to Reset iPhone to Factory Settings (Seniors Edition)
+
+Título anterior (reserva): Upgrading for Christmas? Do This Before Your Old iPhone Leaves the House
 
 ## Títulos alternativos (teste A/B)
 1. A Factory Reset Isn't Enough. 5 Things to Do Before You Give Away Your iPhone
 2. Giving Your Old iPhone to a Grandchild? Don't Skip Step Four
 
 ## Thumbnail
+USAR `walt/parasita/thumbs/p08-reset.jpg` (método parasita). O conceito abaixo fica só como reserva.
+
 - Conceito: caixa de presente aberta com um iPhone antigo dentro; saindo da caixa, presas por fitas vermelhas, pequenas fotos de família, um balão de mensagem e um cartão de banco genérico (sem marca), como se fossem "puxados" para fora.
 - Walt à esquerda segurando a tampa da caixa, olhando para a câmera, expressão de "espera aí".
 - Texto: "NOT YET!" em branco com contorno vermelho no alto à direita. Fundo vermelho-escuro de Natal, sem árvore.

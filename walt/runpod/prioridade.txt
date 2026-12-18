@@ -1,2 +1,2 @@
-# Ordem de geração na RunPod (15/12, dados do Studio: golpe/roubo/exposição de dados vencem)
-46 20 35 21 19 25 26 45 40 29 28 31 48 41 38 42 34 32 44 43 22 47 37 36 39 33 30 27 24 23
+# Ordem de geração na RunPod (17/12, método parasita primeiro; depois golpe/roubo/dados)
+49 50 51 31 54 48 53 52 55 56 57 46 20 35 21 45 40 41 19 25 26 29 28 38 42 34 32 44 43 22 47 37 36 39 33 30 27 24 23

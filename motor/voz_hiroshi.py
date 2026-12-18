@@ -29,7 +29,17 @@ ap.add_argument("--partes", type=int, default=1)
 a = ap.parse_args()
 
 torch.manual_seed(1); random.seed(1); np.random.seed(1)
-m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", dtype=torch.float32, device_map="cpu")
+# Qwen não é Mistral: evita a consulta model_info do transformers (dá 429 no Hugging Face com muitas partes juntas)
+try:
+    import transformers.tokenization_utils_base as _tub
+    if hasattr(_tub, "is_base_mistral"): _tub.is_base_mistral = lambda *a, **k: False
+except Exception: pass
+_REPO = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+try:  # usa a cópia do cache, se houver, sem falar com o Hugging Face
+    from huggingface_hub import snapshot_download
+    _REPO = snapshot_download(_REPO, local_files_only=True)
+except Exception: pass
+m = Qwen3TTSModel.from_pretrained(_REPO, dtype=torch.float32, device_map="cpu")
 VOZ = __import__("os").environ.get("VOZ", "hiroshi").strip() or "hiroshi"  # vozes/<VOZ>.wav + .txt
 prompt = m.create_voice_clone_prompt(ref_audio=str(AQUI / "vozes" / f"{VOZ}.wav"),
                                      ref_text=(AQUI / "vozes" / f"{VOZ}.txt").read_text(encoding="utf-8").strip())

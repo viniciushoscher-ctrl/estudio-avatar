@@ -1,0 +1,75 @@
+[w: fala-1485] Your iPhone knows where you sleep, where you shop, and what time you leave for church. And a few apps know it too.
+[w: fala-1486] It's not a spy movie. It's a handful of settings that came turned on, and some permissions you tapped yes to years ago.
+[w: fala-1487] Today we'll go through six of them. Four about tracking, two about listening. Slowly, one screen at a time.
+[w: fala-1488] And I'll tell you why it matters. Because some of that information doesn't stay on your phone. Some of it gets sold.
+[w: fala-1489] Stay for number four. Every picture you send can carry a little note that says exactly where you were standing.
+[a: root] [p: #1  Your phone's diary] Number one. Open Settings. That's the gray icon with the gear. Tap Privacy and Security, then Location Services.
+[a: go locservices] Scroll all the way down, and tap System Services.
+[a: go systemservices] Near the bottom, tap Significant Locations and Routes. Use your face or passcode.
+[a: go sigloc] This is the list. Home, two hundred times. Church. The grocery store. The doctor. Your phone learned your routine.
+[a: hl Doctor's Office] Look at this one. The doctor's office. Every visit, with the time you arrived and the time you left. That's not something I'd want on a phone that might get lost at the pharmacy.
+[a: hl Summary] To be fair, Apple says this list is encrypted, and Apple can't read it. But anyone who has your passcode can. And you never asked for a diary in the first place.
+[a: off Significant Locations & Routes] Turn it off. Then tap Clear History at the bottom, to erase what it already wrote down.
+[p: Settings › Privacy & Security › Location Services › System Services › Significant Locations & Routes] Settings. Privacy and Security. Location Services. System Services. Significant Locations and Routes. Pause here, and do it with me.
+[pausa: 5] Take your time. I'll wait.
+[w: fala-1490] There you go. The diary is closed, and the pages are gone.
+[a: root] [a: go locservices] [a: go systemservices] While we're on that screen, two more switches near the bottom. iPhone Analytics, and Improve Maps.
+[a: off iPhone Analytics] iPhone Analytics sends Apple where your phone was, along with its daily report. Off.
+[a: hl Improve Maps] Improve Maps shares your trips to help Apple fix its maps. Nice of you, but not required. If it's on, turn it off. Your maps keep working exactly the same.
+[a: hl Emergency Calls & SOS] And leave Emergency Calls and SOS, and Find My iPhone, turned on. Those help you on your worst day. Never turn those off.
+[a: root] [p: #2  Apps that always see you] Number two. Back to Location Services. This time, look at the list of apps.
+[a: go locservices] Each app says Never, Ask, While Using, or Always. Always means the app knows where you are, even when you're not using it.
+[a: go loc-weather] Tap any app that says Always. Unless it's something like Find My, pick While Using the App.
+[a: check While Using the App] And if an app has no business knowing where you are, a game, a coupon app, pick Never.
+[a: hl Ask Next Time Or When I Share] There's also Ask Next Time. That one is nice for apps you rarely use. The app has to ask you each time, and you decide right then.
+Here's a tip from my neighbor Frank. Once a month, while the coffee brews, open this list and read it top to bottom. New apps sneak in. It takes two minutes.
+[a: off Precise Location] While you're here, Precise Location. Off, for apps that only need your town, not your front door.
+[p: Settings › Privacy & Security › Location Services] Settings. Privacy and Security. Location Services. Go down the whole list.
+[w: fala-1491] I found a recipe app set to Always. My meatloaf doesn't need to know where I am.
+[w: fala-1492] So where does that location go? Some apps sell it to companies called data brokers. They package it, and resell it.
+[w: fala-1493] The government has gone after some of these companies for selling where people went. Doctor's offices, churches, shelters.
+[w: fala-1494] You can't call every data broker in America. But you can stop the app from collecting it. That's what we just did.
+[w: fala-1495] [qr] All six of these, with a box to check for each, are in a workbook you print at home. Point your camera at this square.
+[w: fala-1496] Take your time with the camera. It's in the description too. Number three.
+[a: root] [p: #3  Apps that scan around you] Number three. Settings, Privacy and Security, Bluetooth.
+[a: go bluetooth-priv] These apps can use Bluetooth. Your hearing aids and your car need it. But some apps use Bluetooth to notice which stores and beacons you walk past. That's tracking too.
+[a: off Coupon Hunter] A coupon app with Bluetooth? Off.
+[a: off Word Garden] A word game? Off. Leave on only the things you actually connect to.
+[a: hl Hearing Aid] Hearing aids, the car, the bathroom scale if you use it. Those stay green. Bluetooth is how they talk to your phone.
+[p: Settings › Privacy & Security › Bluetooth] Settings. Privacy and Security. Bluetooth.
+[w: fala-1497] Now number four. The note hiding in your pictures.
+[a: home] [p: #4  Where your photos were taken] Number four. When you take a picture, your phone can write down where you were standing, right inside the photo.
+[a: go photo] So when you text a picture of your new porch to a stranger selling a lawn mower, you might be sending your address with it.
+[a: hl Info] Want to see the note for yourself? Open any picture, and swipe up, or tap the little i. If there's a map, the photo knows where it was taken.
+[a: go sharesheet] Here's the fix, photo by photo. Tap Share, and at the top, tap Options.
+[a: go shareoptions] Turn off Location. Now that photo goes out without the note. The picture looks exactly the same.
+[a: off Location] Do this when you share with people you don't know well.
+[a: hl All Photos Data] And look right below. All Photos Data. That sends everything about the picture, including the date, what camera took it, and more. For a lawn mower sale, nobody needs that either. Leave it off.
+[a: root] [a: go loc-camera] And if you'd rather your camera never write it down, go to Settings, Privacy and Security, Location Services, Camera, and pick Never.
+[a: check Never] I keep mine on While Using, so I can find my vacation pictures on a map. Your choice.
+[p: Settings › Privacy & Security › Location Services › Camera] Settings. Privacy and Security. Location Services. Camera.
+[w: fala-1498] [quadro] If you'd like these six on paper, they're in my workbook, The Phone Security Guide.
+[w: fala-1499] [quadro] It's printed at home in big letters, for iPhone and Android. The link is in the first comment, and at the top of the description.
+[a: root] [p: #5  Apps that can listen] Now, listening. Number five. Settings, Privacy and Security, Microphone.
+[a: go mic] Every app here can use your microphone when it's open. Phone calls, FaceTime, Voice Memos. Fine.
+[a: off Coupon Hub] A coupon app? Off. A puzzle game? Off.
+[a: off Daily Puzzles] If an app really needs it later, it will ask you again.
+[a: hl Hearing Helper] Your hearing aid app is a different story. That one needs to hear the room. It's on, and it stays on.
+[p: Settings › Privacy & Security › Microphone] Settings. Privacy and Security. Microphone.
+Next door, in Speech Recognition, use the same rule. If you don't talk to the app, it doesn't need it.
+[a: card dot] And remember the orange dot at the top of your screen. If it's there, and you're not on a call, an app is using your microphone right now. Swipe down from the top right to see which one.
+[a: root] [p: #6  Siri always waiting] And number six. In Settings, tap Siri, then Requests.
+[a: go sirireq] If it says Siri or Hey Siri, your phone is always waiting to hear those words. If you never use them, pick Off.
+[a: check Off] You can still use Siri. Just hold the side button.
+[a: hl Press Side Button for Siri] Make sure Press Side Button for Siri stays on. Siri listens only when you press. Not while you're telling your wife about the new truck you want.
+[p: Settings › Siri › Requests] Settings. Siri. Requests. Off. On older software, it's called Listen for, under Apple Intelligence and Siri.
+[w: fala-1500] That's all six. Your phone still knows what it needs. It just stopped knowing what it doesn't.
+[w: fala-1501] And none of this was hard. No apps to buy, nothing to download. Just a few switches, in the right places.
+[w: fala-1502] Share this with one friend who has an iPhone. Sit with them, and do it together. That's how I learned half of what I know.
+[a: card summary] [p: Recap  Tracking & listening] Here's the whole list. Take a picture of your screen.
+[a: reveal 2] Significant Locations off. Apps on Always, changed to While Using.
+[a: reveal 4] Bluetooth off for apps you don't connect to. Location off when you share a photo.
+[a: reveal 6] Microphone off for apps that don't need it. And Siri Requests, off.
+[w: fala-1503] Do number one tonight. Look at that list first. Then clear it.
+[w: fala-1504] And tell me below. Which app surprised you most? I read every comment.
+[w: fala-1505] [end] Talk soon. I'm Walt. Take good care of yourself.
