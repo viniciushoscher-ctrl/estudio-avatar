@@ -1,0 +1,78 @@
+After eleven hours behind closed doors on Capitol Hill on December 1, 2026, two House committee leaders said Jensen Huang admitted under oath that some Nvidia chips were diverted to China.
+The top Democrat on the House Foreign Affairs Committee said that was not what Huang said before.
+Huang had not been charged with any crime, and his own words would not be public until the transcript came out.
+In the next minutes: what lawmakers say he admitted, the phrase they say he dropped, and what was set for his public Senate hearing on December 3.
+The statement came on the night of December 1 from Representative Gregory Meeks of New York, the top Democrat on the House Foreign Affairs Committee.
+According to AFP, Meeks said, "Mr. Huang admitted under oath that he now agrees that some NVIDIA chips had been diverted to China."
+Meeks added that this was "not the case when he made prior statements denying diversion."
+Roll Call reported the same thing in its own words: committee leaders said Huang acknowledged that chips have been diverted to China, which they said was a change from his previous position.
+That was the first time, according to lawmakers, that the head of the world's most valuable chipmaker has conceded the point under oath.
+And the Republican chairman of the China committee went further.
+Representative John Moolenaar of Michigan chairs the House Select Committee on China.
+According to StockAnalysis, citing CNBC and the BBC, Moolenaar said in a statement that Huang "dropped his longstanding argument that chip smuggling is 'fake news.'" Moolenaar also called Huang "very naive about the challenge we face from China."
+To Roll Call, he said, "We would have preferred that he be much more transparent."
+But the Republican majority's own written takeaways describe a smaller step. According to StockAnalysis, Republicans said Huang told them he had seen reports of smuggling, did not deny them, and called it a "complex problem."
+So which is it, an admission or a shrug? That depends on what Huang actually said in his opening statement.
+Huang's prepared opening statement, quoted by Roll Call and AFP, drew a careful line.
+He said, "Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China."
+That statement was about what Nvidia believed about its customers. On the woman at the center of the reports, Alice Huang, no relation to him, he said, "I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else."
+He also said he did not believe she was a Chinese intelligence asset or a spy.
+On Megaspeed, the Singapore company she once worked for, AFP reports Huang said it did not divert chips to China "to the best of my knowledge."
+But according to Republicans, there was one question he would not answer.
+According to the Republican takeaways reported by StockAnalysis, Huang would not say whether he still stood by a public remark he made in 2025: that there was "no evidence of any AI chip diversion."
+That sentence was Nvidia's line for months. By the account of two committee leaders, he had moved off it.
+Republicans also said Huang could not tell them how much business Nvidia did with Megaspeed, or why Nvidia stopped supplying the company.
+Megaspeed was put on the Commerce Department's trade blacklist on November 23, 2026.
+And the chairman in the room had a sharp word for all of this.
+Representative Brian Mast of Florida chairs the House Foreign Affairs Committee. Speaking to reporters, quoted by AFP, Mast described "a willful blindness to the crossroads of national security and his chips very specifically."
+According to Roll Call, Mast said sensible, forthright questions were met with "I don't know" and "I don't recall."
+Mast said Huang told them his relationship and the Megaspeed business were "entirely separate," with "no overlap."
+Mast also asked what Nvidia or Huang did to get around export controls, including whether they helped Megaspeed.
+And Huang did not walk in alone.
+Before it began, the AP reported that the transcribed interview was expected to be under oath and could last several hours.
+It lasted far longer than several. StockAnalysis describes it as an eleven-hour interview.
+AFP says Huang left the building some twelve hours after he arrived.
+Moolenaar told reporters, "Clearly, he was getting advice from eight attorneys in the meeting and multiple attorneys outside of the meeting."
+The House Intelligence Committee was not part of it. Its top Democrat, Jim Himes, had objected to the committee dropping out, and Republican staff said the panel would focus on information requests in a classified setting.
+And on December 2, it was Nvidia's top lawyer's turn.
+According to Roll Call, Nvidia's general counsel was to sit for a transcribed interview with the same two House committees on December 2.
+On November 30, a day before Huang's interview, Nvidia announced new national security and export compliance steps, Roll Call reports: a tool to let customers track where chips are located, and a new chief compliance officer role.
+After the December 1 session, Nvidia said in a statement, "We appreciate the opportunity to share our perspective and facts and are committed to continuing this dialogue."
+Meeks said Huang also committed to keep cooperating, including letting Nvidia employees testify and preserving documents.
+And Wall Street was listening.
+According to StockAnalysis, Nvidia shares closed two and a half percent higher on December 1, during the interview, then fell about 2.3 percent in premarket trading on December 2, after the lawmakers' statements.
+Meeks also raised money of another kind. According to AFP, Meeks pointed to Nvidia's 25 million dollar donation to the White House ballroom, which he said was solicited by the administration, and said the administration allowed sales of Nvidia's H200 chips to China within a couple of months.
+Those are Meeks' claims, and he is a Democrat on the opposite side of the President.
+President Trump, quoted by Roll Call, said, "I think I did the exact right thing."
+And the next day, the questions were to go public.
+Should a CEO be held responsible when his products end up somewhere the law says they can't go?
+Tell us what you think in the comments. And stay with the story, because the December 3 hearing was on camera.
+On December 3, 2026, Huang was to testify in public before the Senate Banking Committee.
+The ranking Democrat, Elizabeth Warren of Massachusetts, said, "Mr. Huang is going to face tough questions from Democrats and Republicans."
+The Republican chairman, Tim Scott of South Carolina, was demanding that the Commerce Department retain all documents and communications relating to Nvidia and Megaspeed.
+Scott also wanted Commerce Under Secretary Jeffrey Kessler to testify. Commerce Secretary Howard Lutnick had agreed to appear, then reversed his decision, Roll Call reports.
+Scott said, "I still expect Secretary Lutnick to appear and testify, and I'm prepared to compel him to do so."
+And the House was not finished either.
+Meeks said he wanted public hearings in 2027, with Lutnick, Kessler and Secretary of State Marco Rubio.
+Moolenaar wanted export control rules written into the annual defense bill in December, and Mast said chip export bills would be in it too.
+The transcript of the December 1 interview was expected within days, according to StockAnalysis.
+That transcript mattered, because it would show Huang's exact words, not just the lawmakers' summary of them.
+And to understand why Congress was this focused, you have to go back to how this started.
+This began with reports about Huang's relationship with Alice Huang, a former Megaspeed executive whom U.S. officials believed to be an intelligence asset for Beijing, according to AFP.
+Huang resigned as Nvidia's CEO, then was reinstated eleven days later, AFP reports.
+When the board brought him back, it said it had "received input from senior levels of the United States government."
+The board's independent investigation into the national security concerns was still open.
+President Trump, in a CNBC interview on November 23, said, "We gave them assurances, at least with everything we know."
+Days later, according to Yahoo's live coverage, he said, "nobody has assurances."
+Huang, in his own letter to employees, said he supported the investigation and would cooperate fully.
+And every side in this story had given its own answer.
+It is important to say this clearly. Jensen Huang had not been charged with any crime.
+Nobody in this story had been convicted of anything. China rejected the spy claims as groundless.
+Megaspeed denied wrongdoing. Huang said he never gave sensitive information to Alice Huang and did not believe she was a spy.
+Nvidia said it had not sold restricted chips to customers it believed were diverting them.
+What lawmakers disputed was not a crime. It was whether Nvidia did enough to stop its chips from reaching China.
+Eleven hours under oath. Two committee leaders said Huang now agreed some Nvidia chips were diverted to China, and dropped the "fake news" line.
+Republicans said he did not deny the smuggling reports. His lawyer was to testify on December 2.
+The Senate hearing was set for December 3.
+Where it stood on December 2, 2026: Jensen Huang was still Nvidia's CEO, still not charged, and he was to testify in public before the Senate Banking Committee on December 3.
+Subscribe so you see these hearings the day they happen. And watch next: "Megaspeed Blacklisted by the US Hours After Jensen Huang's Return."

@@ -1,0 +1,77 @@
+Jensen Huang, the reinstated CEO of Nvidia, went before Congress on December 1, 2026, behind closed doors.
+In remarks released ahead of the session, he said, quote, "I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else" to the woman at the center of the reports.
+Two House committees questioned him in a transcribed interview. A third committee was kept out of the room.
+In the next minutes: exactly what Huang said in his own words, why the Intelligence Committee was shut out, and what was set for December 3, when the cameras would be on.
+According to a Yahoo News live report, Huang's prepared remarks addressed the woman directly by name.
+She was Alice Huang, and Yahoo notes she was no relation. The AP describes her as a businesswoman who had been an executive at Megaspeed, a Singapore-based company under investigation for allegedly diverting chips to China, and who is also suspected of links to Chinese intelligence.
+Huang's prepared remarks said, quote, "During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy."
+On the secrets question, his wording was "I do not believe that I ever provided," and lawmakers were expected to ask him about it in detail.
+And the setting he said it in mattered almost as much as the words.
+This was not a televised hearing. The AP reports it was a closed-door transcribed interview before the House Foreign Affairs Committee and the House Select Committee on China, expected to be under oath and to last several hours.
+According to IANS, the session was closed to the press, with cameras allowed only at a designated spot in the hallway.
+When Huang arrived outside the Foreign Affairs hearing room, the AP reported, he had no audible comment for the reporters shouting questions.
+Nothing he said inside was public at the time of this report.
+Representative Brian Mast told Forbes he expected the transcript to be released within about 24 hours.
+But one powerful committee was not in the room at all.
+The House Intelligence Committee was originally part of the plan. According to IANS, Representative Jim Himes of Connecticut, the top Democrat on that committee, said Chairman Rick Crawford "excluded the committee from both interviews involving Nvidia executives."
+Himes said his committee was "uniquely positioned to ask Mr. Huang how export controls on chips may have been evaded."
+And he warned that Crawford's decision "may delay getting to the truth about these critical national security issues."
+No public explanation from Crawford appeared in the reports we reviewed. So the questions about spies and secrets went to two committees, not three.
+And one question in particular may decide how this story ends.
+According to the AP, Huang planned to tell lawmakers that he never received a U.S. government "defensive briefing" about the woman.
+A defensive briefing is a warning the government can give an American when it believes a foreign intelligence service may be targeting him.
+If no one warned the head of America's most valuable chip company, lawmakers wanted to know why.
+Forbes reported that Representative Brian Fitzpatrick wanted to know whether Huang held or had ever held a security clearance, and whether he was ever briefed.
+Huang's answer, per the AP, was that no such briefing came. The second question was about the chips themselves, and where they ended up.
+Megaspeed was the Singapore company at the center of the export question.
+On November 23, 2026, the Commerce Department added Megaspeed and six linked firms to its Entity List, the government's trade blacklist.
+Megaspeed denied any wrongdoing. Alibaba, whose affiliate was also listed, denied wrongdoing too.
+In his prepared remarks, according to the AP, Huang said he did not believe Megaspeed diverted AI chips to China, as far as he knows.
+Forbes reported that Speaker Mike Johnson expected export controls to be a major topic, and that Senate Majority Leader John Thune was concerned about national security risks from chip sales to China.
+Forbes also reported that Nvidia announced new export controls of its own on November 30, the day before Huang went to the Hill.
+Huang's answer was careful again: as far as he knows. And then there was the man in the White House.
+President Trump had publicly claimed a role in Huang's return. According to the Yahoo live report, Trump said he spoke "directly and indirectly" with Nvidia's board and that his "intervention was very important."
+Forbes reported that Huang told Nvidia employees it was completely untrue that Trump lobbied the board.
+Two very different accounts of the same decision. Forbes also reported that Representative Mast expected Huang might invoke executive privilege on his conversations with the president.
+Whether he did was not public at the time of this report.
+And it raises the question of how he got his job back so fast.
+That question goes back to the day he stepped down. Huang resigned after reports of his relationship with Alice Huang, then was reinstated as CEO shortly after, Yahoo reported.
+The AP says he was reinstated the week before. Yahoo Finance reported that Nvidia's shares jumped about 30 percent at the open on the day he returned.
+The board's independent investigation into his reported ties to the Megaspeed executive was continuing, and no findings had been published.
+Senator Pete Ricketts said, according to Forbes, that being reinstated did not excuse Huang from testifying before Congress.
+So the CEO of the world's most valuable chip company spent December 1 answering questions instead of running it.
+Lawmakers wanted to know how that happened in days. And on the other side of the world, Beijing had already given its answer.
+Should Jensen Huang's House interview have been public, like the Senate hearing set for December 3?
+Or is a closed room the right way to handle national security questions?
+Tell us in the comments.
+China rejected the reports. Chinese officials called the spy claims "entirely groundless," as reported when the story first broke.
+Megaspeed denied wrongdoing. And it is important to say this clearly: Jensen Huang had not been charged with any crime.
+Nobody in this story has been convicted of anything. What Congress was investigating was whether export controls were evaded, and whether a foreign government gained access it should not have had.
+Huang's prepared remarks were built around one idea: he did not knowingly give anything away.
+But he also used his remarks for something no one expected.
+According to the AP, Huang planned to acknowledge that the events "brought turmoil to the company my colleagues and I worked so hard to build."
+And he said, quote, "I made serious mistakes in my personal life."
+He said he was working to repair the damage to his family.
+That is as far as we will go. His private life is his family's business, and we will not speculate about it.
+What matters for viewers who own Nvidia in a 401(k) or an index fund is the business question.
+And the next step in that story came in less than 24 hours.
+On December 2, a second Nvidia executive was scheduled to appear before the same two House committees, also behind closed doors, according to the AP and IANS.
+We are not naming that person, because the reports do not accuse them of anything.
+Lawmakers would be able to compare that account with Huang's. Senator Ruben Gallego, Forbes reported, wanted the exact timeline of events.
+Senator Dave McCormick asked whether any laws were broken. Senator Chris Van Hollen called it, in Forbes' account, a case of corruption in the Trump administration affecting national security, a charge the White House had not accepted.
+Then comes the day everyone can watch.
+On December 3, 2026, at 10 in the morning Eastern, the Senate Banking Committee was set to hold a public hearing titled "Protecting America's AI Advantage: Oversight of United States Export Controls."
+According to IANS, Jensen Huang was the sole witness, and the hearing was to be webcast live.
+Unlike December 1, every senator's question and every one of Huang's answers would be on the record, in public, in real time.
+If the House transcript was released first, as Representative Mast expected, senators would walk in with Huang's own words in front of them.
+That was a very different room. And it made the carefully chosen words of December 1 even more important.
+Three things to watch, as of December 1, 2026. First, the House transcript, and whether Huang's exact answers matched his prepared remarks.
+Second, the December 2 session with the second Nvidia executive. Third, the public Senate hearing on December 3 at 10 in the morning Eastern, where Huang would testify alone.
+Behind all of it was the board's own investigation, still open, and the Justice Department's inquiry into Megaspeed, with no charges announced.
+Huang stayed in the CEO chair while all of it played out, and the answers he gave behind those doors were not going to stay private for long.
+So here is what was known on December 1, 2026. Jensen Huang faced two House committees behind closed doors.
+In prepared remarks, he said he did not believe he ever gave sensitive information to Alice Huang, and that he did not believe she was a spy.
+He said he never received a defensive briefing. The Intelligence Committee was excluded.
+China and Megaspeed denied wrongdoing, and Huang had not been charged with any crime.
+Where it stood on December 1, 2026: Jensen Huang was still Nvidia's CEO, still not charged, and his next appearance was public, on December 3 at 10 in the morning Eastern before the Senate Banking Committee.
+Subscribe so you see these hearings the day they happen. And watch next: "Megaspeed Blacklisted by the US Hours After Jensen Huang's Return."

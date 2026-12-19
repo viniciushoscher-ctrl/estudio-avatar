@@ -1,0 +1,230 @@
+Charles Schwab, the brokerage that holds $12.98 trillion of its clients' money, pulled its most powerful trading platform offline in the week of December 14, 2026.
+Thinkorswim desktop went dark on the morning of Wednesday, December 16. By Thursday, December 17, Schwab said its routine security monitoring had turned up activity that warranted further review, and it shut the desktop app down out of an abundance of caution.
+By Friday, December 18, trade publication ThinkAdvisor reported some clients were still offline for a third day.
+In the next minutes: what Schwab said happened to the money, the suspicious activity behind the shutdown, and what every retiree with a brokerage account should check this weekend.
+The most important line first. Schwab told ThinkAdvisor that all client assets were safe.
+The company said the problem hit only the desktop version of thinkorswim.
+Schwab dot com, the Schwab mobile app, and the web and mobile versions of thinkorswim kept running the whole time.
+So clients could still log in, see their balances and place trades.
+What they lost for days was the advanced desktop software that 40.5 million accounts' worth of active traders lean on.
+It started before sunrise. MarketWatch said complaints about thinkorswim began piling up on the tracking site DownDetector at about 4:30 in the morning Eastern on Wednesday, December 16.
+By the afternoon, Schwab admitted there was a problem. A company representative told MarketWatch: "We are aware of an issue with Thinkorswim desktop."
+The statement added that other platforms were fully available. At 6:30 that evening, users were still locked out.
+Then came the second day, and a very different explanation.
+On Thursday morning, Schwab changed the story. InvestmentNews said the company explained that its routine security monitoring had turned up "activity that warranted further review."
+So Schwab took the desktop app offline on purpose, out of what it called an abundance of caution.
+It said it was "truly sorry for the disruption and frustration this has caused."
+And it promised to bring the app back in stages. In other words, this was no longer just a glitch.
+It was a security review.
+Here is where the reports split. InvestmentNews said Schwab had not said whether the cause was a software fault, an infrastructure failure or a cyberattack.
+But TipRanks wrote that Schwab stated the issue was not due to a cyberattack, and was not related to a cyber incident.
+Both can be true. Companies often find something odd, shut a system down to check it, and later conclude no attacker got in.
+What no outlet we read reported is any client account being broken into.
+By Friday, December 18, the picture was still mixed. ThinkAdvisor's headline said some thinkorswim clients were offline for a third day.
+The same report said Schwab told it, on Friday, that all platforms were up and running, with service restored in phases.
+And ThinkAdvisor said some clients voiced plans to switch to competitors. For a company that lives on trust, that last line is the one that matters most.
+Brokers can fix software in days. Winning back an angry customer takes much longer.
+The traders who lost the desktop were angry. A retired psychologist who trades options every day told MarketWatch: "So, on Wednesday we were basically flying blind."
+He said the extra time cost him a few hundred dollars. And he added a line that stung: "If I wanted to trade on my phone, I'd be on Robinhood."
+A former Wall Street trader with more than 20 years on thinkorswim told MarketWatch he had positions he could not manage.
+That same veteran trader went further. "Thinkorswim used to be the best platform out there," he told MarketWatch.
+"Now that's completely down the drain." He said the outage was "100%" pushing him to think about leaving.
+An independent trader posted on X that for active traders, an outage of this size is unacceptable.
+Not everyone was furious. One full-time options trader told MarketWatch it was more of an inconvenience than anything else.
+But even that calmer trader had a complaint. "They haven't issued any statements, which is crazy," he told MarketWatch, early in the outage.
+That is the part many customers found hardest. For most of Wednesday, people only knew something was wrong from each other, swapping gripes and jokes on X and Reddit, as MarketWatch put it.
+The detailed explanation about the security review did not come until the next day.
+Why does this matter so much? Thinkorswim is not the simple app most people use to check a 401(k).
+It is a heavy-duty trading program, built for options and fast trades, with charts, scanners and risk tools.
+MarketWatch said the outage made it harder for thousands of active traders to manage their positions.
+Many of those traders are retirees who trade their own nest egg from home.
+If you trade options, a few hours without your tools can mean real money lost.
+Now look at the size of the company. TipRanks and Barchart, citing Schwab's own November report, say clients held $12.98 trillion in assets at the end of November, up 10% from a year earlier.
+Barchart said Schwab had 40.5 million active brokerage accounts and handled 11.6 million trades a day across its platforms in November.
+TipRanks called Schwab the second biggest retail brokerage in America, after Fidelity.
+When a firm this big stumbles, millions of people notice.
+And Schwab has been growing fast. TipRanks said the firm brought in $74.6 billion of net new assets in November alone, up 85% from a year earlier.
+It opened 395,000 new brokerage accounts that month, and more than 4.7 million so far in 2026.
+That is the backdrop to this outage. A company that is pulling in new customers at a record pace suddenly has to explain why its flagship trading tool went dark for days.
+Wall Street did not panic. Barchart said Schwab shares actually closed higher on both Wednesday and Thursday, during the outage.
+TipRanks said the stock was down about 9% for 2026 so far, as of December 17.
+Analysts still rate it a Moderate Buy on average, according to TipRanks, with an average price target near $114.
+So investors in Schwab the company seemed to shrug. The question is whether Schwab's customers will be as forgiving.
+To understand why traders are so attached to thinkorswim, go back to its roots.
+Wikipedia said it was founded in 1999 by Tom Sosnoff and Scott Sheridan as a broker built for options traders.
+It was bought by a company called Investools, and then by TD Ameritrade.
+Reuters and the Associated Press put the TD Ameritrade price at $606 million.
+Wikipedia said the final value, counting stock, came to $749 million, with 250,000 accounts included.
+Then Schwab bought TD Ameritrade. Wikipedia said the deal closed in October 2020, and InvestmentNews called it a roughly $26 billion purchase.
+That is how thinkorswim ended up at Schwab. It took years to move the customers over.
+Wikipedia said Schwab customers got access to thinkorswim, and TD Ameritrade's own platforms were finally shut down after all accounts moved.
+MarketWatch said thinkorswim had several technical and operational problems shortly after the takeover.
+Thinkorswim has also become more important every year. Wikipedia said that in 2025 the platform added round-the-clock trading, 24 hours a day, five days a week, on many stocks in the S and P 500 and the Nasdaq-100.
+That means some customers trade at night, not just during market hours.
+The more a platform does, the more its users depend on it, and the more it hurts when it goes dark for a single morning, let alone three days.
+TD Ameritrade itself had a long history. Wikipedia said it was founded as First Omaha Securities by Joe Ricketts, in Omaha, Nebraska, in 1975.
+It grew into one of the biggest discount brokers in the country, and became TD Ameritrade after buying the American arm of TD Waterhouse.
+The Ricketts family later bought the Chicago Cubs. For millions of older investors, Ameritrade was the first place they ever bought a stock online.
+Ameritrade also had a security scare that many customers never forgot. Wikipedia said hackers broke into its systems in 2007 and got at most of its clients' names, Social Security numbers, dates of birth, addresses, phone numbers and trading activity.
+CNET reported six million customers were affected. A class action settlement later paid identity theft victims between $50 and $2,500.
+That is why the words "suspicious activity" make old Ameritrade customers nervous.
+That was not Ameritrade's only security headline. Wikipedia said that in 2020, CNBC reported customer login information for TD Ameritrade accounts was being sold on the dark web, the hidden corner of the internet where stolen data is traded.
+Wikipedia's account does not say how those logins were stolen. But security experts often warn that stolen logins come from people reusing the same password on many websites.
+It is one more reason to use a unique password for your brokerage account.
+Older investors have seen systems break before. On Monday, October 19, 1987, the Dow Jones fell 508 points, or 22.6%, the biggest one-day percentage drop in its history.
+Wikipedia said trading volume was so large that the computer and communications systems were overwhelmed, leaving orders unfilled for an hour or more.
+People who called their brokers to sell could not get through, and by the time orders went in, prices had moved far lower.
+Schwab the company began with Schwab the man. Wikipedia said Charles R Schwab founded the firm in 1971, under the name First Commander Corporation, and renamed it Charles Schwab and Company two years later.
+It became the most famous discount broker in America, the place where ordinary people could buy stocks without paying the big fees of old Wall Street.
+The headquarters later moved from San Francisco to Westlake, Texas.
+Do you have money at Schwab, Fidelity or another broker? Tell us in the comments if you were hit by this outage, and how your broker handled it.
+That day showed how fragile the plumbing of Wall Street could be.
+Wikipedia said the Federal Reserve's Fedwire payment system and the New York Stock Exchange's SuperDot order system both shut down for extended periods.
+Out of 2,257 stocks listed on the NYSE, there were 195 trading delays and halts.
+The lesson regulators took from it was simple. When everyone rushes for the door at once, the door itself can jam.
+Schwab has had its own trouble too. Wikipedia said its YieldPlus fund fell 31.7% during the 2008 financial crisis, costing investors about $1.1 billion.
+And in June 2022, the SEC ordered Schwab to pay $187 million over how it described the cash in its robo-adviser accounts.
+Neither case had anything to do with this outage. But they are part of the record investors look at when they decide whether to trust a broker with their life savings.
+Ameritrade had money scandals too. Wikipedia said that in 2009 it settled over auction-rate securities, investments that had been sold to customers as nearly as safe as cash until that market froze.
+The settlement was valued at $456 million plus buybacks of the frozen securities.
+Like the Reserve fund, it was a lesson for retirees: the words "safe" and "liquid" on a sales pitch do not always survive a crisis.
+Then came the flash crash. On May 6, at 2:32 in the afternoon, the market went haywire.
+Wikipedia said the Dow fell 998.5 points, about 9%, most of it within minutes, and then recovered much of the drop.
+The whole event lasted about 36 minutes. Investors who had automatic sell orders watched them fill at absurd prices.
+Many never understood what had happened until it was already over. Regulators spent months afterward studying how it happened.
+There is one more lesson from Ameritrade's past. Wikipedia said that when the Reserve Primary Fund broke the buck during the 2008 crisis, about $1 billion of TD Ameritrade clients' cash equivalents was frozen.
+Customers who thought their money was as good as cash could not touch it for a while.
+That is the real fear behind any brokerage outage. It is not losing a few hours of trading.
+It is not being able to get to your own money when you need it.
+Two years later, one firm destroyed itself with a software mistake. On August 1, Knight Capital Group rolled out new trading code, but a technician failed to copy it to one of eight servers.
+Wikipedia said an old program woke up on that server and fired off 4 million trades in 154 stocks, more than 397 million shares, in about 45 minutes.
+The firm lost $440 million before anyone could stop it.
+So what protects you if a broker fails? Brokerage accounts in America are covered by SIPC, the Securities Investor Protection Corporation.
+Its standard coverage is up to $500,000 per customer, including up to $250,000 in cash, if the firm itself fails and your assets are missing.
+SIPC does not cover losses because the market fell, or because you could not place a trade during an outage.
+That difference matters a lot for anyone who lost money this week.
+SIPC's own website is clear about the limits. It says the protection is $500,000, which includes a $250,000 limit for cash, and covers cash and securities at a failed member firm: stocks, bonds, Treasuries, CDs and mutual funds.
+But it does not cover drops in market value, worthless stocks, or losses from bad investment advice.
+It does not cover fixed annuities or most commodity futures. In SIPC's words, it "does not bail out investors" when prices fall.
+Schwab is not alone. InvestmentNews put this outage in a list of security problems in the money business in 2026.
+Principal Financial had a 401(k) outage that MarketWatch said lasted 12 days, and InvestmentNews called nearly two weeks.
+Principal's CEO, Deanna Strable, later said core customer capabilities had been restored, according to Reuters.
+InvestmentNews also mentions a breach at a MetLife benefits portal and a data theft at Athene, an annuity company.
+What happened to Knight Capital is a warning for any company that loses control of its own systems.
+Wikipedia said its shares fell 33% in one day, and by the next day 75% of the company's value was gone.
+A group of investors led by Jefferies had to put in about $400 million to keep it alive.
+Within months, Knight agreed to be taken over by a rival trading firm, Getco.
+One bad morning ended an independent company.
+Principal's outage is the one retirees should study. MarketWatch said it lasted 12 days, and InvestmentNews put it at nearly two weeks.
+For people trying to check their 401(k), move money or take a withdrawal, that is a very long time to be locked out.
+Schwab's desktop problem was shorter and narrower, since its website and phone apps kept running.
+But the two events, coming in the same year, show how much retirement money depends on a handful of computer systems.
+Look at those names. Principal runs retirement plans. MetLife sells insurance and benefits.
+Athene sells annuities. Schwab holds brokerage accounts. These are exactly the companies that hold the life savings of Americans over 65.
+When their systems go down, or when someone tries to break in, it is retirees who feel it first.
+That is why a three-day outage at one trading app is bigger news than it sounds.
+The closest match to this week is Robinhood. When the market crashed in March 2020, Robinhood's app went down several times, just when customers most wanted to trade.
+Wikipedia said trading volume at the firm in the following quarter rose 139%, more than at any other major brokerage.
+Customers were furious, and many of them said so loudly on social media.
+Some said they were stuck watching their positions move without being able to do anything about it.
+So here is the practical part. First, log into your brokerage account the normal way, through the official website or app you always use, and check your balances and recent activity.
+Look for any trade, transfer or address change you did not make.
+Second, make sure two-step login is turned on, so a password alone is not enough to get in.
+Third, check that your email and phone number on file are still yours.
+Robinhood paid for those outages. Wikipedia said FINRA, the brokerage industry's regulator, fined the company $57 million in late June 2021, partly over issues related to the March outages, and ordered it to pay restitution to affected customers.
+Wikipedia described it as the largest penalty the agency had ever issued.
+Separately, Robinhood settled class action suits over outage-related trading losses for $9.9 million.
+So customers who lost money in an outage can sometimes get some of it back.
+Fourth, watch out for scammers. Every time a big company has a security problem in the news, criminals start calling and emailing its customers, pretending to be from the company's fraud department.
+They say your account was part of the incident and ask you to confirm your login or move your money to a safe account.
+A real broker will not ask for your password. If you get a call like that, hang up and contact the company yourself, using the number on its official website or your statement.
+That brings up a practical step. If you lost money because you could not trade during this outage, write it down now.
+Note the date and time you tried to log in, what you tried to do, and what happened to your position.
+Save screenshots and any messages from Schwab. Contact Schwab first. If you are not satisfied, brokerage customers can file a complaint with FINRA.
+Without records, it is your word against the company's.
+Fifth, have a backup plan. This week, clients who knew how to use the Schwab website or mobile app could still trade.
+Those who only knew the desktop program were stuck. If you rely on one tool, learn the second one now, while nothing is wrong.
+And if you trade options or hold positions that need watching, know how to reach your broker's trading desk by phone before you ever need it.
+The word "suspicious" also brings back memories of Equifax. Wikipedia said hackers got into the credit bureau's systems from May to July 2017, exposing data on about 147.9 million Americans.
+Equifax discovered the breach in late July but did not disclose it until September 7.
+Many retirees only learned their Social Security numbers were exposed weeks after the fact.
+That delay is why people want answers fast whenever a financial company reports unusual activity.
+Sixth, do not make big moves in a panic. Some traders told ThinkAdvisor and MarketWatch they were thinking of switching brokers.
+That is their right. But moving a large account in the middle of a scare can mean selling at a bad moment, paying fees or making mistakes on a transfer.
+If you do decide to leave, take your time, compare the firms, and move the account through a standard transfer rather than cashing out.
+Equifax paid a heavy price. Wikipedia said that on July 22, regulators including the FTC, the CFPB and 48 states settled with the company for $300 million to a victim compensation fund, $175 million to states and territories, and $100 million in CFPB fines.
+That is $575 million in all. Victims could also get free credit monitoring.
+There is no sign Schwab's issue is anything like Equifax. But it shows why companies take any unusual activity seriously.
+Schwab is also run by a fairly new boss. Wikipedia said Rick Wurster became chief executive on January 1, 2025, taking over a company built by its founder over five decades.
+In everything we read about the outage, the statements came from Schwab as a company and from unnamed representatives.
+We did not find a public statement from Wurster himself. How the firm explains this episode will be one of the first big tests of his leadership.
+For Schwab, this week is about trust. The company built its name on being the safe, low-cost broker for ordinary Americans.
+Its customers include millions of people who have handed it their retirement money.
+A platform that goes dark for days, with an explanation about suspicious activity, tests that trust.
+The company apologized and said client assets were safe. The next few weeks will show whether customers believe it.
+One more protection is free, and many retirees still have not used it: a credit freeze.
+You can freeze your credit at each of the three big bureaus, Equifax, Experian and TransUnion, at no charge.
+A freeze stops criminals from opening new loans or credit cards in your name, even if they have your Social Security number.
+You can lift it any time you need to apply for credit yourself.
+It takes a few minutes online at each bureau's official site. For anyone who has ever been told their data was part of a breach, it is one of the simplest and strongest protections there is.
+There are still open questions. No outlet we read reported how many clients were affected.
+Schwab has not, in what we read, explained exactly what the suspicious activity was, or whether any outside party was involved.
+We did not find any statement about regulators like the SEC or FINRA looking into it, and we did not find any lawsuit.
+If any of those things change, it will be big news for every Schwab customer.
+Sometimes the problem is not a hacker at all. On July 19, 2024, a faulty update from the security company CrowdStrike crashed Windows computers around the world.
+Microsoft estimated that about 8.5 million machines were hit. Banks, hospitals and airlines went down.
+Wikipedia said 5,078 flights were cancelled worldwide that day. It was a reminder that the very software meant to protect systems can bring them down.
+Schwab's rivals are watching. Fidelity, which TipRanks names as the only bigger retail broker, would be the obvious alternative for unhappy customers.
+One trader told MarketWatch he could just as well be on Robinhood if he wanted to trade on his phone.
+In the brokerage business, the cost of switching is low and customers do not stay out of loyalty.
+A bad week can turn into a slow leak of accounts, and that is the real risk for Schwab now.
+Delta Air Lines was hit hardest. Wikipedia said Delta cancelled more than 7,000 flights over about five days and estimated about $550 million in losses, with around 1.3 million passengers affected.
+One estimate put losses for the top 500 American companies, outside Microsoft, at about $5.4 billion.
+CrowdStrike's own terms limited its liability to the fees customers had paid.
+When big systems fail, ordinary customers rarely get made whole.
+Put the numbers in perspective. Barchart said Schwab has 40.5 million active brokerage accounts.
+That is more accounts than there are people in California. Schwab said clients hold $12.98 trillion there.
+That is bigger than the yearly economic output of most countries on Earth.
+Only a small share of those clients use thinkorswim desktop. But the sheer size explains why even a narrow outage at Schwab makes national headlines.
+Schwab's plan was to bring the desktop app back in stages, starting as early as Thursday, according to InvestmentNews and Barchart.
+ThinkAdvisor reported Friday that service was being restored in phases. That kind of slow rollout is common after a security review.
+A company turns systems back on bit by bit, watching each one, so it can shut things down again fast if the problem returns.
+There is another way to look at Schwab's decision. A broker that sees something odd has two choices.
+It can keep the system running and hope nothing is wrong, or it can shut it down and check.
+Schwab chose to shut it down. That cost it customer goodwill and probably trading fees.
+But if something really was wrong, a few days offline is far cheaper than a break-in at a firm holding nearly $13 trillion.
+Why would only the desktop app be affected? Schwab did not explain that in what we read.
+But the desktop program is a separate piece of software that runs on each user's own computer and connects to Schwab's systems.
+If a company sees something odd in that one channel, it can cut it off while keeping the website and phone apps running.
+That is exactly what Schwab said it did.
+For most investors, a few days without one app is an annoyance.
+For active traders, it can be costly. The retired options trader in MarketWatch's story put his own cost at a few hundred dollars in extra time.
+Others with large positions said they could not manage them properly. Options can move fast, and a position you cannot adjust can turn from a winner into a loser in an afternoon.
+If your retirement money sits in a 401(k) or IRA at Schwab, and you are not an active trader, this outage likely did not touch you at all.
+Schwab dot com and the Schwab mobile app kept running the whole time, according to Schwab's statements.
+Long-term investors do not need to trade every hour, and the right move for most of them during an outage like this is to do nothing at all.
+But this is still a good moment to log in, look at your statements and make sure everything is where it should be.
+The bigger question is how much of America's retirement money depends on a few computer systems.
+A handful of companies, Schwab, Fidelity, Vanguard, Principal and the big insurers, hold trillions of dollars for retirees.
+Most of the time they work quietly, and nobody thinks about them.
+When they fail, even for a few days, millions of people suddenly realize their savings exist mostly as data on a screen.
+This week was one of those reminders.
+Put all these stories together and a pattern appears. Systems break when markets are wild, as on Black Monday and in Robinhood's bad March.
+Software mistakes can do huge damage in minutes, as at Knight Capital and CrowdStrike.
+Breaches can stay hidden for weeks, as at Equifax. And in almost every case, the customers who kept records, used a backup channel and did not panic came through best.
+Here are the six steps again, in one minute. One, log in the normal way and check your balances and recent activity.
+Two, turn on two-step login. Three, make sure the email and phone number on your account are yours.
+Four, hang up on anyone who calls asking for your password, and call the company back yourself.
+Five, learn a backup way to reach your account, the website, the app or the phone desk.
+Six, do not move your money in a panic. And if you lost money in the outage, keep records.
+Here is where things stand. Schwab's thinkorswim desktop app went down on Wednesday, December 16.
+On Thursday, Schwab took it offline for a security review, after routine monitoring found activity that warranted further review.
+The company said all client assets were safe as of Friday, December 18 and that other platforms kept working.
+By Friday, Schwab told ThinkAdvisor all platforms were up and running, while some clients said they were still offline for a third day.
+Watch for three things. First, whether Schwab gave a full explanation of the suspicious activity.
+Second, whether any regulator or law firm starts asking questions. Third, Schwab's next monthly report, which will show whether customers kept pouring in, as they did in November, or started to leave.
+Those numbers will tell you more about the damage than any press statement.
+In the brokerage business, customers vote with their accounts.
+Check your accounts, turn on two-step login and never give your password to anyone who calls you.
+If you want another story about money and power, watch Michael Durrell Dies at 87.
+Matlock's District Attorney Is Gone, and subscribe for more news that matters to you.

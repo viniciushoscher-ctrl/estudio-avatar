@@ -1,0 +1,77 @@
+Inside 3 American jails, the tablets that inmates use to call their families lit up with a bomb threat.
+Officials in Texas, Iowa and Oklahoma confirmed it to Reuters, in a report published December 4, 2026.
+The hackers behind it call themselves Handala, a group the US government and cybersecurity researchers have linked to Iran's intelligence ministry.
+In the next minutes: what they say they stole, the warrant list with partial Social Security numbers, the company that will neither confirm nor deny a breach, and why it happened when it did, in the middle of a war.
+Reuters names the 3 jails where officials confirmed the threat appeared on devices.
+Zapata County Regional Jail in Texas. Canadian County Jail in Oklahoma. And the Wapello County Sheriff's Office and Jail in Iowa.
+A 4th county, Beckham County in Oklahoma, shows up in the stolen material, but Reuters says it is unclear whether its jail received a threat.
+The exact words of the threat had not been made public. Officials confirmed the wording appeared on the devices.
+Those tablets are supposed to be for calls to loved ones, schoolwork and entertainment.
+This time they carried a message from a foreign-linked hacking group.
+Handala announced itself. On November 16, 2026, the group emailed Reuters and claimed it had sent threats to, in its words, "prisons across the United States."
+Reuters checked, and says the data points to county jails, not prisons.
+That matters, because jails hold people waiting for trial, many of whom have not been convicted of anything.
+Handala also shared about 130 gigabytes of files "as proof of access," and says that is only part of a much larger haul.
+Reuters says it could not determine how many jails were affected, or how much data was taken in total.
+So what is inside those 130 gigabytes?
+Reuters describes the sample in detail. Hundreds of photos, including apparent inmate injuries, booking photos, and personal pictures.
+Nearly 1,000 transcripts of text conversations between inmates and people on the outside.
+Nearly 1,300 audio and video recordings that appear to be inmates' personal calls.
+Body-camera videos. And screenshots of what appear to be live camera feeds from inside jail cells and administrative offices.
+Reuters confirmed 2 of those conversations, one from Texas and one from Oklahoma.
+In both cases, the people on the outside told Reuters they had no idea their messages had been taken.
+The newest files date from mid-November. And one file stands out above the rest.
+It is a county sheriff's warrant list report, with 1,644 active warrants.
+Reuters says it includes names, charges, dates of birth, home addresses and partial Social Security numbers.
+Think about what that means. These are people who are wanted, and their addresses are in the hands of a hacking group.
+It also means that anyone named on that list could be a target for identity theft.
+We are not naming anyone from that file, and neither did Reuters.
+But the families of people inside these jails, people who simply took a phone call or answered a text, were part of a foreign hacking operation without knowing it.
+How did the hackers get in? Reuters points to a New Jersey company called Prodigy Solutions, which provides technology to jails.
+Jail officials in Iowa and Oklahoma said Prodigy told them on November 16, the same day Handala emailed Reuters, that a cybersecurity incident involving the company was being addressed.
+Prodigy's chief executive, Brian Hartman, declined to answer detailed questions. In an email, he wrote, "We can neither confirm nor deny whether a breach occurred, and we have no further comment at this time."
+He added that the company takes the privacy of the people who use its services seriously.
+Newsweek says it also reached out to Prodigy on December 4 and was waiting for a reply.
+But Prodigy was not the only company named.
+Handala calls this a supply chain attack. Instead of breaking into 1 jail at a time, you break into the company that serves many of them.
+The group says it hit 3 companies. Reuters names 2: Prodigy, and Tech Friends, which runs a system called Lockdown that tracks inmate money, from intake to commissary purchases to release.
+Reuters could not confirm the 3rd company. Tech Friends' founder and president, Bob Shipman, told Reuters his company "was not targeted."
+He said Prodigy runs Tech Friends software on its own servers, that "multiple Prodigy servers were offline," and that Tech Friends helped get its software running again.
+Tech Friends told Newsweek the Reuters reporting was "correct with respect to Tech Friends' limited involvement."
+Meanwhile, local sheriffs say they were told something else.
+Out in rural Oklahoma, sheriffs were left to piece it together. Jeff Miller, undersheriff of Beckham County, referred questions to Prodigy.
+But he told Reuters that Prodigy informed his office on November 16, and that the FBI is investigating.
+Ray McNair, executive director of the Oklahoma Sheriffs' Association, said in an email that he had heard about the problem from 3 sheriffs, and had also been told the FBI was investigating.
+The FBI itself declined to comment. The Cybersecurity and Infrastructure Security Agency, known as CISA, did not respond to Reuters.
+And Iran's mission to the United Nations did not immediately respond either.
+No denial, and no confirmation.
+Reuters calls Handala a hacking persona. The US government and cybersecurity researchers have previously linked it to Iran's Ministry of Intelligence and Security.
+And Handala explained its motive in its own words. The group said it wanted to show that while the United States, quote, "prides itself on being the symbol of security and invulnerability," such claims are "pure illusion."
+Newsweek reports that US authorities have offered a reward of up to 10 million dollars for information leading to the group's members.
+That reward tells you how seriously Washington takes them. And this is not their first attack on an American target in 2026.
+If you want to know who is coming after America's systems, and what it means for you and your family, subscribe and turn on notifications.
+We cover the stories that matter to people who built this country, the day they break.
+In March 2026, Handala hit Stryker, the Michigan-based medical device company. Newsweek reports the attackers used phishing to get high-level administrator access, then used Microsoft management tools to send remote-wipe and factory-reset commands to company devices, and put Handala's logo on the login page.
+Handala claimed it wiped roughly 200,000 systems, servers and mobile devices, and took about 50 terabytes of data.
+Those are the group's own claims, as reported by Newsweek. But the target was clear: an American company that hospitals depend on.
+Also in March 2026, in a separate incident, Handala released personal emails belonging to FBI Director Kash Patel.
+The FBI and the Justice Department confirmed his personal email had been targeted and breached.
+They said the material was historical and contained no classified or government information.
+Still, think about the message. The group went after a medical company, then the head of the FBI, and then the jails in small American counties.
+Each target is different. The goal, in Handala's own words, is to show that American security is an illusion.
+And the timing is no accident. Reuters reported that this latest hack came as the war between the United States and Iran threatened to intensify, amid faltering peace talks.
+In a war like this, the front line is not only in the Middle East.
+It is in server rooms, in hospital systems, and in a county jail in Iowa.
+A country does not need missiles to frighten people in a small town.
+It needs a way into a vendor that most Americans have never heard of.
+That is the lesson of this story, and it is why the companies that run jail technology were under the spotlight.
+Here is where it stood on December 4, 2026. Officials confirmed bomb threats on devices at 3 jails, in Texas, Iowa and Oklahoma.
+Handala claimed it took data from 3 companies, and shared about 130 gigabytes as proof.
+Prodigy Solutions said it could neither confirm nor deny a breach. Tech Friends said it was not targeted.
+Oklahoma officials said the FBI was investigating, while the FBI itself declined to comment.
+Iran had not responded. Nobody had been charged. And Reuters said it still could not tell how many jails were affected.
+So, in short. A hacking group linked by the US government to Iran's intelligence ministry sent bomb threats through inmate tablets at 3 American jails.
+It shared 130 gigabytes of stolen calls, messages, photos and video, plus a warrant list with 1,644 names and partial Social Security numbers.
+The vendor won't confirm a breach. And the same group hit Stryker and the FBI director's personal email earlier in 2026.
+What to watch next: whether Prodigy confirms a breach, whether more jails come forward, and whether Congress calls the jail technology companies to testify.
+Tell us in the comments: should those companies answer to Congress? And if you missed it, watch our report on America losing 6,000 jobs in November 2026, and what it means for your paycheck.

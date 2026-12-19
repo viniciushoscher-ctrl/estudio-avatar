@@ -1,0 +1,229 @@
+Congress just sent a retirement bill to President Trump that settles a question hanging over savers: the age at which the government forces you to start pulling money out of your IRA and 401(k).
+The House passed it 355 to 9 on Monday, December 14. The Senate passed it Wednesday night, December 16, without a single objection.
+The same bill fixes a drafting mistake that could have wiped out catch-up contributions for workers over 50, and it goes after tax preparers who pocket their clients' refunds.
+In the next minutes: the RMD age Congress just settled, the glitch that almost erased catch-up savings, and the crackdown on tax preparers who steal refunds.
+Here is the answer first. If you were born in 1959, your required minimum distributions start at age 73.
+If you were born the next year or any year after, they start at 75.
+That is what the bill sets, and it ends years of confusion.
+The trade magazine 401k Specialist said the original law contained conflicting provisions on the RMD age for that one birth year, and the corrections bill clarifies that their age is 73.
+Quartz, citing CNBC, said the same, and added the 75 for everyone born after it.
+The bill's own text, as the Senate Finance Committee summarized it, said age 75 applies to anyone who reaches 73 after December 31, 2032.
+So the number on your calendar depends on one thing: your birth year.
+How did a whole birth year get lost? The original law wrote the RMD age in two overlapping lines.
+One said age 73 applies to anyone who reaches 73 before 2033.
+The other said age 75 applies to anyone who reaches 74 after 2032.
+Now run a 1959 birthday through both. You turn 73 in 2032, so the first line says 73.
+You turn 74 in 2033, so the second line says 75. Both rules fit the same person.
+Accountants, plan administrators and retirees were left guessing which one the IRS would enforce.
+For people who turn 73 in 2032, that is not a small question.
+Starting two years late, or two years early, changes the tax bill on every withdrawal.
+Congress has now picked 73.
+The votes tell you how little fight there was. The American Society of Pension Professionals and Actuaries, known as ASPPA, said the House passed H R 11373 on Monday, December 14, by 355 to 9, with 67 members not voting.
+It came up under a fast-track procedure that needs a two-thirds supermajority, and it cleared that bar with room to spare.
+Two days later, on the evening of Wednesday, December 16, the Senate passed it by unanimous consent.
+That means no recorded roll call, and not one senator stood up to block it.
+In a year when Congress could barely keep the government open, a retirement bill went through both chambers in about 48 hours.
+Now it sits on one desk.
+The second fix may matter even more to anyone still working. Catch-up contributions are the extra money workers 50 and older can put into a 401(k) on top of the normal limit.
+The trade group American Retirement Association had flagged what it called inadvertent drafting errors in the original law that could have eliminated the ability of 401(k) participants to make catch-up contributions at all.
+The Senate Finance Committee's summary said the old wording suggested to some readers that catch-ups were limited for tax years starting after December 31, 2023.
+Congress said that was never the intent. The bill rewrites the language so catch-up contributions stay alive.
+For a 62-year-old trying to make up for lost time, that was the difference between saving extra and saving nothing extra.
+There is a second catch-up rule tied to income. Under the law, workers whose wages from their employer top $145,000, adjusted for inflation, must make their catch-up contributions as Roth money.
+That means they pay tax up front instead of getting a deduction.
+Quartz, citing Bloomberg, said the rule was supposed to start earlier, but the IRS delayed it to 2026 because companies were not ready.
+A senior retirement strategist at T. Rowe Price, Rachel Weker, told Quartz that employers had said they "would not offer catch-up contributions without this additional breathing room."
+The corrections bill cleans up how that rule applies, including for some government 457(b) plans, where the Roth requirement kicks in only when the worker's wages from the sponsoring employer pass that $145,000 line.
+Here are the 2026 numbers the bill protects. The normal 401(k) employee limit for 2026 is $24,500.
+The standard catch-up for workers 50 to 59, and for those 64 and older, is $8,000.
+And for workers who are 60, 61, 62 or 63, there is a bigger catch-up of $11,250.
+That special window was created by the original law. The corrections bill fixes how it is calculated, tying the 60-to-63 limit to the catch-up limit in effect in 2025.
+Quartz quoted a certified financial planner in Manhattan, Kansas, Jamie Bosse, calling the higher catch-up an "exciting change."
+Put those together, and a 61-year-old can put $35,750 into a 401(k) in one year.
+That is real money in the last stretch before retirement.
+So what happens next? As of December 18, 2026, every source we read says the same thing: the bill goes to President Trump for his signature.
+The accounting firm KPMG wrote that the bill is "likely to be signed into law by the president."
+Ernst and Young wrote that the Senate vote sends the bill to the president for his signature.
+The American Retirement Association's chief executive, Brian Graff, wrote on LinkedIn that the president "is fully expected to sign the legislation."
+He went further, calling it "a Christmas miracle." No source we read gives a signing date yet.
+Quartz said that, according to CNBC, most of the retirement fixes apply retroactively, back to when the original law was enacted.
+Other parts start on different dates. And one part of this bill is aimed squarely at criminals.
+Every spring, some taxpayers learn the hard way that the person who filled out their return also filled out the direct-deposit line with a different bank account.
+This bill goes after that. The Senate Finance Committee's section-by-section summary said paid preparers who misappropriate a client's money will face a penalty equal to the greater of $1,000 or the full amount they took.
+That includes refunds diverted by changing the direct-deposit information. Willfully using someone else's preparer ID number becomes a felony.
+And documents changed after the taxpayer signed them will count as returns for penalty purposes, so a preparer can no longer alter a form behind your back and claim it was not the return.
+Ranking Member Ron Wyden said the package will "protect Americans from ripoff artists posing as paid tax preparers."
+The bill does more than punish. It sets rules for anyone who holds a preparer tax identification number, called a PTIN.
+The Senate summary said PTIN holders will face suitability checks, continuing-education requirements and conduct standards.
+They get appeal rights if the IRS acts against them. And the IRS will publicly disclose final disciplinary actions, so you can find out whether the person you hand your Social Security statement to has been punished before.
+There are also civil penalties for invalid PTINs and for invalid electronic filing numbers, and a secure automated system to check those filing numbers.
+For older taxpayers who pay someone to do their return every year, this is the closest thing yet to a license check for the person across the desk.
+Do you do your own taxes, or do you pay someone? And if you were born in 1959, did you know your RMD age was in doubt?
+Tell us in the comments. We read them.
+The tax half of the bill is called the Taxpayer Assistance and Service Act, the TAS Act.
+The Senate Finance summary listed what it orders the IRS to do.
+Give taxpayers individualized, real-time status on returns, refunds, suspensions and documents. Build a public dashboard showing call volumes, wait times and backlogs.
+Offer online accounts that show six years of returns. Digitize paper returns and letters.
+And Congress stated its view that the IRS should have callback technology by 2028, so that when your call sits unanswered for five minutes, the agency calls you back instead of leaving you on hold.
+Senate Finance Chairman Mike Crapo said the package "reflects years of bipartisan, bicameral work to improve the taxpayer experience."
+Anyone who has waited an hour on the IRS line will judge that by results.
+Some changes put money straight back in people's pockets. Section 2107 of the bill is titled "Installment Agreement Fees Eliminated for Certain Individuals."
+It wipes out the setup fee for low-income taxpayers who need a payment plan with the IRS.
+The bill also raises the Tax Court's small-case limit from $50,000 to $100,000, indexed for inflation, so more people can fight the IRS in the simpler, cheaper track.
+And if you file an appeal on a refund claim, the IRS appeals office must answer within 12 months.
+If it misses that deadline, the interest the government owes you goes up one percentage point.
+Low-income taxpayer clinics also lose their old funding caps of $6 million in total and $100,000 per clinic.
+The bill also changes how the IRS treats the people who report tax cheats.
+The Senate Finance summary listed a whistleblower title with three main pieces.
+Whistleblowers who disagree with an IRS award decision get a fresh review in Tax Court, rather than a review limited to the IRS's own record.
+Their anonymity gets stronger protection. And awards that are delayed will earn interest.
+Higher penalties also apply to unauthorized disclosures of taxpayer information. Why should a retiree care?
+Because insiders who decide to talk are one of the ways frauds against older people, from fake preparers to bogus investment schemes, come to light.
+Congress is betting that safer, better-paid whistleblowers mean fewer scams reach your mailbox.
+And the scams are growing fast.
+The timing of the preparer crackdown is no accident. Scams against older Americans are exploding.
+On Wednesday, December 16, the same day the Senate voted, Los Angeles County Sheriff Robert Luna held a news conference with his fraud and cyber crimes detectives.
+City News Service said the department reported a 120% increase in financial losses involving elderly residents.
+In one case still under investigation, a 72-year-old county resident lost about $400,000 after a scammer gained her trust through social media.
+Luna also gave a national figure: Americans 60 and older filed more than 200,000 fraud complaints with the FBI in 2025, with losses of about $7.7 billion.
+He said that was a 59% jump from the year before. The money in your retirement accounts is exactly what these criminals are after.
+Luna had a message for victims who keep quiet out of embarrassment.
+"It is not your fault," he said. "The shame belongs to the criminals, not to the victims of these scams."
+He urged people to "be suspicious of anyone you have never met in person who approaches you."
+Veronica Sigala, a program manager with the county's Aging and Disability Department, stood with him.
+The partners on the case include the District Attorney's Office, Adult Protective Services, the FBI and banks.
+If it happens to you or someone you love, the sheriff's advice was to report it at the FBI's site, i c 3 dot gov, or at a local station.
+Shame keeps victims silent, and silence lets the same scammer move on to the next retiree.
+There is a third piece in this bill that few headlines mention.
+Title Three is called the Recover COVID Unemployment Fraud in Banks Act.
+It creates a "Recover Pandemic Unemployment Funds in Banks Task Force" to chase money stolen from pandemic unemployment programs that is still sitting in bank accounts.
+It lets states be reimbursed for the cost of coordinating that work.
+And it extends several federal civil and criminal statutes of limitations for fraud in those programs, to up to ten years after the offense.
+In plain words, the clock that was about to run out on many of those thieves just got reset.
+Taxpayers paid for that fraud, and Congress has decided the hunt is not over.
+To see why the RMD age matters so much, look at how fast it has moved.
+For decades, the magic number was 70 and a half. Then came the first SECURE Act.
+Representative Richard Neal of Massachusetts introduced it on March 29, 2019, with Republicans Kevin Brady and Mike Kelly and Democrat Ron Kind.
+The House passed the standalone bill 417 to 3. It finally became law inside a spending bill, and President Trump signed it on December 20, 2019.
+It raised the RMD age from 70 and a half to 72.
+It let people keep contributing to traditional IRAs after 70 and a half.
+And the Joint Committee on Taxation estimated the cost at $15.7 billion.
+Three years later, Congress moved the age again.
+One of the newest benefits in the law has not even started yet.
+It is called the Saver's Match. Quartz said it begins in 2027 and pays up to $1,000 a year into a saver's retirement account, claimed on 2027 tax returns filed in 2028.
+The corrections bill closes two loopholes before it starts. First, a Saver's Match cannot be pulled out as a penalty-free emergency withdrawal.
+That change is effective the day the bill is enacted. Second, the extra tax on early withdrawals of that match applies only to IRAs, and it cannot be wiped out with other nonrefundable credits.
+For lower-income workers in their 50s and early 60s, that federal match could be the best return they ever get.
+The law being fixed this week has a strange history. Neal introduced it as H R 2954 on May 4, 2021.
+The House passed it on March 29, 2022. But it never became law on its own.
+On December 20, 2022, it was folded in as Division T of a giant government funding bill, the Consolidated Appropriations Act of 2023.
+The Senate passed that package on December 22, and the House on December 23.
+President Joe Biden signed it on December 29, 2022. That is how SECURE 2.0 became law: buried inside a spending bill passed days before Christmas, with little time for anyone to proofread hundreds of pages of retirement rules.
+The mistakes Congress is fixing now were baked in that week.
+Some of the fixes touch the hardest moments in life. The original law created a penalty exception for people with a terminal illness, defined as death reasonably expected within 84 months.
+That is seven years. The corrections bill clarifies that these distributions to terminally ill employees are permitted distributions from a plan, though not from traditional pension plans.
+That clarification applies to distributions made after the bill becomes law. The law also lets savers take an emergency personal expense withdrawal of up to $1,000 per calendar year without the usual penalty.
+And victims of domestic abuse can withdraw the lesser of half their balance or $10,000, indexed for inflation.
+These are small numbers on paper, but they decide whether someone in crisis pays a penalty on top of everything else.
+The accounts at the center of this fight are younger than many viewers.
+The individual retirement account was created in 1974 by the Employee Retirement Income Security Act, known as ERISA.
+In the beginning, you could put in up to 15% of your income or $1,500, whichever was less.
+In 1981, a new tax law opened IRAs to all workers under 70 and raised the limit to $2,000.
+Compare that with the 2026 catch-up numbers, and you see how far the system has come.
+Wikipedia, citing official data, said more than 65 million people owned IRAs at the end of 2018.
+Those owners are the people whose withdrawal age Congress has now pinned down.
+Why does the exact RMD age matter so much? Because missing it is expensive.
+The penalty for not taking a required distribution used to be a 50% excise tax on the amount you should have withdrawn.
+The original law cut it to 25%. And if you fix the mistake within two years, it drops to 10%.
+Roth IRAs have no required distributions while the owner is alive, and neither do designated Roth accounts inside a 401(k).
+So for anyone born in 1959, knowing whether the clock starts at 73 or 75 is the difference between a correct withdrawal and a penalty of a quarter of the missed amount.
+That is why retirement groups pushed Congress so hard for this fix.
+The 401(k) itself was an accident of the tax code. Section 401(k) was added by the Revenue Act of 1978, enacted on November 6, 1978.
+Hughes Aircraft became the first company to use it, about three weeks later, according to a letter cited by Wikipedia.
+A benefits consultant named Ted Benna then built one of the early plans at his own employer, the Johnson Companies.
+That one section of the tax code grew into the biggest pile of retirement money in the country.
+It holds the life savings of the very people the December 2026 bill is trying to protect.
+Here is how much is riding on the rules. Wikipedia, citing the Investment Company Institute, said 401(k) plans held $9.9 trillion at the end of the first quarter of 2026.
+About $5.7 trillion of that was in mutual funds. That is the money that will one day be subject to required minimum distributions, catch-up limits and Roth rules.
+Every drafting error in a law that governs that much money spreads across a huge number of accounts.
+A one-word mistake about the RMD age, or about whether catch-ups are allowed, can mean money withdrawn in the wrong year or taxed the wrong way.
+That is why a bill most people never heard of passed with almost no opposition.
+Not every IRA is small. Wikipedia, citing the Joint Committee on Taxation, said that at the end of 2019, 28,615 taxpayers had IRAs worth more than $5 million each, adding up to almost $280 billion.
+Most of the accounts this bill touches are far smaller, built a paycheck at a time over 30 or 40 years.
+But both kinds follow the same RMD clock. Whether an account holds $50,000 or $5 million, the owner born in that one disputed year knows the withdrawals start at 73.
+And the bigger the account, the bigger the tax hit from guessing wrong.
+That is one reason wealthy savers and their advisers pushed hard for this fix.
+The rest of the bill is about who gets to save in a Roth.
+The Roth name comes from a senator. The Roth IRA was created by the Taxpayer Relief Act of 1997 and named after Senator William V.
+Roth Jr. of Delaware. The idea was simple: pay tax on the money going in, and take it out tax-free later.
+That trade is at the center of the December 2026 bill. High earners over the $145,000 line must make catch-ups as Roth money.
+The corrections bill also says Roth versions of SIMPLE and SEP IRAs are not subject to the regular Roth IRA limit, and that Roth SEP salary deferrals count against the normal deferral cap.
+A senator's idea from a generation ago is how many older workers will save their last dollars.
+The original law also changed how many younger workers start saving. Quartz, citing NBC News, said that starting in 2025, most new 401(k) and 403(b) plans set up after the law passed must enroll workers automatically, with contributions of at least 3%.
+A SHRM survey found that 51% of responding businesses already automatically enrolled workers.
+Alicia Munnell of the Center for Retirement Research at Boston College told Quartz, "It's unequivocally a positive step to take."
+The corrections bill fixes a date in the rule, applying the first reduced ceiling to plan years ending before January 1, 2026, and clarifies how it applies to plans run for several employers.
+Your grandchildren may be saving without ever signing a form.
+If you ever changed jobs and lost track of an old 401(k), this part is for you.
+The Labor Department launched its Retirement Savings Lost and Found database in December 2024, according to Quartz.
+The corrections bill expands it. Information can go to a beneficiary or a former beneficiary, which means a widow or a child can search for an account a loved one left behind.
+And the database will cover IRA trustees and annuity issuers, not just employer plans.
+Plans will also have to report all annuity contracts handed out during the year, not only deferred ones.
+For families settling an estate, that could turn up money nobody knew existed.
+Part-time workers get a fix too. The original law opened retirement plans to long-term part-time employees who work at least 500 hours a year.
+Quartz, citing NBC News, said the required period dropped to two consecutive years starting in 2025.
+AARP found that nearly half of private-sector workers aged 18 to 64, roughly 57 million people, lacked access to a workplace plan.
+A Vanguard executive, Dave Stinnett, told Quartz, "That's a very good thing for long-term part-time workers."
+The corrections bill says vesting service for those workers follows the same 12-month rules as full-time staff, and it exempts government plans from the part-time rules.
+For retirees who went back to work part-time, this may open a door.
+One change from the first SECURE Act still stings families. Before 2020, heirs could stretch withdrawals from an inherited IRA over their own lifetimes.
+The 2019 law ended that for most non-spouse beneficiaries. Now they must withdraw and pay tax on everything inside 10 years.
+That same law let parents take up to $5,000 penalty-free from a retirement account for the birth or adoption of a child, allowed up to $10,000 from a 529 plan to repay student loans, and raised the small-employer plan startup credit from $500 to as much as $5,000.
+If you plan to leave an IRA to your children, the 10-year rule is the first thing to understand, because their tax bill depends on it.
+Grandparents who fund college accounts should know this one. The original law lets leftover money in a 529 college savings plan roll into a Roth IRA, up to a lifetime limit of $35,000, with yearly amounts capped at the IRA contribution limit.
+Quartz said the old wording double-counted traditional IRA contributions against that rollover.
+The corrections bill fixes it, so the 529 rollover is reduced only by Roth IRA contributions, and not by contributions to SEP or SIMPLE Roth IRAs.
+That means a grandchild who did not use all the college money can move more of it into a retirement account.
+A gift meant for school can become a head start on retirement.
+There is a quiet fix for people who no longer file income tax returns, which includes many retirees.
+The bill says that if you are not required to file a return, the IRS gets three years, not six, to come after certain IRA problems, as long as you file Form 5329.
+That is the form used for additional taxes on retirement accounts, including missed RMDs.
+Filing it starts the clock. Not filing it can leave the door open for years.
+For a retiree who forgot an RMD and fixed it, that form is the shield.
+It is also one more reason to know your exact RMD start age, since Congress has finally written it down.
+This was not one party's bill. ASPPA said the House version was introduced on December 11 by Ways and Means Chairman Jason Smith, a Missouri Republican, and Ranking Member Richie Neal, a Massachusetts Democrat, with Education and Workforce Chairman Tim Walberg and Ranking Member Bobby Scott.
+The Senate twin, S. 5944, came from Finance Chairman Mike Crapo and Ranking Member Ron Wyden, with HELP Chairman Bill Cassidy and Ranking Member Bernie Sanders.
+Smith said he appreciated "the bipartisan work across the House and Senate."
+Crapo said SECURE 2.0 "has successfully increased access to retirement savings plans."
+When Bernie Sanders and Mike Crapo sign the same retirement bill, you know the fight was over details, not principles.
+It almost did not happen this year. ASPPA said that on December 8, the Senate Appropriations Committee tried to put the retirement corrections inside a government funding proposal.
+Congress instead approved the House's narrower stopgap bill to avoid a shutdown, and the fixes were left out.
+Three days later, the leaders filed the standalone bills. Wyden said then, "I'm hopeful we'll be able to get this passed before the end of the year."
+Within a week, both chambers had voted. 401k Specialist noted that it has been nearly four years since SECURE 2.0 passed, and a discussion draft of these corrections had been circulating for about three.
+For retirees, the wait was long. The final push took eight days.
+The tax side carries changes that touch farmers, small businesses and anyone who mails a return late.
+Farmers and fishermen get their estimated-tax deadline moved from March 1 to April 15.
+The deadline for certain information returns moves up from March 31 to January 31.
+The mailbox rule, which treats a mailed return as filed on time, is extended to electronic filings submitted within three business days.
+Before the IRS contacts third parties about you, it must give at least 45 days' notice.
+Large partnerships, with more than 50 partners or at least $1 million in assets, must file electronically.
+And taxpayers abroad get 120 days instead of 60 to ask for abatement of a math-error notice.
+Here is what to do with all of this. First, write down your birth year and your RMD age: 73 if you were born in 1959, 75 if you were born in 1960 or later.
+Second, if you are 60 to 63 and still working, ask your plan whether you can use the $11,250 catch-up.
+Third, if your wages top $145,000, ask whether your catch-ups must go in as Roth money.
+Fourth, if you changed jobs or lost a spouse, search the Labor Department's Lost and Found.
+Fifth, check your tax preparer's credentials before you hand over your documents.
+And sixth, if anyone you met online asks about your retirement money, stop and report it at i c 3 dot gov.
+Seventh, if you missed a required distribution in the past, talk to a tax professional about Form 5329, because filing it starts the three-year clock instead of six.
+And eighth, if you have a grandchild with leftover college money in a 529 plan, ask about the $35,000 lifetime rollover into a Roth IRA.
+None of these steps costs anything. Each one can save a retiree or a family real money, and some of them can save a retiree from a penalty of a quarter of a missed withdrawal.
+Here is where it stands tonight. H R 11373 has passed the House 355 to 9 and the Senate by unanimous consent.
+It sits with President Trump, and every source we read expects him to sign it.
+Crapo said the technical corrections "will build on our efforts to strengthen Americans' retirement security."
+Once it becomes law, people born in 1959 have a clear RMD age of 73.
+Catch-up contributions are safe. Preparers who steal refunds face a penalty equal to the full amount they took.
+And the hunt for stolen pandemic money gets up to ten more years.
+Until then, the old conflicting language is still the law on paper.
+The next date to watch is the signing. We will tell you when it happens.
+If this helped you understand your own retirement money, subscribe so you do not miss what changes next.
+And watch our report on Charles Schwab's thinkorswim outage, where we explain what happened to the money during three days offline.
